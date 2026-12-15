@@ -57,8 +57,27 @@
    },
    "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 0,
-    "itemListElement": []
+    "numberOfItems": 3,
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "url": "https://pyramidenreisen.eu/en/padi-advanced-hurghada.html",
+      "name": "PADI Advanced Open Water – the next step after Open Water"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "url": "https://pyramidenreisen.eu/en/padi-open-water-hurghada.html",
+      "name": "PADI Open Water Diver in Hurghada – the certificate in three days"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "url": "https://pyramidenreisen.eu/en/schnuppertauchen-hurghada.html",
+      "name": "Try diving in Hurghada – your first dive on the reef"
+     }
+    ]
    }
   },
   {
@@ -78,6 +97,54 @@
      "sameAs": "https://www.wikidata.org/wiki/Q1858"
     }
    ]
+  },
+  {
+   "@type": "TouristTrip",
+   "name": "PADI Advanced Open Water – the next step after Open Water",
+   "url": "https://pyramidenreisen.eu/en/padi-advanced-hurghada.html",
+   "provider": {
+    "@id": "https://pyramidenreisen.eu/#organization"
+   },
+   "image": "https://pyramidenreisen.eu/images/padi-advanced-hurghada/hero.jpg",
+   "offers": {
+    "@type": "Offer",
+    "price": "280",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://pyramidenreisen.eu/en/padi-advanced-hurghada.html"
+   }
+  },
+  {
+   "@type": "TouristTrip",
+   "name": "PADI Open Water Diver in Hurghada – the certificate in three days",
+   "url": "https://pyramidenreisen.eu/en/padi-open-water-hurghada.html",
+   "provider": {
+    "@id": "https://pyramidenreisen.eu/#organization"
+   },
+   "image": "https://pyramidenreisen.eu/images/padi-open-water-hurghada/hero-alt.jpg",
+   "offers": {
+    "@type": "Offer",
+    "price": "300",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://pyramidenreisen.eu/en/padi-open-water-hurghada.html"
+   }
+  },
+  {
+   "@type": "TouristTrip",
+   "name": "Try diving in Hurghada – your first dive on the reef",
+   "url": "https://pyramidenreisen.eu/en/schnuppertauchen-hurghada.html",
+   "provider": {
+    "@id": "https://pyramidenreisen.eu/#organization"
+   },
+   "image": "https://pyramidenreisen.eu/images/schnuppertauchen-hurghada/hero.jpg",
+   "offers": {
+    "@type": "Offer",
+    "price": "45",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://pyramidenreisen.eu/en/schnuppertauchen-hurghada.html"
+   }
   },
   {
    "@type": "BreadcrumbList",
@@ -446,7 +513,26 @@ footer a{
 
 <div class="container">
 <h1>Diving and PADI courses in Hurghada</h1>
-<div class="card"><p>The Red Sea is one of the best places in the world to dive, and Hurghada sits in the middle of it. Visibility of twenty to thirty metres is normal, and the water stays warm all year.</p><p>If you have never dived, start with a first dive: one dive with an instructor, no course. If you want the certificate, Open Water takes three days; if you already dive, Advanced is the next step.</p></div><div class="card"><p>This category is not in English yet. The German pages for it are complete and you can read them here: <a href="/tauchen-padi-hurghada.html">Diving & PADI auf Deutsch</a>. English pages for these tours are being written now.</p></div><div class="card"><p>This category as a full list: <a href="/en/tours-hurghada.html">all Hurghada tours</a>.</p></div><div class="card"><h2>Questions people ask</h2><h3>Do I need a diving certificate for a first dive?</h3><p>No. On a first dive you go into the water with an instructor, with no course and no exam, and no experience is needed. It is a single dive on the reef.</p><h3>How long does the Open Water course take?</h3><p>Three days: theory, exercises in shallow water and four dives in the sea. At the end you hold the PADI certification, which is recognised worldwide.</p><h3>From what age can you dive?</h3><p>PADI offers Junior Open Water from the age of ten. A first dive is also possible from ten, with an instructor and starting in shallow water.</p></div>
+<div class="card"><p>The Red Sea is one of the best places in the world to dive, and Hurghada sits in the middle of it. Visibility of twenty to thirty metres is normal, and the water stays warm all year.</p><p>If you have never dived, start with a first dive: one dive with an instructor, no course. If you want the certificate, Open Water takes three days; if you already dive, Advanced is the next step.</p></div><div class="card">
+<style>
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin:20px 0;align-items:stretch}
+.tcard{display:flex;flex-direction:column;height:100%;border:1px solid #e3ecf5;border-radius:14px;overflow:hidden;background:#fff;text-decoration:none;color:#12324f;transition:box-shadow .15s}
+.tcard:hover{box-shadow:0 6px 18px rgba(20,60,100,.12)}
+.tcard img{width:100%;height:150px;object-fit:cover;display:block}
+.tcard-b{padding:12px 14px;flex:1 1 auto}
+.tcard-b h3{font-size:1rem;margin:0 0 6px;line-height:1.3}
+.tcard-b p{margin:0;color:#4a6b88;font-size:.9rem}
+.tcard-plain{background:#f4f8fc;border-style:dashed;min-height:270px;justify-content:center}
+.tcard-plain .tcard-b{padding:18px 16px}
+.faq{margin-top:22px}
+.faq h2{margin-bottom:8px}
+.faq details{border-top:1px solid #e3ecf5;padding:12px 0}
+.faq summary{font-weight:600;cursor:pointer;color:#12324f}
+.faq p{margin:8px 0 0;color:#33566f}
+.more-tours{margin:6px 0 0;line-height:1.9;color:#33566f}
+.more-tours a{color:#0b6aa2;text-decoration:none}
+</style>
+<div class="tgrid"><a class="tcard" href="/en/padi-advanced-hurghada.html"><img src="/images/padi-advanced-hurghada/hero.jpg" alt="PADI Advanced Open Water – the next step after Open Water" loading="lazy" width="400" height="200"><div class="tcard-b"><h3>PADI Advanced Open Water – the next step after Open Water</h3><p>280 € per person · 2 days</p></div></a><a class="tcard" href="/en/padi-open-water-hurghada.html"><img src="/images/padi-open-water-hurghada/hero-alt.jpg" alt="PADI Open Water Diver in Hurghada – the certificate in three days" loading="lazy" width="400" height="200"><div class="tcard-b"><h3>PADI Open Water Diver in Hurghada – the certificate in three days</h3><p>300 € per person · 3 days</p></div></a><a class="tcard" href="/en/schnuppertauchen-hurghada.html"><img src="/images/schnuppertauchen-hurghada/hero.jpg" alt="Try diving in Hurghada – your first dive on the reef" loading="lazy" width="400" height="200"><div class="tcard-b"><h3>Try diving in Hurghada – your first dive on the reef</h3><p>from 45 € per person · approx. 8 hrs</p></div></a></div></div><div class="card"><p>This category as a full list: <a href="/en/tours-hurghada.html">all Hurghada tours</a>.</p></div><div class="card"><h2>Questions people ask</h2><h3>Do I need a diving certificate for a first dive?</h3><p>No. On a first dive you go into the water with an instructor, with no course and no exam, and no experience is needed. It is a single dive on the reef.</p><h3>How long does the Open Water course take?</h3><p>Three days: theory, exercises in shallow water and four dives in the sea. At the end you hold the PADI certification, which is recognised worldwide.</p><h3>From what age can you dive?</h3><p>PADI offers Junior Open Water from the age of ten. A first dive is also possible from ten, with an instructor and starting in shallow water.</p></div>
 </div>
 <!-- =========================
  WHATSAPP BUTTON

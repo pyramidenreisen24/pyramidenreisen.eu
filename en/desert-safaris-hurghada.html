@@ -57,8 +57,27 @@
    },
    "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 0,
-    "itemListElement": []
+    "numberOfItems": 3,
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "url": "https://pyramidenreisen.eu/en/geisterstadt-umm-al-huwaytat.html",
+      "name": "Umm Al Huwaytat – a town left standing in the desert"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "url": "https://pyramidenreisen.eu/en/pferde-reiten-hurghada.html",
+      "name": "Horse riding in Hurghada – on the beach or in the desert"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "url": "https://pyramidenreisen.eu/en/um-dalfa-jeep-safari.html",
+      "name": "Jeep safari to Om Dalfa – desert, camels and dinner"
+     }
+    ]
    }
   },
   {
@@ -78,6 +97,54 @@
      "sameAs": "https://www.wikidata.org/wiki/Q1858"
     }
    ]
+  },
+  {
+   "@type": "TouristTrip",
+   "name": "Umm Al Huwaytat – a town left standing in the desert",
+   "url": "https://pyramidenreisen.eu/en/geisterstadt-umm-al-huwaytat.html",
+   "provider": {
+    "@id": "https://pyramidenreisen.eu/#organization"
+   },
+   "image": "https://pyramidenreisen.eu/images/geisterstadt-umm-al-huwaytat/hero.jpg",
+   "offers": {
+    "@type": "Offer",
+    "price": "40",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://pyramidenreisen.eu/en/geisterstadt-umm-al-huwaytat.html"
+   }
+  },
+  {
+   "@type": "TouristTrip",
+   "name": "Horse riding in Hurghada – on the beach or in the desert",
+   "url": "https://pyramidenreisen.eu/en/pferde-reiten-hurghada.html",
+   "provider": {
+    "@id": "https://pyramidenreisen.eu/#organization"
+   },
+   "image": "https://pyramidenreisen.eu/images/pferde-reiten-hurghada/pferde-hero.jpg",
+   "offers": {
+    "@type": "Offer",
+    "price": "25",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://pyramidenreisen.eu/en/pferde-reiten-hurghada.html"
+   }
+  },
+  {
+   "@type": "TouristTrip",
+   "name": "Jeep safari to Om Dalfa – desert, camels and dinner",
+   "url": "https://pyramidenreisen.eu/en/um-dalfa-jeep-safari.html",
+   "provider": {
+    "@id": "https://pyramidenreisen.eu/#organization"
+   },
+   "image": "https://pyramidenreisen.eu/images/um-dalfa-jeep-safari/hero.jpg",
+   "offers": {
+    "@type": "Offer",
+    "price": "40",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://pyramidenreisen.eu/en/um-dalfa-jeep-safari.html"
+   }
   },
   {
    "@type": "BreadcrumbList",
@@ -446,7 +513,26 @@ footer a{
 
 <div class="container">
 <h1>Desert safaris from Hurghada</h1>
-<div class="card"><p>The desert starts right behind Hurghada: stony ground, bare hills and open space where you can drive for an hour without meeting anyone. The trips go out to Bedouin villages, to abandoned settlements, or simply out to watch the sun go down.</p><p>Every safari leaves in the afternoon or early evening, when it is cooler and the light is better. Quad and buggy trips run separately from the jeep trips, which are the ones listed here.</p></div><div class="card"><p>This category is not in English yet. The German pages for it are complete and you can read them here: <a href="/wuestensafaris-hurghada.html">Desert safaris auf Deutsch</a>. English pages for these tours are being written now.</p></div><div class="card"><p>This category as a full list: <a href="/en/tours-hurghada.html">all Hurghada tours</a>.</p></div><div class="card"><h2>Questions people ask</h2><h3>When do the desert safaris start?</h3><p>In the afternoon, usually between 14:00 and 16:00, so you see the sun set over the desert and get back after dark. The morning quad trips in Makadi Bay are the exception and leave early.</p><h3>How much is a quad trip in Hurghada?</h3><p>The morning trip in Makadi Bay starts at 20 euro per person, and the safari with a camel ride and the Bedouin village is 25 euro. The jeep safari to the Bedouin village at Om Dalfa is 40 euro per person, and the trip to the abandoned town of Umm Al Huwaytat is also 40 euro.</p><h3>Do I need experience to ride a quad?</h3><p>No. You get a short briefing, ride in a group behind the guide and can practise on open ground. Closed shoes, sunglasses and a scarf against the sand are all you need.</p></div>
+<div class="card"><p>The desert starts right behind Hurghada: stony ground, bare hills and open space where you can drive for an hour without meeting anyone. The trips go out to Bedouin villages, to abandoned settlements, or simply out to watch the sun go down.</p><p>Every safari leaves in the afternoon or early evening, when it is cooler and the light is better. Quad and buggy trips run separately from the jeep trips, which are the ones listed here.</p></div><div class="card">
+<style>
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin:20px 0;align-items:stretch}
+.tcard{display:flex;flex-direction:column;height:100%;border:1px solid #e3ecf5;border-radius:14px;overflow:hidden;background:#fff;text-decoration:none;color:#12324f;transition:box-shadow .15s}
+.tcard:hover{box-shadow:0 6px 18px rgba(20,60,100,.12)}
+.tcard img{width:100%;height:150px;object-fit:cover;display:block}
+.tcard-b{padding:12px 14px;flex:1 1 auto}
+.tcard-b h3{font-size:1rem;margin:0 0 6px;line-height:1.3}
+.tcard-b p{margin:0;color:#4a6b88;font-size:.9rem}
+.tcard-plain{background:#f4f8fc;border-style:dashed;min-height:270px;justify-content:center}
+.tcard-plain .tcard-b{padding:18px 16px}
+.faq{margin-top:22px}
+.faq h2{margin-bottom:8px}
+.faq details{border-top:1px solid #e3ecf5;padding:12px 0}
+.faq summary{font-weight:600;cursor:pointer;color:#12324f}
+.faq p{margin:8px 0 0;color:#33566f}
+.more-tours{margin:6px 0 0;line-height:1.9;color:#33566f}
+.more-tours a{color:#0b6aa2;text-decoration:none}
+</style>
+<div class="tgrid"><a class="tcard" href="/en/geisterstadt-umm-al-huwaytat.html"><img src="/images/geisterstadt-umm-al-huwaytat/hero.jpg" alt="Umm Al Huwaytat – a town left standing in the desert" loading="lazy" width="400" height="200"><div class="tcard-b"><h3>Umm Al Huwaytat – a town left standing in the desert</h3><p>from 40 € per person · approx. 5 hrs</p></div></a><a class="tcard" href="/en/pferde-reiten-hurghada.html"><img src="/images/pferde-reiten-hurghada/pferde-hero.jpg" alt="Horse riding in Hurghada – on the beach or in the desert" loading="lazy" width="400" height="200"><div class="tcard-b"><h3>Horse riding in Hurghada – on the beach or in the desert</h3><p>from 25 € per person · 2 hrs</p></div></a><a class="tcard" href="/en/um-dalfa-jeep-safari.html"><img src="/images/um-dalfa-jeep-safari/hero.jpg" alt="Jeep safari to Om Dalfa – desert, camels and dinner" loading="lazy" width="400" height="200"><div class="tcard-b"><h3>Jeep safari to Om Dalfa – desert, camels and dinner</h3><p>from 40 € per person · approx. 6 hrs</p></div></a></div></div><div class="card"><p>This category as a full list: <a href="/en/tours-hurghada.html">all Hurghada tours</a>.</p></div><div class="card"><h2>Questions people ask</h2><h3>When do the desert safaris start?</h3><p>In the afternoon, usually between 14:00 and 16:00, so you see the sun set over the desert and get back after dark. The morning quad trips in Makadi Bay are the exception and leave early.</p><h3>How much is a quad trip in Hurghada?</h3><p>The morning trip in Makadi Bay starts at 20 euro per person, and the safari with a camel ride and the Bedouin village is 25 euro. The jeep safari to the Bedouin village at Om Dalfa is 40 euro per person, and the trip to the abandoned town of Umm Al Huwaytat is also 40 euro.</p><h3>Do I need experience to ride a quad?</h3><p>No. You get a short briefing, ride in a group behind the guide and can practise on open ground. Closed shoes, sunglasses and a scarf against the sand are all you need.</p></div>
 </div>
 <!-- =========================
  WHATSAPP BUTTON
