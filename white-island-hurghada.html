@@ -593,6 +593,39 @@ footer a{
 <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#023e8a">
+<style>
+/* tr-layout-v1 */
+.container > .card:not(.hero), .wrap > .card:not(.hero){background:transparent;box-shadow:none;border-radius:0;border-top:1px solid #e3ecf5;padding:44px 0;margin:0}
+.container > .card.hero + .card{border-top:0;padding-top:34px}
+.card:not(.hero) h2{font-size:1.4rem;line-height:1.3;color:#023e8a;margin:0 0 14px;letter-spacing:-.01em}
+.card:not(.hero) h3{font-size:1rem;color:#023e8a;margin:22px 0 8px}
+.card:not(.hero) p{font-size:1rem;line-height:1.75;color:#24384a;max-width:68ch}
+.card:not(.hero) ul.clean{display:grid;grid-template-columns:1fr 1fr;gap:10px 30px;list-style:none;padding:0;margin:18px 0 0}
+.card:not(.hero) ul.clean li{position:relative;padding-left:30px;font-size:.98rem;line-height:1.55;color:#24384a}
+.card:not(.hero) ul.clean li::before{content:"\2713";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:#e6f7ee;color:#1a9e57;font-size:.78rem;font-weight:700;display:grid;place-items:center}
+.card:not(.hero) ol{counter-reset:st;list-style:none;padding:0;margin:20px 0 0}
+.card:not(.hero) ol li{counter-increment:st;position:relative;padding:0 0 22px 44px;font-size:1rem;line-height:1.6;color:#24384a}
+.card:not(.hero) ol li::before{content:counter(st);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:#eaf6fb;color:#0077b6;font-weight:700;display:grid;place-items:center;font-size:.9rem}
+.card:not(.hero) ol li::after{content:"";position:absolute;left:13px;top:32px;bottom:4px;width:2px;background:#e3ecf5}
+.card:not(.hero) ol li:last-child::after{display:none}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.gallery figure{margin:0}
+.gallery img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block}
+.gallery figcaption{font-size:.82rem;color:#5a7a8c;margin-top:8px;line-height:1.45}
+.card.faq details{border-top:1px solid #e3ecf5;padding:0}
+.card.faq details:last-of-type{border-bottom:1px solid #e3ecf5}
+.card.faq summary{list-style:none;cursor:pointer;padding:18px 34px 18px 0;position:relative;font-weight:700;color:#023e8a;font-size:1rem}
+.card.faq summary::-webkit-details-marker{display:none}
+.card.faq summary::after{content:"+";position:absolute;right:6px;top:15px;font-size:1.3rem;font-weight:400;color:#0077b6}
+.card.faq details[open] summary::after{content:"\2212"}
+.card.faq p{padding:0 34px 18px 0;margin:0}
+@media(max-width:760px){
+ .container > .card:not(.hero), .wrap > .card:not(.hero){padding:32px 0}
+ .card:not(.hero) h2{font-size:1.25rem}
+ .card:not(.hero) ul.clean{grid-template-columns:1fr}
+ .gallery{grid-template-columns:1fr 1fr}
+}
+</style>
 </head>
 
 <body>
@@ -779,29 +812,21 @@ Sag uns bei der Anfrage einfach, was dir wichtig ist.
 
 <h2>Häufige Fragen zur White Island Hurghada</h2>
 
-<h3>Was kostet die White Island Tour in Hurghada?</h3>
-<p>Die Tour startet ab 25 € pro Person, inklusive Hotelabholung und Rücktransfer. Bezahlt wird erst vor Ort nach dem Ausflug.</p>
+<details><summary>Was kostet die White Island Tour in Hurghada?</summary><p>Die Tour startet ab 25 € pro Person, inklusive Hotelabholung und Rücktransfer. Bezahlt wird erst vor Ort nach dem Ausflug.</p></details>
 
-<h3>Wie lange dauert die White Island Tour?</h3>
-<p>Die Dauer stimmt ihr bei der Buchung individuell mit uns ab – nach Wunsch, inklusive Schnorcheln und Aufenthalt auf der Sandbank.</p>
+<details><summary>Wie lange dauert die White Island Tour?</summary><p>Die Dauer stimmt ihr bei der Buchung individuell mit uns ab – nach Wunsch, inklusive Schnorcheln und Aufenthalt auf der Sandbank.</p></details>
 
-<h3>Werde ich vom Hotel abgeholt?</h3>
-<p>Ja, die Abholung vom Hotel in Hurghada und der Rücktransfer sind im Preis enthalten.</p>
+<details><summary>Werde ich vom Hotel abgeholt?</summary><p>Ja, die Abholung vom Hotel in Hurghada und der Rücktransfer sind im Preis enthalten.</p></details>
 
-<h3>Wann muss ich bezahlen?</h3>
-<p>Du bezahlst erst vor Ort nach dem Ausflug. Eine Vorauszahlung ist nicht nötig.</p>
+<details><summary>Wann muss ich bezahlen?</summary><p>Du bezahlst erst vor Ort nach dem Ausflug. Eine Vorauszahlung ist nicht nötig.</p></details>
 
-<h3>Kann man an der Sandbank schwimmen, auch als Nichtschwimmer?</h3>
-<p>Ja, das Wasser an der Sandbank ist sehr flach und klar. Auch Kinder und Nichtschwimmer können dort problemlos ins Wasser.</p>
+<details><summary>Kann man an der Sandbank schwimmen, auch als Nichtschwimmer?</summary><p>Ja, das Wasser an der Sandbank ist sehr flach und klar. Auch Kinder und Nichtschwimmer können dort problemlos ins Wasser.</p></details>
 
-<h3>Ist die Sandbank echt oder künstlich?</h3>
-<p>Die Sandbank ist eine natürliche Sandformation im Roten Meer, kein künstlich aufgeschütteter Strand.</p>
+<details><summary>Ist die Sandbank echt oder künstlich?</summary><p>Die Sandbank ist eine natürliche Sandformation im Roten Meer, kein künstlich aufgeschütteter Strand.</p></details>
 
-<h3>Kann ich die Tour privat buchen?</h3>
-<p>Ja, private Speedboot-Touren sind möglich. Dann gehört das Boot nur dir und deiner Gruppe.</p>
+<details><summary>Kann ich die Tour privat buchen?</summary><p>Ja, private Speedboot-Touren sind möglich. Dann gehört das Boot nur dir und deiner Gruppe.</p></details>
 
-<h3>Wann ist die beste Zeit für die White Island Tour?</h3>
-<p>Nach Wunsch – wir passen den Termin an deinen Urlaub an. Am ruhigsten ist das Meer vormittags bis nachmittags.</p>
+<details><summary>Wann ist die beste Zeit für die White Island Tour?</summary><p>Nach Wunsch – wir passen den Termin an deinen Urlaub an. Am ruhigsten ist das Meer vormittags bis nachmittags.</p></details>
 
 </div>
 

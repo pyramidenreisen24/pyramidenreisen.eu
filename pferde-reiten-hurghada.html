@@ -504,6 +504,39 @@ footer a{
  ]
 }
 </script>
+<style>
+/* tr-layout-v1 */
+.container > .card:not(.hero), .wrap > .card:not(.hero){background:transparent;box-shadow:none;border-radius:0;border-top:1px solid #e3ecf5;padding:44px 0;margin:0}
+.container > .card.hero + .card{border-top:0;padding-top:34px}
+.card:not(.hero) h2{font-size:1.4rem;line-height:1.3;color:#023e8a;margin:0 0 14px;letter-spacing:-.01em}
+.card:not(.hero) h3{font-size:1rem;color:#023e8a;margin:22px 0 8px}
+.card:not(.hero) p{font-size:1rem;line-height:1.75;color:#24384a;max-width:68ch}
+.card:not(.hero) ul.clean{display:grid;grid-template-columns:1fr 1fr;gap:10px 30px;list-style:none;padding:0;margin:18px 0 0}
+.card:not(.hero) ul.clean li{position:relative;padding-left:30px;font-size:.98rem;line-height:1.55;color:#24384a}
+.card:not(.hero) ul.clean li::before{content:"\2713";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:#e6f7ee;color:#1a9e57;font-size:.78rem;font-weight:700;display:grid;place-items:center}
+.card:not(.hero) ol{counter-reset:st;list-style:none;padding:0;margin:20px 0 0}
+.card:not(.hero) ol li{counter-increment:st;position:relative;padding:0 0 22px 44px;font-size:1rem;line-height:1.6;color:#24384a}
+.card:not(.hero) ol li::before{content:counter(st);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:#eaf6fb;color:#0077b6;font-weight:700;display:grid;place-items:center;font-size:.9rem}
+.card:not(.hero) ol li::after{content:"";position:absolute;left:13px;top:32px;bottom:4px;width:2px;background:#e3ecf5}
+.card:not(.hero) ol li:last-child::after{display:none}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.gallery figure{margin:0}
+.gallery img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block}
+.gallery figcaption{font-size:.82rem;color:#5a7a8c;margin-top:8px;line-height:1.45}
+.card.faq details{border-top:1px solid #e3ecf5;padding:0}
+.card.faq details:last-of-type{border-bottom:1px solid #e3ecf5}
+.card.faq summary{list-style:none;cursor:pointer;padding:18px 34px 18px 0;position:relative;font-weight:700;color:#023e8a;font-size:1rem}
+.card.faq summary::-webkit-details-marker{display:none}
+.card.faq summary::after{content:"+";position:absolute;right:6px;top:15px;font-size:1.3rem;font-weight:400;color:#0077b6}
+.card.faq details[open] summary::after{content:"\2212"}
+.card.faq p{padding:0 34px 18px 0;margin:0}
+@media(max-width:760px){
+ .container > .card:not(.hero), .wrap > .card:not(.hero){padding:32px 0}
+ .card:not(.hero) h2{font-size:1.25rem}
+ .card:not(.hero) ul.clean{grid-template-columns:1fr}
+ .gallery{grid-template-columns:1fr 1fr}
+}
+</style>
 </head>
 
 <body>
@@ -667,22 +700,14 @@ Preis per WhatsApp anfragen
 
 <h2>Häufige Fragen zu Reiten in Hurghada</h2>
 
-<h3>Was kostet das Reiten in Hurghada?</h3>
-<p>Ab 25 € pro Person für zwei Stunden, inklusive Transfer, Pferd, Reitlehrer und Versicherung. Bezahlt wird erst vor Ort.</p>
-<h3>Kann ich als Anfänger reiten?</h3>
-<p>Ja. Der Reitlehrer reitet mit und wählt ein ruhiges Pferd und ein passendes Tempo.</p>
-<h3>Reite ich am Strand oder in der Wüste?</h3>
-<p>Das entscheidest du vor Ort mit dem Reitlehrer. Beides ist möglich.</p>
-<h3>Wie lange dauert es?</h3>
-<p>Zwei Stunden Reitzeit, dazu kommt der Transfer vom und zum Hotel.</p>
-<h3>Gibt es einen Transfer vom Hotel?</h3>
-<p>Ja, der Transfer ist im Preis enthalten. Für Hotels außerhalb von Hurghada kommt ein Zuschlag dazu.</p>
-<h3>Kann man am Sonnenuntergang reiten?</h3>
-<p>Ja, das ist der beliebteste Termin. Frag ihn am besten ein bis zwei Tage vorher an.</p>
-<h3>Was soll ich anziehen?</h3>
-<p>Eine lange Hose und geschlossene Schuhe. Sonnencreme und ein Hut sind sinnvoll.</p>
-<h3>Wie wird bezahlt?</h3>
-<p>Bar vor Ort, in Euro oder Dollar. Steuern und Versicherung sind im Preis enthalten.</p>
+<details><summary>Was kostet das Reiten in Hurghada?</summary><p>Ab 25 € pro Person für zwei Stunden, inklusive Transfer, Pferd, Reitlehrer und Versicherung. Bezahlt wird erst vor Ort.</p></details>
+<details><summary>Kann ich als Anfänger reiten?</summary><p>Ja. Der Reitlehrer reitet mit und wählt ein ruhiges Pferd und ein passendes Tempo.</p></details>
+<details><summary>Reite ich am Strand oder in der Wüste?</summary><p>Das entscheidest du vor Ort mit dem Reitlehrer. Beides ist möglich.</p></details>
+<details><summary>Wie lange dauert es?</summary><p>Zwei Stunden Reitzeit, dazu kommt der Transfer vom und zum Hotel.</p></details>
+<details><summary>Gibt es einen Transfer vom Hotel?</summary><p>Ja, der Transfer ist im Preis enthalten. Für Hotels außerhalb von Hurghada kommt ein Zuschlag dazu.</p></details>
+<details><summary>Kann man am Sonnenuntergang reiten?</summary><p>Ja, das ist der beliebteste Termin. Frag ihn am besten ein bis zwei Tage vorher an.</p></details>
+<details><summary>Was soll ich anziehen?</summary><p>Eine lange Hose und geschlossene Schuhe. Sonnencreme und ein Hut sind sinnvoll.</p></details>
+<details><summary>Wie wird bezahlt?</summary><p>Bar vor Ort, in Euro oder Dollar. Steuern und Versicherung sind im Preis enthalten.</p></details>
 
 </div>
 

@@ -482,6 +482,39 @@ footer a{
  ]
 }
 </script>
+<style>
+/* tr-layout-v1 */
+.container > .card:not(.hero), .wrap > .card:not(.hero){background:transparent;box-shadow:none;border-radius:0;border-top:1px solid #e3ecf5;padding:44px 0;margin:0}
+.container > .card.hero + .card{border-top:0;padding-top:34px}
+.card:not(.hero) h2{font-size:1.4rem;line-height:1.3;color:#023e8a;margin:0 0 14px;letter-spacing:-.01em}
+.card:not(.hero) h3{font-size:1rem;color:#023e8a;margin:22px 0 8px}
+.card:not(.hero) p{font-size:1rem;line-height:1.75;color:#24384a;max-width:68ch}
+.card:not(.hero) ul.clean{display:grid;grid-template-columns:1fr 1fr;gap:10px 30px;list-style:none;padding:0;margin:18px 0 0}
+.card:not(.hero) ul.clean li{position:relative;padding-left:30px;font-size:.98rem;line-height:1.55;color:#24384a}
+.card:not(.hero) ul.clean li::before{content:"\2713";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:#e6f7ee;color:#1a9e57;font-size:.78rem;font-weight:700;display:grid;place-items:center}
+.card:not(.hero) ol{counter-reset:st;list-style:none;padding:0;margin:20px 0 0}
+.card:not(.hero) ol li{counter-increment:st;position:relative;padding:0 0 22px 44px;font-size:1rem;line-height:1.6;color:#24384a}
+.card:not(.hero) ol li::before{content:counter(st);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:#eaf6fb;color:#0077b6;font-weight:700;display:grid;place-items:center;font-size:.9rem}
+.card:not(.hero) ol li::after{content:"";position:absolute;left:13px;top:32px;bottom:4px;width:2px;background:#e3ecf5}
+.card:not(.hero) ol li:last-child::after{display:none}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.gallery figure{margin:0}
+.gallery img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block}
+.gallery figcaption{font-size:.82rem;color:#5a7a8c;margin-top:8px;line-height:1.45}
+.card.faq details{border-top:1px solid #e3ecf5;padding:0}
+.card.faq details:last-of-type{border-bottom:1px solid #e3ecf5}
+.card.faq summary{list-style:none;cursor:pointer;padding:18px 34px 18px 0;position:relative;font-weight:700;color:#023e8a;font-size:1rem}
+.card.faq summary::-webkit-details-marker{display:none}
+.card.faq summary::after{content:"+";position:absolute;right:6px;top:15px;font-size:1.3rem;font-weight:400;color:#0077b6}
+.card.faq details[open] summary::after{content:"\2212"}
+.card.faq p{padding:0 34px 18px 0;margin:0}
+@media(max-width:760px){
+ .container > .card:not(.hero), .wrap > .card:not(.hero){padding:32px 0}
+ .card:not(.hero) h2{font-size:1.25rem}
+ .card:not(.hero) ul.clean{grid-template-columns:1fr}
+ .gallery{grid-template-columns:1fr 1fr}
+}
+</style>
 </head>
 <body>
 <div class="tr-brandbar"><a class="tr-brandbar-in" href="/"><picture><source srcset="/images/brand/tuennes-reisen.webp" type="image/webp"><img class="tr-brandbar-logo" src="/images/brand/tuennes-reisen.png" alt="Tünnes Reisen" width="127" height="56"></picture><span class="tr-brandbar-tag">Hurghada &middot; Marsa Alam &middot; Touren</span></a></div>
@@ -607,7 +640,7 @@ footer a{
 <div class="links">
 <a href="https://www.auswaertiges-amt.de" target="_blank" rel="noopener noreferrer">Foreign Office travel advice</a> •
 <a href="https://visa2egypt.gov.eg/eVisa/Home" target="_blank" rel="noopener noreferrer">Visa</a>
-<div class="card faq"><h2>Frequently asked questions</h2><h3>How much does Glass-bottom boat Hurghada cost?</h3><p>From 20 € per person. You pay on the day after the trip, no prepayment needed.</p><h3>How long does the tour take?</h3><p>The tour takes around 2 hours. We confirm the exact time when you book.</p><h3>Do you pick me up from the hotel?</h3><p>Yes, hotel pickup and the return transfer are included. Send us your hotel when you book.</p><h3>Is the tour suitable for children?</h3><p>Yes, the tour is family friendly. Tell us the ages when you book and we will say what fits best.</p><h3>When and how do I pay?</h3><p>You pay on the day after the trip. No prepayment is needed.</p><h3>How do I reach you?</h3><p>On WhatsApp, every day from 6:00 to 22:00. Your date, group size and hotel are enough to start.</p></div>
+<div class="card faq"><h2>Frequently asked questions</h2><details><summary>How much does Glass-bottom boat Hurghada cost?</summary><p>From 20 € per person. You pay on the day after the trip, no prepayment needed.</p></details><details><summary>How long does the tour take?</summary><p>The tour takes around 2 hours. We confirm the exact time when you book.</p></details><details><summary>Do you pick me up from the hotel?</summary><p>Yes, hotel pickup and the return transfer are included. Send us your hotel when you book.</p></details><details><summary>Is the tour suitable for children?</summary><p>Yes, the tour is family friendly. Tell us the ages when you book and we will say what fits best.</p></details><details><summary>When and how do I pay?</summary><p>You pay on the day after the trip. No prepayment is needed.</p></details><details><summary>How do I reach you?</summary><p>On WhatsApp, every day from 6:00 to 22:00. Your date, group size and hotel are enough to start.</p></details></div>
 </div>
 
 <p><a href="/alle-seiten.html">All pages</a></p>
