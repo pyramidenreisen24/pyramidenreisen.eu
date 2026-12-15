@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photo credits | Tünnes Reisen</title>
+<meta name="description" content="Photo credits: where every photo on this site comes from, with author, licence and a link to the original file.">
+<meta name="robots" content="index, follow">
+<link rel="alternate" hreflang="en" href="https://pyramidenreisen.eu/en/photo-credits.html">
+<link rel="alternate" hreflang="de" href="https://pyramidenreisen.eu/bildnachweis.html">
+<link rel="alternate" hreflang="x-default" href="https://pyramidenreisen.eu/bildnachweis.html">
+<link rel="canonical" href="https://pyramidenreisen.eu/en/photo-credits.html">
+<style>
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f4fbff;
+ color:#222;
+ line-height:1.7;
+}
+
+.topbar{
+ background:#ffb703;
+ text-align:center;
+ padding:12px;
+ font-weight:bold;
+}
+
+.container{
+ max-width:900px;
+ margin:auto;
+ padding:20px;
+}
+
+h1{
+ text-align:center;
+ color:#023e8a;
+ font-size:32px;
+ line-height:1.3;
+}
+
+h2{
+ color:#0077b6;
+ margin-top:0;
+}
+
+h3{
+ color:#023e8a;
+ margin-bottom:4px;
+}
+
+.card{
+ background:#fff;
+ padding:20px;
+ margin-top:18px;
+ border-radius:12px;
+ box-shadow:0 3px 10px rgba(0,0,0,0.08);
+}
+
+a{
+ color:#0077b6;
+ text-decoration:none;
+}
+
+a:hover{
+ text-decoration:underline;
+}
+
+.button{
+ display:inline-block;
+ margin-top:15px;
+ padding:12px 18px;
+ background:#ffb703;
+ color:#000;
+ font-weight:bold;
+ border-radius:8px;
+}
+
+.button:hover{
+ background:#faa307;
+ text-decoration:none;
+}
+
+ul{
+ padding-left:18px;
+}
+
+ul.clean{
+ list-style:none;
+ padding-left:0;
+}
+
+li{
+ margin-bottom:6px;
+}
+
+/* HERO */
+
+.hero img{
+ width:100%;
+ height:340px;
+ object-fit:cover;
+ object-position:center 50%;
+ display:block;
+ border-radius:12px;
+}
+
+.facts{
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:10px;
+ margin-top:16px;
+ text-align:center;
+}
+
+.fact{
+ background:#e8f4fb;
+ border-radius:10px;
+ padding:10px 8px;
+ font-size:14px;
+ line-height:1.35;
+}
+
+.fact b{
+ display:block;
+ color:#023e8a;
+ font-size:16px;
+}
+
+.cta-box{
+ text-align:center;
+ margin-top:16px;
+}
+
+.cta-wa{
+ display:inline-block;
+ background:#25D366;
+ color:#fff;
+ font-weight:bold;
+ padding:15px 26px;
+ border-radius:10px;
+ font-size:17px;
+}
+
+.cta-wa:hover{
+ background:#1ebe5a;
+ text-decoration:none;
+}
+
+.cta-mail{
+ display:inline-block;
+ margin-top:10px;
+ color:#0077b6;
+ font-size:15px;
+}
+
+/* PREIS */
+
+.price-box{
+ text-align:center;
+ background:#e8f9f1;
+ color:#0a7f5a;
+ border-radius:10px;
+ padding:16px;
+ font-weight:bold;
+ font-size:18px;
+}
+
+.price-box span{
+ font-size:26px;
+ color:#023e8a;
+}
+
+/* GALERIE */
+
+.gallery{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:12px;
+ margin-top:16px;
+}
+
+.gallery figure{
+ margin:0;
+}
+
+.gallery img{
+ width:100%;
+ aspect-ratio:4/3;
+ object-fit:cover;
+ height:auto;
+ display:block;
+ border-radius:10px;
+}
+
+.gallery figcaption{
+ font-size:13px;
+ color:#555;
+ padding-top:6px;
+}
+
+/* FAQ */
+
+.faq p{
+ margin:0 0 16px;
+}
+
+/* WHATSAPP BUTTON */
+
+.whatsapp-button{
+ position:fixed;
+ right:20px;
+ bottom:25px;
+ width:62px;
+ height:62px;
+ background:#25D366;
+ border-radius:50%;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ z-index:9999;
+ box-shadow:0 4px 15px rgba(0,0,0,0.3);
+ transition:transform 0.3s ease;
+ animation:whatsappFloat 2.2s infinite ease-in-out;
+}
+
+.whatsapp-button:hover{
+ transform:scale(1.12);
+ text-decoration:none;
+}
+
+.whatsapp-button svg{
+ width:34px;
+ height:34px;
+ fill:#fff;
+}
+
+@keyframes whatsappFloat{
+ 0%,100%{transform:translateY(0);}
+ 50%{transform:translateY(-7px);}
+}
+
+.whatsapp-button::after{
+ content:"";
+ position:absolute;
+ width:100%;
+ height:100%;
+ border-radius:50%;
+ border:3px solid #25D366;
+ animation:whatsappPulse 2s infinite;
+ box-sizing:border-box;
+}
+
+@keyframes whatsappPulse{
+ 0%{transform:scale(1);opacity:.7;}
+ 70%{transform:scale(1.35);opacity:0;}
+ 100%{transform:scale(1.35);opacity:0;}
+}
+
+/* FOOTER */
+
+footer{
+ text-align:center;
+ padding:25px 15px;
+ background:#023e8a;
+ color:white;
+ margin-top:20px;
+ font-size:14px;
+}
+
+footer.links{
+ margin-top:10px;
+ font-size:12px;
+ opacity:.75;
+}
+
+footer a{
+ color:white;
+}
+
+/* Mobile */
+@media(max-width:600px){
+
+.container{
+ padding:15px;
+ }
+
+ h1{
+ font-size:25px;
+ }
+
+.facts{
+ grid-template-columns:repeat(2,1fr);
+ }
+
+.hero img{
+ height:240px;
+ }
+
+.gallery{
+ grid-template-columns:1fr;
+ }
+
+.whatsapp-button{
+ width:58px;
+ height:58px;
+ right:15px;
+ bottom:20px;
+ }
+
+.whatsapp-button svg{
+ width:31px;
+ height:31px;
+ }
+}
+</style>
+<link rel="stylesheet" href="/brand.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://pyramidenreisen.eu/#organization",
+   "name": "Pyramiden Reisen24",
+   "alternateName": "Tünnes Reisen",
+   "url": "https://pyramidenreisen.eu/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://pyramidenreisen.eu/images/brand/tuennes-reisen.png"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Sheraton Street",
+    "addressLocality": "Hurghada",
+    "addressRegion": "Red Sea Governorate",
+    "postalCode": "84511",
+    "addressCountry": "EG"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://pyramidenreisen.eu/#website",
+   "url": "https://pyramidenreisen.eu/",
+   "name": "Tünnes Reisen",
+   "inLanguage": "de",
+   "publisher": {
+    "@id": "https://pyramidenreisen.eu/#organization"
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<div class="tr-brandbar"><a class="tr-brandbar-in" href="/"><img class="tr-brandbar-logo" src="/images/brand/tuennes-reisen.png" alt="Tünnes Reisen" width="127" height="56"><span class="tr-brandbar-tag">Hurghada &middot; Marsa Alam &middot; Touren</span></a></div>
+
+<div class="topbar">Pay on the day &ndash; no prepayment</div>
+<nav class="tr-nav"><div class="tr-nav-in"><a href="/en/boat-trips-hurghada.html">Boat trips & islands</a><a href="/en/desert-safaris-hurghada.html">Desert safaris</a><a href="/en/culture-history-hurghada.html">Culture & history</a><a href="/en/diving-padi-hurghada.html">Diving & PADI</a><a href="/en/nile-cruises-hurghada.html">Nile cruises</a><a href="/en/tours-hurghada.html">All tours</a><a href="/" hreflang="de" lang="de">Deutsch</a></div></nav>
+<style>.tr-nav{background:#fff;border-bottom:1px solid #e3ecf5;position:relative;z-index:5}.tr-nav-in{max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap;gap:6px;padding:8px 14px;justify-content:center}.tr-nav a{font-size:.86rem;color:#12324f;text-decoration:none;padding:6px 10px;border-radius:999px;white-space:nowrap}.tr-nav a:hover{background:#eef5fb}</style>
+
+<div class="container">
+<h1>Photo credits</h1>
+<div class="card"><p>All photos on this site are our own or come from free licences. The photos from Wikimedia Commons are listed below with author, licence and a link to the original file.</p><table style="width:100%;border-collapse:collapse;font-size:.9rem"><thead><tr><th style="text-align:left">File</th><th style="text-align:left">Original</th><th style="text-align:left">Licence</th><th style="text-align:left">Source</th></tr></thead><tbody><tr><td>/downloads/photos/wueste-hurghada/File:Desert_near_Hurghada_Egypt_-_panoramio.jpg</td><td>Desert near Hurghada, Egypt - panoramio.jpg</td><td>CC BY 3.0</td><td><a href="https://commons.wikimedia.org/wiki/File:Desert_near_Hurghada,_Egypt_-_panoramio.jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>/downloads/photos/wueste-hurghada/File:Desert_near_Hurghada_Egypt_-_panoramio_(1).jpg</td><td>Desert near Hurghada, Egypt - panoramio (1).jpg</td><td>CC BY 3.0</td><td><a href="https://commons.wikimedia.org/wiki/File:Desert_near_Hurghada,_Egypt_-_panoramio_(1).jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>/downloads/photos/wueste-hurghada/File:Desert_near_Hurghada_Egypt_-_panoramio_(2).jpg</td><td>Desert near Hurghada, Egypt - panoramio (2).jpg</td><td>CC BY 3.0</td><td><a href="https://commons.wikimedia.org/wiki/File:Desert_near_Hurghada,_Egypt_-_panoramio_(2).jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>/downloads/photos/wueste-hurghada/File:Desert_near_Hurghada_in_the_dawn_-_panoramio.jpg</td><td>Desert near Hurghada in the dawn - panoramio.jpg</td><td>CC BY 3.0</td><td><a href="https://commons.wikimedia.org/wiki/File:Desert_near_Hurghada_in_the_dawn_-_panoramio.jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>alexandria-aussicht.jpg</td><td>A view of Alexandria from the Citadel of Qaitbay.jpg</td><td>CC BY-SA 4.0</td><td><a href="https://commons.wikimedia.org/wiki/File:A_view_of_Alexandria_from_the_Citadel_of_Qaitbay.jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>alexandria-bibliothek.jpg</td><td>Bibliotiqa Alexandria 9 edited.jpg</td><td>CC BY-SA 4.0</td><td><a href="https://commons.wikimedia.org/wiki/File:Bibliotiqa_Alexandria_9_edited.jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>alexandria-pompeius-saeule.jpg</td><td>Pompey&#x27;s Pillar (Archaeological site in Alexandria 2017) , photo by Hatem moushir 2.jpg</td><td>CC BY-SA 4.0</td><td><a href="https://commons.wikimedia.org/wiki/File:Pompey%27s_Pillar_(Archaeological_site_in_Alexandria_2017)_,_photo_by_Hatem_moushir_2.jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>alexandria-zitadelle.jpg</td><td>Citadel of Qaitbay 014.JPG</td><td>CC BY-SA 3.0</td><td><a href="https://commons.wikimedia.org/wiki/File:Citadel_of_Qaitbay_014.JPG" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>ballon-luxor-1.jpg</td><td>Balloon over Luxor - Egypt.jpg</td><td>CC BY-SA 3.0</td><td><a href="https://commons.wikimedia.org/wiki/File:Balloon_over_Luxor_-_Egypt.jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>ballon-luxor-2.jpg</td><td>Luxor hot air balloon E.jpg</td><td>CC BY-SA 3.0</td><td><a href="https://commons.wikimedia.org/wiki/File:Luxor_hot_air_balloon_E.jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>ballon-luxor-3.jpg</td><td>Luxor hot air balloons (2025) 01.jpg</td><td>Public domain</td><td><a href="https://commons.wikimedia.org/wiki/File:Luxor_hot_air_balloons_(2025)_01.jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>ballon-luxor-4.jpg</td><td>Luxor hot air balloons (2025) 003.jpg</td><td>Public domain</td><td><a href="https://commons.wikimedia.org/wiki/File:Luxor_hot_air_balloons_(2025)_003.jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>ballon-luxor-5.jpg</td><td>Take off hot air balloon nearby Luxor (3850).jpg</td><td>CC BY-SA 4.0</td><td><a href="https://commons.wikimedia.org/wiki/File:Take_off_hot_air_balloon_nearby_Luxor_(3850).jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>ballon-luxor-6.jpg</td><td>Take off hot air balloon nearby Luxor (3856).jpg</td><td>CC BY-SA 4.0</td><td><a href="https://commons.wikimedia.org/wiki/File:Take_off_hot_air_balloon_nearby_Luxor_(3856).jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>dahshur-pyramide-strasse.jpg</td><td>Dahshur - Red Pyramid from road.JPG</td><td>CC BY-SA 4.0</td><td><a href="https://commons.wikimedia.org/wiki/File:Dahshur_-_Red_Pyramid_from_road.JPG" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>dahshur-rote-pyramide.jpg</td><td>Red Pyramid at Dahshur.jpg</td><td>CC BY 4.0</td><td><a href="https://commons.wikimedia.org/wiki/File:Red_Pyramid_at_Dahshur.jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>kairo-grand-egyptian-museum.jpg</td><td>Grand Egyptian Museum 2025.jpg</td><td>Public domain</td><td><a href="https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum_2025.jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>kairo-khan-el-khalili.jpg</td><td>Khan el-Khalili, Cairo Egypt - panoramio (7).jpg</td><td>CC BY 3.0</td><td><a href="https://commons.wikimedia.org/wiki/File:Khan_el-Khalili,_Cairo_Egypt_-_panoramio_(7).jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>kairo-sphinx-pyramiden-panorama.jpg</td><td>Sphinx and pyramids of Giza panorama.jpg</td><td>CC BY-SA 3.0</td><td><a href="https://commons.wikimedia.org/wiki/File:Sphinx_and_pyramids_of_Giza_panorama.jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>kairo-sphinx.jpg</td><td>Great Sphinx (أبو الهول).jpg</td><td>CC BY-SA 4.0</td><td><a href="https://commons.wikimedia.org/wiki/File:Great_Sphinx_(%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84).jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>karnak-tempel.jpg</td><td>Templo de Karnak, Luxor, Egipto, 2022-04-03, DD 139.jpg</td><td>CC BY-SA 4.0</td><td><a href="https://commons.wikimedia.org/wiki/File:Templo_de_Karnak,_Luxor,_Egipto,_2022-04-03,_DD_139.jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>kloster-apse.jpg</td><td>Monastery of Saint Anthony - Apse painting of Christ in majesty.jpg</td><td>CC BY-SA 4.0</td><td><a href="https://commons.wikimedia.org/wiki/File:Monastery_of_Saint_Anthony_-_Apse_painting_of_Christ_in_majesty.jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>kloster-aussenmauer.jpg</td><td>Monastery of Saint Anthony - Outer wall.jpg</td><td>CC BY-SA 4.0</td><td><a href="https://commons.wikimedia.org/wiki/File:Monastery_of_Saint_Anthony_-_Outer_wall.jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>kloster-berge.jpg</td><td>Monastery of Saint Anthony - Walls and mountains.jpg</td><td>CC BY-SA 4.0</td><td><a href="https://commons.wikimedia.org/wiki/File:Monastery_of_Saint_Anthony_-_Walls_and_mountains.jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>kloster-hof.jpg</td><td>Monastery of Saint Anthony - Courtyard.jpg</td><td>CC BY-SA 4.0</td><td><a href="https://commons.wikimedia.org/wiki/File:Monastery_of_Saint_Anthony_-_Courtyard.jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>kloster-kuppel.jpg</td><td>Monastery of Saint Anthony - Interior of a dome.jpg</td><td>CC BY-SA 4.0</td><td><a href="https://commons.wikimedia.org/wiki/File:Monastery_of_Saint_Anthony_-_Interior_of_a_dome.jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>kloster-wehrturm.jpg</td><td>Monastery of Saint Anthony - Keep.jpg</td><td>CC BY-SA 4.0</td><td><a href="https://commons.wikimedia.org/wiki/File:Monastery_of_Saint_Anthony_-_Keep.jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>memphis-skulpturen.jpg</td><td>Sculptures in Memphis open air museum 2010.jpg</td><td>CC BY-SA 3.0</td><td><a href="https://commons.wikimedia.org/wiki/File:Sculptures_in_Memphis_open_air_museum_2010.jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>memphis-sphinx.jpg</td><td>Sphinx inside Memphis open air museum 2010.jpg</td><td>CC BY-SA 3.0</td><td><a href="https://commons.wikimedia.org/wiki/File:Sphinx_inside_Memphis_open_air_museum_2010.jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>nilkreuzfahrt-schiff.jpg</td><td>Tosca Nilkreuzfahrtsschiff zwischen Luxor und Assuan.jpg</td><td>CC0</td><td><a href="https://commons.wikimedia.org/wiki/File:Tosca_Nilkreuzfahrtsschiff_zwischen_Luxor_und_Assuan.jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>padi-ausbildung.jpg</td><td>PADI Open water scuba diving .jpg</td><td>CC BY-SA 4.0</td><td><a href="https://commons.wikimedia.org/wiki/File:PADI_Open_water_scuba_diving_.jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>padi-kurs.jpg</td><td>PADI Diving Course in Ko Rang.jpg</td><td>CC BY-SA 4.0</td><td><a href="https://commons.wikimedia.org/wiki/File:PADI_Diving_Course_in_Ko_Rang.jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>philae-tempel.jpg</td><td>Philae Temple R01.jpg</td><td>CC BY 3.0</td><td><a href="https://commons.wikimedia.org/wiki/File:Philae_Temple_R01.jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/abu-dabbab-marsa-alam/File:Cămile_în_Abu_Dabab.jpg</td><td></td><td>CC0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/abu-dabbab-marsa-alam/File:Dugong._Seekuh._Дюгонь._Rotes_Meer.._DSCF9586WI.jpg</td><td></td><td>CC BY-SA 4.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/abu-dabbab-marsa-alam/File:Dugong_-_profile.jpg</td><td></td><td>CC BY-SA 3.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/abu-dabbab-marsa-alam/File:Dugong_Marsa_Alam.jpg</td><td></td><td>CC BY-SA 3.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/abu-dabbab-marsa-alam/File:Turtle_in_Abu_Dabbab,_Marsa_Alam,_Egypt_-_05.jpg</td><td></td><td>CC BY-SA 3.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/el-gouna-stadtfuehrung/File:Abu_Tig_Marina_-_El_Gouna_2023-07-20_a3e9a74c455e.jpg</td><td></td><td>CC BY 4.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/el-gouna-stadtfuehrung/File:Abu_Tig_Marina_-_El_Gouna_2023-07-24_69f6f63b4276.jpg</td><td></td><td>CC BY 4.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/el-gouna-stadtfuehrung/File:El_Gouna_-_Lagoon_from_a_footbridge.jpg</td><td></td><td>CC BY-SA 4.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/el-gouna-stadtfuehrung/File:El_Gouna_Downtown_R17.jpg</td><td></td><td>CC BY-SA 4.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/el-gouna-stadtfuehrung/File:El_Gouna_R13.jpg</td><td></td><td>CC BY 3.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/el-gouna-stadtfuehrung/File:El_Gouna_R14.jpg</td><td></td><td>CC BY 3.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/el-gouna-stadtfuehrung/File:El_Gouna_R21.jpg</td><td></td><td>CC BY 3.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/el-gouna-stadtfuehrung/File:El_Gouna_R23.jpg</td><td></td><td>CC BY 3.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/el-gouna-stadtfuehrung/File:El_Gouna_R38.jpg</td><td></td><td>CC BY-SA 4.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/el-gouna-stadtfuehrung/File:El_Gouna_Turtle_House_R01.jpg</td><td></td><td>CC BY 3.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/paradise-island-hurghada/File:02010_05709_Paradise_Island_Makadi.jpg</td><td></td><td>CC BY-SA 4.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/paradise-island-hurghada/File:Beach_of_the_Paradise_Island,_Hurghada.jpg</td><td></td><td>CC BY-SA 3.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/paradise-island-hurghada/File:Beach_of_the_Paradise_Island_of_Hurghada.jpg</td><td></td><td>CC BY-SA 3.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/paradise-island-hurghada/File:Boat_near_Paradise_Island,_Hurghada.jpg</td><td></td><td>CC BY-SA 3.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/paradise-island-hurghada/File:Boat_near_Paradise_Island_Hurghada_2.jpg</td><td></td><td>CC BY-SA 3.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/paradise-island-hurghada/File:Boats_and_the_Paradise_Island.jpg</td><td></td><td>CC BY-SA 3.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/paradise-island-hurghada/File:Boats_near_Paradise_Island,_Hurghada.jpg</td><td></td><td>CC BY-SA 3.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/paradise-island-hurghada/File:Tourist_and_the_boats_in_Paradise_Island,_Hurghada.jpg</td><td></td><td>CC BY-SA 3.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/paradise-island-hurghada/File:Tourist_on_the_beach_of_the_Paradise_Island_of_Hurghada.jpg</td><td></td><td>CC BY-SA 3.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/private-boot-hurghada/File:Hurghada_boat_trip_-_panoramio_(11).jpg</td><td></td><td>CC BY 3.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/private-boot-hurghada/File:Hurghada_boat_trip_-_panoramio_(12).jpg</td><td></td><td>CC BY 3.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/private-boot-hurghada/File:Hurghada_boat_trip_-_panoramio_(14).jpg</td><td></td><td>CC BY 3.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/private-boot-hurghada/File:Hurghada_boat_trip_-_panoramio_(18).jpg</td><td></td><td>CC BY 3.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/private-boot-hurghada/File:Hurghada_boat_trip_-_panoramio_(19).jpg</td><td></td><td>CC BY 3.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/private-boot-hurghada/File:Hurghada_boat_trip_-_panoramio_(26).jpg</td><td></td><td>CC BY 3.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/private-boot-hurghada/File:Hurghada_boat_trip_-_panoramio_(39).jpg</td><td></td><td>CC BY 3.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/private-boot-hurghada/File:Hurghada_boat_trip_-_panoramio_(44).jpg</td><td></td><td>CC BY 3.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/sharm-el-naga-hurghada/File:Buterfly_on_scuba_jacket_in_Sharm_el-Naga.jpg</td><td></td><td>Public domain</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/sharm-el-naga-hurghada/File:Group_of_fish_near_the_beach_of_Sharm_El_Naga.jpg</td><td></td><td>CC BY-SA 3.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/sharm-el-naga-hurghada/File:Nice_big_Emperor_fish_near_the_beach_of_Sharm_El_Naga.jpg</td><td></td><td>CC BY-SA 3.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/sharm-el-naga-hurghada/File:Nice_corals_at_Sharm_El_Naga_beach.jpg</td><td></td><td>CC BY-SA 3.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/sharm-el-naga-hurghada/File:Ocypode_in_Sharm_el-Naga01.jpg</td><td></td><td>Public domain</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/sharm-el-naga-hurghada/File:Osprey_in_Sharm_el-Naga01.jpg</td><td></td><td>Public domain</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/sharm-el-naga-hurghada/File:Sharm_El_Naga,_Hurghada,_Egypt.JPG</td><td></td><td>Public domain</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>photos/sharm-el-naga-hurghada/File:Sharm_El_Naga.jpg</td><td></td><td>CC BY-SA 3.0</td><td><a href="" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>sakkara-djoser.jpg</td><td>Pyramid of Djoser 2010.jpg</td><td>CC BY-SA 3.0</td><td><a href="https://commons.wikimedia.org/wiki/File:Pyramid_of_Djoser_2010.jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>sakkara-stufenpyramide.jpg</td><td>Saqqara BW 5.jpg</td><td>CC BY 3.0</td><td><a href="https://commons.wikimedia.org/wiki/File:Saqqara_BW_5.jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>serapeum-eingang.jpg</td><td>By ovedc - Serapeum of Saqqara - 17.jpg</td><td>CC BY-SA 4.0</td><td><a href="https://commons.wikimedia.org/wiki/File:By_ovedc_-_Serapeum_of_Saqqara_-_17.jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>serapeum-galerie.jpg</td><td>Serapeum in Saqqara 5.jpg</td><td>CC BY-SA 4.0</td><td><a href="https://commons.wikimedia.org/wiki/File:Serapeum_in_Saqqara_5.jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>tal-der-koenige.jpg</td><td>Luxor Valley of the Kings R01.jpg</td><td>CC BY-SA 4.0</td><td><a href="https://commons.wikimedia.org/wiki/File:Luxor_Valley_of_the_Kings_R01.jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>tauchen-boot.jpg</td><td>Boarding a RIB from the dive boat, Red Sea, Egypt.jpg</td><td>CC BY 2.0</td><td><a href="https://commons.wikimedia.org/wiki/File:Boarding_a_RIB_from_the_dive_boat,_Red_Sea,_Egypt.jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>tauchen-paradise-riff.jpg</td><td>Soft coral polyps and distant diver at Paradise Reef, Red Sea, Egypt -SCUBA (6377756521).jpg</td><td>CC BY 2.0</td><td><a href="https://commons.wikimedia.org/wiki/File:Soft_coral_polyps_and_distant_diver_at_Paradise_Reef,_Red_Sea,_Egypt_-SCUBA_(6377756521).jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>tauchen-riff.jpg</td><td>Diver over corals at Gota Abu Ghusur Reef, Red Sea, Egypt -SCUBA -UNDERWATER -PICTURES (6426090387).jpg</td><td>CC BY 2.0</td><td><a href="https://commons.wikimedia.org/wiki/File:Diver_over_corals_at_Gota_Abu_Ghusur_Reef,_Red_Sea,_Egypt_-SCUBA_-UNDERWATER_-PICTURES_(6426090387).jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr><tr><td>tauchen-wrack.jpg</td><td>Diver under the hull of the wreck of Miniya (El Mina wreck), Hurghada, Egypt.jpg</td><td>CC BY-SA 4.0</td><td><a href="https://commons.wikimedia.org/wiki/File:Diver_under_the_hull_of_the_wreck_of_Miniya_(El_Mina_wreck),_Hurghada,_Egypt.jpg" rel="nofollow noopener" target="_blank">Source</a></td></tr></tbody></table></div>
+</div>
+<footer class="tr-footer">
+
+<p>© 2026 Tünnes Reisen · a brand of Pyramiden Reisen24</p>
+<p>Sheraton Street, Hurghada, Red Sea Governorate 84511, Egypt</p>
+<p><a href="/impressum.html">Legal notice (Impressum)</a></p>
+
+<div class="links">
+<a href="https://www.auswaertiges-amt.de" target="_blank" rel="noopener noreferrer">Foreign Office travel advice</a> •
+<a href="https://visa2egypt.gov.eg/eVisa/Home" target="_blank" rel="noopener noreferrer">Visa</a>
+</div>
+
+</footer>
+</body>
+</html>
