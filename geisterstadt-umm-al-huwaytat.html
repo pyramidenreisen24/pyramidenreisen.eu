@@ -27,35 +27,56 @@
  "description": "Geführte Safari ab Hurghada in die verlassene Minensiedlung Umm Al Huwaytat, mit deutschsprachigem Guide, Lunch und Transfer.",
  "touristType": "Wüstensafari",
  "itinerary": {
- "@type": "ItemList",
- "itemListElement": [
- {"@type": "ListItem", "position": 1, "name": "Hotelabholung"},
- {"@type": "ListItem", "position": 2, "name": "Fahrt in die Wüste"},
- {"@type": "ListItem", "position": 3, "name": "Rundgang mit Guide"},
- {"@type": "ListItem", "position": 4, "name": "Lunch"},
- {"@type": "ListItem", "position": 5, "name": "Rückfahrt"}
- ]
+  "@type": "ItemList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Hotelabholung"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Fahrt in die Wüste"
+   },
+   {
+    "@type": "ListItem",
+    "position": 3,
+    "name": "Rundgang mit Guide"
+   },
+   {
+    "@type": "ListItem",
+    "position": 4,
+    "name": "Lunch"
+   },
+   {
+    "@type": "ListItem",
+    "position": 5,
+    "name": "Rückfahrt"
+   }
+  ]
  },
  "offers": {
- "@type": "Offer",
- "price": "40",
- "priceCurrency": "EUR",
- "availability": "https://schema.org/InStock",
- "url": "https://pyramidenreisen.eu/geisterstadt-umm-al-huwaytat.html"
+  "@type": "Offer",
+  "price": "40",
+  "priceCurrency": "EUR",
+  "availability": "https://schema.org/InStock",
+  "url": "https://pyramidenreisen.eu/geisterstadt-umm-al-huwaytat.html",
+  "priceValidUntil": "2026-12-31"
  },
  "provider": {
- "@type": "TravelAgency",
- "name": "Pyramiden Reisen24",
- "telephone": "+201026134719",
- "email": "pyramidenreisende@gmail.com",
- "address": {
- "@type": "PostalAddress",
- "streetAddress": "Sheraton Street",
- "addressLocality": "Hurghada",
- "addressRegion": "Red Sea Governorate",
- "postalCode": "84511",
- "addressCountry": "EG"
- }
+  "@type": "TravelAgency",
+  "name": "Pyramiden Reisen24",
+  "telephone": "+201026134719",
+  "email": "pyramidenreisende@gmail.com",
+  "address": {
+   "@type": "PostalAddress",
+   "streetAddress": "Sheraton Street",
+   "addressLocality": "Hurghada",
+   "addressRegion": "Red Sea Governorate",
+   "postalCode": "84511",
+   "addressCountry": "EG"
+  }
  }
 }
 </script>
@@ -370,50 +391,89 @@ footer a{
  "@context": "https://schema.org",
  "@type": "FAQPage",
  "mainEntity": [
- {
- "@type": "Question",
- "name": "Was kostet die Safari zur Geisterstadt?",
- "acceptedAnswer": {
- "@type": "Answer",
- "text": "Ab 40 € pro Person, inklusive deutschsprachigem Guide, Fahrt, Lunch und Getränken. Bezahlt wird erst vor Ort."
- }
- },
- {
- "@type": "Question",
- "name": "Wie lange dauert der Ausflug?",
- "acceptedAnswer": {
- "@type": "Answer",
- "text": "Etwa fünf Stunden inklusive Hin- und Rückfahrt."
- }
- },
- {
- "@type": "Question",
- "name": "Spricht der Guide Deutsch?",
- "acceptedAnswer": {
- "@type": "Answer",
- "text": "Ja, bei dieser Tour ist ein deutschsprachiger Guide dabei."
- }
- },
- {
- "@type": "Question",
- "name": "Kann man die Häuser betreten?",
- "acceptedAnswer": {
- "@type": "Answer",
- "text": "Teilweise, aber vorsichtig: Böden und Treppen sind eingestürzt. Der Guide zeigt, wo es sicher ist."
- }
- },
- {
- "@type": "Question",
- "name": "Ist die Tour für Kinder geeignet?",
- "acceptedAnswer": {
- "@type": "Answer",
- "text": "Bedingt. Der Ort ist eine Ruine mit offenen Gruben, kleine Kinder sollten ständig an der Hand bleiben."
- }
- }
+  {
+   "@type": "Question",
+   "name": "Was kostet die Safari zur Geisterstadt?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Ab 40 € pro Person, inklusive deutschsprachigem Guide, Fahrt, Lunch und Getränken. Bezahlt wird erst vor Ort."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Wie lange dauert der Ausflug?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Etwa fünf Stunden inklusive Hin- und Rückfahrt."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Spricht der Guide Deutsch?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Ja, bei dieser Tour ist ein deutschsprachiger Guide dabei."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Kann man die Häuser betreten?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Teilweise, aber vorsichtig: Böden und Treppen sind eingestürzt. Der Guide zeigt, wo es sicher ist."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Ist die Tour für Kinder geeignet?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Bedingt. Der Ort ist eine Ruine mit offenen Gruben, kleine Kinder sollten ständig an der Hand bleiben."
+   }
+  }
  ]
 }
 </script>
 <link rel="stylesheet" href="/brand.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://pyramidenreisen.eu/#organization",
+   "name": "Pyramiden Reisen24",
+   "alternateName": "Tünnes Reisen",
+   "url": "https://pyramidenreisen.eu/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://pyramidenreisen.eu/images/brand/tuennes-reisen.png"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Sheraton Street",
+    "addressLocality": "Hurghada",
+    "addressRegion": "Red Sea Governorate",
+    "postalCode": "84511",
+    "addressCountry": "EG"
+   },
+   "sameAs": [
+    "https://www.tripadvisor.de/Attraction_Review-g297549-d33406990-Reviews-Hurghada_Excursions_Tours_in_the_Red_Sea-Hurghada_Red_Sea_and_Sinai.html"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://pyramidenreisen.eu/#website",
+   "url": "https://pyramidenreisen.eu/",
+   "name": "Tünnes Reisen",
+   "inLanguage": "de",
+   "publisher": {
+    "@id": "https://pyramidenreisen.eu/#organization"
+   }
+  }
+ ]
+}
+</script>
 </head>
 
 <body>
@@ -634,6 +694,7 @@ Jetzt per WhatsApp anfragen
 </a>
 
 
+<div class="wrap"><div class="card" id="related"><h2>Kategorie</h2><p>Diese Tour gehört zu <a href="/wuestensafaris-hurghada.html">Wüstensafaris</a>. Dort stehen alle Touren dieser Art mit Preis und Dauer.</p><h2>Das passt auch dazu</h2><ul><li><a href="/pferde-reiten-hurghada.html">Reiten in Hurghada – am Strand oder in der Wüste</a></li><li><a href="/2-stunden-quadtour.html">2 Stunden Quad Tour Hurghada</a></li></ul></div></div>
 <footer class="tr-footer">
 
 <p>© 2026 Tünnes Reisen · eine Marke von Pyramiden Reisen24</p>
