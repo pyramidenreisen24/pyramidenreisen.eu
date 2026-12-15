@@ -22,6 +22,27 @@ body{
  line-height:1.7;
 }
 
+.breadcrumbs{
+ font-size:13px;
+ color:#5a7a8c;
+ padding:14px 0 0;
+}
+
+.breadcrumbs ol{
+ list-style:none;
+ margin:0;
+ padding:0;
+ display:flex;
+ flex-wrap:wrap;
+ gap:6px;
+}
+
+.breadcrumbs li+li::before{
+ content:"›";
+ margin-right:6px;
+ color:#9db4c2;
+}
+
 .topbar{
  background:#ffb703;
  text-align:center;
@@ -196,6 +217,10 @@ li{
  border-radius:10px;
 }
 
+.gallery.single{
+ grid-template-columns:1fr;
+}
+
 .gallery figcaption{
  font-size:13px;
  color:#555;
@@ -271,7 +296,7 @@ footer{
  font-size:14px;
 }
 
-footer.links{
+footer .links{
  margin-top:10px;
  font-size:12px;
  opacity:.75;
@@ -284,7 +309,7 @@ footer a{
 /* Mobile */
 @media(max-width:600px){
 
-.container{
+ .container{
  padding:15px;
  }
 
@@ -292,26 +317,26 @@ footer a{
  font-size:25px;
  }
 
-.facts{
+ .facts{
  grid-template-columns:repeat(2,1fr);
  }
 
-.hero img{
+ .hero img{
  height:240px;
  }
 
-.gallery{
+ .gallery{
  grid-template-columns:1fr;
  }
 
-.whatsapp-button{
+ .whatsapp-button{
  width:58px;
  height:58px;
  right:15px;
  bottom:20px;
  }
 
-.whatsapp-button svg{
+ .whatsapp-button svg{
  width:31px;
  height:31px;
  }
@@ -362,7 +387,7 @@ footer a{
 <div class="tr-brandbar"><a class="tr-brandbar-in" href="/"><img class="tr-brandbar-logo" src="/images/brand/tuennes-reisen.png" alt="Tünnes Reisen" width="127" height="56"><span class="tr-brandbar-tag">Hurghada &middot; Marsa Alam &middot; Touren</span></a></div>
 
 <div class="topbar">
- Zahlung erst vor Ort – Keine Vorauszahlung
+Zahlung erst vor Ort – Keine Vorauszahlung
 </div>
 <!-- =========================
  WHATSAPP BUTTON
