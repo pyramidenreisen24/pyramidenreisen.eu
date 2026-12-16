@@ -26,6 +26,7 @@ NAV_ITEMS = [
     ('/tauchen-padi-hurghada.html', 'Scufundări și PADI'),
     ('/nilkreuzfahrten-hurghada.html', 'Croaziere pe Nil'),
     ('/touren-hurghada.html', 'Toate excursiile'),
+    ('/ro/eclipsa-solara-2027-luxor.html', 'Eclipsa 2027'),
 ]
 NAV = ('<nav class="tr-nav"><input type="checkbox" id="tr-navtoggle" class="tr-navtoggle">'
        '<label for="tr-navtoggle" class="tr-navburger">Meniu</label><div class="tr-nav-in">'
@@ -83,6 +84,9 @@ def build(p):
     g['@graph'].append(crumb)
 
     extra_css = ''
+    if p.get('css_from'):
+        src = open(os.path.join(ROOT, p['css_from']), encoding='utf-8').read()
+        extra_css = '\n'.join(re.findall(r'<style>.*?</style>', src, re.S)) + '\n'
     if p.get('tgrid'):
         extra_css = ('<style>\n.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin:20px 0;align-items:stretch}\n'
                      '.tcard{display:flex;flex-direction:column;height:100%;border:1px solid #e3ecf5;border-radius:14px;overflow:hidden;background:#fff;text-decoration:none;color:#12324f;transition:box-shadow .15s}\n'
@@ -151,9 +155,10 @@ def build(p):
         for n, h in p['breadcrumb']) + '</ol></nav>'
 
     hero = ''
-    if p.get('hero'):
+    if p.get('hero') or p.get('facts'):
+        pic = f'''<picture><source srcset="{p['hero']['webp']}" type="image/webp"><img src="{p['hero']['img']}" width="{p['hero'].get('w',1200)}" height="{p['hero'].get('h',735)}" loading="lazy" decoding="async" alt="{p['hero']['alt']}" style="width:100%;height:auto;aspect-ratio:{p['hero'].get('ar','3/2')};object-fit:cover;border-radius:12px;display:block"></picture>''' if p.get('hero') else ''
         hero = f'''<div class="card hero">
-<picture><source srcset="{p['hero']['webp']}" type="image/webp"><img src="{p['hero']['img']}" width="{p['hero'].get('w',1200)}" height="{p['hero'].get('h',735)}" loading="lazy" decoding="async" alt="{p['hero']['alt']}" style="width:100%;height:auto;aspect-ratio:{p['hero'].get('ar','3/2')};object-fit:cover;border-radius:12px;display:block"></picture>
+{pic}
 
 {('<div class="facts">' + chr(10).join(f'<div class="fact"><b>{b}</b>{t}</div>' for b, t in p['facts']) + '</div>') if p.get('facts') else ''}
 
