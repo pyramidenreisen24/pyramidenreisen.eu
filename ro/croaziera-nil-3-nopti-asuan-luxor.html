@@ -561,6 +561,29 @@ footer a{
  .gallery{grid-template-columns:1fr 1fr}
 }
 </style>
+<style>
+/* breadcrumbs */
+.breadcrumbs{
+ font-size:13px;
+ color:#5a7a8c;
+ padding:14px 0 0;
+}
+
+.breadcrumbs ol{
+ list-style:none;
+ margin:0;
+ padding:0;
+ display:flex;
+ flex-wrap:wrap;
+ gap:6px;
+}
+
+.breadcrumbs li+li::before{
+ content:"›";
+ margin-right:6px;
+ color:#9db4c2;
+}
+</style>
 </head>
 
 <body>
