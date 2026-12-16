@@ -110,3 +110,11 @@ body > main,body > .wrap{max-width:900px;margin:0 auto;padding:20px}
 .yt-facade .yt-play i{width:74px;height:74px;border-radius:50%;background:#ff0000;position:relative;box-shadow:0 6px 20px rgba(0,0,0,.35)}
 .yt-facade .yt-play i::after{content:"";position:absolute;left:28px;top:22px;border-style:solid;border-width:15px 0 15px 24px;border-color:transparent transparent transparent #fff}
 .yt-facade iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
+
+/* Icon-only social profile links share the footer's existing link row. */
+.tr-footer-social{display:inline-flex;align-items:center;vertical-align:middle;direction:ltr;gap:2px;white-space:nowrap}
+.tr-footer .tr-social{display:inline-grid;place-items:center;min-width:17px;min-height:20px;color:inherit;border-radius:3px}
+.tr-footer .tr-social svg{display:block;width:12px;height:12px;opacity:.72}
+.tr-footer .tr-social-youtube svg{width:22px;height:22px;opacity:1}
+.tr-footer .tr-social:hover svg,.tr-footer .tr-social:focus-visible svg{opacity:1}
+.tr-footer .tr-social:focus-visible{outline:2px solid currentColor;outline-offset:1px}
