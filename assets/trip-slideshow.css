@@ -1,0 +1,12 @@
+.trip-slider{width:min(calc(100% - 28px),920px);margin:12px auto 30px;box-sizing:border-box}
+.trip-slider-frame{height:auto;aspect-ratio:2 / 1;overflow:hidden;background:#0f2d40;border-radius:12px;touch-action:pan-y}
+.trip-slide{width:100%;height:100%}
+.trip-slide[hidden],.trip-slider [hidden]{display:none!important}
+.trip-slide img{display:block;width:100%;height:100%;object-fit:contain;user-select:none;-webkit-user-drag:none}
+.trip-slider-controls{display:flex;justify-content:center;gap:8px;margin-top:6px}
+.trip-slider button{appearance:none;display:grid;place-items:center;min-width:44px;min-height:44px;padding:0;background:transparent;color:#174a6a;border:0;border-radius:22px;cursor:pointer}
+.trip-slider button:hover{background:#e1eef7}
+.trip-slider button:focus-visible{outline:2px solid #0875ae;outline-offset:2px}
+.trip-slider svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+.trip-slider-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:640px){.trip-slider{width:calc(100% - 18px);margin-top:8px}.trip-slider-frame{aspect-ratio:16 / 10;border-radius:9px}}

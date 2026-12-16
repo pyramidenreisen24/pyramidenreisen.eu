@@ -437,16 +437,8 @@ footer a{
  ]
 }
 </script>
-<!-- HOME PHOTO GALLERY CSS -->
-<style>
-.home-gallery{max-width:1200px;margin:48px auto;padding:0 20px;color:#0b3354;box-sizing:border-box}
-.home-gallery h2{margin:0 0 24px;color:#004080}
-.home-gallery h3{margin:24px 0 8px;color:#004080;font-size:1.14rem}
-.home-gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:start}
-.home-gallery-grid img{display:block;width:100%;height:auto;max-height:360px;object-fit:contain;object-position:top;background:#e7f3f9;border-radius:10px}
-@media(max-width:740px){.home-gallery{margin:32px auto;padding:0 16px}.home-gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.home-gallery-grid img{max-height:none}}
-</style>
-<!-- /HOME PHOTO GALLERY CSS -->
+<link rel="stylesheet" href="/assets/trip-slideshow.css">
+<script src="/assets/trip-slideshow.js" defer></script>
 </head>
 <body>
 <div class="tr-brandbar"><a class="tr-brandbar-in" href="/"><picture><source srcset="/images/brand/tuennes-reisen.webp" type="image/webp"><img class="tr-brandbar-logo" src="/images/brand/tuennes-reisen.png" alt="Tünnes Reisen" width="127" height="56"></picture><span class="tr-brandbar-tag">Hurghada &middot; Marsa Alam &middot; Touren</span></a></div>
@@ -466,6 +458,42 @@ footer a{
 <p>We are a small team based in Hurghada, and we answer in English. You book on WhatsApp, we confirm the pick-up time the day before, and you pay in euro on the day.</p>
 <div class="cta-box"><a class="cta-wa" href="https://wa.me/201026134719?text=Hello%2C%20I%20have%20a%20question%20about%20a%20tour%20in%20Hurghada." target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a></div>
 </div>
+<section id="ausflugsfotos" class="trip-slider" aria-label="Photos from our trips" data-play="Play slideshow" data-pause="Pause slideshow">
+<div class="trip-slider-frame" data-frame>
+<div class="trip-slide" role="group" aria-label="Photo 1 of 25"><img alt="Aerial view of the Adventour over a reef" decoding="async" draggable="false" height="613" loading="eager" src="/images/homepage-gallery/adventour-aerial.webp" width="920"/></div>
+<div class="trip-slide" role="group" aria-label="Photo 2 of 25" hidden><img alt="The Adventour at the pier with orange lifebuoys" decoding="async" draggable="false" height="613" loading="lazy" src="/images/homepage-gallery/adventour-at-pier.webp" width="920"/></div>
+<div class="trip-slide" role="group" aria-label="Photo 3 of 25" hidden><img alt="Stern of the Adventour seen from the pier" decoding="async" draggable="false" height="614" loading="lazy" src="/images/homepage-gallery/adventour-stern.webp" width="920"/></div>
+<div class="trip-slide" role="group" aria-label="Photo 4 of 25" hidden><img alt="Black and white excursion boat at the marina" decoding="async" draggable="false" height="614" loading="lazy" src="/images/homepage-gallery/boat-at-marina.webp" width="920"/></div>
+<div class="trip-slide" role="group" aria-label="Photo 5 of 25" hidden><img alt="Boat pool deck overlooking the marina" decoding="async" draggable="false" height="614" loading="lazy" src="/images/homepage-gallery/adventour-pool-marina.webp" width="920"/></div>
+<div class="trip-slide" role="group" aria-label="Photo 6 of 25" hidden><img alt="Onboard pool overlooking the Red Sea" decoding="async" draggable="false" height="614" loading="lazy" src="/images/homepage-gallery/adventour-pool-sea.webp" width="920"/></div>
+<div class="trip-slide" role="group" aria-label="Photo 7 of 25" hidden><img alt="Cushioned seating on the foredeck" decoding="async" draggable="false" height="632" loading="lazy" src="/images/homepage-gallery/boat-front-seating.webp" width="920"/></div>
+<div class="trip-slide" role="group" aria-label="Photo 8 of 25" hidden><img alt="Covered seating aboard an excursion boat" decoding="async" draggable="false" height="900" loading="lazy" src="/images/homepage-gallery/covered-boat-lounge.webp" width="675"/></div>
+<div class="trip-slide" role="group" aria-label="Photo 9 of 25" hidden><img alt="Passengers at the underwater viewing windows of an excursion boat" decoding="async" draggable="false" height="611" loading="lazy" src="/images/homepage-gallery/underwater-viewing-cabin.webp" width="920"/></div>
+<div class="trip-slide" role="group" aria-label="Photo 10 of 25" hidden><img alt="Passengers on a boat ride at sunset" decoding="async" draggable="false" height="690" loading="lazy" src="/images/homepage-gallery/sunset-boat-ride.webp" width="920"/></div>
+<div class="trip-slide" role="group" aria-label="Photo 11 of 25" hidden><img alt="Colourful parasail above the Red Sea" decoding="async" draggable="false" height="613" loading="lazy" src="/images/homepage-gallery/parasailing.webp" width="920"/></div>
+<div class="trip-slide" role="group" aria-label="Photo 12 of 25" hidden><img alt="Two white minivans and a black saloon car with drivers" decoding="async" draggable="false" height="613" loading="lazy" src="/images/homepage-gallery/transfer-vehicles.webp" width="920"/></div>
+<div class="trip-slide" role="group" aria-label="Photo 13 of 25" hidden><img alt="Spa whirlpool and massage table" decoding="async" draggable="false" height="600" loading="lazy" src="/images/homepage-gallery/spa-whirlpool.webp" width="800"/></div>
+<div class="trip-slide" role="group" aria-label="Photo 14 of 25" hidden><img alt="Two massage tables and a whirlpool in a treatment room" decoding="async" draggable="false" height="600" loading="lazy" src="/images/homepage-gallery/spa-treatment-room.webp" width="800"/></div>
+<div class="trip-slide" role="group" aria-label="Photo 15 of 25" hidden><img alt="Marble hammam with an illuminated dome" decoding="async" draggable="false" height="600" loading="lazy" src="/images/homepage-gallery/spa-hammam.webp" width="800"/></div>
+<div class="trip-slide" role="group" aria-label="Photo 16 of 25" hidden><img alt="Spa room with massage tables and blue ceiling lighting" decoding="async" draggable="false" height="600" loading="lazy" src="/images/homepage-gallery/spa-blue-light.webp" width="800"/></div>
+<div class="trip-slide" role="group" aria-label="Photo 17 of 25" hidden><img alt="Wooden pavilions on a sandy beach overlooking the sea" decoding="async" draggable="false" height="614" loading="lazy" src="/images/homepage-gallery/beach-pavilions.webp" width="920"/></div>
+<div class="trip-slide" role="group" aria-label="Photo 18 of 25" hidden><img alt="Wooden swings on a sandy beach" decoding="async" draggable="false" height="614" loading="lazy" src="/images/homepage-gallery/beach-swing.webp" width="920"/></div>
+<div class="trip-slide" role="group" aria-label="Photo 19 of 25" hidden><img alt="Dolphin sculpture arch on a beach with sunshades" decoding="async" draggable="false" height="614" loading="lazy" src="/images/homepage-gallery/beach-dolphin-arch.webp" width="920"/></div>
+<div class="trip-slide" role="group" aria-label="Photo 20 of 25" hidden><img alt="Clear shallow water off a sandy shore" decoding="async" draggable="false" height="614" loading="lazy" src="/images/homepage-gallery/shallow-lagoon.webp" width="920"/></div>
+<div class="trip-slide" role="group" aria-label="Photo 21 of 25" hidden><img alt="Golf course beside a lagoon" decoding="async" draggable="false" height="900" loading="lazy" src="/images/homepage-gallery/golf-lagoon.webp" width="675"/></div>
+<div class="trip-slide" role="group" aria-label="Photo 22 of 25" hidden><img alt="Sunset over a golf course beside a lagoon" decoding="async" draggable="false" height="576" loading="lazy" src="/images/homepage-gallery/golf-lagoon-sunset.webp" width="768"/></div>
+<div class="trip-slide" role="group" aria-label="Photo 23 of 25" hidden><img alt="Terrace with a blue railing and a sea view" decoding="async" draggable="false" height="900" loading="lazy" src="/images/homepage-gallery/resort-terrace.webp" width="675"/></div>
+<div class="trip-slide" role="group" aria-label="Photo 24 of 25" hidden><img alt="Large limestone blocks at the base of a pyramid" decoding="async" draggable="false" height="517" loading="lazy" src="/images/homepage-gallery/pyramid-stonework.webp" width="920"/></div>
+<div class="trip-slide" role="group" aria-label="Photo 25 of 25" hidden><img alt="Ancient Egyptian wooden boat in a museum hall" decoding="async" draggable="false" height="900" loading="lazy" src="/images/homepage-gallery/museum-ancient-boat.webp" width="506"/></div>
+</div>
+<div class="trip-slider-controls" data-controls hidden>
+<button type="button" data-prev aria-label="Previous photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+<button type="button" data-toggle aria-label="Pause slideshow"><svg data-pause-icon viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v14m6-14v14"/></svg><svg data-play-icon viewBox="0 0 24 24" aria-hidden="true" hidden><path d="m9 5 11 7-11 7z"/></svg></button>
+<button type="button" data-next aria-label="Next photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+<span class="trip-slider-sr" data-status aria-live="polite"></span>
+</div>
+</section>
+
 <div class="card">
 <h2>What we run</h2>
 <div class="card" style="margin-top:14px"><h3 style="margin:0 0 6px">Boat trips and islands</h3><p style="margin:0;color:#33566f">Orange Bay, Mahmya, Paradise Island, White Island, the sandbanks and the reefs, on a group boat or on a private speedboat of your own.</p></div>
@@ -518,51 +546,6 @@ footer a{
 
 </a>
 
-<!-- HOME PHOTO GALLERY -->
-<section class="home-gallery" id="ausflugsfotos" aria-labelledby="home-gallery-title">
-<h2 id="home-gallery-title">Photos from our trips</h2>
-<h3>Boats and trips at sea</h3>
-<div class="home-gallery-grid">
-<img src="/images/homepage-gallery/adventour-aerial.webp" width="920" height="613" alt="Aerial view of the Adventour over a reef" loading="lazy" decoding="async">
-<img src="/images/homepage-gallery/adventour-at-pier.webp" width="920" height="613" alt="The Adventour at the pier with orange lifebuoys" loading="lazy" decoding="async">
-<img src="/images/homepage-gallery/adventour-stern.webp" width="920" height="614" alt="Stern of the Adventour seen from the pier" loading="lazy" decoding="async">
-<img src="/images/homepage-gallery/boat-at-marina.webp" width="920" height="614" alt="Black and white excursion boat at the marina" loading="lazy" decoding="async">
-<img src="/images/homepage-gallery/adventour-pool-marina.webp" width="920" height="614" alt="Boat pool deck overlooking the marina" loading="lazy" decoding="async">
-<img src="/images/homepage-gallery/adventour-pool-sea.webp" width="920" height="614" alt="Onboard pool overlooking the Red Sea" loading="lazy" decoding="async">
-<img src="/images/homepage-gallery/boat-front-seating.webp" width="920" height="632" alt="Cushioned seating on the foredeck" loading="lazy" decoding="async">
-<img src="/images/homepage-gallery/covered-boat-lounge.webp" width="675" height="900" alt="Covered seating aboard an excursion boat" loading="lazy" decoding="async">
-<img src="/images/homepage-gallery/underwater-viewing-cabin.webp" width="920" height="611" alt="Passengers at the underwater viewing windows of an excursion boat" loading="lazy" decoding="async">
-<img src="/images/homepage-gallery/sunset-boat-ride.webp" width="920" height="690" alt="Passengers on a boat ride at sunset" loading="lazy" decoding="async">
-<img src="/images/homepage-gallery/parasailing.webp" width="920" height="613" alt="Colourful parasail above the Red Sea" loading="lazy" decoding="async">
-</div>
-<h3>Transfers</h3>
-<div class="home-gallery-grid">
-<img src="/images/homepage-gallery/transfer-vehicles.webp" width="920" height="613" alt="Two white minivans and a black saloon car with drivers" loading="lazy" decoding="async">
-</div>
-<h3>Spa and hammam</h3>
-<div class="home-gallery-grid">
-<img src="/images/homepage-gallery/spa-whirlpool.webp" width="800" height="600" alt="Spa whirlpool and massage table" loading="lazy" decoding="async">
-<img src="/images/homepage-gallery/spa-treatment-room.webp" width="800" height="600" alt="Two massage tables and a whirlpool in a treatment room" loading="lazy" decoding="async">
-<img src="/images/homepage-gallery/spa-hammam.webp" width="800" height="600" alt="Marble hammam with an illuminated dome" loading="lazy" decoding="async">
-<img src="/images/homepage-gallery/spa-blue-light.webp" width="800" height="600" alt="Spa room with massage tables and blue ceiling lighting" loading="lazy" decoding="async">
-</div>
-<h3>Beaches and lagoons</h3>
-<div class="home-gallery-grid">
-<img src="/images/homepage-gallery/beach-pavilions.webp" width="920" height="614" alt="Wooden pavilions on a sandy beach overlooking the sea" loading="lazy" decoding="async">
-<img src="/images/homepage-gallery/beach-swing.webp" width="920" height="614" alt="Wooden swings on a sandy beach" loading="lazy" decoding="async">
-<img src="/images/homepage-gallery/beach-dolphin-arch.webp" width="920" height="614" alt="Dolphin sculpture arch on a beach with sunshades" loading="lazy" decoding="async">
-<img src="/images/homepage-gallery/shallow-lagoon.webp" width="920" height="614" alt="Clear shallow water off a sandy shore" loading="lazy" decoding="async">
-<img src="/images/homepage-gallery/golf-lagoon.webp" width="675" height="900" alt="Golf course beside a lagoon" loading="lazy" decoding="async">
-<img src="/images/homepage-gallery/golf-lagoon-sunset.webp" width="768" height="576" alt="Sunset over a golf course beside a lagoon" loading="lazy" decoding="async">
-<img src="/images/homepage-gallery/resort-terrace.webp" width="675" height="900" alt="Terrace with a blue railing and a sea view" loading="lazy" decoding="async">
-</div>
-<h3>Pyramids and museum</h3>
-<div class="home-gallery-grid">
-<img src="/images/homepage-gallery/pyramid-stonework.webp" width="920" height="517" alt="Large limestone blocks at the base of a pyramid" loading="lazy" decoding="async">
-<img src="/images/homepage-gallery/museum-ancient-boat.webp" width="506" height="900" alt="Ancient Egyptian wooden boat in a museum hall" loading="lazy" decoding="async">
-</div>
-</section>
-<!-- /HOME PHOTO GALLERY -->
 <footer class="tr-footer">
 <p>© 2026 Tünnes Reisen · Sheraton Street, Hurghada</p>
 <p><a href="/impressum.html">Legal notice (Impressum)</a> · <a href="/en/cancellation.html">Cancellation</a> · <a href="/en/privacy.html">Privacy</a> · <a href="/" hreflang="de" lang="de">Deutsch</a> · <span class="tr-footer-social"><a class="tr-social tr-social-youtube" href="https://www.youtube.com/@Hurghada.Marsa.Alam.Touren" target="_blank" rel="noopener me" aria-label="YouTube"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="5" width="20" height="14" rx="4" fill="#f22d39"/><path d="m10 8.5 6 3.5-6 3.5z" fill="#fff"/></svg></a><a class="tr-social tr-social-facebook" href="https://www.facebook.com/Hurghada.Marsa.Alam.Touren" target="_blank" rel="noopener me" aria-label="Facebook"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.42c0-3.03 1.79-4.7 4.53-4.7 1.31 0 2.69.24 2.69.24v2.97h-1.52c-1.49 0-1.95.93-1.95 1.88v2.26h3.32l-.53 3.49h-2.79V24C19.61 23.1 24 18.1 24 12.07Z"/></svg></a><a class="tr-social tr-social-instagram" href="https://www.instagram.com/hurghada_marsa_alam_touren" target="_blank" rel="noopener me" aria-label="Instagram"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".9" fill="currentColor" stroke="none"/></svg></a></span> · <a href="https://www.auswaertiges-amt.de" target="_blank" rel="noopener noreferrer">Foreign Office travel advice</a> · <a href="https://visa2egypt.gov.eg/eVisa/Home" target="_blank" rel="noopener noreferrer">Visa</a> · <a href="/alle-seiten.html">All pages</a></p>
