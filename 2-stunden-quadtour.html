@@ -505,6 +505,31 @@ footer a{
  .gallery{grid-template-columns:1fr 1fr}
 }
 </style>
+<style>
+/* yt-facade */
+.yt-facade{position:relative;display:block;margin:0;border-radius:14px;overflow:hidden;background:#000;cursor:pointer}
+.yt-facade img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.yt-facade .yt-play{position:absolute;inset:0;display:grid;place-items:center;background:rgba(2,62,138,.18);transition:background .15s}
+.yt-facade:hover .yt-play{background:rgba(2,62,138,.28)}
+.yt-facade .yt-play i{width:74px;height:74px;border-radius:50%;background:#ff0000;position:relative;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.yt-facade .yt-play i::after{content:"";position:absolute;left:28px;top:22px;border-style:solid;border-width:15px 0 15px 24px;border-color:transparent transparent transparent #fff}
+.yt-facade iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
+</style>
+<script>
+document.addEventListener('click',function(e){
+  var a=e.target.closest('.yt-facade'); if(!a||a.dataset.loaded) return;
+  e.preventDefault(); var id=a.getAttribute('data-id');
+  var f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';
+  f.title=a.getAttribute('data-title')||'Video';
+  f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+  f.allowFullscreen=true; f.loading='lazy';
+  a.dataset.loaded='1'; a.innerHTML=''; a.appendChild(f);
+});
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VideoObject","name":"Quad Tour bei Sonnenuntergang in der Wüste bei Hurghada","description":"Die Quad Tour am Abend: Fahrt durch die Wüste, während die Sonne untergeht.","thumbnailUrl":"https://pyramidenreisen.eu/images/video/upNg8Jwz1b4.jpg","uploadDate":"2025-04-19","duration":"PT30S","contentUrl":"https://www.youtube.com/watch?v=upNg8Jwz1b4","embedUrl":"https://www.youtube-nocookie.com/embed/upNg8Jwz1b4","publisher":{"@type":"Organization","name":"Pyramiden Reisen24","url":"https://pyramidenreisen.eu/"}}
+</script>
 </head>
 <body>
 <div class="tr-brandbar"><a class="tr-brandbar-in" href="/"><picture><source srcset="/images/brand/tuennes-reisen.webp" type="image/webp"><img class="tr-brandbar-logo" src="/images/brand/tuennes-reisen.png" alt="Tünnes Reisen" width="127" height="56"></picture><span class="tr-brandbar-tag">Hurghada &middot; Marsa Alam &middot; Touren</span></a></div>
@@ -513,7 +538,21 @@ footer a{
 <nav class="tr-nav"><div class="tr-nav-in"><a href="/bootstouren-inseln-hurghada.html">Bootstouren &amp; Inseln</a><a href="/wuestensafaris-hurghada.html">Wüstensafaris</a><a href="/kultur-geschichte-hurghada.html">Kultur &amp; Geschichte</a><a href="/tauchen-padi-hurghada.html">Tauchen &amp; PADI</a><a href="/nilkreuzfahrten-hurghada.html">Nilkreuzfahrten</a><a href="/touren-hurghada.html">Alle Touren</a></div></nav>
 
 
-<div class="container"><nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Startseite</a></li><li><a href="/wuestensafaris-hurghada.html">Wüstensafaris</a></li><li aria-current="page">2 Stunden Quad Tour Hurghada</li></ol></nav>
+<div class="container">
+<div class="card">
+
+<h2>Video: Quad Tour bei Sonnenuntergang in der Wüste bei Hurghada</h2>
+
+<a class="yt-facade" href="https://www.youtube.com/watch?v=upNg8Jwz1b4" data-id="upNg8Jwz1b4" data-title="Quad Tour bei Sonnenuntergang in der Wüste bei Hurghada" aria-label="Video abspielen: Quad Tour bei Sonnenuntergang in der Wüste bei Hurghada">
+<img src="/images/video/upNg8Jwz1b4.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Quad Tour bei Sonnenuntergang in der Wüste bei Hurghada">
+<span class="yt-play" aria-hidden="true"><i></i></span>
+</a>
+
+<p>Die Quad Tour am Abend: Fahrt durch die Wüste, während die Sonne untergeht.</p>
+
+</div>
+
+<nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Startseite</a></li><li><a href="/wuestensafaris-hurghada.html">Wüstensafaris</a></li><li aria-current="page">2 Stunden Quad Tour Hurghada</li></ol></nav>
 <h1>2 Stunden Quad Tour Hurghada</h1><p>Sunset am Meer ohne Beduinendorf – VIP Quad Safari</p></div>
 
 <div class="container">

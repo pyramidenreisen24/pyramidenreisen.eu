@@ -526,6 +526,31 @@ footer a{
  .gallery{grid-template-columns:1fr 1fr}
 }
 </style>
+<style>
+/* yt-facade */
+.yt-facade{position:relative;display:block;margin:0;border-radius:14px;overflow:hidden;background:#000;cursor:pointer}
+.yt-facade img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.yt-facade .yt-play{position:absolute;inset:0;display:grid;place-items:center;background:rgba(2,62,138,.18);transition:background .15s}
+.yt-facade:hover .yt-play{background:rgba(2,62,138,.28)}
+.yt-facade .yt-play i{width:74px;height:74px;border-radius:50%;background:#ff0000;position:relative;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.yt-facade .yt-play i::after{content:"";position:absolute;left:28px;top:22px;border-style:solid;border-width:15px 0 15px 24px;border-color:transparent transparent transparent #fff}
+.yt-facade iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
+</style>
+<script>
+document.addEventListener('click',function(e){
+  var a=e.target.closest('.yt-facade'); if(!a||a.dataset.loaded) return;
+  e.preventDefault(); var id=a.getAttribute('data-id');
+  var f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';
+  f.title=a.getAttribute('data-title')||'Video';
+  f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+  f.allowFullscreen=true; f.loading='lazy';
+  a.dataset.loaded='1'; a.innerHTML=''; a.appendChild(f);
+});
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VideoObject","name":"Abu Dabab bei Marsa Alam: Schildkröten und Dugong in der Seegrasbucht","description":"Kurzer Clip aus der Bucht von Abu Dabab: klares Wasser über Seegras, dort stehen Schildkröten und Dugong.","thumbnailUrl":"https://pyramidenreisen.eu/images/video/k4qw4mfU4WE.jpg","uploadDate":"2025-03-26","duration":"PT16S","contentUrl":"https://www.youtube.com/watch?v=k4qw4mfU4WE","embedUrl":"https://www.youtube-nocookie.com/embed/k4qw4mfU4WE","publisher":{"@type":"Organization","name":"Pyramiden Reisen24","url":"https://pyramidenreisen.eu/"}}
+</script>
 </head>
 
 <body>
@@ -564,6 +589,21 @@ footer a{
 <div class="fact"><b>0 €</b>Vorauszahlung</div>
 
 </div>
+
+<div class="card">
+
+<h2>Video: Abu Dabab bei Marsa Alam: Schildkröten und Dugong in der Seegrasbucht</h2>
+
+<a class="yt-facade" href="https://www.youtube.com/watch?v=k4qw4mfU4WE" data-id="k4qw4mfU4WE" data-title="Abu Dabab bei Marsa Alam: Schildkröten und Dugong in der Seegrasbucht" aria-label="Video abspielen: Abu Dabab bei Marsa Alam: Schildkröten und Dugong in der Seegrasbucht">
+<img src="/images/video/k4qw4mfU4WE.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Abu Dabab bei Marsa Alam: Schildkröten und Dugong in der Seegrasbucht">
+<span class="yt-play" aria-hidden="true"><i></i></span>
+</a>
+
+<p>Kurzer Clip aus der Bucht von Abu Dabab: klares Wasser über Seegras, dort stehen Schildkröten und Dugong.</p>
+
+</div>
+
+
 
 <div class="cta-box">
 

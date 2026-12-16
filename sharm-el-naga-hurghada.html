@@ -526,6 +526,31 @@ footer a{
  .gallery{grid-template-columns:1fr 1fr}
 }
 </style>
+<style>
+/* yt-facade */
+.yt-facade{position:relative;display:block;margin:0;border-radius:14px;overflow:hidden;background:#000;cursor:pointer}
+.yt-facade img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.yt-facade .yt-play{position:absolute;inset:0;display:grid;place-items:center;background:rgba(2,62,138,.18);transition:background .15s}
+.yt-facade:hover .yt-play{background:rgba(2,62,138,.28)}
+.yt-facade .yt-play i{width:74px;height:74px;border-radius:50%;background:#ff0000;position:relative;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.yt-facade .yt-play i::after{content:"";position:absolute;left:28px;top:22px;border-style:solid;border-width:15px 0 15px 24px;border-color:transparent transparent transparent #fff}
+.yt-facade iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
+</style>
+<script>
+document.addEventListener('click',function(e){
+  var a=e.target.closest('.yt-facade'); if(!a||a.dataset.loaded) return;
+  e.preventDefault(); var id=a.getAttribute('data-id');
+  var f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';
+  f.title=a.getAttribute('data-title')||'Video';
+  f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+  f.allowFullscreen=true; f.loading='lazy';
+  a.dataset.loaded='1'; a.innerHTML=''; a.appendChild(f);
+});
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VideoObject","name":"Sharm El Naga Bucht bei Hurghada: Riff und Strand","description":"Drei Minuten aus der Sharm El Naga Bucht: Riff, flaches Wasser und Strand, so wie du den Tag dort verbringst.","thumbnailUrl":"https://pyramidenreisen.eu/images/video/ECr--Q2HGlE.jpg","uploadDate":"2025-03-04","duration":"PT3M3S","contentUrl":"https://www.youtube.com/watch?v=ECr--Q2HGlE","embedUrl":"https://www.youtube-nocookie.com/embed/ECr--Q2HGlE","publisher":{"@type":"Organization","name":"Pyramiden Reisen24","url":"https://pyramidenreisen.eu/"}}
+</script>
 </head>
 
 <body>
@@ -564,6 +589,21 @@ footer a{
 <div class="fact"><b>0 €</b>Vorauszahlung</div>
 
 </div>
+
+<div class="card">
+
+<h2>Video: Sharm El Naga Bucht bei Hurghada: Riff und Strand</h2>
+
+<a class="yt-facade" href="https://www.youtube.com/watch?v=ECr--Q2HGlE" data-id="ECr--Q2HGlE" data-title="Sharm El Naga Bucht bei Hurghada: Riff und Strand" aria-label="Video abspielen: Sharm El Naga Bucht bei Hurghada: Riff und Strand">
+<img src="/images/video/ECr--Q2HGlE.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Sharm El Naga Bucht bei Hurghada: Riff und Strand">
+<span class="yt-play" aria-hidden="true"><i></i></span>
+</a>
+
+<p>Drei Minuten aus der Sharm El Naga Bucht: Riff, flaches Wasser und Strand, so wie du den Tag dort verbringst.</p>
+
+</div>
+
+
 
 <div class="cta-box">
 
