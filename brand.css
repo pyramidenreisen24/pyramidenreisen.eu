@@ -57,3 +57,8 @@
 .tr-footer p:last-child{margin-bottom:0;}
 .tr-footer a{color:#cfe0ec;text-decoration:none;}
 .tr-footer a:hover{text-decoration:underline;}
+
+/* keep the floating WhatsApp button off the last line of text on phones */
+@media(max-width:600px){
+  .tr-footer{padding-bottom:104px;}
+}
