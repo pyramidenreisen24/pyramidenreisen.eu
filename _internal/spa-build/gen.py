@@ -157,6 +157,13 @@ def ol(items):
     return '<ol>' + ''.join(f'<li>{i}</li>' for i in items) + '</ol>'
 
 
+def notes_section(p):
+    if not p.get('notes'):
+        return ''
+    return ('<section>\n<h2 class="section-title">Gut zu wissen</h2>\n<div class="card">\n'
+            + ul(p['notes']) + '\n</div>\n</section>\n')
+
+
 def write(path, html):
     full = os.path.join(BASE, path)
     os.makedirs(os.path.dirname(full), exist_ok=True)
@@ -210,28 +217,57 @@ PRODUCTS = [
         slug='cleopatra-plus-massage',
         name='Cleopatra PLUS Programm und Ganzkörpermassage',
         title='Cleopatra PLUS Programm und Massage Hurghada ab 40 €',
-        desc='Cleopatra PLUS Programm mit Ganzkörpermassage in Hurghada: 40 € für Erwachsene, 20 € für Kinder, zwei bis drei Stunden, mit Hotelabholung und Zahlung vor Ort.',
+        desc='Cleopatra PLUS Programm mit Ganzkörpermassage in Hurghada: Hamam, Sauna, Dampfbad, Whirlpool und Ganzkörpermassage, 40 € für Erwachsene, 20 € für Kinder, 2–3 Stunden, mit Hotelabholung und Zahlung vor Ort.',
         facts=[('40 €', 'Erwachsene'), ('20 €', 'Kind'), ('2–3 Std.', 'Dauer'),
                ('Wellness', 'Tourtyp'), ('Hurghada', 'Standort')],
         hero=('hammam-marmortisch',
               'Hammam mit rundem Marmortisch in der Mitte, Blütenkranz und einer Kuppel mit Himmelsmotiv', 800, 1012),
-        gallery=[figure('spa-suite-whirlpool', 'Spa-Suite mit Whirlpool, zwei Massageliegen und einem Wandbild mit aufgeschichteten Steinen', 800, 600, 'Spa-Suite'),
+        gallery=[figure('spa-suite-whirlpool', 'Spa-Suite mit Whirlpool, zwei Massageliegen und einem Wandbild mit aufgeschichteten Steinen', 800, 600, 'Whirlpool'),
                  figure('massageraum-orchideen', 'Massageraum mit zwei Liegen, rosa Handtüchern und einem Wandbild mit Orchideen und Steinen', 800, 600, 'Massageraum')],
-        overview=('Das Cleopatra PLUS Programm mit einer Ganzkörpermassage, zusammen zwei bis drei Stunden. '
-                  'Dazu kommen Hotelabholung und Rücktransfer; bezahlt wird erst vor Ort.'),
-        highlights=['Cleopatra PLUS Programm', 'Ganzkörpermassage', 'Zwei bis drei Stunden Zeit für dich',
-                    '40 € für Erwachsene, 20 € für Kinder', 'Hotelabholung und Rücktransfer inklusive',
-                    'Alle Anwendungen von deutschsprachigen Experten'],
-        steps=['Abholung vom Hotel.',
-               'In der Anlage: Cleopatra PLUS Programm und Ganzkörpermassage, zusammen zwei bis drei Stunden.',
+        overview=('Das Cleopatra PLUS Programm ist ein Wellness-Tag mit Hamam, Sauna, Dampfbad, Whirlpool und '
+                  'einer Ganzkörpermassage am Ende. Die Abholung vom Hotel und der Rücktransfer sind inklusive, '
+                  'bezahlt wird erst vor Ort.'),
+        highlights=['Flexibler Abholservice vom Hotel',
+                    'Einweisung ins Programm bei der Ankunft',
+                    'Sauna',
+                    'Dampfbad',
+                    'Whirlpool (Jacuzzi)',
+                    'Luxuriöses türkisches Hamam',
+                    'Peeling mit Schaum- und Seifenmassage',
+                    'Ganzkörperpeeling mit Kokosnuss und Gesichtsmaske',
+                    'Erholsame Pause vor der Massage',
+                    'Ganzkörpermassage'],
+        steps=['Abholung am Hotel.',
+               'Ankunft im Spa: Armband als Zugang zu allen Bereichen, Einweisung ins Programm.',
+               'Handtücher und Schlüssel für die private Umkleidekabine.',
+               'Sauna.',
+               'Dampfbad.',
+               'Kurze Pause im Whirlpool (Jacuzzi).',
+               'Türkisches Hamam: Ganzkörperpeeling mit Kokosnuss oder Schokolade, danach Schaum- und Seifenmassage, danach Gesichtsmaske.',
+               'Erholsame Pause.',
+               'Ganzkörpermassage.',
                'Rücktransfer zum Hotel.'],
-        included=['Cleopatra PLUS Programm', 'Ganzkörpermassage', 'Hotelabholung und Rücktransfer', 'Deutschsprachiger Service'],
-        excluded=['Zusätzliche Anwendungen, die du nicht gebucht hast', 'Trinkgeld (freiwillig)'],
+        included=['Transport mit klimatisiertem Fahrzeug',
+                  'Sauna',
+                  'Whirlpool (Jacuzzi)',
+                  'Dampfbad',
+                  'Ganzkörpermassage'],
+        excluded=['Trinkgeld',
+                  'Persönliche Ausgaben',
+                  'Alles, was nicht in der Beschreibung genannt ist'],
+        notes=['Badesachen und Handtücher mitbringen.',
+               'Geld für persönliche Ausgaben einplanen.',
+               'Schmuck und Wertsachen im Safe im Hotel lassen.'],
         faqs=[('Was kostet das Cleopatra PLUS Programm mit Massage?',
                '40 € für Erwachsene und 20 € für Kinder. Bezahlt wird erst vor Ort, eine Vorauszahlung ist nicht nötig.'),
               ('Wie lange dauert der Termin?', 'Zwei bis drei Stunden.'),
+              ('Was ist im Cleopatra PLUS Programm enthalten?',
+               'Sauna, Dampfbad, Whirlpool, türkisches Hamam mit Ganzkörperpeeling und Schaum- und Seifenmassage, '
+               'Gesichtsmaske, eine Pause und am Ende die Ganzkörpermassage.'),
               ('Werde ich vom Hotel abgeholt?',
                'Ja, die Abholung vom Hotel und der Rücktransfer sind inklusive. Sag uns bei der Anfrage Hotel und Zimmernummer.'),
+              ('Was soll ich mitbringen?',
+               'Badesachen und Handtücher. Schmuck und Wertsachen lässt du besser im Safe im Hotel.'),
               ('Wann und wie bezahle ich?', 'Du bezahlst erst vor Ort. Eine Vorauszahlung ist nicht nötig.'),
               ('Wie erreiche ich euch?',
                'Per WhatsApp, täglich von 6:00 bis 22:00 Uhr. Termin, Personenzahl und Hotel genügen für die Anfrage.')],
@@ -286,27 +322,41 @@ PRODUCTS = [
     dict(
         slug='kindermassage',
         name='Massage für Kinder bis 12 Jahre',
-        title='Massage für Kinder in Hurghada: 25 €, eine Stunde',
-        desc='Massage für Kinder bis 12 Jahre in Hurghada: eine Stunde, 25 €, von deutschsprachigen Experten. Bezahlt wird erst vor Ort.',
-        facts=[('25 €', 'pro Kind'), ('1 Std.', 'Dauer'), ('Massage', 'Tourtyp'), ('Hurghada', 'Standort')],
+        title='Massage für Kinder in Hurghada: 25 €, 45 Minuten',
+        desc='Massage für Kinder bis 12 Jahre in Hurghada: rund 45 Minuten Massage, Hin- und Rücktransfer vom Hotel inklusive, Handtücher gestellt, 25 € pro Kind. Bezahlt wird erst vor Ort.',
+        facts=[('25 €', 'pro Kind'), ('ca. 1 Std.', 'Dauer'), ('Massage', 'Tourtyp'),
+               ('Hurghada', 'Standort'), ('Hotel', 'Abholung inklusive')],
         hero=('massageraum-orchideen',
               'Massageraum mit zwei Liegen, rosa Handtüchern und einem Wandbild mit Orchideen und Steinen', 800, 600),
         gallery=[figure('massageraum-zwei-liegen', 'Massageraum mit zwei Liegen, gefalteten Handtüchern und einem Wandbild mit stilisierten Figuren', 1200, 900, 'Massageraum')],
-        overview=('Eine Massage für Kinder bis 12 Jahre, eine Stunde lang, für 25 €. '
-                  'Die Anwendung machen deutschsprachige Experten, bezahlt wird erst vor Ort.'),
-        highlights=['Massage für Kinder bis 12 Jahre', 'Eine Stunde', '25 € pro Kind',
-                    'Alle Anwendungen von deutschsprachigen Experten'],
-        steps=['Ankunft in der Anlage.', 'Massage, eine Stunde.', 'Rückweg.'],
-        included=['Massage für Kinder bis 12 Jahre, eine Stunde', 'Deutschsprachiger Service'],
-        excluded=['Trinkgeld (freiwillig)'],
-        faqs=[('Was kostet die Massage für Kinder?', '25 € pro Kind für eine Stunde. Bezahlt wird erst vor Ort.'),
+        overview=('Eine Massage für Kinder bis 12 Jahre, die auf Kinder abgestimmt ist: rund 45 Minuten Massage, '
+                  'mit Ankunft und Transfer etwa eine Stunde. Abholung und Rückfahrt zum Hotel sind inklusive, '
+                  'Handtücher bekommt das Kind vor Ort, bezahlt wird erst dort.'),
+        highlights=['Hin- und Rücktransfer vom Hotel',
+                    'Garderobe oder Schließfach für die persönlichen Sachen',
+                    'Einweisung ins Programm bei der Ankunft',
+                    'Vollständige Massage für das Kind, rund 45 Minuten',
+                    'Handtücher werden gestellt',
+                    '25 € pro Kind'],
+        steps=['Abholung am Hotel.',
+               'Ankunft im Spa: Einweisung und ein Schließfach für die persönlichen Sachen.',
+               'Massage für das Kind, rund 45 Minuten.',
+               'Rücktransfer zum Hotel.'],
+        included=['Hin- und Rücktransfer vom Hotel', 'Handtücher', 'Vollständige Massage für das Kind'],
+        excluded=['Trinkgeld', 'Persönliche Ausgaben'],
+        notes=['Geld für persönliche Ausgaben einplanen.',
+               'Schmuck und Wertsachen im Safe im Hotel lassen.'],
+        faqs=[('Was kostet die Massage für Kinder?', '25 € pro Kind. Bezahlt wird erst vor Ort.'),
               ('Bis zu welchem Alter?', 'Die Massage ist für Kinder bis 12 Jahre.'),
-              ('Wie lange dauert die Massage?', 'Eine Stunde.'),
+              ('Wie lange dauert die Massage?',
+               'Die Massage dauert rund 45 Minuten, mit Ankunft und Transfer ist es etwa eine Stunde.'),
+              ('Ist der Transfer inklusive?',
+               'Ja, Hin- und Rücktransfer vom Hotel sind inklusive. Sag uns bei der Anfrage Hotel und Zimmernummer.'),
               ('Wann und wie bezahle ich?', 'Du bezahlst erst vor Ort. Eine Vorauszahlung ist nicht nötig.'),
               ('Wie erreiche ich euch?',
                'Per WhatsApp, täglich von 6:00 bis 22:00 Uhr. Termin, Personenzahl und Hotel genügen für die Anfrage.')],
         price_ld=25,
-        price_line='25 € pro Kind, 1 Std.',
+        price_line='25 € pro Kind, ca. 1 Std.',
     ),
 ]
 
@@ -381,6 +431,8 @@ for p in PRODUCTS:
 {ul(p['excluded'])}
 </div>
 </section>
+
+{notes_section(p)}
 
 <section>
 <h2 class="section-title">Bezahlung</h2>
