@@ -157,6 +157,12 @@ def ol(items):
     return '<ol>' + ''.join(f'<li>{i}</li>' for i in items) + '</ol>'
 
 
+def dur_note(p):
+    if not p.get('duration_note'):
+        return ''
+    return f'<p class="small" style="text-align:center;margin-top:10px">{p["duration_note"]}</p>'
+
+
 def notes_section(p):
     if not p.get('notes'):
         return ''
@@ -175,6 +181,8 @@ SITE = 'https://pyramidenreisen.eu'
 CAT_URL = SITE + '/hammam-massage-und-spa/'
 CAT_LABEL = 'Hammam, Massage &amp; Spa'
 
+TRANSFER_LINE = ("Die Fahrzeit zum Termin hängt von deinem Hotel ab, die genaue Abholzeit bekommst du bei der Buchung.")
+
 PAYMENT = ('Bezahlt wird erst vor Ort nach der Anwendung, eine Vorauszahlung ist nicht nötig. '
            'Frag den Termin per WhatsApp an, täglich von 6:00 bis 22:00 Uhr.')
 
@@ -184,8 +192,8 @@ PRODUCTS = [
         slug='ganzkoerpermassage-sauna-dampfbad',
         name='Ganzkörpermassage, Sauna und Dampfbad',
         title='Ganzkörpermassage, Sauna und Dampfbad Hurghada ab 25 €',
-        desc='Ganzkörpermassage mit Sauna und Dampfbad in Hurghada: 25 € für Erwachsene, 20 € für Kinder, rund zwei Stunden, mit Hotelabholung und Zahlung vor Ort.',
-        facts=[('25 €', 'Erwachsene'), ('20 €', 'Kind'), ('ca. 2 Std.', 'Dauer'),
+        desc='Ganzkörpermassage mit Sauna und Dampfbad in Hurghada: 25 € für Erwachsene, 20 € für Kinder, zwei Stunden mit etwa einer Stunde Massage, mit Hotelabholung und Zahlung vor Ort.',
+        facts=[('25 €', 'Erwachsene'), ('20 €', 'Kind'), ('2 Std.', 'Dauer'),
                ('Wellness', 'Tourtyp'), ('Hurghada', 'Standort')],
         hero=('massageraum-zwei-liegen',
               'Massageraum mit zwei Liegen, gefalteten Handtüchern und einem Wandbild mit stilisierten Figuren', 1200, 900),
@@ -198,27 +206,28 @@ PRODUCTS = [
                     '25 € für Erwachsene, 20 € für Kinder', 'Hotelabholung und Rücktransfer inklusive',
                     'Alle Anwendungen von deutschsprachigen Experten'],
         steps=['Abholung vom Hotel.',
-               'In der Anlage: Ganzkörpermassage, Sauna und Dampfbad, zusammen rund zwei Stunden.',
+               'In der Anlage: Ganzkörpermassage, Sauna und Dampfbad, zusammen zwei Stunden.',
                'Rücktransfer zum Hotel.'],
         included=['Ganzkörpermassage', 'Sauna und Dampfbad', 'Hotelabholung und Rücktransfer', 'Deutschsprachiger Service'],
         excluded=['Zusätzliche Anwendungen, die du nicht gebucht hast', 'Trinkgeld (freiwillig)'],
         faqs=[('Was kostet die Ganzkörpermassage mit Sauna und Dampfbad?',
                '25 € für Erwachsene und 20 € für Kinder. Bezahlt wird erst vor Ort, eine Vorauszahlung ist nicht nötig.'),
-              ('Wie lange dauert der Termin?', 'Rund zwei Stunden.'),
+              ('Wie lange dauert der Termin?', 'Zwei Stunden. Davon ist etwa eine Stunde Massage, die andere Stunde gehört Sauna, Dampfbad und dem Rest des Programms.'),
               ('Werde ich vom Hotel abgeholt?',
                'Ja, die Abholung vom Hotel und der Rücktransfer sind inklusive. Sag uns bei der Anfrage Hotel und Zimmernummer.'),
               ('Wann und wie bezahle ich?', 'Du bezahlst erst vor Ort. Eine Vorauszahlung ist nicht nötig.'),
               ('Wie erreiche ich euch?',
                'Per WhatsApp, täglich von 6:00 bis 22:00 Uhr. Termin, Personenzahl und Hotel genügen für die Anfrage.')],
+        duration_note='Zwei Stunden: etwa eine Stunde Massage und etwa eine Stunde für Sauna, Dampfbad und den Rest des Programms.',
         price_ld=25,
-        price_line='25 € Erwachsene, 20 € Kind, ca. 2 Std.',
+        price_line='25 € Erwachsene, 20 € Kind, 2 Std.',
     ),
     dict(
         slug='cleopatra-plus-massage',
         name='Cleopatra PLUS Programm und Ganzkörpermassage',
         title='Cleopatra PLUS Programm und Massage Hurghada ab 40 €',
-        desc='Cleopatra PLUS Programm mit Ganzkörpermassage in Hurghada: Hamam, Sauna, Dampfbad, Whirlpool und Ganzkörpermassage, 40 € für Erwachsene, 20 € für Kinder, 2–3 Stunden, mit Hotelabholung und Zahlung vor Ort.',
-        facts=[('40 €', 'Erwachsene'), ('20 €', 'Kind'), ('2–3 Std.', 'Dauer'),
+        desc='Cleopatra PLUS Programm mit Ganzkörpermassage in Hurghada: Hamam, Sauna, Dampfbad, Whirlpool und Ganzkörpermassage, 40 € für Erwachsene, 20 € für Kinder, zwei Stunden mit etwa einer Stunde Massage, mit Hotelabholung und Zahlung vor Ort.',
+        facts=[('40 €', 'Erwachsene'), ('20 €', 'Kind'), ('2 Std.', 'Dauer'),
                ('Wellness', 'Tourtyp'), ('Hurghada', 'Standort')],
         hero=('hammam-marmortisch',
               'Hammam mit rundem Marmortisch in der Mitte, Blütenkranz und einer Kuppel mit Himmelsmotiv', 800, 1012),
@@ -260,7 +269,7 @@ PRODUCTS = [
                'Schmuck und Wertsachen im Safe im Hotel lassen.'],
         faqs=[('Was kostet das Cleopatra PLUS Programm mit Massage?',
                '40 € für Erwachsene und 20 € für Kinder. Bezahlt wird erst vor Ort, eine Vorauszahlung ist nicht nötig.'),
-              ('Wie lange dauert der Termin?', 'Zwei bis drei Stunden.'),
+              ('Wie lange dauert der Termin?', 'Zwei Stunden. Davon ist etwa eine Stunde Massage, die andere Stunde gehört Hamam, Sauna, Dampfbad, Jacuzzi und dem Rest des Programms.'),
               ('Was ist im Cleopatra PLUS Programm enthalten?',
                'Sauna, Dampfbad, Whirlpool, türkisches Hamam mit Ganzkörperpeeling und Schaum- und Seifenmassage, '
                'Gesichtsmaske, eine Pause und am Ende die Ganzkörpermassage.'),
@@ -271,15 +280,16 @@ PRODUCTS = [
               ('Wann und wie bezahle ich?', 'Du bezahlst erst vor Ort. Eine Vorauszahlung ist nicht nötig.'),
               ('Wie erreiche ich euch?',
                'Per WhatsApp, täglich von 6:00 bis 22:00 Uhr. Termin, Personenzahl und Hotel genügen für die Anfrage.')],
+        duration_note='Zwei Stunden: etwa eine Stunde Massage und etwa eine Stunde für Hamam, Sauna, Dampfbad, Jacuzzi und den Rest des Programms.',
         price_ld=40,
-        price_line='40 € Erwachsene, 20 € Kind, 2–3 Std.',
+        price_line='40 € Erwachsene, 20 € Kind, 2 Std.',
     ),
     dict(
         slug='vip-komplettpaket-wellness-spa',
         name='VIP-Komplettpaket Wellness und Spa',
         title='VIP-Komplettpaket Wellness und Spa Hurghada ab 60 €',
-        desc='Privates VIP-Komplettpaket Wellness und Spa in Hurghada: private Sauna, türkisches Bad mit Peeling, Jacuzzi und Ganzkörpermassage, 60 € für Erwachsene, 30 € für Kinder, ca. 2,5 Stunden.',
-        facts=[('60 €', 'Erwachsene'), ('30 €', 'Kind'), ('ca. 2,5 Std.', 'Dauer'),
+        desc='Privates VIP-Komplettpaket Wellness und Spa in Hurghada: private Sauna, türkisches Bad mit Peeling, Jacuzzi und Ganzkörpermassage, 60 € für Erwachsene, 30 € für Kinder, zwei Stunden mit etwa einer Stunde Massage.',
+        facts=[('60 €', 'Erwachsene'), ('30 €', 'Kind'), ('2 Std.', 'Dauer'),
                ('Privat', 'Tourtyp'), ('Hurghada', 'Standort')],
         hero=('spa-suite-whirlpool',
               'Spa-Suite mit Whirlpool, zwei Massageliegen und einem Wandbild mit aufgeschichteten Steinen', 800, 600),
@@ -287,7 +297,7 @@ PRODUCTS = [
                  figure('hammam-baenke-kuppel', 'Hammam mit Marmorbänken an den Wänden, einem runden Tisch mit Handtüchern und einer farbig beleuchteten Kuppel', 800, 600, 'Privates türkisches Bad'),
                  figure('tuer-sultan-vip', 'Glastür mit dem Schild Sultan Vip und der Aufschrift A Turkish Bath', 800, 1068, 'Zugang zum türkischen Bad')],
         overview=('Das VIP-Komplettpaket ist die private Variante: Sauna, türkisches Bad, Jacuzzi und Ganzkörpermassage '
-                  'im eigenen Raum, dazu Obst, Saft, Wasser und Kekse. Rund zweieinhalb Stunden, mit Hotelabholung und '
+                  'im eigenen Raum, dazu Obst, Saft, Wasser und Kekse. Rund zwei Stunden, mit Hotelabholung und '
                   'Rücktransfer, bezahlt wird erst vor Ort.'),
         highlights=['Private Sauna', 'Privates türkisches Bad mit Kokos- oder Schoko-Peeling',
                     'Schaum- und Seifenmassage', 'Gesichtsmaske', 'Privater Jacuzzi',
@@ -308,7 +318,7 @@ PRODUCTS = [
         excluded=['Zusätzliche Anwendungen, die du nicht gebucht hast', 'Trinkgeld (freiwillig)'],
         faqs=[('Was kostet das VIP-Komplettpaket?',
                '60 € für Erwachsene und 30 € für Kinder. Bezahlt wird erst vor Ort, eine Vorauszahlung ist nicht nötig.'),
-              ('Wie lange dauert das Paket?', 'Rund zweieinhalb Stunden.'),
+              ('Wie lange dauert das Paket?', 'Zwei Stunden. Davon ist etwa eine Stunde Massage, die andere Stunde gehört Sauna, Hamam, Jacuzzi und dem Rest des Programms.'),
               ('Ist das Paket privat?',
                'Ja. Sauna, türkisches Bad, Jacuzzi und Massage finden im privaten Raum statt.'),
               ('Werde ich vom Hotel abgeholt?',
@@ -316,8 +326,9 @@ PRODUCTS = [
               ('Wann und wie bezahle ich?', 'Du bezahlst erst vor Ort. Eine Vorauszahlung ist nicht nötig.'),
               ('Wie erreiche ich euch?',
                'Per WhatsApp, täglich von 6:00 bis 22:00 Uhr. Termin, Personenzahl und Hotel genügen für die Anfrage.')],
+        duration_note='Zwei Stunden: etwa eine Stunde Massage und etwa eine Stunde für Sauna, Hamam, Jacuzzi und den Rest des Programms.',
         price_ld=60,
-        price_line='60 € Erwachsene, 30 € Kind, ca. 2,5 Std.',
+        price_line='60 € Erwachsene, 30 € Kind, 2 Std.',
     ),
     dict(
         slug='kindermassage',
@@ -385,7 +396,9 @@ for p in PRODUCTS:
 <p>Deutschsprachiger Service – Hotelabholung – Keine Vorauszahlung</p>
 <picture><source srcset="{IMG}{hero_name}.webp" type="image/webp"><img src="{IMG}{hero_name}.jpg" width="{hw}" height="{hh}" style="max-width:760px;width:100%;height:auto;display:block;margin:14px auto 0;border-radius:12px" decoding="async" alt="{hero_alt}"></picture>
 {facts(p['facts'])}
+{dur_note(p)}
 <div class="cta-box"><a class="cta-wa" href="{wa_link(p['name'])}" target="_blank" rel="noopener noreferrer">Jetzt per WhatsApp anfragen</a></div>
+<p class="small" style="text-align:center;margin-top:10px">{TRANSFER_LINE}</p>
 </div>
 
 <section>
@@ -517,6 +530,7 @@ cat += f'''<div class="container">
 <picture><source srcset="{IMG}empfang-lounge-lampen.webp" type="image/webp"><img src="{IMG}empfang-lounge-lampen.jpg" width="1200" height="900" style="max-width:760px;width:100%;height:auto;display:block;margin:14px auto 0;border-radius:12px" decoding="async" alt="Empfangsbereich mit schwarzen Sofas, Wandnischen mit bunten Lampen und einer bemalten Wand"></picture>
 {facts([('ab 25 €', 'pro Person'), ('4 Programme', 'zur Auswahl'), ('Hotel', 'Abholung inklusive'), ('0 €', 'Vorauszahlung')])}
 <div class="cta-box"><a class="cta-wa" href="{wa_link('Hammam, Massage & Spa')}" target="_blank" rel="noopener noreferrer">Jetzt per WhatsApp anfragen</a></div>
+<p class="small" style="text-align:center;margin-top:10px">{TRANSFER_LINE}</p>
 </div>
 
 <section>
