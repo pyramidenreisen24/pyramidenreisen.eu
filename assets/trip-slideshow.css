@@ -10,3 +10,33 @@
 .trip-slider svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
 .trip-slider-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media(max-width:640px){.trip-slider{width:calc(100% - 18px);margin-top:8px}.trip-slider-frame{aspect-ratio:16 / 10;border-radius:9px}}
+
+/* Use the active slide as a soft backdrop without cropping its foreground image. */
+.trip-slide{position:relative;isolation:isolate;overflow:hidden}
+.trip-slide:not([hidden])::before{content:"";position:absolute;inset:-22px;z-index:0;background:var(--trip-photo) center / cover no-repeat;filter:blur(24px);opacity:.86}
+.trip-slide img{position:relative;z-index:1}
+.trip-slide:has(img[src="/images/homepage-gallery/adventour-aerial.webp"]){--trip-photo:url("/images/homepage-gallery/adventour-aerial.webp")}
+.trip-slide:has(img[src="/images/homepage-gallery/adventour-at-pier.webp"]){--trip-photo:url("/images/homepage-gallery/adventour-at-pier.webp")}
+.trip-slide:has(img[src="/images/homepage-gallery/adventour-stern.webp"]){--trip-photo:url("/images/homepage-gallery/adventour-stern.webp")}
+.trip-slide:has(img[src="/images/homepage-gallery/boat-at-marina.webp"]){--trip-photo:url("/images/homepage-gallery/boat-at-marina.webp")}
+.trip-slide:has(img[src="/images/homepage-gallery/adventour-pool-marina.webp"]){--trip-photo:url("/images/homepage-gallery/adventour-pool-marina.webp")}
+.trip-slide:has(img[src="/images/homepage-gallery/adventour-pool-sea.webp"]){--trip-photo:url("/images/homepage-gallery/adventour-pool-sea.webp")}
+.trip-slide:has(img[src="/images/homepage-gallery/boat-front-seating.webp"]){--trip-photo:url("/images/homepage-gallery/boat-front-seating.webp")}
+.trip-slide:has(img[src="/images/homepage-gallery/covered-boat-lounge.webp"]){--trip-photo:url("/images/homepage-gallery/covered-boat-lounge.webp")}
+.trip-slide:has(img[src="/images/homepage-gallery/underwater-viewing-cabin.webp"]){--trip-photo:url("/images/homepage-gallery/underwater-viewing-cabin.webp")}
+.trip-slide:has(img[src="/images/homepage-gallery/sunset-boat-ride.webp"]){--trip-photo:url("/images/homepage-gallery/sunset-boat-ride.webp")}
+.trip-slide:has(img[src="/images/homepage-gallery/parasailing.webp"]){--trip-photo:url("/images/homepage-gallery/parasailing.webp")}
+.trip-slide:has(img[src="/images/homepage-gallery/transfer-vehicles.webp"]){--trip-photo:url("/images/homepage-gallery/transfer-vehicles.webp")}
+.trip-slide:has(img[src="/images/homepage-gallery/spa-whirlpool.webp"]){--trip-photo:url("/images/homepage-gallery/spa-whirlpool.webp")}
+.trip-slide:has(img[src="/images/homepage-gallery/spa-treatment-room.webp"]){--trip-photo:url("/images/homepage-gallery/spa-treatment-room.webp")}
+.trip-slide:has(img[src="/images/homepage-gallery/spa-hammam.webp"]){--trip-photo:url("/images/homepage-gallery/spa-hammam.webp")}
+.trip-slide:has(img[src="/images/homepage-gallery/spa-blue-light.webp"]){--trip-photo:url("/images/homepage-gallery/spa-blue-light.webp")}
+.trip-slide:has(img[src="/images/homepage-gallery/beach-pavilions.webp"]){--trip-photo:url("/images/homepage-gallery/beach-pavilions.webp")}
+.trip-slide:has(img[src="/images/homepage-gallery/beach-swing.webp"]){--trip-photo:url("/images/homepage-gallery/beach-swing.webp")}
+.trip-slide:has(img[src="/images/homepage-gallery/beach-dolphin-arch.webp"]){--trip-photo:url("/images/homepage-gallery/beach-dolphin-arch.webp")}
+.trip-slide:has(img[src="/images/homepage-gallery/shallow-lagoon.webp"]){--trip-photo:url("/images/homepage-gallery/shallow-lagoon.webp")}
+.trip-slide:has(img[src="/images/homepage-gallery/golf-lagoon.webp"]){--trip-photo:url("/images/homepage-gallery/golf-lagoon.webp")}
+.trip-slide:has(img[src="/images/homepage-gallery/golf-lagoon-sunset.webp"]){--trip-photo:url("/images/homepage-gallery/golf-lagoon-sunset.webp")}
+.trip-slide:has(img[src="/images/homepage-gallery/resort-terrace.webp"]){--trip-photo:url("/images/homepage-gallery/resort-terrace.webp")}
+.trip-slide:has(img[src="/images/homepage-gallery/pyramid-stonework.webp"]){--trip-photo:url("/images/homepage-gallery/pyramid-stonework.webp")}
+.trip-slide:has(img[src="/images/homepage-gallery/museum-ancient-boat.webp"]){--trip-photo:url("/images/homepage-gallery/museum-ancient-boat.webp")}
