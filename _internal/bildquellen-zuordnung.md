@@ -1,0 +1,279 @@
+# Bildquellen – vollständige Zuordnung (intern, nicht veröffentlichen)
+
+Stand: 16.12.2026. Eine Zeile pro Bilddatei unter /images. Diese Datei liegt in `_internal/`,
+wird von GitHub Pages nicht ausgeliefert und ist von keiner Seite verlinkt.
+
+Spalten: Datei | Quelle | Lizenz | Hinweis
+
+
+## Wikimedia Commons (101)
+
+| Datei | Quelle / Original | Lizenz | Hinweis |
+|---|---|---|---|
+| images/abu-dabbab-marsa-alam/abu-dabbab-dugong-rotes-meer.jpg | https://commons.wikimedia.org/wiki/File:Dugong._Seekuh._Дюгонь._Rotes_Meer.._DSCF9586WI.jpg | CC BY-SA 4.0 |  |
+| images/abu-dabbab-marsa-alam/abu-dabbab-dugong-seegras.jpg | https://commons.wikimedia.org/wiki/File:Dugong_Marsa_Alam.jpg | CC BY-SA 3.0 |  |
+| images/abu-dabbab-marsa-alam/abu-dabbab-dugong.jpg | https://commons.wikimedia.org/wiki/File:Dugong_-_profile.jpg | CC BY-SA 3.0 |  |
+| images/abu-dabbab-marsa-alam/abu-dabbab-kamele.jpg | https://commons.wikimedia.org/wiki/File:Cămile_în_Abu_Dabab.jpg | CC0 |  |
+| images/abu-dabbab-marsa-alam/abu-dabbab-schildkroete.jpg | https://commons.wikimedia.org/wiki/File:Turtle_in_Abu_Dabbab,_Marsa_Alam,_Egypt_-_05.jpg | CC BY-SA 3.0 |  |
+| images/ballonfahrt-luxor/ballon-luxor-1.jpg | https://commons.wikimedia.org/wiki/File:Balloon_over_Luxor_-_Egypt.jpg | CC BY-SA 3.0 |  |
+| images/ballonfahrt-luxor/ballon-luxor-2.jpg | https://commons.wikimedia.org/wiki/File:Luxor_hot_air_balloon_E.jpg | CC BY-SA 3.0 |  |
+| images/ballonfahrt-luxor/ballon-luxor-3.jpg | https://commons.wikimedia.org/wiki/File:Luxor_hot_air_balloons_(2025)_01.jpg | Public domain |  |
+| images/ballonfahrt-luxor/ballon-luxor-4.jpg | https://commons.wikimedia.org/wiki/File:Luxor_hot_air_balloons_(2025)_003.jpg | Public domain |  |
+| images/ballonfahrt-luxor/ballon-luxor-5.jpg | https://commons.wikimedia.org/wiki/File:Take_off_hot_air_balloon_nearby_Luxor_(3850).jpg | CC BY-SA 4.0 |  |
+| images/ballonfahrt-luxor/ballon-luxor-6.jpg | https://commons.wikimedia.org/wiki/File:Take_off_hot_air_balloon_nearby_Luxor_(3856).jpg | CC BY-SA 4.0 |  |
+| images/el-gouna-stadtfuehrung/el-gouna-boote.jpg | https://commons.wikimedia.org/wiki/File:El_Gouna_R38.jpg | CC BY-SA 4.0 |  |
+| images/el-gouna-stadtfuehrung/el-gouna-haeuser.jpg | https://commons.wikimedia.org/wiki/File:El_Gouna_R13.jpg | CC BY 3.0 |  |
+| images/el-gouna-stadtfuehrung/el-gouna-lagune.jpg | https://commons.wikimedia.org/wiki/File:El_Gouna_-_Lagoon_from_a_footbridge.jpg | CC BY-SA 4.0 |  |
+| images/el-gouna-stadtfuehrung/el-gouna-pool.jpg | https://commons.wikimedia.org/wiki/File:El_Gouna_R21.jpg | CC BY 3.0 |  |
+| images/el-gouna-stadtfuehrung/el-gouna-strand.jpg | https://commons.wikimedia.org/wiki/File:El_Gouna_R14.jpg | CC BY 3.0 |  |
+| images/el-gouna-stadtfuehrung/el-gouna-turtle-house.jpg | https://commons.wikimedia.org/wiki/File:El_Gouna_Turtle_House_R01.jpg | CC BY 3.0 |  |
+| images/glasbodenboot-hurghada/hero.jpg | https://commons.wikimedia.org/wiki/File:Hurghada_boat_trip_-_panoramio_(12).jpg | CC BY 3.0 | Ausschnitt (2,5:1) aus der Originaldatei |
+| images/kairo-alexandria/alexandria-aussicht.jpg | https://commons.wikimedia.org/wiki/File:A_view_of_Alexandria_from_the_Citadel_of_Qaitbay.jpg | CC BY-SA 4.0 |  |
+| images/kairo-alexandria/alexandria-bibliothek.jpg | https://commons.wikimedia.org/wiki/File:Bibliotiqa_Alexandria_9_edited.jpg | CC BY-SA 4.0 |  |
+| images/kairo-alexandria/alexandria-pompeius-saeule.jpg | https://commons.wikimedia.org/wiki/File:Pompey&#x27;s_Pillar_(Archaeological_site_in_Alexandria_2017)_,_photo_by_Hatem_moushir_2.jpg | CC BY-SA 4.0 |  |
+| images/kairo-alexandria/alexandria-zitadelle.jpg | https://commons.wikimedia.org/wiki/File:Citadel_of_Qaitbay_014.JPG | CC BY-SA 3.0 |  |
+| images/kairo-alexandria/kairo-grand-egyptian-museum.jpg | https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum_2025.jpg | Public domain |  |
+| images/kairo-alexandria/kairo-sphinx.jpg | https://commons.wikimedia.org/wiki/File:Great_Sphinx_(أبو_الهول).jpg | CC BY-SA 4.0 |  |
+| images/kairo-kloester/kairo-grand-egyptian-museum.jpg | https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum_2025.jpg | Public domain |  |
+| images/kairo-kloester/kairo-sphinx.jpg | https://commons.wikimedia.org/wiki/File:Great_Sphinx_(أبو_الهول).jpg | CC BY-SA 4.0 |  |
+| images/kairo-kloester/kloster-aussenmauer.jpg | https://commons.wikimedia.org/wiki/File:Monastery_of_Saint_Anthony_-_Outer_wall.jpg | CC BY-SA 4.0 |  |
+| images/kairo-kloester/kloster-berge.jpg | https://commons.wikimedia.org/wiki/File:Monastery_of_Saint_Anthony_-_Walls_and_mountains.jpg | CC BY-SA 4.0 |  |
+| images/kairo-kloester/kloster-wehrturm.jpg | https://commons.wikimedia.org/wiki/File:Monastery_of_Saint_Anthony_-_Keep.jpg | CC BY-SA 4.0 |  |
+| images/kairo-zwei-tage/kairo-grand-egyptian-museum.jpg | https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum_2025.jpg | Public domain |  |
+| images/kairo-zwei-tage/kairo-khan-el-khalili.jpg | https://commons.wikimedia.org/wiki/File:Khan_el-Khalili,_Cairo_Egypt_-_panoramio_(7).jpg | CC BY 3.0 |  |
+| images/kairo-zwei-tage/kairo-sphinx-pyramiden-panorama.jpg | https://commons.wikimedia.org/wiki/File:Sphinx_and_pyramids_of_Giza_panorama.jpg | CC BY-SA 3.0 |  |
+| images/kairo-zwei-tage/kairo-sphinx.jpg | https://commons.wikimedia.org/wiki/File:Great_Sphinx_(أبو_الهول).jpg | CC BY-SA 4.0 |  |
+| images/kloester-antonius-paulus/hero.jpg | https://commons.wikimedia.org/wiki/File:Monastery_of_Saint_Anthony_-_Apse_painting_of_Christ_in_majesty.jpg | CC BY-SA 4.0 | Ausschnitt (2,5:1) aus der Originaldatei |
+| images/kloester-antonius-paulus/kloster-apse.jpg | https://commons.wikimedia.org/wiki/File:Monastery_of_Saint_Anthony_-_Apse_painting_of_Christ_in_majesty.jpg | CC BY-SA 4.0 |  |
+| images/kloester-antonius-paulus/kloster-aussenmauer.jpg | https://commons.wikimedia.org/wiki/File:Monastery_of_Saint_Anthony_-_Outer_wall.jpg | CC BY-SA 4.0 |  |
+| images/kloester-antonius-paulus/kloster-berge.jpg | https://commons.wikimedia.org/wiki/File:Monastery_of_Saint_Anthony_-_Walls_and_mountains.jpg | CC BY-SA 4.0 |  |
+| images/kloester-antonius-paulus/kloster-hof.jpg | https://commons.wikimedia.org/wiki/File:Monastery_of_Saint_Anthony_-_Courtyard.jpg | CC BY-SA 4.0 |  |
+| images/kloester-antonius-paulus/kloster-kuppel.jpg | https://commons.wikimedia.org/wiki/File:Monastery_of_Saint_Anthony_-_Interior_of_a_dome.jpg | CC BY-SA 4.0 |  |
+| images/kloester-antonius-paulus/kloster-wehrturm.jpg | https://commons.wikimedia.org/wiki/File:Monastery_of_Saint_Anthony_-_Keep.jpg | CC BY-SA 4.0 |  |
+| images/luxor-zwei-tage/hero.jpg | https://commons.wikimedia.org/wiki/File:Tosca_Nilkreuzfahrtsschiff_zwischen_Luxor_und_Assuan.jpg | CC0 | Ausschnitt (2,5:1) aus der Originaldatei |
+| images/luxor-zwei-tage/karnak-tempel.jpg | https://commons.wikimedia.org/wiki/File:Templo_de_Karnak,_Luxor,_Egipto,_2022-04-03,_DD_139.jpg | CC BY-SA 4.0 |  |
+| images/luxor-zwei-tage/philae-tempel.jpg | https://commons.wikimedia.org/wiki/File:Philae_Temple_R01.jpg | CC BY 3.0 |  |
+| images/luxor-zwei-tage/tal-der-koenige.jpg | https://commons.wikimedia.org/wiki/File:Luxor_Valley_of_the_Kings_R01.jpg | CC BY-SA 4.0 |  |
+| images/nilkreuzfahrt-3-naechte/hero.jpg | https://commons.wikimedia.org/wiki/File:Tosca_Nilkreuzfahrtsschiff_zwischen_Luxor_und_Assuan.jpg | CC0 | Ausschnitt (2,5:1) aus der Originaldatei |
+| images/nilkreuzfahrt-3-naechte/karnak-tempel.jpg | https://commons.wikimedia.org/wiki/File:Templo_de_Karnak,_Luxor,_Egipto,_2022-04-03,_DD_139.jpg | CC BY-SA 4.0 |  |
+| images/nilkreuzfahrt-3-naechte/nilkreuzfahrt-schiff.jpg | https://commons.wikimedia.org/wiki/File:Tosca_Nilkreuzfahrtsschiff_zwischen_Luxor_und_Assuan.jpg | CC0 |  |
+| images/nilkreuzfahrt-3-naechte/philae-tempel.jpg | https://commons.wikimedia.org/wiki/File:Philae_Temple_R01.jpg | CC BY 3.0 |  |
+| images/nilkreuzfahrt-3-naechte/tal-der-koenige.jpg | https://commons.wikimedia.org/wiki/File:Luxor_Valley_of_the_Kings_R01.jpg | CC BY-SA 4.0 |  |
+| images/nilkreuzfahrt-5-tage/hero.jpg | https://commons.wikimedia.org/wiki/File:Tosca_Nilkreuzfahrtsschiff_zwischen_Luxor_und_Assuan.jpg | CC0 | Ausschnitt (2,5:1) aus der Originaldatei |
+| images/nilkreuzfahrt-5-tage/karnak-tempel.jpg | https://commons.wikimedia.org/wiki/File:Templo_de_Karnak,_Luxor,_Egipto,_2022-04-03,_DD_139.jpg | CC BY-SA 4.0 |  |
+| images/nilkreuzfahrt-5-tage/nilkreuzfahrt-schiff.jpg | https://commons.wikimedia.org/wiki/File:Tosca_Nilkreuzfahrtsschiff_zwischen_Luxor_und_Assuan.jpg | CC0 |  |
+| images/nilkreuzfahrt-5-tage/philae-tempel.jpg | https://commons.wikimedia.org/wiki/File:Philae_Temple_R01.jpg | CC BY 3.0 |  |
+| images/nilkreuzfahrt-5-tage/tal-der-koenige.jpg | https://commons.wikimedia.org/wiki/File:Luxor_Valley_of_the_Kings_R01.jpg | CC BY-SA 4.0 |  |
+| images/padi-advanced-hurghada/padi-ausbildung.jpg | https://commons.wikimedia.org/wiki/File:PADI_Open_water_scuba_diving_.jpg | CC BY-SA 4.0 |  |
+| images/padi-advanced-hurghada/padi-kurs.jpg | https://commons.wikimedia.org/wiki/File:PADI_Diving_Course_in_Ko_Rang.jpg | CC BY-SA 4.0 |  |
+| images/padi-advanced-hurghada/tauchen-boot.jpg | https://commons.wikimedia.org/wiki/File:Boarding_a_RIB_from_the_dive_boat,_Red_Sea,_Egypt.jpg | CC BY 2.0 |  |
+| images/padi-advanced-hurghada/tauchen-riff.jpg | https://commons.wikimedia.org/wiki/File:Diver_over_corals_at_Gota_Abu_Ghusur_Reef,_Red_Sea,_Egypt_-SCUBA_-UNDERWATER_-PICTURES_(6426090387).jpg | CC BY 2.0 |  |
+| images/padi-open-water-hurghada/padi-ausbildung.jpg | https://commons.wikimedia.org/wiki/File:PADI_Open_water_scuba_diving_.jpg | CC BY-SA 4.0 |  |
+| images/padi-open-water-hurghada/padi-kurs.jpg | https://commons.wikimedia.org/wiki/File:PADI_Diving_Course_in_Ko_Rang.jpg | CC BY-SA 4.0 |  |
+| images/padi-open-water-hurghada/tauchen-boot.jpg | https://commons.wikimedia.org/wiki/File:Boarding_a_RIB_from_the_dive_boat,_Red_Sea,_Egypt.jpg | CC BY 2.0 |  |
+| images/paradise-island-hurghada/hero.jpg | https://commons.wikimedia.org/wiki/File:Boats_and_the_Paradise_Island.jpg | CC BY-SA 3.0 | Ausschnitt (2,5:1) aus der Originaldatei |
+| images/paradise-island-hurghada/paradise-island-ankunft.jpg | https://commons.wikimedia.org/wiki/File:Boat_near_Paradise_Island,_Hurghada.jpg | CC BY-SA 3.0 |  |
+| images/paradise-island-hurghada/paradise-island-besucher.jpg | https://commons.wikimedia.org/wiki/File:Tourist_on_the_beach_of_the_Paradise_Island_of_Hurghada.jpg | CC BY-SA 3.0 |  |
+| images/paradise-island-hurghada/paradise-island-boote.jpg | https://commons.wikimedia.org/wiki/File:Boats_and_the_Paradise_Island.jpg | CC BY-SA 3.0 |  |
+| images/paradise-island-hurghada/paradise-island-bucht.jpg | https://commons.wikimedia.org/wiki/File:Beach_of_the_Paradise_Island,_Hurghada.jpg | CC BY-SA 3.0 |  |
+| images/paradise-island-hurghada/paradise-island-motorboot.jpg | https://commons.wikimedia.org/wiki/File:Tourist_and_the_boats_in_Paradise_Island,_Hurghada.jpg | CC BY-SA 3.0 |  |
+| images/paradise-island-hurghada/paradise-island-sandbank.jpg | https://commons.wikimedia.org/wiki/File:Boats_near_Paradise_Island,_Hurghada.jpg | CC BY-SA 3.0 |  |
+| images/paradise-island-hurghada/paradise-island-schild.jpg | https://commons.wikimedia.org/wiki/File:02010_05709_Paradise_Island_Makadi.jpg | CC BY-SA 4.0 | Ausschnitt (2,5:1) aus der Originaldatei |
+| images/paradise-island-hurghada/paradise-island-strand.jpg | https://commons.wikimedia.org/wiki/File:Beach_of_the_Paradise_Island_of_Hurghada.jpg | CC BY-SA 3.0 |  |
+| images/private-boot-hurghada/hero.jpg | https://commons.wikimedia.org/wiki/File:Hurghada_boat_trip_-_panoramio_(44).jpg | CC BY 3.0 | Ausschnitt (2,5:1) aus der Originaldatei |
+| images/private-boot-hurghada/private-boot-hurghada-boot.jpg | https://commons.wikimedia.org/wiki/File:Hurghada_boat_trip_-_panoramio_(39).jpg | CC BY 3.0 |  |
+| images/private-boot-hurghada/private-boot-hurghada-bucht.jpg | https://commons.wikimedia.org/wiki/File:Hurghada_boat_trip_-_panoramio_(26).jpg | CC BY 3.0 |  |
+| images/private-boot-hurghada/private-boot-hurghada-hafen.jpg | https://commons.wikimedia.org/wiki/File:Hurghada_boat_trip_-_panoramio_(11).jpg | CC BY 3.0 |  |
+| images/private-boot-hurghada/private-boot-hurghada-kueste.jpg | https://commons.wikimedia.org/wiki/File:Hurghada_boat_trip_-_panoramio_(18).jpg | CC BY 3.0 |  |
+| images/private-boot-hurghada/private-boot-hurghada-riff.jpg | https://commons.wikimedia.org/wiki/File:Hurghada_boat_trip_-_panoramio_(19).jpg | CC BY 3.0 |  |
+| images/private-boot-hurghada/private-boot-hurghada-sandbank.jpg | https://commons.wikimedia.org/wiki/File:Hurghada_boat_trip_-_panoramio_(14).jpg | CC BY 3.0 |  |
+| images/private-boot-hurghada/private-boot-hurghada-schnorcheln.jpg | https://commons.wikimedia.org/wiki/File:Hurghada_boat_trip_-_panoramio_(12).jpg | CC BY 3.0 |  |
+| images/sakkara-memphis-dahshur/dahshur-pyramide-strasse.jpg | https://commons.wikimedia.org/wiki/File:Dahshur_-_Red_Pyramid_from_road.JPG | CC BY-SA 4.0 |  |
+| images/sakkara-memphis-dahshur/dahshur-rote-pyramide.jpg | https://commons.wikimedia.org/wiki/File:Red_Pyramid_at_Dahshur.jpg | CC BY 4.0 |  |
+| images/sakkara-memphis-dahshur/memphis-skulpturen.jpg | https://commons.wikimedia.org/wiki/File:Sculptures_in_Memphis_open_air_museum_2010.jpg | CC BY-SA 3.0 |  |
+| images/sakkara-memphis-dahshur/memphis-sphinx.jpg | https://commons.wikimedia.org/wiki/File:Sphinx_inside_Memphis_open_air_museum_2010.jpg | CC BY-SA 3.0 |  |
+| images/sakkara-memphis-dahshur/sakkara-djoser.jpg | https://commons.wikimedia.org/wiki/File:Pyramid_of_Djoser_2010.jpg | CC BY-SA 3.0 |  |
+| images/sakkara-memphis-dahshur/sakkara-stufenpyramide.jpg | https://commons.wikimedia.org/wiki/File:Saqqara_BW_5.jpg | CC BY 3.0 |  |
+| images/sakkara-serapeum/sakkara-djoser.jpg | https://commons.wikimedia.org/wiki/File:Pyramid_of_Djoser_2010.jpg | CC BY-SA 3.0 |  |
+| images/sakkara-serapeum/sakkara-stufenpyramide.jpg | https://commons.wikimedia.org/wiki/File:Saqqara_BW_5.jpg | CC BY 3.0 |  |
+| images/sakkara-serapeum/serapeum-eingang.jpg | https://commons.wikimedia.org/wiki/File:By_ovedc_-_Serapeum_of_Saqqara_-_17.jpg | CC BY-SA 4.0 |  |
+| images/sakkara-serapeum/serapeum-galerie.jpg | https://commons.wikimedia.org/wiki/File:Serapeum_in_Saqqara_5.jpg | CC BY-SA 4.0 |  |
+| images/schnuppertauchen-hurghada/tauchen-boot.jpg | https://commons.wikimedia.org/wiki/File:Boarding_a_RIB_from_the_dive_boat,_Red_Sea,_Egypt.jpg | CC BY 2.0 |  |
+| images/schnuppertauchen-hurghada/tauchen-paradise-riff.jpg | https://commons.wikimedia.org/wiki/File:Soft_coral_polyps_and_distant_diver_at_Paradise_Reef,_Red_Sea,_Egypt_-SCUBA_(6377756521).jpg | CC BY 2.0 |  |
+| images/schnuppertauchen-hurghada/tauchen-riff.jpg | https://commons.wikimedia.org/wiki/File:Diver_over_corals_at_Gota_Abu_Ghusur_Reef,_Red_Sea,_Egypt_-SCUBA_-UNDERWATER_-PICTURES_(6426090387).jpg | CC BY 2.0 |  |
+| images/schnuppertauchen-hurghada/tauchen-wrack.jpg | https://commons.wikimedia.org/wiki/File:Diver_under_the_hull_of_the_wreck_of_Miniya_(El_Mina_wreck),_Hurghada,_Egypt.jpg | CC BY-SA 4.0 |  |
+| images/sharm-el-naga-hurghada/sharm-el-naga-fischadler.jpg | https://commons.wikimedia.org/wiki/File:Osprey_in_Sharm_el-Naga01.jpg | Public domain |  |
+| images/sharm-el-naga-hurghada/sharm-el-naga-fische.jpg | https://commons.wikimedia.org/wiki/File:Group_of_fish_near_the_beach_of_Sharm_El_Naga.jpg | CC BY-SA 3.0 |  |
+| images/sharm-el-naga-hurghada/sharm-el-naga-kaiserfisch.jpg | https://commons.wikimedia.org/wiki/File:Nice_big_Emperor_fish_near_the_beach_of_Sharm_El_Naga.jpg | CC BY-SA 3.0 |  |
+| images/sharm-el-naga-hurghada/sharm-el-naga-krabbe.jpg | https://commons.wikimedia.org/wiki/File:Ocypode_in_Sharm_el-Naga01.jpg | Public domain |  |
+| images/sharm-el-naga-hurghada/sharm-el-naga-riff.jpg | https://commons.wikimedia.org/wiki/File:Nice_corals_at_Sharm_El_Naga_beach.jpg | CC BY-SA 3.0 |  |
+| images/sharm-el-naga-hurghada/sharm-el-naga-strand.jpg | https://commons.wikimedia.org/wiki/File:Sharm_El_Naga,_Hurghada,_Egypt.JPG | Public domain |  |
+| images/sharm-el-naga-hurghada/sharm-el-naga-taucher.jpg | https://commons.wikimedia.org/wiki/File:Buterfly_on_scuba_jacket_in_Sharm_el-Naga.jpg | Public domain |  |
+| images/utopia-island-hurghada/hero.jpg | https://commons.wikimedia.org/wiki/File:Hurghada_boat_trip_-_panoramio_(11).jpg | CC BY 3.0 | Ausschnitt (2,5:1) aus der Originaldatei |
+| images/wueste-hurghada/wueste-hurghada-4.jpg | https://commons.wikimedia.org/wiki/File:Desert_near_Hurghada_in_the_dawn_-_panoramio.jpg | CC BY 3.0 |  |
+
+## Luxreisen (Erlaubnis des Inhabers liegt vor) (42)
+
+| Datei | Quelle / Original | Lizenz | Hinweis |
+|---|---|---|---|
+| images/abu-dabbab-marsa-alam/abu-dabbab-marsa-alam.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/delfin-tour/delfin-schnorcheln-hurghada.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/dendera-tempel-hurghada/dendera-korridor.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/dendera-tempel-hurghada/dendera-krypta.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/dendera-tempel-hurghada/dendera-tempel-saeulen.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/eden-island-hurghada/eden-flachwasser.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/eden-island-hurghada/eden-island-hurghada.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/eden-island-hurghada/eden-restaurant.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/eden-island-hurghada/eden-schaukel.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/eden-island-hurghada/eden-schild.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/eden-island-hurghada/eden-strandhuette.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/eden-island-hurghada/eden-welcome.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/fishing-hurghada/fishing-fang.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/fishing-hurghada/fishing-gruppe.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/fishing-hurghada/fishing-kinder.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/fishing-hurghada/fishing-schwertfisch.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/fishing-hurghada/fishing-thunfisch.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/hula-hula-island-hurghada/hula-hula-island-hurghada.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/hula-hula-island-hurghada/hulahula-haengematte.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/hula-hula-island-hurghada/hulahula-schild.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/hula-hula-island-hurghada/hulahula-sonnenschirme.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/hula-hula-island-hurghada/hulahula-strand-skulptur.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/hurghada-grand-aquarium/aquarium-becken.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/hurghada-grand-aquarium/aquarium-korallen.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/hurghada-grand-aquarium/aquarium-rochen.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/hurghada-grand-aquarium/aquarium-skelett.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/hurghada-grand-aquarium/aquarium-tunnel-kinder.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/hurghada-grand-aquarium/aquarium-tunnel.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/magawish-island-hurghada/magawish-herz-skulptur.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/magawish-island-hurghada/magawish-strandbar.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/magawish-island-hurghada/magawish-strandweg.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/ozirea-island-hurghada/ozirea-gazebo.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/ozirea-island-hurghada/ozirea-island-hurghada.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/ozirea-island-hurghada/ozirea-liegen-schatten.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/ozirea-island-hurghada/ozirea-loungers-meer.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/ozirea-island-hurghada/ozirea-restaurant.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/ozirea-island-hurghada/ozirea-terrasse.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/paradise-island-hurghada/paradise-island-hurghada.jpg | paradise-paradies-insel-ausflug-hurghada (5)_lg.webp | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/parasailing-hurghada/parasailing-kueste.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/parasailing-hurghada/parasailing-schirm.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/parasailing-hurghada/parasailing-sonnenuntergang.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/parasailing-hurghada/parasailing-start.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+
+## Eigene Aufnahme (4)
+
+| Datei | Quelle / Original | Lizenz | Hinweis |
+|---|---|---|---|
+| images/quad-makadi-bay/quad-makadi-bay-gruppe-wueste.jpg |  | — | Eigene Aufnahme der Inhaberin |
+| images/quad-makadi-bay/quad-makadi-bay-paar-sandsteinwand.jpg |  | — | Eigene Aufnahme der Inhaberin |
+| images/quad-makadi-bay/quad-makadi-bay-paar-schwarzweiss.jpg |  | — | Eigene Aufnahme der Inhaberin |
+| images/quad-makadi-bay/quad-makadi-bay-vormittag-1200.jpg |  | — | Eigene Aufnahme der Inhaberin |
+
+## Eigenes YouTube-Video (6)
+
+| Datei | Quelle / Original | Lizenz | Hinweis |
+|---|---|---|---|
+| images/video/AJ66R_U3PdQ.jpg |  | — | Vorschaubild des eigenen YouTube-Videos |
+| images/video/ECr--Q2HGlE.jpg |  | — | Vorschaubild des eigenen YouTube-Videos |
+| images/video/T5esWb2PVwM.jpg |  | — | Vorschaubild des eigenen YouTube-Videos |
+| images/video/k4qw4mfU4WE.jpg |  | — | Vorschaubild des eigenen YouTube-Videos |
+| images/video/tmij-3wZ-dM.jpg |  | — | Vorschaubild des eigenen YouTube-Videos |
+| images/video/upNg8Jwz1b4.jpg |  | — | Vorschaubild des eigenen YouTube-Videos |
+
+## OFFEN – Herkunft nicht belegt (94)
+
+| Datei | Quelle / Original | Lizenz | Hinweis |
+|---|---|---|---|
+| images/2-stunden-quadtour/quad-am-strand-hurghada.jpg |  | — | Quelle noch nicht belegt |
+| images/abu-dabbab-marsa-alam/hero.jpg |  | — | Quelle noch nicht belegt |
+| images/amwaj-island-hurghada/amwaj-beach-bucht.jpg |  | — | Quelle noch nicht belegt |
+| images/amwaj-island-hurghada/amwaj-hero.jpg |  | — | Quelle noch nicht belegt |
+| images/amwaj-island-hurghada/amwaj-muschel.jpg |  | — | Quelle noch nicht belegt |
+| images/amwaj-island-hurghada/amwaj-restaurant-pavillon.jpg |  | — | Quelle noch nicht belegt |
+| images/amwaj-island-hurghada/amwaj-schaukel-strand.jpg |  | — | Quelle noch nicht belegt |
+| images/amwaj-island-hurghada/amwaj-sonnenplaetze.jpg |  | — | Quelle noch nicht belegt |
+| images/amwaj-island-hurghada/amwaj-strand-panorama.jpg |  | — | Quelle noch nicht belegt |
+| images/amwaj-island-hurghada/amwaj-strand-schild.jpg |  | — | Quelle noch nicht belegt |
+| images/ballonfahrt-luxor/hero.jpg |  | — | Quelle noch nicht belegt |
+| images/bootstouren-inseln-hurghada/ausflugsboot-riff-hurghada.jpg |  | — | Quelle noch nicht belegt |
+| images/dendera-tempel-hurghada/dendera-dach.jpg |  | — | Quelle noch nicht belegt |
+| images/dendera-tempel-hurghada/dendera-deckenrelief.jpg |  | — | Quelle noch nicht belegt |
+| images/dendera-tempel-hurghada/dendera-hathor-kapitell.jpg |  | — | Quelle noch nicht belegt |
+| images/dendera-tempel-hurghada/dendera-wandrelief.jpg |  | — | Quelle noch nicht belegt |
+| images/dendera-tempel-hurghada/hero.jpg |  | — | Quelle noch nicht belegt |
+| images/el-gouna-stadtfuehrung/el-gouna-marina-nacht.jpg |  | — | Quelle noch nicht belegt |
+| images/el-gouna-stadtfuehrung/el-gouna-marina.jpg |  | — | Quelle noch nicht belegt |
+| images/el-gouna-stadtfuehrung/hero.jpg |  | — | Quelle noch nicht belegt |
+| images/fishing-hurghada/fishing-boot.jpg |  | — | Quelle noch nicht belegt |
+| images/fishing-hurghada/fishing-hero.jpg |  | — | Quelle noch nicht belegt |
+| images/geisterstadt-umm-al-huwaytat/hero.jpg |  | — | Quelle noch nicht belegt |
+| images/geisterstadt-umm-al-huwaytat/wueste-hurghada-1.jpg |  | — | Quelle noch nicht belegt |
+| images/geisterstadt-umm-al-huwaytat/wueste-hurghada-2.jpg |  | — | Quelle noch nicht belegt |
+| images/geisterstadt-umm-al-huwaytat/wueste-hurghada-3.jpg |  | — | Quelle noch nicht belegt |
+| images/geisterstadt-umm-al-huwaytat/wueste-hurghada-4.jpg |  | — | Quelle noch nicht belegt |
+| images/giftun-speedboot/giftun-hero.jpg |  | — | Quelle noch nicht belegt |
+| images/hula-hula-island-hurghada/hero-alt.jpg |  | — | Quelle noch nicht belegt |
+| images/hula-hula-island-hurghada/hulahula-steg.jpg |  | — | Quelle noch nicht belegt |
+| images/hurghada-grand-aquarium/hero.jpg |  | — | Quelle noch nicht belegt |
+| images/kairo-alexandria/hero.jpg |  | — | Quelle noch nicht belegt |
+| images/kairo-ausflug-pyramiden-grand-museum/sphinx-gizeh.jpg |  | — | Quelle noch nicht belegt |
+| images/kairo-kloester/hero.jpg |  | — | Quelle noch nicht belegt |
+| images/kairo-zwei-tage/hero-alt.jpg |  | — | Quelle noch nicht belegt |
+| images/kairo-zwei-tage/hero.jpg |  | — | Quelle noch nicht belegt |
+| images/katamaran-el-gouna/hero.jpg |  | — | Quelle noch nicht belegt |
+| images/luxor-zwei-tage/tal-der-koenige-luxor.jpg |  | — | Quelle noch nicht belegt |
+| images/magawish-island-hurghada/hero-alt.jpg |  | — | Quelle noch nicht belegt |
+| images/magawish-island-hurghada/magawish-sonnenschirme.jpg |  | — | Quelle noch nicht belegt |
+| images/magawish-island-hurghada/magawish-steg-herz.jpg |  | — | Quelle noch nicht belegt |
+| images/mahmya-insel-hurghada/mahmya-strand-hurghada.jpg |  | — | Quelle noch nicht belegt |
+| images/mini-egypt-park-hurghada/hero.jpg |  | — | Quelle noch nicht belegt |
+| images/mini-egypt-park-hurghada/mini-egypt-boot.jpg |  | — | Quelle noch nicht belegt |
+| images/mini-egypt-park-hurghada/mini-egypt-gebaeude.jpg |  | — | Quelle noch nicht belegt |
+| images/mini-egypt-park-hurghada/mini-egypt-park.jpg |  | — | Quelle noch nicht belegt |
+| images/mini-egypt-park-hurghada/mini-egypt-pyramide.jpg |  | — | Quelle noch nicht belegt |
+| images/mini-egypt-park-hurghada/mini-egypt-sphinx.jpg |  | — | Quelle noch nicht belegt |
+| images/nilkreuzfahrt-5-tage/hero-alt.jpg |  | — | Quelle noch nicht belegt |
+| images/orange-bay-hurghada/orange-bay-lagune-hurghada.jpg |  | — | Quelle noch nicht belegt |
+| images/ozirea-island-hurghada/ozirea-hero.jpg |  | — | Quelle noch nicht belegt |
+| images/padi-advanced-hurghada/hero.jpg |  | — | Quelle noch nicht belegt |
+| images/padi-open-water-hurghada/hero-alt.jpg |  | — | Quelle noch nicht belegt |
+| images/padi-open-water-hurghada/hero.jpg |  | — | Quelle noch nicht belegt |
+| images/parasailing-hurghada/parasailing-hero.jpg |  | — | Quelle noch nicht belegt |
+| images/pferde-reiten-hurghada/pferde-gruppe.jpg |  | — | Quelle noch nicht belegt |
+| images/pferde-reiten-hurghada/pferde-hero.jpg |  | — | Quelle noch nicht belegt |
+| images/pferde-reiten-hurghada/pferde-sonnenuntergang.jpg |  | — | Quelle noch nicht belegt |
+| images/pferde-reiten-hurghada/pferde-strand.jpg |  | — | Quelle noch nicht belegt |
+| images/pferde-reiten-hurghada/pferde-wasser.jpg |  | — | Quelle noch nicht belegt |
+| images/pferde-reiten-hurghada/pferde-wueste.jpg |  | — | Quelle noch nicht belegt |
+| images/private-boot-hurghada/private-boot-privat.jpg |  | — | Quelle noch nicht belegt |
+| images/quad-safari-hurghada/quad-strand-hurghada-ausflug.jpg |  | — | Quelle noch nicht belegt |
+| images/quad-safari-hurghada/quad-strand-hurghada-detail.jpg |  | — | Quelle noch nicht belegt |
+| images/quad-safari-hurghada/quad-strand-hurghada.jpg |  | — | Quelle noch nicht belegt |
+| images/sakkara-memphis-dahshur/hero.jpg |  | — | Quelle noch nicht belegt |
+| images/sakkara-serapeum/hero.jpg |  | — | Quelle noch nicht belegt |
+| images/schnuppertauchen-hurghada/hero.jpg |  | — | Quelle noch nicht belegt |
+| images/sharm-el-naga-hurghada/hero.jpg |  | — | Quelle noch nicht belegt |
+| images/submarine-magawish-hurghada/submarine-deck-liegen.jpg |  | — | Quelle noch nicht belegt |
+| images/submarine-magawish-hurghada/submarine-deck-pool.jpg |  | — | Quelle noch nicht belegt |
+| images/submarine-magawish-hurghada/submarine-einstieg.jpg |  | — | Quelle noch nicht belegt |
+| images/submarine-magawish-hurghada/submarine-hero.jpg |  | — | Quelle noch nicht belegt |
+| images/submarine-magawish-hurghada/submarine-lounge.jpg |  | — | Quelle noch nicht belegt |
+| images/submarine-magawish-hurghada/submarine-restaurant.jpg |  | — | Quelle noch nicht belegt |
+| images/um-dalfa-jeep-safari/hero.jpg |  | — | Quelle noch nicht belegt |
+| images/um-dalfa-jeep-safari/kamelritt-hurghada.jpg |  | — | Quelle noch nicht belegt |
+| images/um-dalfa-jeep-safari/wueste-hurghada-1.jpg |  | — | Quelle noch nicht belegt |
+| images/um-dalfa-jeep-safari/wueste-hurghada-2.jpg |  | — | Quelle noch nicht belegt |
+| images/um-dalfa-jeep-safari/wueste-hurghada-3.jpg |  | — | Quelle noch nicht belegt |
+| images/um-dalfa-jeep-safari/wueste-hurghada-4.jpg |  | — | Quelle noch nicht belegt |
+| images/waves-island-hurghada/waves-hero.jpg |  | — | Quelle noch nicht belegt |
+| images/waves-island-hurghada/waves-schwimmerin.jpg |  | — | Quelle noch nicht belegt |
+| images/waves-island-hurghada/waves-sonnenschirme.jpg |  | — | Quelle noch nicht belegt |
+| images/waves-island-hurghada/waves-steg.jpg |  | — | Quelle noch nicht belegt |
+| images/waves-island-hurghada/waves-strand-weiss.jpg |  | — | Quelle noch nicht belegt |
+| images/white-island-hurghada/white-island-sandbank-flachwasser-boot.jpg |  | — | Quelle noch nicht belegt |
+| images/white-island-hurghada/white-island-sandbank-sandherz.jpg |  | — | Quelle noch nicht belegt |
+| images/white-island-hurghada/white-island-sandbank-vom-wasser.jpg |  | — | Quelle noch nicht belegt |
+| images/white-island-hurghada/white-island-speedboot-hero-aerial.jpg |  | — | Quelle noch nicht belegt |
+| images/white-island-hurghada/white-island-speedboot-hero.jpg |  | — | Quelle noch nicht belegt |
+| images/wueste-hurghada/wueste-hurghada-1.jpg |  | — | Quelle noch nicht belegt |
+| images/wueste-hurghada/wueste-hurghada-2.jpg |  | — | Quelle noch nicht belegt |
+| images/wueste-hurghada/wueste-hurghada-3.jpg |  | — | Quelle noch nicht belegt |
