@@ -82,12 +82,14 @@ s=s.replace('"inLanguage":"de"','"inLanguage":"ro"')
 s=re.sub(r'"url":\s*"https://pyramidenreisen\.eu/giftun-speedboot\.html"',f'"url":"{ro}"',s)
 s=re.sub(r'"name":"Giftun Speedboot Tour Hurghada 2027"','"name":"Excursie cu barca rapidă la Giftun 2027"',s)
 foot=re.search(r'<footer class="tr-footer">.*?</footer>',s,re.S).group(0)
-newfoot='''<footer class="tr-footer">
-<p>© 2026 Tünnes Reisen</p>
-<p>Tünnes Reisen, Sheraton Street, Hurghada</p>
-<p><a href="/impressum.html">Date legale (Impressum)</a>\u00a0· <a href="/stornierung.html">Anulare</a>\u00a0· <a href="/datenschutz.html">Confidențialitate</a>\u00a0· <a href="/giftun-speedboot.html" hreflang="de" lang="de">Deutsch</a>\u00a0· <a href="/en/giftun-speedboat.html" hreflang="en" lang="en">English</a>\u00a0· <a href="https://www.youtube.com/@Hurghada.Marsa.Alam.Touren" target="_blank" rel="noopener">YouTube</a>\u00a0· <a href="/en/photo-credits.html">Credite foto</a>\u00a0· <a href="https://www.auswaertiges-amt.de" target="_blank" rel="noopener noreferrer">Ministerul de Externe</a>\u00a0· <a href="https://visa2egypt.gov.eg/eVisa/Home" target="_blank" rel="noopener noreferrer">Viză</a>\u00a0· <a href="/alle-seiten.html">Toate paginile</a></p>
+from pathlib import Path
+social = (Path(__file__).resolve().parents[1] / 'footer-social.inc').read_text(encoding='utf-8').strip()
+newfoot=f'''<footer class="tr-footer">
+<p>© 2026 Tünnes Reisen · Sheraton Street, Hurghada</p>
+<p><a href="/impressum.html">Date legale (Impressum)</a>\u00a0· <a href="/stornierung.html">Anulare</a>\u00a0· <a href="/datenschutz.html">Confidențialitate</a>\u00a0· <a href="/giftun-speedboot.html" hreflang="de" lang="de">Deutsch</a>\u00a0· <a href="/en/giftun-speedboat.html" hreflang="en" lang="en">English</a>\u00a0· {social}\u00a0· <a href="https://www.auswaertiges-amt.de" target="_blank" rel="noopener noreferrer">Ministerul de Externe</a>\u00a0· <a href="https://visa2egypt.gov.eg/eVisa/Home" target="_blank" rel="noopener noreferrer">Viză</a>\u00a0· <a href="/alle-seiten.html">Toate paginile</a></p>
 </footer>'''
 s=s.replace(foot,newfoot,1)
+s=s.replace('href="/brand.css"','href="/brand.css?v=20261216-social"')
 open('ro/excursie-giftun-cu-barca-rapida.html','w',encoding='utf-8').write(s)
 b=re.sub(r'<(script|style)[^>]*>.*?</\1>','',s,flags=re.S); t=re.sub(r'<[^>]+>',' ',b)
 print('written; verdaechtige Woerter:',[w for w in ['oder ','und ','Insel ','Preis','Ausflug','Bootstour','Ihnen','Sie '] if w in t])

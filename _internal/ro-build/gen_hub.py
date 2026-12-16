@@ -90,12 +90,14 @@ s=re.sub(r'ab ([\d.,]+) € pro (Person|Boot) · ca\. ([\d.,]+) Std',price,s)
 s=s.replace('ab 25 € pro Person · Nach Wunsch','de la 25 € de persoană · la cerere')
 s=s.replace('"inLanguage":"de"','"inLanguage":"ro"')
 foot=re.search(r'<footer class="tr-footer">.*?</footer>',s,re.S).group(0)
-newfoot='''<footer class="tr-footer">
-<p>© 2026 Tünnes Reisen</p>
-<p>Tünnes Reisen, Sheraton Street, Hurghada</p>
-<p><a href="/impressum.html">Date legale (Impressum)</a>\u00a0· <a href="/stornierung.html">Anulare</a>\u00a0· <a href="/datenschutz.html">Confidențialitate</a>\u00a0· <a href="/bootstouren-inseln-hurghada.html" hreflang="de" lang="de">Deutsch</a>\u00a0· <a href="/en/boat-trips-hurghada.html" hreflang="en" lang="en">English</a>\u00a0· <a href="https://www.youtube.com/@Hurghada.Marsa.Alam.Touren" target="_blank" rel="noopener">YouTube</a>\u00a0· <a href="/en/photo-credits.html">Credite foto</a>\u00a0· <a href="https://www.auswaertiges-amt.de" target="_blank" rel="noopener noreferrer">Ministerul de Externe</a>\u00a0· <a href="https://visa2egypt.gov.eg/eVisa/Home" target="_blank" rel="noopener noreferrer">Viză</a>\u00a0· <a href="/alle-seiten.html">Toate paginile</a></p>
+from pathlib import Path
+social = (Path(__file__).resolve().parents[1] / 'footer-social.inc').read_text(encoding='utf-8').strip()
+newfoot=f'''<footer class="tr-footer">
+<p>© 2026 Tünnes Reisen · Sheraton Street, Hurghada</p>
+<p><a href="/impressum.html">Date legale (Impressum)</a>\u00a0· <a href="/stornierung.html">Anulare</a>\u00a0· <a href="/datenschutz.html">Confidențialitate</a>\u00a0· <a href="/bootstouren-inseln-hurghada.html" hreflang="de" lang="de">Deutsch</a>\u00a0· <a href="/en/boat-trips-hurghada.html" hreflang="en" lang="en">English</a>\u00a0· {social}\u00a0· <a href="https://www.auswaertiges-amt.de" target="_blank" rel="noopener noreferrer">Ministerul de Externe</a>\u00a0· <a href="https://visa2egypt.gov.eg/eVisa/Home" target="_blank" rel="noopener noreferrer">Viză</a>\u00a0· <a href="/alle-seiten.html">Toate paginile</a></p>
 </footer>'''
 s=s.replace(foot,newfoot,1)
+s=s.replace('href="/brand.css"','href="/brand.css?v=20261216-social"')
 open('ro/insule-si-excursii-cu-barca.html','w',encoding='utf-8').write(s)
 b=re.sub(r'<(script|style)[^>]*>.*?</\1>','',s,flags=re.S); t=re.sub(r'<[^>]+>',' ',b)
 print('written; verdaechtig:',[w for w in [' oder ',' und ','Std','Preis','Ausflug','Insel ','pro Person','ca. '] if w in t])

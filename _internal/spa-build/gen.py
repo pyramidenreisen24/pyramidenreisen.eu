@@ -89,7 +89,7 @@ def head(title, desc, url, ld):
 <script type="application/ld+json">
 {json.dumps(ld, ensure_ascii=False, indent=1)}
 </script>
-<link rel="stylesheet" href="/brand.css">
+<link rel="stylesheet" href="/brand.css?v=20261216-social">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="48x48" href="/icons/favicon-48.png">
 <link rel="icon" type="image/png" sizes="96x96" href="/icons/favicon-96.png">
