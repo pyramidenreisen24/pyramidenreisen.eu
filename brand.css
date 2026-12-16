@@ -64,6 +64,11 @@
 }
 
 /* a main element that sits outside .container still needs the page padding */
+/* on phones a hero keeps its own shape instead of being cut to a box */
+@media(max-width:600px){
+  .hero img{height:auto !important;max-height:none;object-fit:contain}
+}
+
 /* no image may push the page wider than the screen */
 img,picture{max-width:100%}
 
