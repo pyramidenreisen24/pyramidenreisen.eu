@@ -64,6 +64,9 @@
 }
 
 /* a main element that sits outside .container still needs the page padding */
+/* no image may push the page wider than the screen */
+img,picture{max-width:100%}
+
 /* content that sits outside .container still needs the page padding */
 body > main,body > .wrap{max-width:900px;margin:0 auto;padding:20px}
 @media(max-width:600px){body > main,body > .wrap{padding:15px}}
