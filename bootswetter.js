@@ -423,7 +423,15 @@
     });
   }
 
+  /* the FAQ quotes the same numbers, so it can never drift from LIMITS */
+  function paintLimits() {
+    set("lim-wind", nf(LIMITS.wind, 0));
+    set("lim-gust", nf(LIMITS.gust, 0));
+    set("lim-wave", nf(LIMITS.wave, 1));
+  }
+
   function start() {
+    paintLimits();
     Promise.all([getJSON(URL_WEATHER), getJSON(URL_MARINE)])
       .then(function (res) { render(res[0], res[1]); })
       .catch(function () {
