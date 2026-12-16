@@ -63,6 +63,17 @@
   .tr-footer{padding-bottom:104px;}
 }
 
+/* a main element that sits outside .container still needs the page padding */
+/* content that sits outside .container still needs the page padding */
+body > main,body > .wrap{max-width:900px;margin:0 auto;padding:20px}
+@media(max-width:600px){body > main,body > .wrap{padding:15px}}
+
+/* navigation, desktop: one source of truth in this file */
+.tr-nav{background:#fff;border-bottom:1px solid #e3ecf5;position:relative;z-index:5}
+.tr-nav-in{max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap;gap:6px;padding:8px 14px;justify-content:center}
+.tr-nav a{font-size:.86rem;color:#12324f;text-decoration:none;padding:6px 10px;border-radius:999px;white-space:nowrap}
+.tr-nav a:hover{background:#eef5fb}
+
 /* phone navigation: the long menu becomes a burger below 700px */
 .tr-navtoggle{display:none}
 .tr-navburger{display:none}
