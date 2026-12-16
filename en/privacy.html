@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy</title>
+<meta name="description" content="Privacy at Tünnes Reisen: no analytics, no advertising, no cookies that recognise you. What happens with WhatsApp, email and hosting, and what your rights are.">
+<meta name="robots" content="index, follow">
+<link rel="alternate" hreflang="en" href="https://pyramidenreisen.eu/en/privacy.html">
+<link rel="alternate" hreflang="de" href="https://pyramidenreisen.eu/datenschutz.html">
+<link rel="alternate" hreflang="x-default" href="https://pyramidenreisen.eu/datenschutz.html">
+<link rel="canonical" href="https://pyramidenreisen.eu/en/privacy.html">
+<style>
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f4fbff;
+ color:#222;
+ line-height:1.7;
+}
+
+.topbar{
+ background:#ffb703;
+ text-align:center;
+ padding:12px;
+ font-weight:bold;
+}
+
+.container{
+ max-width:900px;
+ margin:auto;
+ padding:20px;
+}
+
+h1{
+ text-align:center;
+ color:#023e8a;
+ font-size:32px;
+ line-height:1.3;
+}
+
+h2{
+ color:#0077b6;
+ margin-top:0;
+}
+
+h3{
+ color:#023e8a;
+ margin-bottom:4px;
+}
+
+.card{
+ background:#fff;
+ padding:20px;
+ margin-top:18px;
+ border-radius:12px;
+ box-shadow:0 3px 10px rgba(0,0,0,0.08);
+}
+
+a{
+ color:#0077b6;
+ text-decoration:none;
+}
+
+a:hover{
+ text-decoration:underline;
+}
+
+.button{
+ display:inline-block;
+ margin-top:15px;
+ padding:12px 18px;
+ background:#ffb703;
+ color:#000;
+ font-weight:bold;
+ border-radius:8px;
+}
+
+.button:hover{
+ background:#faa307;
+ text-decoration:none;
+}
+
+ul{
+ padding-left:18px;
+}
+
+ul.clean{
+ list-style:none;
+ padding-left:0;
+}
+
+li{
+ margin-bottom:6px;
+}
+
+/* HERO */
+
+.hero img{
+ width:100%;
+ height:340px;
+ object-fit:cover;
+ object-position:center 50%;
+ display:block;
+ border-radius:12px;
+}
+
+.facts{
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:10px;
+ margin-top:16px;
+ text-align:center;
+}
+
+.fact{
+ background:#e8f4fb;
+ border-radius:10px;
+ padding:10px 8px;
+ font-size:14px;
+ line-height:1.35;
+}
+
+.fact b{
+ display:block;
+ color:#023e8a;
+ font-size:16px;
+}
+
+.cta-box{
+ text-align:center;
+ margin-top:16px;
+}
+
+.cta-wa{
+ display:inline-block;
+ background:#25D366;
+ color:#fff;
+ font-weight:bold;
+ padding:15px 26px;
+ border-radius:10px;
+ font-size:17px;
+}
+
+.cta-wa:hover{
+ background:#1ebe5a;
+ text-decoration:none;
+}
+
+.cta-mail{
+ display:inline-block;
+ margin-top:10px;
+ color:#0077b6;
+ font-size:15px;
+}
+
+/* PREIS */
+
+.price-box{
+ text-align:center;
+ background:#e8f9f1;
+ color:#0a7f5a;
+ border-radius:10px;
+ padding:16px;
+ font-weight:bold;
+ font-size:18px;
+}
+
+.price-box span{
+ font-size:26px;
+ color:#023e8a;
+}
+
+/* GALERIE */
+
+.gallery{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:12px;
+ margin-top:16px;
+}
+
+.gallery figure{
+ margin:0;
+}
+
+.gallery img{
+ width:100%;
+ aspect-ratio:4/3;
+ object-fit:cover;
+ height:auto;
+ display:block;
+ border-radius:10px;
+}
+
+.gallery figcaption{
+ font-size:13px;
+ color:#555;
+ padding-top:6px;
+}
+
+/* FAQ */
+
+.faq p{
+ margin:0 0 16px;
+}
+
+/* WHATSAPP BUTTON */
+
+.whatsapp-button{
+ position:fixed;
+ right:20px;
+ bottom:25px;
+ width:62px;
+ height:62px;
+ background:#25D366;
+ border-radius:50%;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ z-index:9999;
+ box-shadow:0 4px 15px rgba(0,0,0,0.3);
+ transition:transform 0.3s ease;
+ animation:whatsappFloat 2.2s infinite ease-in-out;
+}
+
+.whatsapp-button:hover{
+ transform:scale(1.12);
+ text-decoration:none;
+}
+
+.whatsapp-button svg{
+ width:34px;
+ height:34px;
+ fill:#fff;
+}
+
+@keyframes whatsappFloat{
+ 0%,100%{transform:translateY(0);}
+ 50%{transform:translateY(-7px);}
+}
+
+.whatsapp-button::after{
+ content:"";
+ position:absolute;
+ width:100%;
+ height:100%;
+ border-radius:50%;
+ border:3px solid #25D366;
+ animation:whatsappPulse 2s infinite;
+ box-sizing:border-box;
+}
+
+@keyframes whatsappPulse{
+ 0%{transform:scale(1);opacity:.7;}
+ 70%{transform:scale(1.35);opacity:0;}
+ 100%{transform:scale(1.35);opacity:0;}
+}
+
+/* FOOTER */
+
+footer{
+ text-align:center;
+ padding:25px 15px;
+ background:#023e8a;
+ color:white;
+ margin-top:20px;
+ font-size:14px;
+}
+
+footer.links{
+ margin-top:10px;
+ font-size:12px;
+ opacity:.75;
+}
+
+footer a{
+ color:white;
+}
+
+/* Mobile */
+@media(max-width:600px){
+
+.container{
+ padding:15px;
+ }
+
+ h1{
+ font-size:25px;
+ }
+
+.facts{
+ grid-template-columns:repeat(2,1fr);
+ }
+
+.hero img{
+ height:240px;
+ }
+
+.gallery{
+ grid-template-columns:1fr;
+ }
+
+.whatsapp-button{
+ width:58px;
+ height:58px;
+ right:15px;
+ bottom:20px;
+ }
+
+.whatsapp-button svg{
+ width:31px;
+ height:31px;
+ }
+}
+.hero picture,.gallery picture{display:block}/* plain list and note, as used on the site's list pages */
+ul.plain{list-style:none;padding:0;margin:0 0 14px}
+ul.plain li{padding:7px 0;border-bottom:1px solid #e3ecf5}
+ul.plain li:last-child{border-bottom:0}
+.note{font-size:.9rem;color:#5a7a8c;margin-top:18px}
+.breadcrumbs{font-size:13px;color:#5a7a8c;padding:14px 0 0}
+.breadcrumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.breadcrumbs li+li::before{content:"\203A";margin-right:6px;color:#9db4c2}
+</style>
+<link rel="stylesheet" href="/brand.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://pyramidenreisen.eu/#organization",
+   "name": "Pyramiden Reisen24",
+   "alternateName": "Tünnes Reisen",
+   "url": "https://pyramidenreisen.eu/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://pyramidenreisen.eu/images/brand/tuennes-reisen.png"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Sheraton Street",
+    "addressLocality": "Hurghada",
+    "addressRegion": "Red Sea Governorate",
+    "postalCode": "84511",
+    "addressCountry": "EG"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://pyramidenreisen.eu/#website",
+   "url": "https://pyramidenreisen.eu/",
+   "name": "Tünnes Reisen",
+   "inLanguage": "de",
+   "publisher": {
+    "@id": "https://pyramidenreisen.eu/#organization"
+   }
+  }
+ ]
+}
+</script><link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="/icons/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/icons/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/icons/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#023e8a">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Is the tour private or shared?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "You can book it privately, so the boat is yours alone. Tell us what you prefer."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "When and how do I pay?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "You pay on the day after the trip. No prepayment is needed."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I reach you?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "On WhatsApp, every day from 6:00 to 22:00. Your date, group size and hotel are enough to start."
+   }
+  }
+ ]
+}
+</script>
+<style>@media(max-width:700px){table{display:block;width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}}</style>
+</head>
+<body>
+<div class="tr-brandbar"><a class="tr-brandbar-in" href="/"><picture><source srcset="/images/brand/tuennes-reisen.webp" type="image/webp"><img class="tr-brandbar-logo" src="/images/brand/tuennes-reisen.png" alt="Tünnes Reisen" width="127" height="56"></picture><span class="tr-brandbar-tag">Hurghada &middot; Marsa Alam &middot; Touren</span></a></div>
+
+<nav class="tr-nav"><input type="checkbox" id="tr-navtoggle" class="tr-navtoggle"><label for="tr-navtoggle" class="tr-navburger">Menü</label><div class="tr-nav-in"><a href="/en/boat-trips-hurghada.html">Boat trips & islands</a><a href="/en/desert-safaris-hurghada.html">Desert safaris</a><a href="/en/culture-history-hurghada.html">Culture & history</a><a href="/en/diving-padi-hurghada.html">Diving & PADI</a><a href="/en/nile-cruises-hurghada.html">Nile cruises</a><a href="/en/tours-hurghada.html">All tours</a><a href="/" hreflang="de" lang="de">Deutsch</a></div></nav>
+<style>@media(max-width:600px){
+ .whatsapp-button{right:12px;bottom:12px;width:50px;height:50px;box-shadow:0 3px 10px rgba(0,0,0,0.25)}
+ .whatsapp-button svg{width:26px;height:26px}
+ body{padding-bottom:78px}
+}
+</style>
+
+<div class="container">
+
+<nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/en/">Home</a></li><li aria-current="page">Privacy</li></ol></nav>
+
+<h1>Privacy</h1>
+<p>This website is deliberately simple: no analytics, no advertising, no cookies that recognise you. Here is exactly what data comes up anyway, and what happens to it.</p>
+
+<div class="facts">
+<div class="fact"><b>0</b>analytics or tracking services</div>
+<div class="fact"><b>0</b>cookies that recognise you</div>
+<div class="fact"><b>WhatsApp</b>only if you write to us</div>
+</div>
+
+<div class="card">
+<h2>Who is responsible</h2>
+<p>Pyramiden Reisen24, Sheraton Street, Hurghada, Red Sea Governorate 84511, Egypt. Tünnes Reisen is a brand of Pyramiden Reisen24. Phone, WhatsApp and email are in the <a href="/impressum.html">legal notice</a>.</p>
+</div>
+
+<div class="card">
+<h2>What this website does not do</h2>
+<p>We use no analytics or tracking services, no advertising networks, no social media plugins and no cookies that recognise you on a later visit. There are no user accounts, no newsletter and no profiles about you. Your data is not passed on or sold for advertising.</p>
+</div>
+
+<div class="card">
+<h2>Hosting</h2>
+<p>The site is served through GitHub Pages, a service of GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. When a page is opened, GitHub processes the connection data it needs to deliver it, such as your IP address, and to block attacks. We do not see those logs and do not combine them with anything. GitHub also processes data in the United States; that transfer relies on the EU Commission's standard contractual clauses.</p>
+</div>
+
+<div class="card">
+<h2>Contact by WhatsApp</h2>
+<p>The green button on every page opens WhatsApp. If you use it, the conversation runs through WhatsApp Ireland Ltd., 4 Grand Canal Square, Dublin 2, Ireland, and WhatsApp's terms and privacy notices apply. We see only what you write to us there, and use your name, number and message solely to handle your enquiry and your booking.</p>
+</div>
+
+<div class="card">
+<h2>Contact by email and phone</h2>
+<p>An email reaches us through Gmail (Google Ireland Ltd., Gordon House, Barrow Street, Dublin 4, Ireland) and is stored there. On a call we see your number. In both cases we use the details only for your enquiry.</p>
+</div>
+
+<div class="card">
+<h2>Videos</h2>
+<p>Two pages link to videos. They do not load automatically: only when you click the link do you open YouTube, a service of Google Ireland Ltd., and only then is data sent to YouTube. Nothing happens before that.</p>
+</div>
+
+<div class="card">
+<h2>Guest reviews</h2>
+<p>The reviews on this site are quotes that guests sent us after their trip. We publish the text and the name as they were sent. If you want a review of yours removed, send us a short message and it goes.</p>
+</div>
+
+<div class="card">
+<h2>How long we keep things</h2>
+<p>Enquiries that do not become a booking are deleted once they are dealt with, and at the latest after twelve months. If an enquiry becomes a booking, we keep the details for as long as the trip and any statutory retention periods require, then delete them.</p>
+</div>
+
+<div class="card">
+<h2>Payment data</h2>
+<p>You pay on the day, in cash, after the trip. No payment data is collected, stored or passed on through this website.</p>
+</div>
+
+<div class="card">
+<h2>Your rights</h2>
+<p>You can ask at any time what data we hold about you, and ask for it to be corrected, deleted or restricted. You can object to processing and ask for your data to be transferred. A short message is enough; the contact details are in the <a href="/impressum.html">legal notice</a>.</p>
+<p>You can also complain to a data protection authority: in Germany the authority for your federal state, in Austria the Austrian Data Protection Authority, in Switzerland the Federal Data Protection and Information Commissioner.</p>
+</div>
+
+<p class="note">Last updated: December 2026.</p>
+
+</div>
+
+<footer class="tr-footer">
+
+<p>© 2026 Tünnes Reisen · a brand of Pyramiden Reisen24</p>
+<p>Sheraton Street, Hurghada, Red Sea Governorate 84511, Egypt</p>
+<p><a href="/impressum.html">Legal notice (Impressum)</a> · <a href="/en/cancellation.html">Cancellation</a> · <a href="/en/privacy.html">Privacy</a></p>
+
+<div class="links">
+<a href="https://www.auswaertiges-amt.de" target="_blank" rel="noopener noreferrer">Foreign Office travel advice</a> •
+<a href="https://visa2egypt.gov.eg/eVisa/Home" target="_blank" rel="noopener noreferrer">Visa</a>
+<div class="card faq"><h2>Frequently asked questions</h2><h3>Is the tour private or shared?</h3><p>You can book it privately, so the boat is yours alone. Tell us what you prefer.</p><h3>When and how do I pay?</h3><p>You pay on the day after the trip. No prepayment is needed.</p><h3>How do I reach you?</h3><p>On WhatsApp, every day from 6:00 to 22:00. Your date, group size and hotel are enough to start.</p></div>
+</div>
+
+<p><a href="/alle-seiten.html">All pages</a></p>
+</footer>
+</body>
+</html>
