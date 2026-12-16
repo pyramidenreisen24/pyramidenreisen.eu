@@ -1116,4 +1116,12 @@
     <loc>https://pyramidenreisen.eu/en/guides/island-trips-with-children-hurghada-2027.html</loc>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://pyramidenreisen.eu/ratgeber/hurghada-anreise-visum-2027.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pyramidenreisen.eu/en/guides/getting-to-hurghada-visa-2027.html</loc>
+    <priority>0.7</priority>
+  </url>
 </urlset>
