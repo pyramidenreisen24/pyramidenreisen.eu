@@ -1056,4 +1056,12 @@
     <loc>https://pyramidenreisen.eu/en/guides/hurghada-island-trips-2027.html</loc>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://pyramidenreisen.eu/ratgeber/orange-bay-oder-mahmya-2027.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pyramidenreisen.eu/en/guides/orange-bay-or-mahmya-2027.html</loc>
+    <priority>0.7</priority>
+  </url>
 </urlset>
