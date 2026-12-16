@@ -518,6 +518,12 @@ footer a{
  .card:not(.hero) ul.clean{grid-template-columns:1fr}
  .gallery{grid-template-columns:1fr 1fr}
 }
+
+/* three fact tiles read as a row of two plus one full-width tile on phones */
+@media(max-width:600px){
+ .facts{grid-template-columns:repeat(2,1fr)}
+ .facts .fact:last-child:nth-child(odd){grid-column:1 / -1}
+}
 </style>
 </head>
 <body>
