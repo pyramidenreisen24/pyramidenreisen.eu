@@ -361,7 +361,8 @@ footer a{
    "telephone": "+201026134719",
    "sameAs": [
     "https://www.youtube.com/@Hurghada.Marsa.Alam.Touren",
-    "https://www.facebook.com/Hurghada.Marsa.Alam.Touren"
+    "https://www.facebook.com/Hurghada.Marsa.Alam.Touren",
+    "https://www.instagram.com/pyramidenreisen"
    ],
    "name": "Pyramiden Reisen24",
    "alternateName": "Tünnes Reisen",
@@ -511,6 +512,18 @@ footer a{
  .gallery{grid-template-columns:1fr 1fr}
 }
 </style>
+<script>
+document.addEventListener('click',function(e){
+  var a=e.target.closest('.yt-facade'); if(!a||a.dataset.loaded) return;
+  e.preventDefault(); var id=a.getAttribute('data-id');
+  var f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';
+  f.title=a.getAttribute('data-title')||'Video';
+  f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+  f.allowFullscreen=true; f.loading='lazy';
+  a.dataset.loaded='1'; a.innerHTML=''; a.appendChild(f);
+});
+</script>
 </head>
 <body>
 <div class="tr-brandbar"><a class="tr-brandbar-in" href="/"><picture><source srcset="/images/brand/tuennes-reisen.webp" type="image/webp"><img class="tr-brandbar-logo" src="/images/brand/tuennes-reisen.png" alt="Tünnes Reisen" width="127" height="56"></picture><span class="tr-brandbar-tag">Hurghada &middot; Marsa Alam &middot; Touren</span></a></div>
@@ -529,6 +542,8 @@ footer a{
 <p class="note">Sphinx und Pyramiden von Gizeh: der erste Stopp des Tages.</p>
 </div>
 
+<div class="card"><h2>Video: Die Sphinx und die Pyramiden von Gizeh</h2>
+<a class="yt-facade" data-id="AJ66R_U3PdQ" data-title="Video: Die Sphinx und die Pyramiden von Gizeh" href="https://www.youtube.com/watch?v=AJ66R_U3PdQ" target="_blank" rel="noopener"><img src="/images/video/AJ66R_U3PdQ.jpg" width="480" height="360" loading="lazy" decoding="async" alt="Video: Die Sphinx und die Pyramiden von Gizeh"><span class="yt-play"><i></i></span></a></div>
 <h2>Die Highlights von Kairo an einem Tag</h2>
 
 <p>Erlebe einen unvergesslichen Tagesausflug nach Kairo und entdecke die faszinierende Geschichte Ägyptens hautnah.</p>
@@ -599,6 +614,7 @@ footer a{
 
 <p>© 2026 Tünnes Reisen · eine Marke von Pyramiden Reisen24</p>
 <p>Pyramiden Reisen24, Sheraton Street, Hurghada, Red Sea Governorate 84511, Ägypten · Telefon: <a href="tel:+201026134719">+20 102 613 4719</a></p>
+<p><a href="https://www.youtube.com/@Hurghada.Marsa.Alam.Touren" target="_blank" rel="noopener">YouTube: Tünnes Reisen Ägypten Ausflüge</a></p>
 <p><a href="/impressum.html">Impressum</a> · <a href="/stornierung.html">Stornierung</a> · <a href="/datenschutz.html">Datenschutz</a> · <a href="/en/" hreflang="en" lang="en">English</a></p>
 
 <div class="links">

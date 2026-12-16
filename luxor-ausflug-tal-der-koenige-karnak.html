@@ -361,7 +361,8 @@ footer a{
    "telephone": "+201026134719",
    "sameAs": [
     "https://www.youtube.com/@Hurghada.Marsa.Alam.Touren",
-    "https://www.facebook.com/Hurghada.Marsa.Alam.Touren"
+    "https://www.facebook.com/Hurghada.Marsa.Alam.Touren",
+    "https://www.instagram.com/pyramidenreisen"
    ],
    "name": "Pyramiden Reisen24",
    "alternateName": "Tünnes Reisen",
@@ -512,6 +513,18 @@ footer a{
  .gallery{grid-template-columns:1fr 1fr}
 }
 </style>
+<script>
+document.addEventListener('click',function(e){
+  var a=e.target.closest('.yt-facade'); if(!a||a.dataset.loaded) return;
+  e.preventDefault(); var id=a.getAttribute('data-id');
+  var f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';
+  f.title=a.getAttribute('data-title')||'Video';
+  f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+  f.allowFullscreen=true; f.loading='lazy';
+  a.dataset.loaded='1'; a.innerHTML=''; a.appendChild(f);
+});
+</script>
 </head>
 <body>
 <div class="tr-brandbar"><a class="tr-brandbar-in" href="/"><picture><source srcset="/images/brand/tuennes-reisen.webp" type="image/webp"><img class="tr-brandbar-logo" src="/images/brand/tuennes-reisen.png" alt="Tünnes Reisen" width="127" height="56"></picture><span class="tr-brandbar-tag">Hurghada &middot; Marsa Alam &middot; Touren</span></a></div>
@@ -538,6 +551,8 @@ footer a{
 <p class="note">Das Tal der Könige am frühen Morgen, bevor die Busse kommen.</p>
 </div>
 
+<div class="card"><h2>Video: Die Tempelanlage von Karnak in Luxor</h2>
+<a class="yt-facade" data-id="T5esWb2PVwM" data-title="Video: Die Tempelanlage von Karnak in Luxor" href="https://www.youtube.com/watch?v=T5esWb2PVwM" target="_blank" rel="noopener"><img src="/images/video/T5esWb2PVwM.jpg" width="480" height="360" loading="lazy" decoding="async" alt="Video: Die Tempelanlage von Karnak in Luxor"><span class="yt-play"><i></i></span></a></div>
 <h2>Die größten Schätze des alten Ägyptens</h2>
 
 <p>Erlebe Luxor – das größte Freilichtmuseum der Welt – auf einem unvergesslichen Tagesausflug.</p>
@@ -627,6 +642,7 @@ footer a{
 
 <p>© 2026 Tünnes Reisen · eine Marke von Pyramiden Reisen24</p>
 <p>Pyramiden Reisen24, Sheraton Street, Hurghada, Red Sea Governorate 84511, Ägypten · Telefon: <a href="tel:+201026134719">+20 102 613 4719</a></p>
+<p><a href="https://www.youtube.com/@Hurghada.Marsa.Alam.Touren" target="_blank" rel="noopener">YouTube: Tünnes Reisen Ägypten Ausflüge</a></p>
 <p><a href="/impressum.html">Impressum</a> · <a href="/stornierung.html">Stornierung</a> · <a href="/datenschutz.html">Datenschutz</a> · <a href="/en/" hreflang="en" lang="en">English</a></p>
 
 <div class="links">

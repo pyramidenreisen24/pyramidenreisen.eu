@@ -101,3 +101,12 @@ body > main,body > .wrap{max-width:900px;margin:0 auto;padding:20px}
   }
   .tr-nav-in a{padding:11px 12px;border-radius:8px;background:#f4faff}
 }
+
+/* yt-facade: click-to-load YouTube thumbnail, no iframe until the visitor clicks */
+.yt-facade{position:relative;display:block;margin:0;border-radius:14px;overflow:hidden;background:#000;cursor:pointer}
+.yt-facade img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.yt-facade .yt-play{position:absolute;inset:0;display:grid;place-items:center;background:rgba(2,62,138,.18);transition:background .15s}
+.yt-facade:hover .yt-play{background:rgba(2,62,138,.28)}
+.yt-facade .yt-play i{width:74px;height:74px;border-radius:50%;background:#ff0000;position:relative;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.yt-facade .yt-play i::after{content:"";position:absolute;left:28px;top:22px;border-style:solid;border-width:15px 0 15px 24px;border-color:transparent transparent transparent #fff}
+.yt-facade iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
