@@ -168,6 +168,10 @@ Spalten: Datei | Quelle | Lizenz | Hinweis
 
 | Datei | Quelle / Original | Lizenz | Hinweis |
 |---|---|---|---|
+| images/marsa-alam-eigene-fotos/marsa-alam-schildkroeten-hero.jpg | eigenes Foto der Inhaberin, von ihr direkt geschickt (Chat, 17.12.2026), Ausschnitt 2,5:1 für die Titelfläche | — | Eigene Aufnahme der Inhaberin, 17.12.2026. Zwei Schildkröten über Seegras, blaues Wasser. Titelfläche des Marsa-Alam-Hubs (de + ro) seit 17.12.2026. |
+| images/marsa-alam-eigene-fotos/marsa-alam-schildkroeten-hero.webp | dieselbe Datei als webp | — | Eigene Aufnahme der Inhaberin, 17.12.2026. |
+| images/marsa-alam-eigene-fotos/marsa-alam-schildkroete-nah.jpg | eigenes Foto der Inhaberin, von ihr direkt geschickt (Chat, 17.12.2026) | — | Eigene Aufnahme der Inhaberin, 17.12.2026. Nahaufnahme einer Schildkröte; noch nicht eingebaut, gedacht für Delfin-House- oder Sataya-Seite. |
+| images/marsa-alam-eigene-fotos/marsa-alam-schildkroete-nah.webp | dieselbe Datei als webp | — | Eigene Aufnahme der Inhaberin, 17.12.2026. |
 | images/um-dalfa-jeep-safari/umm-akazie.jpg | Collage der Inhaberin, 17.12.2026, Einzelfoto freigestellt | — | Eigene Aufnahme der Inhaberin, 17.12.2026 |
 | images/um-dalfa-jeep-safari/umm-wueste.jpg | Collage der Inhaberin, 17.12.2026, Einzelfoto freigestellt | — | Eigene Aufnahme der Inhaberin, 17.12.2026 |
 | images/um-dalfa-jeep-safari/umm-rastplatz.jpg | Collage der Inhaberin, 17.12.2026, Einzelfoto freigestellt | — | Eigene Aufnahme der Inhaberin, 17.12.2026 |
