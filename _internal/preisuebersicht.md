@@ -50,3 +50,14 @@ Stand 2026-12-17. Quelle der Vergleichspreise ist reiseninaegypten.com, geholt a
 
 Die sechs fehlenden Marsa-Alam-Produkte (2 Tage Luxor und Kairo mit Flug, 2 Tage Luxor,
 3 und 4 Nächte Nilkreuzfahrt, 2 Tage Assuan und Abu Simbel) brauchen den Preis von Marsa Alam Tours.
+
+## Gesetzt am 2026-12-18 auf Anweisung des Hauptagenten (Marktbasis, nicht Wettbewerber-90 %)
+
+| Seite | Preis | Grundlage |
+|---|---|---|
+| giftun-speedboot.html, en/giftun-speedboat.html, ro/excursie-giftun-cu-barca-rapida.html | 40 € pro Person, 7 bis 8 Stunden | Markt 35-45 € bei fünf Hurghada-Anbietern, die meisten 43-45 €; 40 € liegt knapp darunter |
+| delfin-speedboot-hurghada.html, ro/excursie-barca-rapida-delfini-hurghada.html | 180 € pro Boot, 4 Stunden | Markt 160-200 € pro Boot; 180 € ist der Preis des etabliertesten Anbieters |
+
+Kinderregel auf beiden: bis 4 Jahre frei, ab 5 Jahren halber Preis. Beim Delfin-Speedboot steht ausdrücklich
+"pro Boot, nicht pro Person". Inseltouren laufen mit 7 bis 8 Stunden; White Island bleibt "nach Wunsch",
+weil dort niemand eine Dauer veröffentlicht.
