@@ -168,6 +168,62 @@ Hula Hula und Paradise gehören, und in einem Blogvergleich ohne Preisangabe
 (https://www.luxreisen.net/blog/beste-inseln-hurghada-vergleich-2026). Ein Giftun-Preis ist damit weiterhin nirgends
 belegt und bleibt bei ihr.
 
+
+## Marktweite Suche: Giftun-Preis, Delfin-Speedboot-Preis, Inseldauern (18.12.2026)
+
+Alle Seiten in deutscher Sprache, alle Preise pro Person, sofern nicht anders vermerkt. Diese Zahlen sind
+Marktbeobachtung, keine Angaben über ihren Betrieb, und überschreiben nie einen Preis, den ihre eigene Seite nennt.
+
+### Giftun-Preis
+| Anbieter | Figur | Quelle |
+| --- | --- | --- |
+| Luxreisen | kein Preis, keine eigene Giftun-Tourseite | https://www.luxreisen.net/blog/beste-inseln-hurghada-vergleich-2026 |
+| Zakharious Tours | kein Preis, Dauer 8 Stunden | https://zakharioustours.com/de/schnorchelausflug-giftun-insel-hurghada.html |
+| Memnon Reisen | keine eigene Seite mit Preis | https://memnonreisen.com/die-30-besten-hurghada-ausfluege/ |
+| Dahab Tours | 43 € pro Person, 1 Tag, ca. 1,5 Stunden auf der Insel | https://www.dahabtours.de/ausflug/aegypten/hurghada/natur+erleben/schnorchelausflug+zur+insel+giftun+mit+mittagessen |
+| Asia Hurghada Reisen | ab 35 € pro Person, ca. 7 Stunden | https://asiahurghadareisen.de/tours/giftun-insel-hurghada-ausflug-mit-dem-boot-zur-giftun-insel/ |
+| Diverstrips | 45 € pro Person, ganztägig | https://diverstrips.com/de/giftun-insel-ausflug-hurghada/ |
+| Hurghada-Ausflug.com | 35 € pro Person (Aktion 25 €), 8 Stunden, im Text sonst 40 € | https://www.hurghada-ausflug.com/tour/giftun-hurghad/ |
+| Hallo Reisen | 45 € pro Person, ab 4 Personen 40 €, ab 6 Personen 35 € | https://www.halloreisen.com/ausfluege/ab-hurghada/bootsausfl%C3%BCge-rotes-meer/giftun-insel.html |
+
+### Delfin-Speedboot-Preis
+| Anbieter | Figur | Quelle |
+| --- | --- | --- |
+| Luxreisen | ab 180 € pro Boot, 4 Stunden | https://www.luxreisen.net/hurghada/tours/seereisen/private-bootstouren/privates-speedboot-zum-schnorcheln-mit-delfinen/2043 |
+| Delfin-Hurghada.de | 195 € pro Boot bis 4 Personen, jede weitere 35 €, 4 Stunden | https://delfin-hurghada.de/speedboat.html |
+| Nebu Reisen | 169 € pro Boot (statt 200 €), ca. 4 Stunden | https://nebu-reisen.de/ausfluege/delfinriff-privates-speedboot/ |
+| HurghadaSchnorcheln.com | 160 € (2 Personen) bis 300 € (8 Personen), 4 Stunden | https://hurghadaschnorcheln.com/privater-speedboat-trip-hurghada |
+| GetYourTripHurghada | ab 74,99 €, 4 Stunden, offenbar pro Person gerechnet | https://getyourtriphurghada.com/st_tour/delfin-tour-mit-privatem-speedboot/ |
+| Orient Tours | ab 45 € (Aktion 31,18 €), 5 Stunden, offenbar pro Person gerechnet | https://orienttourshurghada.com/st_tour/private-speed-boat/ |
+
+### Inseldauern, weitere Anbieter
+| Anbieter | Tour | Dauer | Quelle |
+| --- | --- | --- | --- |
+| Asia Hurghada Reisen | Giftun | ca. 7 Stunden | https://asiahurghadareisen.de/tours/giftun-insel-hurghada-ausflug-mit-dem-boot-zur-giftun-insel/ |
+| Hurghada-Ausflug.com | Giftun | 8 Stunden | https://www.hurghada-ausflug.com/tour/giftun-hurghad/ |
+| Diverstrips | Giftun | ganztägig | https://diverstrips.com/de/giftun-insel-ausflug-hurghada/ |
+| Dahab Tours | Giftun | 1 Tag, davon ca. 1,5 Stunden auf der Insel | https://www.dahabtours.de/ausflug/aegypten/hurghada/natur+erleben/schnorchelausflug+zur+insel+giftun+mit-mittagessen |
+| Memnon Reisen | Orange Bay | ca. 7 Stunden | https://memnonreisen.com/orange-bay-hurghada-schnorchel-tour/ |
+| Helios Travels | Hula Hula | Zeitfenster 09:00-16:00 bzw. 11:00-19:00 | https://www.heliostravels.com/de/hurghada/hula-hula-island-ab-hurghada-sandbank-riff/ |
+| Luxreisen | acht Inseln | 7 bis 8 Stunden (Tabelle oben) | https://www.luxreisen.net/hurghada/tours/seereisen/insel-schnorchel-ausfluege |
+
+## Entscheidung auf dieser Evidenz (18.12.2026)
+
+1. Giftun-Preis: veröffentlichbar als Marktspanne, nicht als ihrer. Fünf von fünf Anbietern mit Preis liegen
+   zwischen 35 und 45 € pro Person, die Mehrheit bei 43 bis 45 €. Formulierung im Artikel: "Andere Anbieter in
+   Hurghada verlangen 35 bis 45 € pro Person für die Giftun-Tour, die meisten 45 €." Kein Satz nennt das ihren Preis,
+   solange ihre Seite "auf Anfrage" sagt.
+2. Delfin-Speedboot: veröffentlichbar als Marktspanne pro Boot. Vier Anbieter liegen bei 160 bis 200 € pro Boot für
+   vier Stunden (160, 169, 180, 195). Zwei Anbieter rechnen pro Person (ab 45 € und ab 75 €) und sind damit nicht
+   vergleichbar; sie werden im Artikel nicht als Bootspreis genannt. Formulierung: "Ein privates Speedboot zur
+   Delfinsuche kostet bei anderen Anbietern 160 bis 200 € pro Boot für vier Stunden, nicht pro Person."
+3. Inseldauern: der Standardtag ist 7 bis 8 Stunden von der Abholung bis zur Rückkehr; das sagen Luxreisen für acht
+   Inseln, Memnon für Orange Bay, Zakharious und Asia für Giftun, Hurghada-Ausflug für Giftun. Veröffentlichbar als
+   "ein üblicher Inseltag dauert sieben bis acht Stunden". Ausnahme bleibt White Island: dort nennt kein Anbieter
+   eine Dauer, und ihre eigene Seite sagt "nach Wunsch" - dabei bleibt es.
+4. Was bei ihr bleibt: der Giftun-Preis auf ihrer eigenen Seite und der Delfin-Speedboot-Preis auf ihrer eigenen
+   Seite. Beides ist eine Geschäftsentscheidung, keine Recherchefrage.
+
 ## Lücken in der Wettbewerbs-Recherche
 
 - White Island: keine Wettbewerbsseite mit belastbaren Betriebsangaben gefunden (auch Luxreisen hat keine eigene Seite dazu). Für diesen Artikel bleiben nur
