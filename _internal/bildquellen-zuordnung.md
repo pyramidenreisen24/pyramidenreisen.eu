@@ -186,6 +186,11 @@ Spalten: Datei | Quelle | Lizenz | Hinweis
 | images/quad-makadi-bay/quad-makadi-bay-gruppe-1200-hero.jpg | eigenes Foto der Inhaberin | — | Eigene Aufnahme, Ausschnitt (2,5:1) für die Titelfläche, 17.12.2026 |
 | images/quad-makadi-bay/quad-makadi-bay-gruppe-wueste-hero.jpg | eigenes Foto der Inhaberin | — | Eigene Aufnahme, Ausschnitt (2,5:1) für die Titelfläche, 17.12.2026 |
 
+| images/white-island-hurghada/white-island-sandbank-flachwasser-boot.jpg | eigenes Foto der Inhaberin | — | Eigene Aufnahme, bestätigt von der Inhaberin am 17.12.2026 (Chat-Referenz chatevent-01MA2QZ7BE0000000000000000) |
+| images/white-island-hurghada/white-island-sandbank-sandherz.jpg | eigenes Foto der Inhaberin | — | Eigene Aufnahme, bestätigt von der Inhaberin am 17.12.2026 (Chat-Referenz chatevent-01MA2QZ7BE0000000000000000) |
+| images/white-island-hurghada/white-island-sandbank-vom-wasser.jpg | eigenes Foto der Inhaberin | — | Eigene Aufnahme, bestätigt von der Inhaberin am 17.12.2026 (Chat-Referenz chatevent-01MA2QZ7BE0000000000000000) |
+| images/white-island-hurghada/white-island-speedboot-hero-aerial.jpg | eigenes Foto der Inhaberin | — | Eigene Aufnahme, bestätigt von der Inhaberin am 17.12.2026 (Chat-Referenz chatevent-01MA2QZ7BE0000000000000000) |
+| images/white-island-hurghada/white-island-speedboot-hero.jpg | eigenes Foto der Inhaberin | — | Eigene Aufnahme, bestätigt von der Inhaberin am 17.12.2026 (Chat-Referenz chatevent-01MA2QZ7BE0000000000000000) |
 ## Eigenes YouTube-Video (6)
 
 | Datei | Quelle / Original | Lizenz | Hinweis |
@@ -287,11 +292,6 @@ Spalten: Datei | Quelle | Lizenz | Hinweis
 | images/waves-island-hurghada/waves-sonnenschirme.jpg |  | — | Quelle noch nicht belegt |
 | images/waves-island-hurghada/waves-steg.jpg |  | — | Quelle noch nicht belegt |
 | images/waves-island-hurghada/waves-strand-weiss.jpg |  | — | Quelle noch nicht belegt |
-| images/white-island-hurghada/white-island-sandbank-flachwasser-boot.jpg |  | — | Quelle noch nicht belegt |
-| images/white-island-hurghada/white-island-sandbank-sandherz.jpg |  | — | Quelle noch nicht belegt |
-| images/white-island-hurghada/white-island-sandbank-vom-wasser.jpg |  | — | Quelle noch nicht belegt |
-| images/white-island-hurghada/white-island-speedboot-hero-aerial.jpg |  | — | Quelle noch nicht belegt |
-| images/white-island-hurghada/white-island-speedboot-hero.jpg |  | — | Quelle noch nicht belegt |
 | images/wueste-hurghada/wueste-hurghada-1.jpg |  | — | Quelle noch nicht belegt |
 | images/wueste-hurghada/wueste-hurghada-2.jpg |  | — | Quelle noch nicht belegt |
 | images/wueste-hurghada/wueste-hurghada-3.jpg |  | — | Quelle noch nicht belegt |
