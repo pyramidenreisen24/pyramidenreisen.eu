@@ -114,6 +114,10 @@ Spalten: Datei | Quelle | Lizenz | Hinweis
 
 ## Luxreisen (Erlaubnis des Inhabers liegt vor) (42)
 
+> Bestätigt am 17.12.2026 durch die Inhaberin: die Erlaubnis von Luxreisen ist echt und gilt.
+> Die Erlaubnis selbst liegt hier nicht vor (keine Mail, kein Vertrag im Repo). Wer den Nachweis
+> braucht, muss ihn bei der Inhaberin anfordern. Dieser Absatz hält fest, woher die Angabe stammt.
+
 | Datei | Quelle / Original | Lizenz | Hinweis |
 |---|---|---|---|
 | images/abu-dabbab-marsa-alam/abu-dabbab-marsa-alam.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
@@ -159,10 +163,15 @@ Spalten: Datei | Quelle | Lizenz | Hinweis
 | images/parasailing-hurghada/parasailing-sonnenuntergang.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
 | images/parasailing-hurghada/parasailing-start.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
 
-## Eigene Aufnahme (4)
+## Eigene Aufnahme (9)
 
 | Datei | Quelle / Original | Lizenz | Hinweis |
 |---|---|---|---|
+| images/um-dalfa-jeep-safari/umm-akazie.jpg | Collage der Inhaberin, 17.12.2026, Einzelfoto freigestellt | — | Eigene Aufnahme der Inhaberin, 17.12.2026 |
+| images/um-dalfa-jeep-safari/umm-wueste.jpg | Collage der Inhaberin, 17.12.2026, Einzelfoto freigestellt | — | Eigene Aufnahme der Inhaberin, 17.12.2026 |
+| images/um-dalfa-jeep-safari/umm-rastplatz.jpg | Collage der Inhaberin, 17.12.2026, Einzelfoto freigestellt | — | Eigene Aufnahme der Inhaberin, 17.12.2026 |
+| images/um-dalfa-jeep-safari/umm-wadi.jpg | Collage der Inhaberin, 17.12.2026, Einzelfoto freigestellt | — | Eigene Aufnahme der Inhaberin, 17.12.2026 |
+| images/um-dalfa-jeep-safari/umm-fels.jpg | Collage der Inhaberin, 17.12.2026, Einzelfoto freigestellt | — | Eigene Aufnahme der Inhaberin, 17.12.2026 |
 | images/quad-makadi-bay/quad-makadi-bay-gruppe-wueste.jpg |  | — | Eigene Aufnahme der Inhaberin |
 | images/quad-makadi-bay/quad-makadi-bay-paar-sandsteinwand.jpg |  | — | Eigene Aufnahme der Inhaberin |
 | images/quad-makadi-bay/quad-makadi-bay-paar-schwarzweiss.jpg |  | — | Eigene Aufnahme der Inhaberin |
