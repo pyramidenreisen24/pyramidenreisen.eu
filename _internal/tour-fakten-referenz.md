@@ -20,7 +20,7 @@ inklusive, die Uhrzeit bekommst du bei der Buchung").
 | Quad Makadi / 5 Stunden | 30 € p. P. | laut Seitentitel 5 Stunden (Makadi-Tour), 2 Stunden bei der Sunset-Tour | Hoteltransfer inkl. | Quad, Helm, Einweisung | /quad-ausflug.html |
 | Quad 2 Stunden Sunset | 25 € p. P. | 2 Stunden | Hoteltransfer inkl. | Quad, Helm | /2-stunden-quadtour.html |
 | Kinder bei Quad | unter 5 frei, ab 5 halber Preis | | | | Regel laut Seitenangabe, gedruckt unter den Preisen |
-| Mahmya Gruppentour | 85 € p. P., 45 € pro Kind | 8 Stunden | Hotelabholung inkl. | Gruppentour | /mahmya-insel-gruppentour-hurghada.html |
+| Mahmya Gruppentour | 80 € p. P., 40 € pro Kind (seit 17.12.2026, vorher 85/45) | 8 Stunden | Hotelabholung inkl. | Gruppentour | /mahmya-insel-gruppentour-hurghada.html |
 | Mahmya privat | 250 € pro Boot | nach Absprache | Hotelabholung inkl. | privates Boot | /mahmya-insel-hurghada.html |
 | Luxor Tagesausflug | 80 € p. P. | Tagesausflug | Hotelabholung inkl. | laut Tourseite | /luxor-ausflug-tal-der-koenige-karnak.html |
 | Giftun Speedboot | Preis auf Anfrage | laut Tourseite | Hotelabholung inkl. | laut Tourseite | /giftun-speedboot.html |
