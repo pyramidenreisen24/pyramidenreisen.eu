@@ -59,6 +59,11 @@
     document.body.appendChild(bar);
   }
 
+  window.trConsentReset = function () {
+    try { localStorage.removeItem(KEY); } catch (e) {}
+    location.reload();
+  };
+
   function init() {
     if (stored()) { return; }
     build();
