@@ -227,7 +227,7 @@ Spalten: Datei | Quelle | Lizenz | Hinweis
 | images/geisterstadt-umm-al-huwaytat/wueste-hurghada-1.jpg |  | — | Quelle noch nicht belegt |
 | images/geisterstadt-umm-al-huwaytat/wueste-hurghada-2.jpg |  | — | Quelle noch nicht belegt |
 | images/geisterstadt-umm-al-huwaytat/wueste-hurghada-3.jpg |  | — | Quelle noch nicht belegt |
-| images/geisterstadt-umm-al-huwaytat/wueste-hurghada-4.jpg |  | — | Quelle noch nicht belegt |
+| images/geisterstadt-umm-al-huwaytat/wueste-hurghada-4.jpg | https://commons.wikimedia.org/wiki/File:Desert_near_Hurghada_in_the_dawn_-_panoramio.jpg | CC BY 3.0 | The Erica Chang, identisch mit wueste-hurghada/wueste-hurghada-4.jpg, per Bildvergleich geprüft 17.12.2026 |
 | images/giftun-speedboot/giftun-hero.jpg |  | — | Quelle noch nicht belegt |
 | images/hula-hula-island-hurghada/hero-alt.jpg |  | — | Quelle noch nicht belegt |
 | images/hula-hula-island-hurghada/hulahula-steg.jpg |  | — | Quelle noch nicht belegt |
@@ -281,7 +281,7 @@ Spalten: Datei | Quelle | Lizenz | Hinweis
 | images/um-dalfa-jeep-safari/wueste-hurghada-1.jpg |  | — | Quelle noch nicht belegt |
 | images/um-dalfa-jeep-safari/wueste-hurghada-2.jpg |  | — | Quelle noch nicht belegt |
 | images/um-dalfa-jeep-safari/wueste-hurghada-3.jpg |  | — | Quelle noch nicht belegt |
-| images/um-dalfa-jeep-safari/wueste-hurghada-4.jpg |  | — | Quelle noch nicht belegt |
+| images/um-dalfa-jeep-safari/wueste-hurghada-4.jpg | https://commons.wikimedia.org/wiki/File:Desert_near_Hurghada_in_the_dawn_-_panoramio.jpg | CC BY 3.0 | The Erica Chang, identisch mit wueste-hurghada/wueste-hurghada-4.jpg, per Bildvergleich geprüft 17.12.2026 |
 | images/waves-island-hurghada/waves-hero.jpg |  | — | Quelle noch nicht belegt |
 | images/waves-island-hurghada/waves-schwimmerin.jpg |  | — | Quelle noch nicht belegt |
 | images/waves-island-hurghada/waves-sonnenschirme.jpg |  | — | Quelle noch nicht belegt |
