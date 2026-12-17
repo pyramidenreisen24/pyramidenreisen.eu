@@ -37,7 +37,8 @@
 <meta name="twitter:description" content="Pagină de țară pentru oaspeții din Austria: zboruri directe de la Viena, Graz și Linz, viză la sosire, declarație de consimțământ pentru copii, transfer inclus.">
 <meta name="twitter:image" content="https://pyramidenreisen.eu/images/brand/tuennes-reisen.png">
 
-<script type="application/ld+json">{
+<script type="application/ld+json">
+{
  "@context": "https://schema.org",
  "@graph": [
   {
@@ -58,9 +59,12 @@
     "name": "Pyramiden Reisen24",
     "url": "https://pyramidenreisen.eu/"
    },
-   "image": [
-    "https://pyramidenreisen.eu/images/brand/tuennes-reisen.png"
-   ],
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://pyramidenreisen.eu/images/brand/tuennes-reisen.png",
+    "width": 480,
+    "height": 211
+   },
    "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": "https://pyramidenreisen.eu/ro/hurghada-din-austria.html"
@@ -123,7 +127,8 @@
    ]
   }
  ]
-}</script>
+}
+</script>
 
 <style>
 body{
