@@ -178,6 +178,10 @@ Spalten: Datei | Quelle | Lizenz | Hinweis
 | images/quad-makadi-bay/quad-makadi-bay-paar-schwarzweiss.jpg |  | — | Eigene Aufnahme der Inhaberin |
 | images/quad-makadi-bay/quad-makadi-bay-vormittag-1200.jpg |  | — | Eigene Aufnahme der Inhaberin |
 
+| images/mahmya-eigene-fotos/mahmya-boats-960.jpg | eigenes Foto der Inhaberin | — | Eigene Aufnahme, 17.12.2026 (jpg-Fassung der gleichnamigen webp-Datei) |
+| images/mahmya-eigene-fotos/mahmya-beach-huts-960.jpg | eigenes Foto der Inhaberin | — | Eigene Aufnahme, 17.12.2026 (jpg-Fassung der gleichnamigen webp-Datei) |
+| images/mahmya-eigene-fotos/mahmya-sign-960.jpg | eigenes Foto der Inhaberin | — | Eigene Aufnahme, 17.12.2026 (jpg-Fassung der gleichnamigen webp-Datei) |
+
 ## Eigenes YouTube-Video (6)
 
 | Datei | Quelle / Original | Lizenz | Hinweis |
@@ -234,7 +238,7 @@ Spalten: Datei | Quelle | Lizenz | Hinweis
 | images/magawish-island-hurghada/hero-alt.jpg |  | — | Quelle noch nicht belegt |
 | images/magawish-island-hurghada/magawish-sonnenschirme.jpg |  | — | Quelle noch nicht belegt |
 | images/magawish-island-hurghada/magawish-steg-herz.jpg |  | — | Quelle noch nicht belegt |
-| images/mahmya-insel-hurghada/mahmya-strand-hurghada.jpg |  | — | Quelle noch nicht belegt |
+| images/mahmya-insel-hurghada/mahmya-strand-hurghada.jpg |  | — | Quelle noch nicht belegt; seit 17.12.2026 nicht mehr als Titelbild verwendet (ersetzt durch eigene Mahmya-Fotos), nur noch in Galerien/Kacheln |
 | images/mini-egypt-park-hurghada/hero.jpg |  | — | Quelle noch nicht belegt |
 | images/mini-egypt-park-hurghada/mini-egypt-boot.jpg |  | — | Quelle noch nicht belegt |
 | images/mini-egypt-park-hurghada/mini-egypt-gebaeude.jpg |  | — | Quelle noch nicht belegt |
@@ -254,7 +258,7 @@ Spalten: Datei | Quelle | Lizenz | Hinweis
 | images/pferde-reiten-hurghada/pferde-strand.jpg |  | — | Quelle noch nicht belegt |
 | images/pferde-reiten-hurghada/pferde-wasser.jpg |  | — | Quelle noch nicht belegt |
 | images/pferde-reiten-hurghada/pferde-wueste.jpg |  | — | Quelle noch nicht belegt |
-| images/private-boot-hurghada/private-boot-privat.jpg |  | — | Quelle noch nicht belegt |
+| images/private-boot-hurghada/private-boot-privat.jpg |  | — | Quelle noch nicht belegt; seit 17.12.2026 nicht mehr auf der Website verwendet, ersetzt durch hero.jpg (Wikimedia Commons, CC BY 3.0) |
 | images/quad-safari-hurghada/quad-strand-hurghada-ausflug.jpg |  | — | Quelle noch nicht belegt |
 | images/quad-safari-hurghada/quad-strand-hurghada-detail.jpg |  | — | Quelle noch nicht belegt |
 | images/quad-safari-hurghada/quad-strand-hurghada.jpg |  | — | Quelle noch nicht belegt |
