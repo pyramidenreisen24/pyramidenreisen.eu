@@ -182,6 +182,10 @@ Spalten: Datei | Quelle | Lizenz | Hinweis
 | images/mahmya-eigene-fotos/mahmya-beach-huts-960.jpg | eigenes Foto der Inhaberin | — | Eigene Aufnahme, 17.12.2026 (jpg-Fassung der gleichnamigen webp-Datei) |
 | images/mahmya-eigene-fotos/mahmya-sign-960.jpg | eigenes Foto der Inhaberin | — | Eigene Aufnahme, 17.12.2026 (jpg-Fassung der gleichnamigen webp-Datei) |
 
+| images/quad-makadi-bay/quad-makadi-bay-vormittag-1200-hero.jpg | eigenes Foto der Inhaberin | — | Eigene Aufnahme, Ausschnitt (2,5:1) für die Titelfläche, 17.12.2026 |
+| images/quad-makadi-bay/quad-makadi-bay-gruppe-1200-hero.jpg | eigenes Foto der Inhaberin | — | Eigene Aufnahme, Ausschnitt (2,5:1) für die Titelfläche, 17.12.2026 |
+| images/quad-makadi-bay/quad-makadi-bay-gruppe-wueste-hero.jpg | eigenes Foto der Inhaberin | — | Eigene Aufnahme, Ausschnitt (2,5:1) für die Titelfläche, 17.12.2026 |
+
 ## Eigenes YouTube-Video (6)
 
 | Datei | Quelle / Original | Lizenz | Hinweis |
