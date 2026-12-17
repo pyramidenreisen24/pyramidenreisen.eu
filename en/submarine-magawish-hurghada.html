@@ -527,6 +527,11 @@ footer a{
  .gallery{grid-template-columns:1fr 1fr}
 }
 </style>
+<style>
+.breadcrumbs{font-size:13px;color:#5a7a8c;padding:14px 0 0}
+.breadcrumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.breadcrumbs li+li::before{content:"›";margin-right:6px;color:#9db4c2}
+</style>
 </head>
 <body>
 <div class="tr-brandbar"><a class="tr-brandbar-in" href="/"><picture><source srcset="/images/brand/tuennes-reisen.webp" type="image/webp"><img class="tr-brandbar-logo" src="/images/brand/tuennes-reisen.png" alt="Tünnes Reisen" width="127" height="56"></picture><span class="tr-brandbar-tag">Hurghada &middot; Marsa Alam &middot; Touren</span></a></div>
@@ -540,6 +545,7 @@ footer a{
 </style>
 
 <div class="container">
+<nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/en/">Home</a></li><li aria-current="page">Submarine Hurghada – an hour under water, then an island</li></ol></nav>
 <h1>Submarine Hurghada – an hour under water, then an island</h1>
 <div class="card hero">
 <picture><source srcset="/images/submarine-magawish-hurghada/submarine-hero.webp" type="image/webp"><img src="/images/submarine-magawish-hurghada/submarine-hero.jpg" width="1200" height="480" alt="Submarine Hurghada: the yellow and black submarine at the jetty in the Red Sea"></picture>

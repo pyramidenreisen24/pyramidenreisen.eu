@@ -59,6 +59,11 @@
  .gallery{grid-template-columns:1fr 1fr}
 }
 </style>
+<style>
+.breadcrumbs{font-size:13px;color:#5a7a8c;padding:14px 0 0}
+.breadcrumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.breadcrumbs li+li::before{content:"›";margin-right:6px;color:#9db4c2}
+</style>
 </head>
 <script type="application/ld+json">
 {
@@ -530,6 +535,7 @@ footer a{
 <style></style>
 
 <div class="container">
+<nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/en/">Home</a></li><li aria-current="page">Mahmya Island by private speedboat</li></ol></nav>
 <h1>Mahmya Island Hurghada – your own boat, your own day</h1>
 <picture><source srcset="/images/mahmya-insel-hurghada/mahmya-strand-hurghada.webp" type="image/webp"><img src="/images/mahmya-insel-hurghada/mahmya-strand-hurghada.jpg"
  width="690" height="460" style="max-width:690px;width:100%;height:auto;display:block;margin:14px auto 0"

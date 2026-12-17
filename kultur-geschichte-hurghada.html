@@ -812,6 +812,11 @@ footer a{
 <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#023e8a">
+<style>
+.breadcrumbs{font-size:13px;color:#5a7a8c;padding:14px 0 0}
+.breadcrumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.breadcrumbs li+li::before{content:"›";margin-right:6px;color:#9db4c2}
+</style>
 </head>
 <body>
 <div class="tr-brandbar"><a class="tr-brandbar-in" href="/"><picture><source srcset="/images/brand/tuennes-reisen.webp" type="image/webp"><img class="tr-brandbar-logo" src="/images/brand/tuennes-reisen.png" alt="Tünnes Reisen" width="127" height="56"></picture><span class="tr-brandbar-tag">Hurghada &middot; Marsa Alam &middot; Touren</span></a></div>
@@ -840,6 +845,7 @@ footer a{
 <style></style>
 <div class="wrap">
 <div class="card">
+<nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Start</a></li><li aria-current="page">Kultur & Geschichte</li></ol></nav>
 <h1>Kultur und Geschichte ab Hurghada</h1>
 
 <style>
