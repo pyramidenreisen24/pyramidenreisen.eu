@@ -141,13 +141,40 @@ Bootsnamen, Giftun-Preis und -Dauer, Delfin-Speedboot-Preis, die acht Inseldauer
 | Varianten | Morgenfahrt oder Sonnenuntergangsfahrt mit Seafood-Dinner | dieselbe |
 | Storno | bis 24 Stunden vorher | dieselbe |
 
+
+## Inseldauern und Preise bei Luxreisen (Stand 18.12.2026)
+
+Alle Zeilen von den jeweiligen Tourseiten auf luxreisen.net. Preise sind Wettbewerbspreise, keine Angaben über
+ihren Betrieb; die Spalte "bei ihr" ist der Vergleich mit ihrer eigenen Seite.
+
+| Insel | Dauer (Luxreisen) | Preis (Luxreisen) | Bei ihr | Quelle |
+| --- | --- | --- | --- | --- |
+| Orange Bay (kleines Boot) | ca. 7 Stunden inkl. Transfer | Preis auf der Seite nicht als Zahl genannt | 35 € p. P., 17,50 € pro Kind | https://www.luxreisen.net/hurghada/tours/seereisen/insel-schnorchel-ausfluege/orange-bay-insel-hurghada/2018 |
+| Orange Bay mit Sea Scope | 8 Stunden | 35 € / 17,50 € Kind | 35 € / 17,50 € Kind: stimmt | https://www.luxreisen.net/hurghada/tours/seereisen/insel-schnorchel-ausfluege/orange-bay-sea-scope-hurghada/4083 |
+| Mahmya | 8 Stunden | 85 € / 45 € Kind | 80 € / 40 € Kind: sie ist 5 € günstiger | https://www.luxreisen.net/hurghada/tours/seereisen/insel-schnorchel-ausfluege/mahmya-insel-schnorcheln-bootstour/4 |
+| Paradise Island | 8 Stunden | 45 € / 27 € Kind | ab 45 €: stimmt | https://www.luxreisen.net/hurghada/tours/seereisen/insel-schnorchel-ausfluege/paradise-insel-ausflug-hurghada/2031 |
+| Hula Hula | 8 Stunden | 25 € / 15 € Kind | ab 25 €: stimmt | https://www.luxreisen.net/hurghada/tours/seereisen/insel-schnorchel-ausfluege/hula-hula-insel-schnorchel-ausflug-hurghada/4062 |
+| Magawish | 8 Stunden | 30 € / 15 € Kind | ab 30 €: stimmt | https://www.luxreisen.net/hurghada/tours/seereisen/insel-schnorchel-ausfluege/magawish-insel-hurghada/4080 |
+| Eden Island | 7 Stunden | 70 € / 35 € Kind | ab 70 €: stimmt | https://www.luxreisen.net/hurghada/tours/seereisen/insel-schnorchel-ausfluege/eden-island-hurghada-ausflug/4078 |
+| Utopia | 8 Stunden | 60 € / 30 € Kind | ab 60 €: stimmt | https://www.luxreisen.net/hurghada/tours/seereisen/insel-schnorchel-ausfluege/utopia_insel_ein-paradies_f%C3%BCr_schnorchler/3047 |
+| Ozirea | 7 Stunden | 40 € / 20 € Kind | ab 40 €: stimmt | https://www.luxreisen.net/hurghada/tours/seereisen/insel-schnorchel-ausfluege/ozirea-island-hurghada/4076 |
+
+Delfin Speedboot, privat: 4 Stunden, ab 180 € pro Boot (nicht pro Person)
+https://www.luxreisen.net/hurghada/tours/seereisen/private-bootstouren/privates-speedboot-zum-schnorcheln-mit-delfinen/2043
+Ihre eigene Seite nennt für den Delfin-Speedboot keinen Preis.
+
+Giftun: Luxreisen hat keine Giftun-Tourseite mit Preis. Giftun erscheint dort nur als Inselgruppe, zu der Orange Bay,
+Hula Hula und Paradise gehören, und in einem Blogvergleich ohne Preisangabe
+(https://www.luxreisen.net/blog/beste-inseln-hurghada-vergleich-2026). Ein Giftun-Preis ist damit weiterhin nirgends
+belegt und bleibt bei ihr.
+
 ## Lücken in der Wettbewerbs-Recherche
 
-- White Island: keine Wettbewerbsseite mit belastbaren Betriebsangaben gefunden. Für diesen Artikel bleiben nur
+- White Island: keine Wettbewerbsseite mit belastbaren Betriebsangaben gefunden (auch Luxreisen hat keine eigene Seite dazu). Für diesen Artikel bleiben nur
   ihre eigenen Angaben und die allgemeinen Fakten über eine Sandbank.
 - Kairo: Dauer und Abholzeit nennt keine der geprüften Seiten.
 - Jeep-Safari: Dauer und Abholzeit nicht genannt, nur Fahrzeug und Abholgebiete.
-- Hula Hula: keine Gesamtdauer, nur die beiden Zeitfenster.
+- Hula Hula: bei Helios keine Gesamtdauer, nur die beiden Zeitfenster; Luxreisen nennt 8 Stunden.
 - Gruppengrößen: nur Giftun (10–15) und Luxor (2–6) nennen Zahlen. Für alle anderen Touren ist die Teilnehmerzahl
   bei keinem Anbieter belegt und darf auch nicht geschätzt werden.
 
