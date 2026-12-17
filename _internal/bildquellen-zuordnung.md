@@ -21,6 +21,7 @@ Spalten: Datei | Quelle | Lizenz | Hinweis
 | images/ballonfahrt-luxor/ballon-luxor-4.jpg | https://commons.wikimedia.org/wiki/File:Luxor_hot_air_balloons_(2025)_003.jpg | Public domain |  |
 | images/ballonfahrt-luxor/ballon-luxor-5.jpg | https://commons.wikimedia.org/wiki/File:Take_off_hot_air_balloon_nearby_Luxor_(3850).jpg | CC BY-SA 4.0 |  |
 | images/ballonfahrt-luxor/ballon-luxor-6.jpg | https://commons.wikimedia.org/wiki/File:Take_off_hot_air_balloon_nearby_Luxor_(3856).jpg | CC BY-SA 4.0 |  |
+| images/eden-island-hurghada/hero-commons.jpg | https://commons.wikimedia.org/wiki/File:Giftun,_Eden_Island.jpg | CC BY 4.0 | Foto: Vojtasekd, eigenes Werk; im Impressum als Bildnachweis geführt |
 | images/el-gouna-stadtfuehrung/el-gouna-boote.jpg | https://commons.wikimedia.org/wiki/File:El_Gouna_R38.jpg | CC BY-SA 4.0 |  |
 | images/el-gouna-stadtfuehrung/el-gouna-haeuser.jpg | https://commons.wikimedia.org/wiki/File:El_Gouna_R13.jpg | CC BY 3.0 |  |
 | images/el-gouna-stadtfuehrung/el-gouna-lagune.jpg | https://commons.wikimedia.org/wiki/File:El_Gouna_-_Lagoon_from_a_footbridge.jpg | CC BY-SA 4.0 |  |
