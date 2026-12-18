@@ -164,7 +164,7 @@ Spalten: Datei | Quelle | Lizenz | Hinweis
 | images/parasailing-hurghada/parasailing-sonnenuntergang.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
 | images/parasailing-hurghada/parasailing-start.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
 
-## Eigene Aufnahme (10)
+## Eigene Aufnahme (21)
 
 | Datei | Quelle / Original | Lizenz | Hinweis |
 |---|---|---|---|
@@ -212,6 +212,17 @@ Spalten: Datei | Quelle | Lizenz | Hinweis
 | images/white-island-hurghada/white-island-speedboot-hero-aerial.jpg | eigenes Foto der Inhaberin | — | Eigene Aufnahme, bestätigt von der Inhaberin am 17.12.2026 (Chat-Referenz chatevent-01MA2QZ7BE0000000000000000) |
 | images/white-island-hurghada/white-island-speedboot-hero.jpg | eigenes Foto der Inhaberin | — | Eigene Aufnahme, bestätigt von der Inhaberin am 17.12.2026 (Chat-Referenz chatevent-01MA2QZ7BE0000000000000000) |
 | images/quad-makadi-bay/quad-makadi-bay-gruppe-1200.jpg | eigenes Foto der Inhaberin | — | Eigene Aufnahme der Inhaberin, 17.12.2026. Original der bereits eingetragenen Titelfläche images/quad-makadi-bay/quad-makadi-bay-gruppe-1200-hero.jpg; dieselbe Aufnahme, per Bildvergleich 18.12.2026 geprüft (Korrelation 0,990). Titelfläche auf 5 Seiten, og:image auf 6 Seiten, Kachel/Bild auf 13 Seiten. |
+| images/eigene-fotos/gizeh-pyramiden.jpg | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste, freigegeben am 18.12.2026 (Sprachnachricht 14:54) | — | 1600x655. Pyramiden von Gizeh, Besucher auf dem Plateau. Titelfläche und og:image von kairo-tagesausflug-marsa-alam.html (Ausschnitt 1200x504: gizeh-pyramiden-hero.jpg). |
+| images/eigene-fotos/kamelritt-strand.jpg | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste, freigegeben am 18.12.2026 (Sprachnachricht 14:54) | — | 2400x3200. Zwei Gäste auf geschmückten Kamelen am Strand; Gesicht eines Kindes im Hintergrund verpixelt, so abgestimmt. Noch nicht eingebaut. |
+| images/eigene-fotos/kairo-mohammed-ali-moschee.jpg | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste, freigegeben am 18.12.2026 (Sprachnachricht 14:54) | — | 1080x608. Muhammad-Ali-Moschee auf der Zitadelle. Noch nicht eingebaut. |
+| images/eigene-fotos/kairo-museum-statuengruppe.jpg | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste, freigegeben am 18.12.2026 (Sprachnachricht 14:54) | — | 720x1280. Drei sitzende Statuen im Museum, hochkant, kleine Auflösung. Noch nicht eingebaut. |
+| images/eigene-fotos/luxor-tempel-kolossale.jpg | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste, freigegeben am 18.12.2026 (Sprachnachricht 14:54) | — | 583x1280. Kolossalstatuen am Tempeleingang in Luxor, hochkant, kleinste Datei. Noch nicht eingebaut. |
+| images/eigene-fotos/nil-felucca-segel.jpg | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste, freigegeben am 18.12.2026 (Sprachnachricht 14:54) | — | 1080x810. Felucca unter Segel auf dem Nil. Noch nicht eingebaut. |
+| images/eigene-fotos/sahl-hasheesh-bucht.jpg | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste, freigegeben am 18.12.2026 (Sprachnachricht 14:54) | — | 899x1599. Resortbucht mit Sonnenschirmen und Steg, hochkant. Noch nicht eingebaut. |
+| images/eigene-fotos/sahl-hasheesh-strand.jpg | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste, freigegeben am 18.12.2026 (Sprachnachricht 14:54) | — | 744x1280. Leerer Strand mit Fußspuren, hochkant, kleine Auflösung. Noch nicht eingebaut. |
+| images/eigene-fotos/strandcafe-feiertisch.jpg | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste, freigegeben am 18.12.2026 (Sprachnachricht 14:54) | — | 960x1280. Gedeckter Tisch mit Luftballons im Strandcafé, hochkant. Noch nicht eingebaut. |
+| images/eigene-fotos/tal-der-koenige-grabkorridor.jpg | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste, freigegeben am 18.12.2026 (Sprachnachricht 14:54) | — | 1080x813. Bemalter Grabkorridor mit Besuchern im Tal der Könige. Noch nicht eingebaut. |
+| images/eigene-fotos/transfer-vans.jpg | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste, freigegeben am 18.12.2026 (Sprachnachricht 14:54) | — | 720x417. Zwei weiße Hiace-Transporter auf dem Hotelvorplatz. Noch nicht eingebaut. |
 
 ## Eigenes YouTube-Video (6)
 
@@ -224,7 +235,7 @@ Spalten: Datei | Quelle | Lizenz | Hinweis
 | images/video/tmij-3wZ-dM.jpg |  | — | Vorschaubild des eigenen YouTube-Videos |
 | images/video/upNg8Jwz1b4.jpg |  | — | Vorschaubild des eigenen YouTube-Videos |
 
-## Ausschnitte und Kopien belegter Originale (21)
+## Ausschnitte und Kopien belegter Originale (22)
 
 Ausschnitt, Zuschnitt oder verkleinerte Kopie einer Datei aus den Abschnitten oben. Es gilt die Lizenz
 des Originals; die Quell-URL steht in der Zeile. Am 18.12.2026 per Bildvergleich ermittelt und am
@@ -253,6 +264,7 @@ Kontaktabzug paarweise gesichtet. Keine neuen Motive: dieselben Fotos, andere Da
 | images/el-gouna-stadtfuehrung/hero.webp | Kopie von images/el-gouna-stadtfuehrung/hero.jpg — https://commons.wikimedia.org/wiki/File:AbuTigMarina-ElGouna-Egypt.jpg | CC BY-SA 3.0 | webp-Fassung derselben Datei; og:image auf 1 Seite. |
 | images/eden-island-hurghada/hero-commons.webp | Kopie von images/eden-island-hurghada/hero-commons.jpg — siehe Zeile hero-commons.jpg im Commons-Abschnitt | wie Original | webp-Fassung derselben Datei; og:image auf 1 Seite. |
 | images/delfin-tour/delfin-schnorcheln-hurghada.webp | Kopie von images/delfin-tour/delfin-schnorcheln-hurghada.jpg — siehe Luxreisen-Abschnitt | wie Original | webp-Fassung derselben Datei; og:image auf 1 Seite. |
+| images/eigene-fotos/gizeh-pyramiden-hero.jpg | Ausschnitt von images/eigene-fotos/gizeh-pyramiden.jpg | — (eigene Aufnahme) | 1200x504 für die Titelfläche von kairo-tagesausflug-marsa-alam.html, 18.12.2026. |
 
 
 ## Montagen und Illustrationen (3)
