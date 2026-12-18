@@ -10,9 +10,17 @@ Interne Notiz. Nicht veröffentlichen.
 
 ## Stand
 
-- 389 Seiten, 220 Titelflächen.
-- 132 Titelflächen aus belegten Quellen, 81 aus Dateien im Abschnitt OFFEN, 7 aus Dateien, die im Register ganz fehlen.
-- 89 Dateien stehen insgesamt unter OFFEN.
+- 391 Seiten, 220 Titelflächen.
+- 145 Titelflächen aus belegten Quellen, 68 aus Dateien im Abschnitt OFFEN, 7 aus Dateien, die im Register ganz fehlen.
+- 73 Dateien stehen insgesamt unter OFFEN.
+
+Am 18.12.2026 nachgetragen: 16 Dateien im Abschnitt OFFEN waren Ausschnitte oder Kopien bereits belegter
+Commons-Fotos. Sie stehen jetzt im Abschnitt „Ausschnitte und Kopien belegter Originale“ und erben die
+Lizenz des Originals; 13 Titelflächen sind dadurch belegt. Grundlage: `_internal/foto-abgleich.py`
+(Bildvergleich, Korrelation >= 0,927 auf dem überlappenden Bereich, jedes Paar am Kontaktabzug gesichtet).
+Der Abgleich hat außerdem gezeigt: `images/ozirea-island-hurghada/ozirea-hero.jpg` ist ein Ausschnitt von
+`ozirea-island-hurghada.jpg` aus dem Luxreisen-Abschnitt, also kein eigenes Foto. Bleibt vorerst in OFFEN.
+
 - Alle Seiten: keine fehlende Bilddatei, keine Titelfläche ohne alt-Text, kein doppeltes og:image, keine deutschen alt-Texte auf fremdsprachigen Seiten.
 
 Prüfen mit:

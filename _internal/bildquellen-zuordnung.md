@@ -1,6 +1,6 @@
 # Bildquellen – vollständige Zuordnung (intern, nicht veröffentlichen)
 
-Stand: 16.12.2026. Eine Zeile pro Bilddatei unter /images. Diese Datei liegt in `_internal/`,
+Stand: 18.12.2026. Eine Zeile pro Bilddatei unter /images. Diese Datei liegt in `_internal/`,
 wird von GitHub Pages nicht ausgeliefert und ist von keiner Seite verlinkt.
 
 Spalten: Datei | Quelle | Lizenz | Hinweis
@@ -222,12 +222,37 @@ Spalten: Datei | Quelle | Lizenz | Hinweis
 | images/video/tmij-3wZ-dM.jpg |  | — | Vorschaubild des eigenen YouTube-Videos |
 | images/video/upNg8Jwz1b4.jpg |  | — | Vorschaubild des eigenen YouTube-Videos |
 
-## OFFEN – Herkunft nicht belegt (94)
+## Ausschnitte und Kopien belegter Originale (16)
+
+Ausschnitt, Zuschnitt oder verkleinerte Kopie einer Datei aus den Abschnitten oben. Es gilt die Lizenz
+des Originals; die Quell-URL steht in der Zeile. Am 18.12.2026 per Bildvergleich ermittelt und am
+Kontaktabzug paarweise gesichtet. Keine neuen Motive: dieselben Fotos, andere Datei.
+
+| Datei | Original | Lizenz | Hinweis |
+|---|---|---|---|
+| images/geisterstadt-umm-al-huwaytat/wueste-hurghada-4.jpg | Ausschnitt/Kopie von images/wueste-hurghada/wueste-hurghada-4.jpg — https://commons.wikimedia.org/wiki/File:Desert_near_Hurghada_in_the_dawn_-_panoramio.jpg | CC BY 3.0 (wie Original) | sonst in Galerien/Kacheln auf 3 Seiten. Bildvergleich 18.12.2026: Korrelation 1,000 auf dem überlappenden Bereich, paarweise gesichtet. |
+| images/um-dalfa-jeep-safari/wueste-hurghada-4.jpg | Ausschnitt/Kopie von images/wueste-hurghada/wueste-hurghada-4.jpg — https://commons.wikimedia.org/wiki/File:Desert_near_Hurghada_in_the_dawn_-_panoramio.jpg | CC BY 3.0 (wie Original) | sonst in Galerien/Kacheln auf 3 Seiten. Bildvergleich 18.12.2026: Korrelation 1,000 auf dem überlappenden Bereich, paarweise gesichtet. |
+| images/nilkreuzfahrt-5-tage/hero-alt.jpg | Ausschnitt/Kopie von images/nilkreuzfahrt-5-tage/philae-tempel.jpg — https://commons.wikimedia.org/wiki/File:Philae_Temple_R01.jpg | CC BY 3.0 (wie Original) | sonst in Galerien/Kacheln auf 3 Seiten. Bildvergleich 18.12.2026: Korrelation 1,000 auf dem überlappenden Bereich, paarweise gesichtet. |
+| images/padi-open-water-hurghada/hero-alt.jpg | Ausschnitt/Kopie von images/padi-open-water-hurghada/padi-kurs.jpg — https://commons.wikimedia.org/wiki/File:PADI_Diving_Course_in_Ko_Rang.jpg | CC BY-SA 4.0 (wie Original) | og:image auf 3 Seiten, sonst in Galerien/Kacheln auf 4 Seiten. Bildvergleich 18.12.2026: Korrelation 1,000 auf dem überlappenden Bereich, paarweise gesichtet. |
+| images/private-boot-hurghada/private-boot-privat.jpg | Ausschnitt/Kopie von images/private-boot-hurghada/private-boot-hurghada-boot.jpg — https://commons.wikimedia.org/wiki/File:Hurghada_boat_trip_-_panoramio_(39).jpg | CC BY 3.0 (wie Original) | derzeit auf keiner Seite verwendet. Bildvergleich 18.12.2026: Korrelation 1,000 auf dem überlappenden Bereich, paarweise gesichtet. |
+| images/kairo-zwei-tage/hero-alt.jpg | Ausschnitt/Kopie von images/kairo-zwei-tage/kairo-grand-egyptian-museum.jpg — https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum_2025.jpg | Public domain (wie Original) | og:image auf 3 Seiten, sonst in Galerien/Kacheln auf 7 Seiten. Bildvergleich 18.12.2026: Korrelation 0,998 auf dem überlappenden Bereich, paarweise gesichtet. |
+| images/schnuppertauchen-hurghada/hero.jpg | Ausschnitt/Kopie von images/schnuppertauchen-hurghada/tauchen-paradise-riff.jpg — https://commons.wikimedia.org/wiki/File:Soft_coral_polyps_and_distant_diver_at_Paradise_Reef,_Red_Sea,_Egypt_-SCUBA_(6377756521).jpg | CC BY 2.0 (wie Original) | Titelfläche auf 3 Seiten, og:image auf 3 Seiten, sonst in Galerien/Kacheln auf 9 Seiten. Bildvergleich 18.12.2026: Korrelation 0,997 auf dem überlappenden Bereich, paarweise gesichtet. |
+| images/sakkara-serapeum/hero.jpg | Ausschnitt/Kopie von images/sakkara-serapeum/serapeum-galerie.jpg — https://commons.wikimedia.org/wiki/File:Serapeum_in_Saqqara_5.jpg | CC BY-SA 4.0 (wie Original) | og:image auf 3 Seiten, sonst in Galerien/Kacheln auf 14 Seiten. Bildvergleich 18.12.2026: Korrelation 0,996 auf dem überlappenden Bereich, paarweise gesichtet. |
+| images/ballonfahrt-luxor/hero.jpg | Ausschnitt/Kopie von images/ballonfahrt-luxor/ballon-luxor-1.jpg — https://commons.wikimedia.org/wiki/File:Balloon_over_Luxor_-_Egypt.jpg | CC BY-SA 3.0 (wie Original) | Titelfläche auf 1 Seite, og:image auf 6 Seiten, sonst in Galerien/Kacheln auf 11 Seiten. Bildvergleich 18.12.2026: Korrelation 0,996 auf dem überlappenden Bereich, paarweise gesichtet. |
+| images/abu-dabbab-marsa-alam/hero.jpg | Ausschnitt/Kopie von images/abu-dabbab-marsa-alam/abu-dabbab-schildkroete.jpg — https://commons.wikimedia.org/wiki/File:Turtle_in_Abu_Dabbab,_Marsa_Alam,_Egypt_-_05.jpg | CC BY-SA 3.0 (wie Original) | Titelfläche auf 1 Seite, og:image auf 5 Seiten, sonst in Galerien/Kacheln auf 6 Seiten. Bildvergleich 18.12.2026: Korrelation 0,993 auf dem überlappenden Bereich, paarweise gesichtet. |
+| images/kairo-zwei-tage/hero.jpg | Ausschnitt/Kopie von images/kairo-zwei-tage/kairo-sphinx-pyramiden-panorama.jpg — https://commons.wikimedia.org/wiki/File:Sphinx_and_pyramids_of_Giza_panorama.jpg | CC BY-SA 3.0 (wie Original) | Titelfläche auf 4 Seiten, og:image auf 8 Seiten, sonst in Galerien/Kacheln auf 5 Seiten. Bildvergleich 18.12.2026: Korrelation 0,989 auf dem überlappenden Bereich, paarweise gesichtet. |
+| images/kairo-alexandria/hero.jpg | Ausschnitt/Kopie von images/kairo-alexandria/alexandria-aussicht.jpg — https://commons.wikimedia.org/wiki/File:A_view_of_Alexandria_from_the_Citadel_of_Qaitbay.jpg | CC BY-SA 4.0 (wie Original) | og:image auf 6 Seiten, sonst in Galerien/Kacheln auf 13 Seiten. Bildvergleich 18.12.2026: Korrelation 0,988 auf dem überlappenden Bereich, paarweise gesichtet. |
+| images/padi-open-water-hurghada/hero.jpg | Ausschnitt/Kopie von images/padi-open-water-hurghada/tauchen-boot.jpg — https://commons.wikimedia.org/wiki/File:Boarding_a_RIB_from_the_dive_boat,_Red_Sea,_Egypt.jpg | CC BY 2.0 (wie Original) | derzeit auf keiner Seite verwendet. Bildvergleich 18.12.2026: Korrelation 0,987 auf dem überlappenden Bereich, paarweise gesichtet. |
+| images/padi-advanced-hurghada/hero.jpg | Ausschnitt/Kopie von images/padi-advanced-hurghada/tauchen-boot.jpg — https://commons.wikimedia.org/wiki/File:Boarding_a_RIB_from_the_dive_boat,_Red_Sea,_Egypt.jpg | CC BY 2.0 (wie Original) | Titelfläche auf 4 Seiten, og:image auf 6 Seiten, sonst in Galerien/Kacheln auf 8 Seiten. Bildvergleich 18.12.2026: Korrelation 0,987 auf dem überlappenden Bereich, paarweise gesichtet. |
+| images/sakkara-memphis-dahshur/hero.jpg | Ausschnitt/Kopie von images/sakkara-memphis-dahshur/sakkara-djoser.jpg — https://commons.wikimedia.org/wiki/File:Pyramid_of_Djoser_2010.jpg | CC BY-SA 3.0 (wie Original) | og:image auf 3 Seiten, sonst in Galerien/Kacheln auf 19 Seiten. Bildvergleich 18.12.2026: Korrelation 0,927 auf dem überlappenden Bereich, paarweise gesichtet. |
+| images/kairo-kloester/hero.jpg | Ausschnitt/Kopie von images/kairo-zwei-tage/hero.jpg — https://commons.wikimedia.org/wiki/File:Sphinx_and_pyramids_of_Giza_panorama.jpg | CC BY-SA 3.0 (wie Original) | og:image auf 3 Seiten, sonst in Galerien/Kacheln auf 13 Seiten. Bildvergleich 18.12.2026: Korrelation 1,000 auf dem überlappenden Bereich, paarweise gesichtet. |
+
+
+## OFFEN – Herkunft nicht belegt (73)
 
 | Datei | Quelle / Original | Lizenz | Hinweis |
 |---|---|---|---|
 | images/2-stunden-quadtour/quad-am-strand-hurghada.jpg |  | — | Quelle noch nicht belegt |
-| images/abu-dabbab-marsa-alam/hero.jpg |  | — | Quelle noch nicht belegt |
 | images/amwaj-island-hurghada/amwaj-beach-bucht.jpg |  | — | Quelle noch nicht belegt |
 | images/amwaj-island-hurghada/amwaj-hero.jpg |  | — | Quelle noch nicht belegt |
 | images/amwaj-island-hurghada/amwaj-muschel.jpg |  | — | Quelle noch nicht belegt |
@@ -236,7 +261,6 @@ Spalten: Datei | Quelle | Lizenz | Hinweis
 | images/amwaj-island-hurghada/amwaj-sonnenplaetze.jpg |  | — | Quelle noch nicht belegt |
 | images/amwaj-island-hurghada/amwaj-strand-panorama.jpg |  | — | Quelle noch nicht belegt |
 | images/amwaj-island-hurghada/amwaj-strand-schild.jpg |  | — | Quelle noch nicht belegt |
-| images/ballonfahrt-luxor/hero.jpg |  | — | Quelle noch nicht belegt |
 | images/bootstouren-inseln-hurghada/ausflugsboot-riff-hurghada.jpg |  | — | Quelle noch nicht belegt |
 | images/dendera-tempel-hurghada/dendera-dach.jpg |  | — | Quelle noch nicht belegt |
 | images/dendera-tempel-hurghada/dendera-deckenrelief.jpg |  | — | Quelle noch nicht belegt |
@@ -252,16 +276,11 @@ Spalten: Datei | Quelle | Lizenz | Hinweis
 | images/geisterstadt-umm-al-huwaytat/wueste-hurghada-1.jpg |  | — | Quelle noch nicht belegt |
 | images/geisterstadt-umm-al-huwaytat/wueste-hurghada-2.jpg |  | — | Quelle noch nicht belegt |
 | images/geisterstadt-umm-al-huwaytat/wueste-hurghada-3.jpg |  | — | Quelle noch nicht belegt |
-| images/geisterstadt-umm-al-huwaytat/wueste-hurghada-4.jpg | https://commons.wikimedia.org/wiki/File:Desert_near_Hurghada_in_the_dawn_-_panoramio.jpg | CC BY 3.0 | The Erica Chang, identisch mit wueste-hurghada/wueste-hurghada-4.jpg, per Bildvergleich geprüft 17.12.2026 |
 | images/giftun-speedboot/giftun-hero.jpg |  | — | Quelle noch nicht belegt |
 | images/hula-hula-island-hurghada/hero-alt.jpg |  | — | Quelle noch nicht belegt |
 | images/hula-hula-island-hurghada/hulahula-steg.jpg |  | — | Quelle noch nicht belegt |
 | images/hurghada-grand-aquarium/hero.jpg |  | — | Quelle noch nicht belegt |
-| images/kairo-alexandria/hero.jpg |  | — | Quelle noch nicht belegt |
 | images/kairo-ausflug-pyramiden-grand-museum/sphinx-gizeh.jpg |  | — | Quelle noch nicht belegt |
-| images/kairo-kloester/hero.jpg |  | — | Quelle noch nicht belegt |
-| images/kairo-zwei-tage/hero-alt.jpg |  | — | Quelle noch nicht belegt |
-| images/kairo-zwei-tage/hero.jpg |  | — | Quelle noch nicht belegt |
 | images/katamaran-el-gouna/hero.jpg |  | — | Quelle noch nicht belegt |
 | images/luxor-zwei-tage/tal-der-koenige-luxor.jpg |  | — | Quelle noch nicht belegt |
 | images/magawish-island-hurghada/hero-alt.jpg |  | — | Quelle noch nicht belegt |
@@ -274,12 +293,8 @@ Spalten: Datei | Quelle | Lizenz | Hinweis
 | images/mini-egypt-park-hurghada/mini-egypt-park.jpg |  | — | Quelle noch nicht belegt |
 | images/mini-egypt-park-hurghada/mini-egypt-pyramide.jpg |  | — | Quelle noch nicht belegt |
 | images/mini-egypt-park-hurghada/mini-egypt-sphinx.jpg |  | — | Quelle noch nicht belegt |
-| images/nilkreuzfahrt-5-tage/hero-alt.jpg |  | — | Quelle noch nicht belegt |
 | images/orange-bay-hurghada/orange-bay-lagune-hurghada.jpg |  | — | Quelle noch nicht belegt |
 | images/ozirea-island-hurghada/ozirea-hero.jpg |  | — | Quelle noch nicht belegt |
-| images/padi-advanced-hurghada/hero.jpg |  | — | Quelle noch nicht belegt |
-| images/padi-open-water-hurghada/hero-alt.jpg |  | — | Quelle noch nicht belegt |
-| images/padi-open-water-hurghada/hero.jpg |  | — | Quelle noch nicht belegt |
 | images/parasailing-hurghada/parasailing-hero.jpg |  | — | Quelle noch nicht belegt |
 | images/pferde-reiten-hurghada/pferde-gruppe.jpg |  | — | Quelle noch nicht belegt |
 | images/pferde-reiten-hurghada/pferde-hero.jpg |  | — | Quelle noch nicht belegt |
@@ -287,13 +302,9 @@ Spalten: Datei | Quelle | Lizenz | Hinweis
 | images/pferde-reiten-hurghada/pferde-strand.jpg |  | — | Quelle noch nicht belegt |
 | images/pferde-reiten-hurghada/pferde-wasser.jpg |  | — | Quelle noch nicht belegt |
 | images/pferde-reiten-hurghada/pferde-wueste.jpg |  | — | Quelle noch nicht belegt |
-| images/private-boot-hurghada/private-boot-privat.jpg |  | — | Quelle noch nicht belegt; seit 17.12.2026 nicht mehr auf der Website verwendet, ersetzt durch hero.jpg (Wikimedia Commons, CC BY 3.0) |
 | images/quad-safari-hurghada/quad-strand-hurghada-ausflug.jpg |  | — | Quelle noch nicht belegt |
 | images/quad-safari-hurghada/quad-strand-hurghada-detail.jpg |  | — | Quelle noch nicht belegt |
 | images/quad-safari-hurghada/quad-strand-hurghada.jpg |  | — | Quelle noch nicht belegt |
-| images/sakkara-memphis-dahshur/hero.jpg |  | — | Quelle noch nicht belegt |
-| images/sakkara-serapeum/hero.jpg |  | — | Quelle noch nicht belegt |
-| images/schnuppertauchen-hurghada/hero.jpg |  | — | Quelle noch nicht belegt |
 | images/sharm-el-naga-hurghada/hero.jpg |  | — | Quelle noch nicht belegt |
 | images/submarine-magawish-hurghada/submarine-deck-liegen.jpg |  | — | Quelle noch nicht belegt |
 | images/submarine-magawish-hurghada/submarine-deck-pool.jpg |  | — | Quelle noch nicht belegt |
@@ -306,7 +317,6 @@ Spalten: Datei | Quelle | Lizenz | Hinweis
 | images/um-dalfa-jeep-safari/wueste-hurghada-1.jpg |  | — | Quelle noch nicht belegt |
 | images/um-dalfa-jeep-safari/wueste-hurghada-2.jpg |  | — | Quelle noch nicht belegt |
 | images/um-dalfa-jeep-safari/wueste-hurghada-3.jpg |  | — | Quelle noch nicht belegt |
-| images/um-dalfa-jeep-safari/wueste-hurghada-4.jpg | https://commons.wikimedia.org/wiki/File:Desert_near_Hurghada_in_the_dawn_-_panoramio.jpg | CC BY 3.0 | The Erica Chang, identisch mit wueste-hurghada/wueste-hurghada-4.jpg, per Bildvergleich geprüft 17.12.2026 |
 | images/waves-island-hurghada/waves-hero.jpg |  | — | Quelle noch nicht belegt |
 | images/waves-island-hurghada/waves-schwimmerin.jpg |  | — | Quelle noch nicht belegt |
 | images/waves-island-hurghada/waves-sonnenschirme.jpg |  | — | Quelle noch nicht belegt |
