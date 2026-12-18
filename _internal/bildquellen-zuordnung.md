@@ -224,7 +224,7 @@ Spalten: Datei | Quelle | Lizenz | Hinweis
 | images/video/tmij-3wZ-dM.jpg |  | — | Vorschaubild des eigenen YouTube-Videos |
 | images/video/upNg8Jwz1b4.jpg |  | — | Vorschaubild des eigenen YouTube-Videos |
 
-## Ausschnitte und Kopien belegter Originale (16)
+## Ausschnitte und Kopien belegter Originale (17)
 
 Ausschnitt, Zuschnitt oder verkleinerte Kopie einer Datei aus den Abschnitten oben. Es gilt die Lizenz
 des Originals; die Quell-URL steht in der Zeile. Am 18.12.2026 per Bildvergleich ermittelt und am
@@ -248,9 +248,10 @@ Kontaktabzug paarweise gesichtet. Keine neuen Motive: dieselben Fotos, andere Da
 | images/padi-advanced-hurghada/hero.jpg | Ausschnitt/Kopie von images/padi-advanced-hurghada/tauchen-boot.jpg — https://commons.wikimedia.org/wiki/File:Boarding_a_RIB_from_the_dive_boat,_Red_Sea,_Egypt.jpg | CC BY 2.0 (wie Original) | Titelfläche auf 4 Seiten, og:image auf 6 Seiten, sonst in Galerien/Kacheln auf 8 Seiten. Bildvergleich 18.12.2026: Korrelation 0,987 auf dem überlappenden Bereich, paarweise gesichtet. |
 | images/sakkara-memphis-dahshur/hero.jpg | Ausschnitt/Kopie von images/sakkara-memphis-dahshur/sakkara-djoser.jpg — https://commons.wikimedia.org/wiki/File:Pyramid_of_Djoser_2010.jpg | CC BY-SA 3.0 (wie Original) | og:image auf 3 Seiten, sonst in Galerien/Kacheln auf 19 Seiten. Bildvergleich 18.12.2026: Korrelation 0,927 auf dem überlappenden Bereich, paarweise gesichtet. |
 | images/kairo-kloester/hero.jpg | Ausschnitt/Kopie von images/kairo-zwei-tage/hero.jpg — https://commons.wikimedia.org/wiki/File:Sphinx_and_pyramids_of_Giza_panorama.jpg | CC BY-SA 3.0 (wie Original) | og:image auf 3 Seiten, sonst in Galerien/Kacheln auf 13 Seiten. Bildvergleich 18.12.2026: Korrelation 1,000 auf dem überlappenden Bereich, paarweise gesichtet. |
+| images/luxor-zwei-tage/tal-der-koenige-luxor.jpg | Ausschnitt/Kopie von images/luxor-zwei-tage/tal-der-koenige.jpg — https://commons.wikimedia.org/wiki/File:Luxor_Valley_of_the_Kings_R01.jpg | CC BY-SA 4.0 (wie Original) | Seit 18.12.2026 neu aus dem Original in voller Auflösung (4822x3215, Marc Ryckaert) auf 1200x863 geschnitten und in derselben Datei abgelegt; die vorherige, unbelegte Aufnahme ist damit ersetzt (nur noch in der Commit-Historie). Titelfläche auf 3 Seiten, og:image auf 11 Seiten, Bild in Galerien und Kacheln auf 8 Seiten. |
 
 
-## OFFEN – Herkunft nicht belegt (73)
+## OFFEN – Herkunft nicht belegt (72)
 
 | Datei | Quelle / Original | Lizenz | Hinweis |
 |---|---|---|---|
@@ -284,7 +285,6 @@ Kontaktabzug paarweise gesichtet. Keine neuen Motive: dieselben Fotos, andere Da
 | images/hurghada-grand-aquarium/hero.jpg |  | — | Quelle noch nicht belegt |
 | images/kairo-ausflug-pyramiden-grand-museum/sphinx-gizeh.jpg |  | — | Quelle noch nicht belegt |
 | images/katamaran-el-gouna/hero.jpg |  | — | Quelle noch nicht belegt |
-| images/luxor-zwei-tage/tal-der-koenige-luxor.jpg |  | — | Quelle noch nicht belegt |
 | images/magawish-island-hurghada/hero-alt.jpg |  | — | Quelle noch nicht belegt |
 | images/magawish-island-hurghada/magawish-sonnenschirme.jpg |  | — | Quelle noch nicht belegt |
 | images/magawish-island-hurghada/magawish-steg-herz.jpg |  | — | Quelle noch nicht belegt |
