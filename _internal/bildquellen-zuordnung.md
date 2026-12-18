@@ -224,7 +224,7 @@ Spalten: Datei | Quelle | Lizenz | Hinweis
 | images/video/tmij-3wZ-dM.jpg |  | — | Vorschaubild des eigenen YouTube-Videos |
 | images/video/upNg8Jwz1b4.jpg |  | — | Vorschaubild des eigenen YouTube-Videos |
 
-## Ausschnitte und Kopien belegter Originale (18)
+## Ausschnitte und Kopien belegter Originale (21)
 
 Ausschnitt, Zuschnitt oder verkleinerte Kopie einer Datei aus den Abschnitten oben. Es gilt die Lizenz
 des Originals; die Quell-URL steht in der Zeile. Am 18.12.2026 per Bildvergleich ermittelt und am
@@ -250,6 +250,9 @@ Kontaktabzug paarweise gesichtet. Keine neuen Motive: dieselben Fotos, andere Da
 | images/kairo-kloester/hero.jpg | Ausschnitt/Kopie von images/kairo-zwei-tage/hero.jpg — https://commons.wikimedia.org/wiki/File:Sphinx_and_pyramids_of_Giza_panorama.jpg | CC BY-SA 3.0 (wie Original) | og:image auf 3 Seiten, sonst in Galerien/Kacheln auf 13 Seiten. Bildvergleich 18.12.2026: Korrelation 1,000 auf dem überlappenden Bereich, paarweise gesichtet. |
 | images/luxor-zwei-tage/tal-der-koenige-luxor.jpg | Ausschnitt/Kopie von images/luxor-zwei-tage/tal-der-koenige.jpg — https://commons.wikimedia.org/wiki/File:Luxor_Valley_of_the_Kings_R01.jpg | CC BY-SA 4.0 (wie Original) | Seit 18.12.2026 neu aus dem Original in voller Auflösung (4822x3215, Marc Ryckaert) auf 1200x863 geschnitten und in derselben Datei abgelegt; die vorherige, unbelegte Aufnahme ist damit ersetzt (nur noch in der Commit-Historie). Titelfläche auf 3 Seiten, og:image auf 11 Seiten, Bild in Galerien und Kacheln auf 8 Seiten. |
 | images/el-gouna-stadtfuehrung/hero.jpg | Ausschnitt/Kopie von File:AbuTigMarina-ElGouna-Egypt.jpg — https://commons.wikimedia.org/wiki/File:AbuTigMarina-ElGouna-Egypt.jpg | CC BY-SA 3.0 | Seit 18.12.2026 neu aus dem Original (6149x1203) auf 1200x480 geschnitten; ersetzt die vorherige, unbelegte Lagunenaufnahme (nur noch in der Commit-Historie). Titelfläche und og:image auf 3 Seiten (de/en/ro), Alt-Texte auf die Marina umgestellt. |
+| images/el-gouna-stadtfuehrung/hero.webp | Kopie von images/el-gouna-stadtfuehrung/hero.jpg — https://commons.wikimedia.org/wiki/File:AbuTigMarina-ElGouna-Egypt.jpg | CC BY-SA 3.0 | webp-Fassung derselben Datei; og:image auf 1 Seite. |
+| images/eden-island-hurghada/hero-commons.webp | Kopie von images/eden-island-hurghada/hero-commons.jpg — siehe Zeile hero-commons.jpg im Commons-Abschnitt | wie Original | webp-Fassung derselben Datei; og:image auf 1 Seite. |
+| images/delfin-tour/delfin-schnorcheln-hurghada.webp | Kopie von images/delfin-tour/delfin-schnorcheln-hurghada.jpg — siehe Luxreisen-Abschnitt | wie Original | webp-Fassung derselben Datei; og:image auf 1 Seite. |
 
 
 ## Montagen und Illustrationen (3)
@@ -264,6 +267,14 @@ selbst beschrieben hatten (Ratgeber-Seiten de/en/fr/hu/ro/sv).
 | images/eclipse-2027/sonnenfinsternis-luxor-2027-og.jpg | Montage, im Haus erstellt; Grundlage und Datum nicht dokumentiert | — | 1200x630, og:image auf 13 Seiten. Sonnenfinsternis über einem Tempel, kein Foto des Ereignisses vom 2. August 2027. |
 | images/eclipse-2027/sonnenfinsternis-luxor-2027.jpg | dieselbe Montage | — | Titel- und Promobild der Eclipse-Seiten, 690x460. |
 | images/eclipse-2027/sonnenfinsternis-luxor-2027.webp | dieselbe Montage als webp | — | wie oben. |
+
+## Eigene Marken- und Grafikdateien (1)
+
+Grafiken, die zum Projekt selbst gehören. Kein Foto, keine fremde Quelle, keine Lizenzfrage.
+
+| Datei | Quelle | Lizenz | Hinweis |
+|---|---|---|---|
+| images/brand/tuennes-reisen.png | eigenes Logo des Projekts | — | 480x211, Logo Tünnes Reisen. Steht als Logo im Kopf jeder Seite und dient auf 10 Seiten als og:image. Am 18.12.2026 ins Register aufgenommen. |
 
 ## OFFEN – Herkunft nicht belegt (71)
 
