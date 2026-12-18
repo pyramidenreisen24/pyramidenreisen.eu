@@ -10,8 +10,8 @@ Interne Notiz. Nicht veröffentlichen.
 
 ## Stand
 
-- 391 Seiten, 220 Titelflächen.
-- 145 Titelflächen aus belegten Quellen, 68 aus Dateien im Abschnitt OFFEN, 7 aus Dateien, die im Register ganz fehlen.
+- 399 Seiten, 220 Titelflächen.
+- 149 Titelflächen aus belegten Quellen, 68 aus Dateien im Abschnitt OFFEN, 2 aus Dateien, die im Register ganz fehlen.
 - 73 Dateien stehen insgesamt unter OFFEN.
 
 Am 18.12.2026 nachgetragen: 16 Dateien im Abschnitt OFFEN waren Ausschnitte oder Kopien bereits belegter
@@ -20,6 +20,12 @@ Lizenz des Originals; 13 Titelflächen sind dadurch belegt. Grundlage: `_interna
 (Bildvergleich, Korrelation >= 0,927 auf dem überlappenden Bereich, jedes Paar am Kontaktabzug gesichtet).
 Der Abgleich hat außerdem gezeigt: `images/ozirea-island-hurghada/ozirea-hero.jpg` ist ein Ausschnitt von
 `ozirea-island-hurghada.jpg` aus dem Luxreisen-Abschnitt, also kein eigenes Foto. Bleibt vorerst in OFFEN.
+
+Ebenfalls am 18.12.2026: `images/quad-makadi-bay/quad-makadi-bay-gruppe-1200.jpg` stand in keiner Zeile des
+Registers, obwohl der 2,5:1-Ausschnitt davon seit 17.12. als eigenes Foto der Inhaberin eingetragen ist.
+Die Originaldatei ist jetzt im Abschnitt Eigene Aufnahme nachgetragen (Bildvergleich 0,990), damit sind
+fünf Titelflächen belegt. Es fehlen noch zwei Dateien ohne Registerzeile: `katamaran-el-gouna/hero.webp`
+(das jpg dazu steht unter OFFEN) und `privater-schnorchelausflug-speedboat/hero.jpg` (keine Geschwisterdatei).
 
 - Alle Seiten: keine fehlende Bilddatei, keine Titelfläche ohne alt-Text, kein doppeltes og:image, keine deutschen alt-Texte auf fremdsprachigen Seiten.
 

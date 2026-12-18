@@ -164,7 +164,7 @@ Spalten: Datei | Quelle | Lizenz | Hinweis
 | images/parasailing-hurghada/parasailing-sonnenuntergang.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
 | images/parasailing-hurghada/parasailing-start.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
 
-## Eigene Aufnahme (9)
+## Eigene Aufnahme (10)
 
 | Datei | Quelle / Original | Lizenz | Hinweis |
 |---|---|---|---|
@@ -211,6 +211,8 @@ Spalten: Datei | Quelle | Lizenz | Hinweis
 | images/white-island-hurghada/white-island-sandbank-vom-wasser.jpg | eigenes Foto der Inhaberin | — | Eigene Aufnahme, bestätigt von der Inhaberin am 17.12.2026 (Chat-Referenz chatevent-01MA2QZ7BE0000000000000000) |
 | images/white-island-hurghada/white-island-speedboot-hero-aerial.jpg | eigenes Foto der Inhaberin | — | Eigene Aufnahme, bestätigt von der Inhaberin am 17.12.2026 (Chat-Referenz chatevent-01MA2QZ7BE0000000000000000) |
 | images/white-island-hurghada/white-island-speedboot-hero.jpg | eigenes Foto der Inhaberin | — | Eigene Aufnahme, bestätigt von der Inhaberin am 17.12.2026 (Chat-Referenz chatevent-01MA2QZ7BE0000000000000000) |
+| images/quad-makadi-bay/quad-makadi-bay-gruppe-1200.jpg | eigenes Foto der Inhaberin | — | Eigene Aufnahme der Inhaberin, 17.12.2026. Original der bereits eingetragenen Titelfläche images/quad-makadi-bay/quad-makadi-bay-gruppe-1200-hero.jpg; dieselbe Aufnahme, per Bildvergleich 18.12.2026 geprüft (Korrelation 0,990). Titelfläche auf 5 Seiten, og:image auf 6 Seiten, Kachel/Bild auf 13 Seiten. |
+
 ## Eigenes YouTube-Video (6)
 
 | Datei | Quelle / Original | Lizenz | Hinweis |
