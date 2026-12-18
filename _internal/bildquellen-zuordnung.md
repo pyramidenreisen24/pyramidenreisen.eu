@@ -224,7 +224,7 @@ Spalten: Datei | Quelle | Lizenz | Hinweis
 | images/video/tmij-3wZ-dM.jpg |  | — | Vorschaubild des eigenen YouTube-Videos |
 | images/video/upNg8Jwz1b4.jpg |  | — | Vorschaubild des eigenen YouTube-Videos |
 
-## Ausschnitte und Kopien belegter Originale (17)
+## Ausschnitte und Kopien belegter Originale (18)
 
 Ausschnitt, Zuschnitt oder verkleinerte Kopie einer Datei aus den Abschnitten oben. Es gilt die Lizenz
 des Originals; die Quell-URL steht in der Zeile. Am 18.12.2026 per Bildvergleich ermittelt und am
@@ -249,9 +249,23 @@ Kontaktabzug paarweise gesichtet. Keine neuen Motive: dieselben Fotos, andere Da
 | images/sakkara-memphis-dahshur/hero.jpg | Ausschnitt/Kopie von images/sakkara-memphis-dahshur/sakkara-djoser.jpg — https://commons.wikimedia.org/wiki/File:Pyramid_of_Djoser_2010.jpg | CC BY-SA 3.0 (wie Original) | og:image auf 3 Seiten, sonst in Galerien/Kacheln auf 19 Seiten. Bildvergleich 18.12.2026: Korrelation 0,927 auf dem überlappenden Bereich, paarweise gesichtet. |
 | images/kairo-kloester/hero.jpg | Ausschnitt/Kopie von images/kairo-zwei-tage/hero.jpg — https://commons.wikimedia.org/wiki/File:Sphinx_and_pyramids_of_Giza_panorama.jpg | CC BY-SA 3.0 (wie Original) | og:image auf 3 Seiten, sonst in Galerien/Kacheln auf 13 Seiten. Bildvergleich 18.12.2026: Korrelation 1,000 auf dem überlappenden Bereich, paarweise gesichtet. |
 | images/luxor-zwei-tage/tal-der-koenige-luxor.jpg | Ausschnitt/Kopie von images/luxor-zwei-tage/tal-der-koenige.jpg — https://commons.wikimedia.org/wiki/File:Luxor_Valley_of_the_Kings_R01.jpg | CC BY-SA 4.0 (wie Original) | Seit 18.12.2026 neu aus dem Original in voller Auflösung (4822x3215, Marc Ryckaert) auf 1200x863 geschnitten und in derselben Datei abgelegt; die vorherige, unbelegte Aufnahme ist damit ersetzt (nur noch in der Commit-Historie). Titelfläche auf 3 Seiten, og:image auf 11 Seiten, Bild in Galerien und Kacheln auf 8 Seiten. |
+| images/el-gouna-stadtfuehrung/hero.jpg | Ausschnitt/Kopie von File:AbuTigMarina-ElGouna-Egypt.jpg — https://commons.wikimedia.org/wiki/File:AbuTigMarina-ElGouna-Egypt.jpg | CC BY-SA 3.0 | Seit 18.12.2026 neu aus dem Original (6149x1203) auf 1200x480 geschnitten; ersetzt die vorherige, unbelegte Lagunenaufnahme (nur noch in der Commit-Historie). Titelfläche und og:image auf 3 Seiten (de/en/ro), Alt-Texte auf die Marina umgestellt. |
 
 
-## OFFEN – Herkunft nicht belegt (72)
+## Montagen und Illustrationen (3)
+
+Keine Fotografien. Diese Dateien sind am Rechner gebaute Bilder und dürfen nirgends als Aufnahme des
+dargestellten Ereignisses beschrieben werden. In Alt-Texten und Bildunterschriften steht deshalb
+"Illustration" davor; am 18.12.2026 auf allen sechs Seiten nachgezogen, die das Bild als das Ereignis
+selbst beschrieben hatten (Ratgeber-Seiten de/en/fr/hu/ro/sv).
+
+| Datei | Quelle | Lizenz | Hinweis |
+|---|---|---|---|
+| images/eclipse-2027/sonnenfinsternis-luxor-2027-og.jpg | Montage, im Haus erstellt; Grundlage und Datum nicht dokumentiert | — | 1200x630, og:image auf 13 Seiten. Sonnenfinsternis über einem Tempel, kein Foto des Ereignisses vom 2. August 2027. |
+| images/eclipse-2027/sonnenfinsternis-luxor-2027.jpg | dieselbe Montage | — | Titel- und Promobild der Eclipse-Seiten, 690x460. |
+| images/eclipse-2027/sonnenfinsternis-luxor-2027.webp | dieselbe Montage als webp | — | wie oben. |
+
+## OFFEN – Herkunft nicht belegt (71)
 
 | Datei | Quelle / Original | Lizenz | Hinweis |
 |---|---|---|---|
@@ -272,7 +286,6 @@ Kontaktabzug paarweise gesichtet. Keine neuen Motive: dieselben Fotos, andere Da
 | images/dendera-tempel-hurghada/hero.jpg |  | — | Quelle noch nicht belegt |
 | images/el-gouna-stadtfuehrung/el-gouna-marina-nacht.jpg |  | — | Quelle noch nicht belegt |
 | images/el-gouna-stadtfuehrung/el-gouna-marina.jpg |  | — | Quelle noch nicht belegt |
-| images/el-gouna-stadtfuehrung/hero.jpg |  | — | Quelle noch nicht belegt |
 | images/fishing-hurghada/fishing-boot.jpg |  | — | Quelle noch nicht belegt |
 | images/fishing-hurghada/fishing-hero.jpg |  | — | Quelle noch nicht belegt |
 | images/geisterstadt-umm-al-huwaytat/hero.jpg |  | — | Quelle noch nicht belegt |
