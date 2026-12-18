@@ -287,17 +287,15 @@ selbst beschrieben hatten (Ratgeber-Seiten de/en/fr/hu/ro/sv).
 | images/eclipse-2027/sonnenfinsternis-luxor-2027.jpg | dieselbe Montage | — | Titel- und Promobild der Eclipse-Seiten, 690x460. |
 | images/eclipse-2027/sonnenfinsternis-luxor-2027.webp | dieselbe Montage als webp | — | wie oben. |
 
-## Eigene Marken- und Grafikdateien (5)
+## Eigene Marken- und Grafikdateien (1)
 
 Grafiken, die zum Projekt selbst gehören. Kein Foto, keine fremde Quelle, keine Lizenzfrage.
 
 | Datei | Quelle | Lizenz | Hinweis |
 |---|---|---|---|
 | images/brand/tuennes-reisen.png | eigenes Logo des Projekts | — | 480x211, Logo Tünnes Reisen. Steht als Logo im Kopf jeder Seite und dient auf 10 Seiten als og:image. Am 18.12.2026 ins Register aufgenommen. |
-| images/mahmya-eigene-fotos/mahmya-bucht-band.jpg | eigenes Kanalbild der Inhaberin: Titelbild des YouTube-Kanals "Tünnes Reisen" (@Hurghada.Marsa.Alam.Touren) | — (eigenes Bild) | 2048x339, unbearbeitet übernommen (nur neu komprimiert), 18.12.2026. Zeigt die Mahmya-Bucht: Strohhütten am Strand, weißer Sand mit Gästen, türkisfarbenes Wasser mit Booten. Band unter der Titelfläche von mahmya-insel-gruppentour-hurghada.html. |
-| images/mahmya-eigene-fotos/mahmya-bucht-band.webp | Kopie von images/mahmya-eigene-fotos/mahmya-bucht-band.jpg | — (eigenes Bild) | webp-Fassung derselben Datei. |
-| images/mahmya-eigene-fotos/mahmya-bucht-band-mobil.jpg | Ausschnitt von images/mahmya-eigene-fotos/mahmya-bucht-band.jpg (x=620..1120) | — (eigenes Bild) | 500x339 für schmale Bildschirme, damit Hütten, Strand und Wasser bei 390 px Breite lesbar bleiben; wird per media-Abfrage bis 700 px ausgeliefert. |
-| images/mahmya-eigene-fotos/mahmya-bucht-band-mobil.webp | Kopie von images/mahmya-eigene-fotos/mahmya-bucht-band-mobil.jpg | — (eigenes Bild) | webp-Fassung desselben Ausschnitts. |
+
+Am 18.12.2026 wurde das Titelbild ihres YouTube-Kanals (Tünnes Reisen, @Hurghada.Marsa.Alam.Touren) testweise als breites Band auf mahmya-insel-gruppentour-hurghada.html eingesetzt. Die Inhaberin hat es am selben Tag wegen zu geringer Bildqualität abgelehnt (die YouTube-Fassung ist nur 2048x339 bei rund 120 KB); Band und Dateien wurden wieder entfernt.
 
 ## OFFEN – Herkunft nicht belegt (70)
 
