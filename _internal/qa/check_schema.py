@@ -94,8 +94,12 @@ def check(path):
     for wp in webpage_nodes:
         for key in ('@id', 'url'):
             v = wp.get(key)
-            if v and canon and v.rstrip('/') != canon.rstrip('/'):
-                problems.append('WebPage %s is %s, canonical is %s' % (key, v, canon))
+            if v and canon:
+                # a #fragment on the page's own URL is a node id, not a different page
+                a = v.split('#')[0].rstrip('/')
+                b = canon.split('#')[0].rstrip('/')
+                if a != b:
+                    problems.append('WebPage %s is %s, canonical is %s' % (key, v, canon))
 
     # 3. Breadcrumbs
     if crumb_nodes and not re.search(r'<nav class="breadcrumbs"', html):
