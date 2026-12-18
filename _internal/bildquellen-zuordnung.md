@@ -164,7 +164,7 @@ Spalten: Datei | Quelle | Lizenz | Hinweis
 | images/parasailing-hurghada/parasailing-sonnenuntergang.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
 | images/parasailing-hurghada/parasailing-start.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
 
-## Eigene Aufnahme (21)
+## Eigene Aufnahme (55)
 
 | Datei | Quelle / Original | Lizenz | Hinweis |
 |---|---|---|---|
@@ -214,15 +214,18 @@ Spalten: Datei | Quelle | Lizenz | Hinweis
 | images/quad-makadi-bay/quad-makadi-bay-gruppe-1200.jpg | eigenes Foto der Inhaberin | — | Eigene Aufnahme der Inhaberin, 17.12.2026. Original der bereits eingetragenen Titelfläche images/quad-makadi-bay/quad-makadi-bay-gruppe-1200-hero.jpg; dieselbe Aufnahme, per Bildvergleich 18.12.2026 geprüft (Korrelation 0,990). Titelfläche auf 5 Seiten, og:image auf 6 Seiten, Kachel/Bild auf 13 Seiten. |
 | images/eigene-fotos/gizeh-pyramiden.jpg | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste, freigegeben am 18.12.2026 (Sprachnachricht 14:54) | — | 1600x655. Pyramiden von Gizeh, Besucher auf dem Plateau. Titelfläche und og:image von kairo-tagesausflug-marsa-alam.html (Ausschnitt 1200x504: gizeh-pyramiden-hero.jpg). |
 | images/eigene-fotos/kamelritt-strand.jpg | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste, freigegeben am 18.12.2026 (Sprachnachricht 14:54) | — | 2400x3200. Zwei Gäste auf geschmückten Kamelen am Strand; Gesicht eines Kindes im Hintergrund verpixelt, so abgestimmt. Noch nicht eingebaut. |
-| images/eigene-fotos/kairo-mohammed-ali-moschee.jpg | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste, freigegeben am 18.12.2026 (Sprachnachricht 14:54) | — | 1080x608. Muhammad-Ali-Moschee auf der Zitadelle. Noch nicht eingebaut. |
-| images/eigene-fotos/kairo-museum-statuengruppe.jpg | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste, freigegeben am 18.12.2026 (Sprachnachricht 14:54) | — | 720x1280. Drei sitzende Statuen im Museum, hochkant, kleine Auflösung. Noch nicht eingebaut. |
-| images/eigene-fotos/luxor-tempel-kolossale.jpg | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste, freigegeben am 18.12.2026 (Sprachnachricht 14:54) | — | 583x1280. Kolossalstatuen am Tempeleingang in Luxor, hochkant, kleinste Datei. Noch nicht eingebaut. |
-| images/eigene-fotos/nil-felucca-segel.jpg | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste, freigegeben am 18.12.2026 (Sprachnachricht 14:54) | — | 1080x810. Felucca unter Segel auf dem Nil. Noch nicht eingebaut. |
-| images/eigene-fotos/sahl-hasheesh-bucht.jpg | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste, freigegeben am 18.12.2026 (Sprachnachricht 14:54) | — | 899x1599. Resortbucht mit Sonnenschirmen und Steg, hochkant. Noch nicht eingebaut. |
-| images/eigene-fotos/sahl-hasheesh-strand.jpg | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste, freigegeben am 18.12.2026 (Sprachnachricht 14:54) | — | 744x1280. Leerer Strand mit Fußspuren, hochkant, kleine Auflösung. Noch nicht eingebaut. |
+| images/eigene-fotos/kairo-mohammed-ali-moschee.jpg | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste, freigegeben am 18.12.2026 (Sprachnachricht 14:54) | — | 1080x608. Muhammad-Ali-Moschee auf der Zitadelle. Seit 18.12.2026 in der Galerie von kairo-zwei-tage.html. |
+| images/eigene-fotos/kairo-museum-statuengruppe.jpg | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste, freigegeben am 18.12.2026 (Sprachnachricht 14:54) | — | 720x1280. Drei sitzende Statuen im Museum, hochkant, kleine Aufloesung. Seit 18.12.2026 eigene Bildkarte auf pyramidenausflug.html (Ausschnitt 3:4). |
+| images/eigene-fotos/luxor-tempel-kolossale.jpg | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste, freigegeben am 18.12.2026 (Sprachnachricht 14:54) | — | 583x1280. Kolossalstatuen am Tempeleingang in Luxor, hochkant, kleinste Datei. Seit 18.12.2026 eigene Bildkarte auf luxor-ausfluege-hurghada.html (Ausschnitt 3:4). |
+| images/eigene-fotos/nil-felucca-segel.jpg | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste, freigegeben am 18.12.2026 (Sprachnachricht 14:54) | — | 1080x810. Felucca unter Segel auf dem Nil. Seit 18.12.2026 in der Galerie von nilkreuzfahrt-5-tage.html. |
+| images/eigene-fotos/sahl-hasheesh-bucht.jpg | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste, freigegeben am 18.12.2026 (Sprachnachricht 14:54) | — | 899x1599. Resortbucht mit Sonnenschirmen und Steg, hochkant. Seit 18.12.2026 in der Galerie von sahl-hasheesh-ausfluege.html. |
+| images/eigene-fotos/sahl-hasheesh-strand.jpg | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste, freigegeben am 18.12.2026 (Sprachnachricht 14:54) | — | 744x1280. Leerer Strand mit Fussspuren, hochkant, kleine Aufloesung. Seit 18.12.2026 in der Galerie von sahl-hasheesh-ausfluege.html. |
 | images/eigene-fotos/strandcafe-feiertisch.jpg | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste, freigegeben am 18.12.2026 (Sprachnachricht 14:54) | — | 960x1280. Gedeckter Tisch mit Luftballons im Strandcafé, hochkant. Noch nicht eingebaut. |
 | images/eigene-fotos/tal-der-koenige-grabkorridor.jpg | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste, freigegeben am 18.12.2026 (Sprachnachricht 14:54) | — | 1080x813. Bemalter Grabkorridor mit Besuchern im Tal der Könige. Noch nicht eingebaut. |
-| images/eigene-fotos/transfer-vans.jpg | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste, freigegeben am 18.12.2026 (Sprachnachricht 14:54) | — | 720x417. Zwei weiße Hiace-Transporter auf dem Hotelvorplatz. Noch nicht eingebaut. |
+| images/eigene-fotos/transfer-vans.jpg | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste, freigegeben am 18.12.2026 (Sprachnachricht 14:54) | — | 720x417. Zwei weisse Hiace-Transporter auf dem Hotelvorplatz. Seit 18.12.2026 eigene Bildkarte auf transfer-hurghada.html. |
+| images/magawish-island-hurghada/hero-alt.jpg | eigene Aufnahme der Inhaberin, aus den Uploads ihrer Facebook-Seite, von ihr am 18.12.2026 um 15:33 zugeordnet und um 15:47 korrigiert | — | Holzschaukel am weißen Sandstrand von Magawish Island, 1600x1067. Seit 18.12.2026 als Ausschnitt 1200x480 die Titelfläche und das og:image der Magawish-Seiten de/fr/ro und (ab 18.12.2026 nachgezogen) auch en; die vorherige, unbelegte Aufnahme ist ersetzt. Ein eigenes Boots- oder Rifffoto der Inhaberin würde die Seite besser treffen - vorgemerkt, bis eines kommt. |
+| images/eigene-fotos/magawish-strandschaukel.jpg | eigene Aufnahme der Inhaberin, aus den Uploads ihrer Facebook-Seite, von ihr am 18.12.2026 um 15:33 zugeordnet und um 15:47 korrigiert | — | Original der Titelfläche oben, 1600x1067. |
+| images/eigene-fotos/abu-dabbab-bucht-luftaufnahme.jpg | eigene Aufnahme der Inhaberin, aus den Uploads ihrer Facebook-Seite, von ihr am 18.12.2026 um 15:33 zugeordnet und um 15:47 korrigiert | — | Luftaufnahme der Bucht von Abu Dabbab mit Liegen und Booten, 1220x786. Seit 18.12.2026 Bild in den Galerien von abu-dabbab-hurghada.html (de/en/ro). |
 
 ## Eigenes YouTube-Video (6)
 
@@ -288,7 +291,7 @@ Grafiken, die zum Projekt selbst gehören. Kein Foto, keine fremde Quelle, keine
 |---|---|---|---|
 | images/brand/tuennes-reisen.png | eigenes Logo des Projekts | — | 480x211, Logo Tünnes Reisen. Steht als Logo im Kopf jeder Seite und dient auf 10 Seiten als og:image. Am 18.12.2026 ins Register aufgenommen. |
 
-## OFFEN – Herkunft nicht belegt (71)
+## OFFEN – Herkunft nicht belegt (70)
 
 | Datei | Quelle / Original | Lizenz | Hinweis |
 |---|---|---|---|
@@ -321,7 +324,6 @@ Grafiken, die zum Projekt selbst gehören. Kein Foto, keine fremde Quelle, keine
 | images/hurghada-grand-aquarium/hero.jpg |  | — | Quelle noch nicht belegt |
 | images/kairo-ausflug-pyramiden-grand-museum/sphinx-gizeh.jpg |  | — | Quelle noch nicht belegt |
 | images/katamaran-el-gouna/hero.jpg |  | — | Quelle noch nicht belegt |
-| images/magawish-island-hurghada/hero-alt.jpg |  | — | Quelle noch nicht belegt |
 | images/magawish-island-hurghada/magawish-sonnenschirme.jpg |  | — | Quelle noch nicht belegt |
 | images/magawish-island-hurghada/magawish-steg-herz.jpg |  | — | Quelle noch nicht belegt |
 | images/mahmya-insel-hurghada/mahmya-strand-hurghada.jpg |  | — | Quelle noch nicht belegt; seit 17.12.2026 nicht mehr als Titelbild verwendet (ersetzt durch eigene Mahmya-Fotos), nur noch in Galerien/Kacheln |

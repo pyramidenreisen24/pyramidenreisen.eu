@@ -463,7 +463,12 @@ footer a{
  height:31px;
  }
 }
-.hero picture,.gallery picture{display:block}</style>
+.hero picture,.gallery picture{display:block}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.gallery figure{margin:0}
+.gallery img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:12px;display:block}
+.gallery figcaption{font-size:.82rem;color:#5a7a8c;margin-top:8px;line-height:1.45}
+</style>
 <link rel="stylesheet" href="/brand.css?v=20261216-min">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png">
@@ -559,6 +564,9 @@ gtag('js',new Date());gtag('config','G-KTVJSBFE71');
 </div>
 <div class="card">
 <p>Gehört zur Gruppe <a href="/kultur-geschichte-hurghada.html">Kultur & Geschichte</a>. Andere Kategorien in derselben Gruppe: <a href="/kairo-ausfluege-hurghada.html">Kairo-Ausflüge ab Hurghada</a> &middot; <a href="/kloester-und-tempel-hurghada.html">Klöster und Tempel ab Hurghada</a>.</p>
+
+<h2>Bilder</h2>
+<div class="gallery"><figure><picture><source srcset="/images/eigene-fotos/luxor-tempel-kolossale.webp" type="image/webp"><img src="/images/eigene-fotos/luxor-tempel-kolossale.jpg" width="583" height="1280" loading="lazy" decoding="async" alt="Kolossalstatuen am Eingang des Luxortempels"></picture><figcaption>Der Luxortempel: die Kolossalstatuen am Eingang zwischen den Säulen.</figcaption></figure></div>
 </div>
 </div>
 <footer class="tr-footer">
