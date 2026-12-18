@@ -159,9 +159,46 @@ def choose(page, pool, n=6):
             + sorted(rest, key=price_key))[:n]
 
 
+
+# Cards that must appear on specific pages even though the catalogue keeps them out of
+# the automatic selection ("strip": false). Agreed page by page, never site-wide.
+PROMOTE = {
+    '/amwaj-island-hurghada.html': ['/orange-bay-hurghada.html'],
+    '/eden-island-hurghada.html': ['/orange-bay-hurghada.html'],
+    '/glasbodenboot-hurghada.html': ['/orange-bay-hurghada.html'],
+    '/hula-hula-island-hurghada.html': ['/orange-bay-hurghada.html'],
+    '/magawish-island-hurghada.html': ['/orange-bay-hurghada.html'],
+    '/ozirea-island-hurghada.html': ['/orange-bay-hurghada.html'],
+    '/paradise-island-hurghada.html': ['/orange-bay-hurghada.html'],
+    '/submarine-magawish-hurghada.html': ['/orange-bay-hurghada.html'],
+    '/utopia-island-hurghada.html': ['/orange-bay-hurghada.html'],
+    '/waves-island-hurghada.html': ['/orange-bay-hurghada.html'],
+    '/white-island-hurghada.html': ['/orange-bay-hurghada.html'],
+    '/delfin-tour.html': ['/orange-bay-hurghada.html'],
+    '/giftun-speedboot.html': ['/orange-bay-hurghada.html'],
+    '/delfin-speedboot-hurghada.html': ['/orange-bay-hurghada.html'],
+    '/en/amwaj-island-hurghada.html': ['/en/orange-bay-hurghada.html'],
+    '/en/eden-island-hurghada.html': ['/en/orange-bay-hurghada.html'],
+    '/en/glasbodenboot-hurghada.html': ['/en/orange-bay-hurghada.html'],
+    '/en/hula-hula-island-hurghada.html': ['/en/orange-bay-hurghada.html'],
+    '/en/magawish-island-hurghada.html': ['/en/orange-bay-hurghada.html'],
+    '/en/ozirea-island-hurghada.html': ['/en/orange-bay-hurghada.html'],
+    '/en/paradise-island-hurghada.html': ['/en/orange-bay-hurghada.html'],
+    '/en/submarine-magawish-hurghada.html': ['/en/orange-bay-hurghada.html'],
+    '/en/utopia-island-hurghada.html': ['/en/orange-bay-hurghada.html'],
+    '/en/waves-island-hurghada.html': ['/en/orange-bay-hurghada.html'],
+    '/en/white-island-hurghada.html': ['/en/orange-bay-hurghada.html'],
+    '/en/dolphin-tour-hurghada.html': ['/en/orange-bay-hurghada.html'],
+}
+
 def block(page, lang, pool, pics):
     cards = []
-    for t in choose(page, pool):
+    picked = choose(page, pool)
+    forced = [t for t in pool if t['href'] in PROMOTE.get(page, [])]
+    if forced:
+        seen = {t['href'] for t in forced}
+        picked = forced + [t for t in picked if t['href'] not in seen]
+    for t in picked[:6]:
         if t['href'] not in pics:
             continue
         cards.append('<a class="xsell-card" href="%s">%s<div class="xsell-b"><h3>%s</h3>'
