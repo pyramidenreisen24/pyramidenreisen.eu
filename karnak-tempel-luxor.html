@@ -562,6 +562,15 @@ footer a{
 .planner-msg{margin-top:16px;padding:14px;background:#f4f8fc;border:1px dashed #b9d8ec;border-radius:10px;white-space:pre-wrap;font-size:14px;color:#12324f}
 @media(max-width:600px){.attr-facts{grid-template-columns:repeat(2,1fr)}.planner-fields{grid-template-columns:1fr}}
 
+.yt-embed{width:100%;max-width:560px;margin:0 auto}
+.yt-facade{position:relative;display:block;margin:0;border-radius:14px;overflow:hidden;background:#000;cursor:pointer}
+.yt-facade img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.yt-facade .yt-play{position:absolute;inset:0;display:grid;place-items:center;background:rgba(2,62,138,.18);transition:background .15s}
+.yt-facade:hover .yt-play{background:rgba(2,62,138,.28)}
+.yt-facade .yt-play i{width:74px;height:74px;border-radius:50%;background:#ff0000;position:relative;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.yt-facade .yt-play i::after{content:"";position:absolute;left:28px;top:22px;border-style:solid;border-width:15px 0 15px 24px;border-color:transparent transparent transparent #fff}
+.yt-facade iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
+@media(max-width:640px){.yt-embed{max-width:100%}}
 </style>
 <meta property="og:image" content="https://pyramidenreisen.eu/images/luxor-zwei-tage/karnak-tempel-hero.jpg">
 <meta property="og:image:width" content="1200">
@@ -650,6 +659,11 @@ footer a{
 </div>
 </div>
 
+<div class="card">
+<h2>Die Säulenhalle von Karnak</h2>
+<div class="yt-embed"><a class="yt-facade" data-id="nGJAxAdJvJc" data-title="Die Säulenhalle von Karnak" href="https://www.youtube.com/watch?v=nGJAxAdJvJc" target="_blank" rel="noopener"><img src="/images/video/nGJAxAdJvJc.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Die Säulenhalle von Karnak"><span class="yt-play"><i></i></span></a></div>
+</div>
+
 <div class="card faq">
 <h2>Häufige Fragen</h2>
 <details><summary>Was kostet der Eintritt in den Karnak-Tempel?</summary><p>600 EGP für Erwachsene und 300 EGP für Studenten mit gültigem Ausweis, Stand Dezember 2026. Bei unseren Luxor-Touren ist der Eintritt im Tourpreis enthalten.</p></details>
@@ -675,5 +689,8 @@ footer a{
 </footer>
 
 <script src="/assets/sight-planner.js?v=20261219" defer></script>
+<script>
+document.addEventListener('click',function(e){var a=e.target.closest('.yt-facade');if(!a||a.dataset.loaded)return;e.preventDefault();var id=a.getAttribute('data-id');var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=a.getAttribute('data-title')||'Video';f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';f.allowFullscreen=true;f.loading='lazy';a.dataset.loaded='1';a.innerHTML='';a.appendChild(f);});
+</script>
 </body>
 </html>
