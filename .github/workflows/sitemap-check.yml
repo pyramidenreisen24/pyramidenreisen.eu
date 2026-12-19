@@ -11,4 +11,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: sitemap.xml must parse and end with </urlset>
-        run: python3 _internal/qa/check_sitemap.py sitemap.xml
+        run: python3 .github/scripts/check_sitemap.py sitemap.xml
