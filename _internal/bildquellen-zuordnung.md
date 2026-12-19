@@ -164,7 +164,7 @@ Spalten: Datei | Quelle | Lizenz | Hinweis
 | images/parasailing-hurghada/parasailing-sonnenuntergang.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
 | images/parasailing-hurghada/parasailing-start.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
 
-## Eigene Aufnahme (55)
+## Eigene Aufnahme (65)
 
 | Datei | Quelle / Original | Lizenz | Hinweis |
 |---|---|---|---|
@@ -226,6 +226,17 @@ Spalten: Datei | Quelle | Lizenz | Hinweis
 | images/magawish-island-hurghada/hero-alt.jpg | eigene Aufnahme der Inhaberin, aus den Uploads ihrer Facebook-Seite, von ihr am 18.12.2026 um 15:33 zugeordnet und um 15:47 korrigiert | — | Holzschaukel am weißen Sandstrand von Magawish Island, 1600x1067. Seit 18.12.2026 als Ausschnitt 1200x480 die Titelfläche und das og:image der Magawish-Seiten de/fr/ro und (ab 18.12.2026 nachgezogen) auch en; die vorherige, unbelegte Aufnahme ist ersetzt. Ein eigenes Boots- oder Rifffoto der Inhaberin würde die Seite besser treffen - vorgemerkt, bis eines kommt. |
 | images/eigene-fotos/magawish-strandschaukel.jpg | eigene Aufnahme der Inhaberin, aus den Uploads ihrer Facebook-Seite, von ihr am 18.12.2026 um 15:33 zugeordnet und um 15:47 korrigiert | — | Original der Titelfläche oben, 1600x1067. |
 | images/eigene-fotos/abu-dabbab-bucht-luftaufnahme.jpg | eigene Aufnahme der Inhaberin, aus den Uploads ihrer Facebook-Seite, von ihr am 18.12.2026 um 15:33 zugeordnet und um 15:47 korrigiert | — | Luftaufnahme der Bucht von Abu Dabbab mit Liegen und Booten, 1220x786. Seit 18.12.2026 Bild in den Galerien von abu-dabbab-hurghada.html (de/en/ro). |
+
+| images/private-boot-hurghada/private-boot-deck-hero.jpg | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste (Luxe Tours Egypt), freigegeben am 19.12.2026 | — | 1200x480, Titelfläche auf private-boot-hurghada.html, en/private-boot-hurghada.html, ro/excursie-privata-cu-barca-hurghada.html und private-bootstouren-hurghada.html. Deck eines privaten Bootes mit Liegefläche, dahinter das offene Meer. |
+| images/private-boot-hurghada/private-boot-deck-hero.webp | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste (Luxe Tours Egypt), freigegeben am 19.12.2026 | — | webp-Fassung derselben Datei. |
+| images/quad-safari-marsa-alam/quad-wueste-hero.jpg | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste (Luxe Tours Egypt), freigegeben am 19.12.2026 | — | 1200x480, Titelfläche auf quad-safari-marsa-alam.html und en/quad-safari-marsa-alam.html. Quadfahrer in der Wüste; keine Landmarke im Bild, der Ort ist am Foto nicht ablesbar. |
+| images/quad-safari-marsa-alam/quad-wueste-hero.webp | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste (Luxe Tours Egypt), freigegeben am 19.12.2026 | — | webp-Fassung derselben Datei. |
+| images/quad-safari-marsa-alam/quad-sonnenuntergang-hero.jpg | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste (Luxe Tours Egypt), freigegeben am 19.12.2026 | — | 1200x480, Titelfläche auf sunset-quad-safari-marsa-alam.html und en/sunset-quad-safari-marsa-alam.html. Quads in der Wüste, anderer Ausschnitt desselben Fotos; zeigt Tageslicht, keinen Sonnenuntergang. |
+| images/quad-safari-marsa-alam/quad-sonnenuntergang-hero.webp | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste (Luxe Tours Egypt), freigegeben am 19.12.2026 | — | webp-Fassung derselben Datei. |
+| images/dolphin-house/delfin-hero.jpg | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste (Luxe Tours Egypt), freigegeben am 19.12.2026 | — | 1200x480, Titelfläche auf dolphin-house-marsa-alam.html und en/dolphin-house-marsa-alam.html. Delfine an der Wasseroberfläche. |
+| images/dolphin-house/delfin-hero.webp | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste (Luxe Tours Egypt), freigegeben am 19.12.2026 | — | webp-Fassung derselben Datei. |
+| images/giftun-speedboot/speedboot-giftun-hero.jpg | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste (Luxe Tours Egypt), freigegeben am 19.12.2026 | — | 1200x480, Titelfläche auf en/giftun-speedboat.html. Zwei Außenborder eines Speedboots über türkisfarbenem Wasser. |
+| images/giftun-speedboot/speedboot-giftun-hero.webp | eigene Aufnahme der Inhaberin, aus ihrer TripAdvisor-Liste (Luxe Tours Egypt), freigegeben am 19.12.2026 | — | webp-Fassung derselben Datei. |
 
 ## Eigenes YouTube-Video (6)
 
