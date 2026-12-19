@@ -135,7 +135,7 @@ Spalten: Datei | Quelle | Lizenz | Hinweis
 | images/eden-island-hurghada/eden-welcome.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
 | images/fishing-hurghada/fishing-fang.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
 | images/fishing-hurghada/fishing-gruppe.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
-| images/fishing-hurghada/fishing-kinder.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
+| images/fishing-hurghada/fishing-kinder.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers; Gesichter der beiden Kinder mit Herz überdeckt (Vorgabe der Inhaberin, 19.12.2026) |
 | images/fishing-hurghada/fishing-schwertfisch.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
 | images/fishing-hurghada/fishing-thunfisch.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
 | images/hula-hula-island-hurghada/hula-hula-island-hurghada.jpg |  | — | Luxreisen, mit Erlaubnis des Inhabers |
