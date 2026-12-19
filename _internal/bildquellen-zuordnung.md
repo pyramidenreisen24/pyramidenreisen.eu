@@ -6,7 +6,7 @@ wird von GitHub Pages nicht ausgeliefert und ist von keiner Seite verlinkt.
 Spalten: Datei | Quelle | Lizenz | Hinweis
 
 
-## Wikimedia Commons (101)
+## Wikimedia Commons (102)
 
 | Datei | Quelle / Original | Lizenz | Hinweis |
 |---|---|---|---|
@@ -29,6 +29,7 @@ Spalten: Datei | Quelle | Lizenz | Hinweis
 | images/el-gouna-stadtfuehrung/el-gouna-strand.jpg | https://commons.wikimedia.org/wiki/File:El_Gouna_R14.jpg | CC BY 3.0 |  |
 | images/el-gouna-stadtfuehrung/el-gouna-turtle-house.jpg | https://commons.wikimedia.org/wiki/File:El_Gouna_Turtle_House_R01.jpg | CC BY 3.0 |  |
 | images/glasbodenboot-hurghada/hero.jpg | https://commons.wikimedia.org/wiki/File:Hurghada_boat_trip_-_panoramio_(12).jpg | CC BY 3.0 | Ausschnitt (2,5:1) aus der Originaldatei |
+| images/dendera-tempel-hurghada/hero.jpg | https://commons.wikimedia.org/wiki/File:26935-_Towering_Hathor_columns_in_the_hypostyle_hall_at_Dendera.jpg | CC BY-SA 2.0 | Foto: Panegyrics of Granovetter; Ausschnitt (2,5:1) aus der Originaldatei; die webp-Fassung ist dieselbe Datei. Seit 19.12.2026 Titelfläche auf dendera-tempel-hurghada.html, en/dendera-tempel-hurghada.html und ro/excursie-templul-dendera.html; davor stand hier ein Bild mit unbelegter Herkunft. |
 | images/kairo-alexandria/alexandria-aussicht.jpg | https://commons.wikimedia.org/wiki/File:A_view_of_Alexandria_from_the_Citadel_of_Qaitbay.jpg | CC BY-SA 4.0 |  |
 | images/kairo-alexandria/alexandria-bibliothek.jpg | https://commons.wikimedia.org/wiki/File:Bibliotiqa_Alexandria_9_edited.jpg | CC BY-SA 4.0 |  |
 | images/kairo-alexandria/alexandria-pompeius-saeule.jpg | https://commons.wikimedia.org/wiki/File:Pompey&#x27;s_Pillar_(Archaeological_site_in_Alexandria_2017)_,_photo_by_Hatem_moushir_2.jpg | CC BY-SA 4.0 |  |
@@ -306,7 +307,7 @@ Grafiken, die zum Projekt selbst gehören. Kein Foto, keine fremde Quelle, keine
 
 Am 18.12.2026 wurde das Titelbild ihres YouTube-Kanals (Tünnes Reisen, @Hurghada.Marsa.Alam.Touren) testweise als breites Band auf mahmya-insel-gruppentour-hurghada.html eingesetzt. Die Inhaberin hat es am selben Tag wegen zu geringer Bildqualität abgelehnt (die YouTube-Fassung ist nur 2048x339 bei rund 120 KB); Band und Dateien wurden wieder entfernt.
 
-## OFFEN – Herkunft nicht belegt (70)
+## OFFEN – Herkunft nicht belegt (69)
 
 | Datei | Quelle / Original | Lizenz | Hinweis |
 |---|---|---|---|
@@ -324,7 +325,6 @@ Am 18.12.2026 wurde das Titelbild ihres YouTube-Kanals (Tünnes Reisen, @Hurghad
 | images/dendera-tempel-hurghada/dendera-deckenrelief.jpg |  | — | Quelle noch nicht belegt |
 | images/dendera-tempel-hurghada/dendera-hathor-kapitell.jpg |  | — | Quelle noch nicht belegt |
 | images/dendera-tempel-hurghada/dendera-wandrelief.jpg |  | — | Quelle noch nicht belegt |
-| images/dendera-tempel-hurghada/hero.jpg |  | — | Quelle noch nicht belegt |
 | images/el-gouna-stadtfuehrung/el-gouna-marina-nacht.jpg |  | — | Quelle noch nicht belegt |
 | images/el-gouna-stadtfuehrung/el-gouna-marina.jpg |  | — | Quelle noch nicht belegt |
 | images/fishing-hurghada/fishing-boot.jpg |  | — | Quelle noch nicht belegt |
