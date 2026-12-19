@@ -21,6 +21,7 @@
     }
     var el = document.getElementById('tr-consent');
     if (el && el.parentNode) { el.parentNode.removeChild(el); }
+    liftBubble(false);
   }
 
   function build() {
@@ -57,6 +58,27 @@
     wrap.appendChild(btns);
     bar.appendChild(wrap);
     document.body.appendChild(bar);
+    liftBubble(true, bar);
+  }
+
+  /* The bar sits at the bottom with a very high z-index and covers the
+     floating WhatsApp bubble, which is the page's main contact route. Lift the
+     bubble above the bar and clear of it while the bar is open. */
+  function liftBubble(up, bar) {
+    var bubbles = document.querySelectorAll('.whatsapp-button');
+    if (!bubbles.length) { return; }
+    var h = up && bar ? (bar.offsetHeight || 0) : 0;
+    for (var i = 0; i < bubbles.length; i++) {
+      var b = bubbles[i];
+      if (!b.dataset.trBaseBottom) { b.dataset.trBaseBottom = b.style.bottom || ''; }
+      if (up) {
+        b.style.zIndex = '2147483001';
+        b.style.bottom = (h + 26) + 'px';
+      } else {
+        b.style.zIndex = '';
+        b.style.bottom = b.dataset.trBaseBottom;
+      }
+    }
   }
 
   window.trConsentReset = function () {
