@@ -597,6 +597,11 @@ gtag('js',new Date());gtag('config','G-KTVJSBFE71');
 </div>
 </div>
 <div class="card">
+<h2>Video: Luxor mit Karnak-Tempel, Luxor-Tempel und Felukke</h2>
+<div class="yt-embed"><a class="yt-facade" data-id="8qmPcBNTwxs" data-title="Luxor Ausflug ab Hurghada: Karnak-Tempel, Luxor-Tempel und Felukke am Nil" href="https://www.youtube.com/watch?v=8qmPcBNTwxs" target="_blank" rel="noopener"><img src="/images/video/8qmPcBNTwxs.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Luxor Ausflug ab Hurghada: Karnak-Tempel, Luxor-Tempel und Felukke am Nil"><span class="yt-play"><i></i></span></a></div>
+</div>
+
+<div class="card">
 <p>Gehört zur Gruppe <a href="/kultur-geschichte-hurghada.html">Kultur & Geschichte</a>. Andere Kategorien in derselben Gruppe: <a href="/kairo-ausfluege-hurghada.html">Kairo-Ausflüge ab Hurghada</a> &middot; <a href="/kloester-und-tempel-hurghada.html">Klöster und Tempel ab Hurghada</a>.</p>
 
 <h2>Bilder</h2>
@@ -626,7 +631,27 @@ gtag('js',new Date());gtag('config','G-KTVJSBFE71');
 .familie .fam-ladder li{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid #e3ecf5;padding:8px 0;font-size:.98rem;color:#12324f}
 .familie .fam-ladder b{color:#0b3a5a;white-space:nowrap}
 .familie p.fam-more{font-size:.92rem;color:#4a6b88;margin:6px 0 0}
+.yt-embed{width:100%;max-width:560px;margin:0 auto}
+.yt-facade{position:relative;display:block;margin:0;border-radius:14px;overflow:hidden;background:#000;cursor:pointer}
+.yt-facade img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.yt-facade .yt-play{position:absolute;inset:0;display:grid;place-items:center;background:rgba(2,62,138,.18);transition:background .15s}
+.yt-facade:hover .yt-play{background:rgba(2,62,138,.28)}
+.yt-facade .yt-play i{width:74px;height:74px;border-radius:50%;background:#ff0000;position:relative;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.yt-facade .yt-play i::after{content:"";position:absolute;left:28px;top:22px;border-style:solid;border-width:15px 0 15px 24px;border-color:transparent transparent transparent #fff}
+.yt-facade iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
 </style>
 </div>
+<script>
+document.addEventListener('click',function(e){
+  var a=e.target.closest('.yt-facade'); if(!a||a.dataset.loaded) return;
+  e.preventDefault(); var id=a.getAttribute('data-id');
+  var f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';
+  f.title=a.getAttribute('data-title')||'Video';
+  f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+  f.allowFullscreen=true; f.loading='lazy';
+  a.dataset.loaded='1'; a.innerHTML=''; a.appendChild(f);
+});
+</script>
 </body>
 </html>
