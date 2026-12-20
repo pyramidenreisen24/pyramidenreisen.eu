@@ -618,14 +618,14 @@ footer a{
 .tcard-b p{margin:0;color:#4a6b88;font-size:.9rem}
 .tcard-badge{display:inline-block;background:#e8f4fb;color:#023e8a;border-radius:999px;padding:2px 9px;font-size:11px;font-weight:700;margin:0 0 8px}
 table.prakt{width:100%;border-collapse:collapse;font-size:.92rem;margin:10px 0 0}
-table.prakt th{text-align:left;padding:8px 10px;border-bottom:1px solid #e3ecf5;color:#0b3a5a;white-space:nowrap;vertical-align:top}
+table.prakt th{text-align:left;padding:8px 10px;border-bottom:1px solid #e3ecf5;color:#0b3a5a;white-space:nowrap;vertical-align:top;font-size:.85rem;text-transform:uppercase;letter-spacing:.03em}
 table.prakt td{padding:8px 10px;border-bottom:1px solid #e3ecf5;color:#24384a;vertical-align:top}
 .smallnote{font-size:.85rem;color:#5a7a8c;line-height:1.6;margin:10px 0 0}
 .familie .fam-ladder{list-style:none;padding:0;margin:14px 0 10px;display:grid;gap:0;max-width:460px}
 .familie .fam-ladder li{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid #e3ecf5;padding:8px 0;font-size:.98rem;color:#12324f}
 .familie .fam-ladder b{color:#0b3a5a;white-space:nowrap}
 .fam-more{font-size:.92rem;color:#4a6b88;margin:6px 0 0}
-@media(max-width:640px){.facts{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.facts{grid-template-columns:repeat(2,1fr)}.praktwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}table.prakt{min-width:0}table.prakt thead{display:none}table.prakt tbody,table.prakt tr,table.prakt td{display:block;width:100%}table.prakt tr{border-bottom:1px solid #e3ecf5;padding:8px 0}table.prakt td{border:0;padding:3px 0}table.prakt td:before{content:attr(data-label) ': ';font-weight:700;color:#0b3a5a}}
 </style>
 <link rel="stylesheet" href="/brand.css?v=20261216-min">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -680,7 +680,7 @@ table.prakt td{padding:8px 10px;border-bottom:1px solid #e3ecf5;color:#24384a;ve
 
 <div class="card">
 <h2>The trips compared</h2>
-<table class="prakt"><tbody><tr><td>Quad safari in the morning</td><td>€35</td><td>3 hrs</td><td>quad, self-driven</td><td>the desert in the morning</td></tr><tr><td>Sunset with the quad</td><td>€51</td><td>7 hrs</td><td>quad, self-driven</td><td>sunset between the mountains</td></tr><tr><td>Jeep safari</td><td>€52</td><td>7 hrs</td><td>Toyota 4x4</td><td>the desert without driving yourself</td></tr><tr><td>Camel ride</td><td>€26</td><td>1 hr</td><td>camel</td><td>the shortest trip</td></tr><tr><td>Wadi El Gemal</td><td>€52</td><td>8 hrs</td><td>4x4</td><td>reef and desert in one day</td></tr><tr><td>Wadi El Gemal private</td><td>€132</td><td>1 day</td><td>private Land Cruiser</td><td>your own pace, your own guide</td></tr></tbody></table>
+<div class="praktwrap"><table class="prakt"><thead><tr><th>Tour</th><th>Price</th><th>Duration</th><th>How you get there</th><th>What stands out</th></tr></thead><tbody><tr><td data-label="Tour">Quad safari in the morning</td><td data-label="Price">€35</td><td data-label="Duration">3 hrs</td><td data-label="How you get there">quad, self-driven</td><td data-label="What stands out">the desert in the morning</td></tr><tr><td data-label="Tour">Sunset with the quad</td><td data-label="Price">€51</td><td data-label="Duration">7 hrs</td><td data-label="How you get there">quad, self-driven</td><td data-label="What stands out">sunset between the mountains</td></tr><tr><td data-label="Tour">Jeep safari</td><td data-label="Price">€52</td><td data-label="Duration">7 hrs</td><td data-label="How you get there">Toyota 4x4</td><td data-label="What stands out">the desert without driving yourself</td></tr><tr><td data-label="Tour">Camel ride</td><td data-label="Price">€26</td><td data-label="Duration">1 hr</td><td data-label="How you get there">camel</td><td data-label="What stands out">the shortest trip</td></tr><tr><td data-label="Tour">Wadi El Gemal</td><td data-label="Price">€52</td><td data-label="Duration">8 hrs</td><td data-label="How you get there">4x4</td><td data-label="What stands out">reef and desert in one day</td></tr><tr><td data-label="Tour">Wadi El Gemal private</td><td data-label="Price">€132</td><td data-label="Duration">1 day</td><td data-label="How you get there">private Land Cruiser</td><td data-label="What stands out">your own pace, your own guide</td></tr></tbody></table></div>
 <p class="smallnote">Prices per person from, as given on each tour page. Children up to 4 free, from 5 half price.</p>
 </div>
 

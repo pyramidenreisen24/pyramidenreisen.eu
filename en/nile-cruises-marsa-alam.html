@@ -600,14 +600,14 @@ footer a{
 .tcard-b p{margin:0;color:#4a6b88;font-size:.9rem}
 .tcard-badge{display:inline-block;background:#e8f4fb;color:#023e8a;border-radius:999px;padding:2px 9px;font-size:11px;font-weight:700;margin:0 0 8px}
 table.prakt{width:100%;border-collapse:collapse;font-size:.92rem;margin:10px 0 0}
-table.prakt th{text-align:left;padding:8px 10px;border-bottom:1px solid #e3ecf5;color:#0b3a5a;white-space:nowrap;vertical-align:top}
+table.prakt th{text-align:left;padding:8px 10px;border-bottom:1px solid #e3ecf5;color:#0b3a5a;white-space:nowrap;vertical-align:top;font-size:.85rem;text-transform:uppercase;letter-spacing:.03em}
 table.prakt td{padding:8px 10px;border-bottom:1px solid #e3ecf5;color:#24384a;vertical-align:top}
 .smallnote{font-size:.85rem;color:#5a7a8c;line-height:1.6;margin:10px 0 0}
 .familie .fam-ladder{list-style:none;padding:0;margin:14px 0 10px;display:grid;gap:0;max-width:460px}
 .familie .fam-ladder li{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid #e3ecf5;padding:8px 0;font-size:.98rem;color:#12324f}
 .familie .fam-ladder b{color:#0b3a5a;white-space:nowrap}
 .fam-more{font-size:.92rem;color:#4a6b88;margin:6px 0 0}
-@media(max-width:640px){.facts{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.facts{grid-template-columns:repeat(2,1fr)}.praktwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}table.prakt{min-width:0}table.prakt thead{display:none}table.prakt tbody,table.prakt tr,table.prakt td{display:block;width:100%}table.prakt tr{border-bottom:1px solid #e3ecf5;padding:8px 0}table.prakt td{border:0;padding:3px 0}table.prakt td:before{content:attr(data-label) ': ';font-weight:700;color:#0b3a5a}}
 </style>
 <link rel="stylesheet" href="/brand.css?v=20261216-min">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -662,7 +662,7 @@ table.prakt td{padding:8px 10px;border-bottom:1px solid #e3ecf5;color:#24384a;ve
 
 <div class="card">
 <h2>The sailings compared</h2>
-<table class="prakt"><tbody><tr><td>Two days with Abu Simbel</td><td>€352</td><td>2 days, 1 night</td><td>Edfu, Kom Ombo, Abu Simbel</td><td>on site, no deposit</td></tr><tr><td>Four days, three nights</td><td>€660</td><td>4 days, 3 nights</td><td>Aswan to Luxor</td><td>on site, no deposit</td></tr><tr><td>Five days, four nights</td><td>€616</td><td>5 days, 4 nights</td><td>Luxor to Aswan</td><td>100 $ deposit with the partner</td></tr></tbody></table>
+<div class="praktwrap"><table class="prakt"><thead><tr><th>Sailing</th><th>Price</th><th>Duration</th><th>Route</th><th>Payment</th></tr></thead><tbody><tr><td data-label="Sailing">Two days with Abu Simbel</td><td data-label="Price">€352</td><td data-label="Duration">2 days, 1 night</td><td data-label="Route">Edfu, Kom Ombo, Abu Simbel</td><td data-label="Payment">on site, no deposit</td></tr><tr><td data-label="Sailing">Four days, three nights</td><td data-label="Price">€660</td><td data-label="Duration">4 days, 3 nights</td><td data-label="Route">Aswan to Luxor</td><td data-label="Payment">on site, no deposit</td></tr><tr><td data-label="Sailing">Five days, four nights</td><td data-label="Price">€616</td><td data-label="Duration">5 days, 4 nights</td><td data-label="Route">Luxor to Aswan</td><td data-label="Payment">100 $ deposit with the partner</td></tr></tbody></table></div>
 <p class="smallnote">Prices per person from, as given on each tour page. The exact price depends on cabin and season and comes with the confirmation. The entrance fees for the temples in the itinerary are included.</p>
 </div>
 
