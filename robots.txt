@@ -2,4 +2,3 @@ User-agent: *
 Allow: /
 
 Sitemap: https://pyramidenreisen.eu/sitemap.xml
-Sitemap: https://pyramidenreisen.eu/sitemap-index.xml
