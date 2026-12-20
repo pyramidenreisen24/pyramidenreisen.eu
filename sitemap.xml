@@ -305,8 +305,6 @@
 <url><loc>https://pyramidenreisen.eu/ro/excursie-barca-rapida-delfini-hurghada.html</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://pyramidenreisen.eu/ro/excursie-privata-snorkeling-barca-rapida-orange-bay.html</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://pyramidenreisen.eu/ro/tur-cu-barca-rapida-la-insule-hurghada.html</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-<url><loc>https://pyramidenreisen.eu/ro/tur-mahmya-cu-barca-rapida.html</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-<url><loc>https://pyramidenreisen.eu/ro/excursie-mahmya-ghid-complet.html</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://pyramidenreisen.eu/ro/tur-cu-barca-rapida-hurghada.html</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://pyramidenreisen.eu/ro/safari-cu-atv-hurghada-2027.html</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://pyramidenreisen.eu/ro/croaziera-nil-5-zile-luxor-assuan.html</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -318,7 +316,6 @@
 <url><loc>https://pyramidenreisen.eu/ro/excursii-din-sahl-hasheesh.html</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://pyramidenreisen.eu/ro/excursii-din-soma-bay.html</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://pyramidenreisen.eu/ro/excursii-din-marsa-alam.html</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-<url><loc>https://pyramidenreisen.eu/ro/insule-si-bancuri-de-nisip-hurghada.html</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://pyramidenreisen.eu/ro/excursii-de-snorkeling-hurghada.html</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://pyramidenreisen.eu/ro/excursii-private-cu-barca-hurghada.html</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://pyramidenreisen.eu/ro/excursie-insula-mahmya-hurghada.html</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -368,7 +365,6 @@
 <url><loc>https://pyramidenreisen.eu/ro/ghiduri/</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
 <url><loc>https://pyramidenreisen.eu/ro/ghiduri/insula-white-hurghada-banc-de-nisip.html</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
 <url><loc>https://pyramidenreisen.eu/en/guides/white-island-hurghada-sandbank.html</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
-
 <url><loc>https://pyramidenreisen.eu/fr/ile-de-mahmya-hurghada.html</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
 <url><loc>https://pyramidenreisen.eu/fr/excursion-louxor-hurghada.html</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
 <url><loc>https://pyramidenreisen.eu/hu/</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
@@ -394,44 +390,40 @@
 <url><loc>https://pyramidenreisen.eu/sv/batutflykter-hurghada.html</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
 <url><loc>https://pyramidenreisen.eu/sv/jeepsafari-hurghada.html</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
 <url><loc>https://pyramidenreisen.eu/sv/okensafari-hurghada.html</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
-  <url>
+<url>
     <loc>https://pyramidenreisen.eu/en/all-pages.html</loc>
     <lastmod>2026-12-17</lastmod>
   </url>
-  <url>
+<url>
     <loc>https://pyramidenreisen.eu/ro/toate-paginile.html</loc>
     <lastmod>2026-12-17</lastmod>
   </url>
-  <url>
+<url>
     <loc>https://pyramidenreisen.eu/fr/toutes-les-pages.html</loc>
     <lastmod>2026-12-17</lastmod>
   </url>
-  <url>
+<url>
     <loc>https://pyramidenreisen.eu/hu/osszes-oldal.html</loc>
     <lastmod>2026-12-17</lastmod>
   </url>
-  <url>
+<url>
     <loc>https://pyramidenreisen.eu/sv/alla-sidor.html</loc>
     <lastmod>2026-12-17</lastmod>
   </url>
-  <url>
+<url>
     <loc>https://pyramidenreisen.eu/ro/transfer-hurghada.html</loc>
     <lastmod>2026-12-17</lastmod>
   </url>
-  <url>
+<url>
     <loc>https://pyramidenreisen.eu/ro/despre-noi.html</loc>
     <lastmod>2026-12-17</lastmod>
   </url>
-  <url>
+<url>
     <loc>https://pyramidenreisen.eu/ro/hurghada-din-germania.html</loc>
     <lastmod>2026-12-17</lastmod>
   </url>
-  <url>
+<url>
     <loc>https://pyramidenreisen.eu/ro/hurghada-din-austria.html</loc>
-    <lastmod>2026-12-17</lastmod>
-  </url>
-  <url>
-    <loc>https://pyramidenreisen.eu/ro/excursie-grup-insula-mahmya-hurghada.html</loc>
     <lastmod>2026-12-17</lastmod>
   </url>
 <url><loc>https://pyramidenreisen.eu/assuan-und-abu-simbel-von-hurghada.html</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority></url>
