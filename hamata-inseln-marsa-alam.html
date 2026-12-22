@@ -261,6 +261,35 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <p>Der Ausflug dauert <b>8 Stunden</b> und startet am Hafen Hamata. Von Marsa Alam fahren Sie gut eine Stunde dorthin, die Abholung ist entsprechend früh.</p>
 <p>Weil die Inseln im Nationalpark liegen, ist das Wasser hier ruhiger und die Riffe weniger befahren als vor Hurghada. Für Schnorchler ohne viel Erfahrung ist das angenehm: Sie gehen vom Boot ins Wasser und wieder zurück, ohne Strömung an einer Kante.</p>
 </div>
+<div class="card booking-request">
+<h2>Buchungsanfrage</h2>
+<p>Datum, Personenzahl und Hotel genügen. Der Knopf öffnet WhatsApp mit Ihrer Anfrage, abgeschickt wird sie erst mit dem Senden dort. Es wird nichts berechnet und kein Platz reserviert.</p>
+<form class="tr-form" onsubmit="return trAnfrage(this)">
+<label>Datum<input type="date" name="datum" required></label>
+<label>Erwachsene<input type="number" name="erwachsene" min="1" max="20" value="2" required></label>
+<label>Kinder<input type="number" name="kinder" min="0" max="10" value="0"></label>
+<label>Hotel<input type="text" name="hotel" placeholder="Hotel in Hurghada oder Marsa Alam" required></label>
+<button type="submit">Anfrage per WhatsApp senden</button>
+</form>
+</div>
+<style>
+.booking-request form.tr-form{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:8px}
+.booking-request label{display:flex;flex-direction:column;font-size:14px;color:#33566f;gap:4px}
+.booking-request input{padding:9px 10px;border:1px solid #cddced;border-radius:8px;font:inherit;background:#fff;color:#12324f}
+.booking-request button{grid-column:1/-1;margin-top:4px;padding:13px 18px;border:0;border-radius:10px;background:#25D366;color:#fff;font-weight:bold;font-size:16px;cursor:pointer}
+.booking-request button:hover{background:#1ebe5a}
+@media(max-width:600px){.booking-request form.tr-form{grid-template-columns:1fr}}
+</style>
+<script>
+function trAnfrage(f){
+ var t=document.title.split('|')[0].trim();
+ var d=f.datum.value, e=f.erwachsene.value, k=f.kinder.value, ho=f.hotel.value;
+ var m='Hallo Pyramiden Reisen, ich interessiere mich für: '+t+'\nDatum: '+d+'\nErwachsene: '+e+'\nKinder: '+k+'\nHotel: '+ho;
+ window.open('https://wa.me/201026134719?text='+encodeURIComponent(m),'_blank');
+ return false;
+}
+</script>
+
 
 <div class="card">
 <h2>Im Preis enthalten</h2>

@@ -507,7 +507,36 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <div class="facts"><div class="fact"><b>ab 484 €</b>pro Person</div><div class="fact"><b>2 Tage</b>1 Nacht</div><div class="fact"><b>Flug</b>Hurghada und Kairo</div><div class="fact"><b>5-Sterne-Hotel</b>mit Frühstück</div></div>
 <p class="price-note"><b>Wer führt die Reise durch:</b> unser Partner in Marsa Alam. Fahrzeug, Boot, Hotel, der Reiseleiter und alle Transfers laufen über ihn. Wir nehmen Ihre Anfrage auf, stimmen den Ablauf mit Ihnen ab und bleiben Ihr Ansprechpartner vor und während der Reise.</p>
 <div class="cta-box"><a class="cta-wa" href="https://wa.me/201026134719?text=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20%22Kairo%20in%20zwei%20Tagen%20ab%20Marsa%20Alam%22." target="_blank" rel="noopener noreferrer">Jetzt per WhatsApp anfragen</a></div>
-</div><div class="card familie">
+</div>
+<div class="card booking-request">
+<h2>Buchungsanfrage</h2>
+<p>Datum, Personenzahl und Hotel genügen. Der Knopf öffnet WhatsApp mit Ihrer Anfrage, abgeschickt wird sie erst mit dem Senden dort. Es wird nichts berechnet und kein Platz reserviert.</p>
+<form class="tr-form" onsubmit="return trAnfrage(this)">
+<label>Datum<input type="date" name="datum" required></label>
+<label>Erwachsene<input type="number" name="erwachsene" min="1" max="20" value="2" required></label>
+<label>Kinder<input type="number" name="kinder" min="0" max="10" value="0"></label>
+<label>Hotel<input type="text" name="hotel" placeholder="Hotel in Hurghada oder Marsa Alam" required></label>
+<button type="submit">Anfrage per WhatsApp senden</button>
+</form>
+</div>
+<style>
+.booking-request form.tr-form{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:8px}
+.booking-request label{display:flex;flex-direction:column;font-size:14px;color:#33566f;gap:4px}
+.booking-request input{padding:9px 10px;border:1px solid #cddced;border-radius:8px;font:inherit;background:#fff;color:#12324f}
+.booking-request button{grid-column:1/-1;margin-top:4px;padding:13px 18px;border:0;border-radius:10px;background:#25D366;color:#fff;font-weight:bold;font-size:16px;cursor:pointer}
+.booking-request button:hover{background:#1ebe5a}
+@media(max-width:600px){.booking-request form.tr-form{grid-template-columns:1fr}}
+</style>
+<script>
+function trAnfrage(f){
+ var t=document.title.split('|')[0].trim();
+ var d=f.datum.value, e=f.erwachsene.value, k=f.kinder.value, ho=f.hotel.value;
+ var m='Hallo Pyramiden Reisen, ich interessiere mich für: '+t+'\nDatum: '+d+'\nErwachsene: '+e+'\nKinder: '+k+'\nHotel: '+ho;
+ window.open('https://wa.me/201026134719?text='+encodeURIComponent(m),'_blank');
+ return false;
+}
+</script>
+<div class="card familie">
 <h2>Familienrabatt</h2>
 <p>Familien mit Kindern bekommen auf unseren Touren bis zu 40 % Rabatt auf den Gesamtpreis der Buchung. Je mehr Kinder mitfahren, desto höher der Rabatt:</p>
 <ul class="fam-ladder"><li><span>1 Kind</span><b>15 %</b></li><li><span>2 Kinder</span><b>25 %</b></li><li><span>3 Kinder</span><b>35 %</b></li><li><span>4 Kinder oder mehr</span><b>40 %</b></li></ul>
