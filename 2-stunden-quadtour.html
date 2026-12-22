@@ -833,17 +833,43 @@ Professionelle Guides und moderne Quads sorgen für ein sicheres und unvergessli
 <div class="card"><div class="cta-box"><a class="cta-wa" href="https://wa.me/201026134719?text=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20die%20Tour%20%222%20Stunden%20Quad%20Tour%20Hurghada%22." target="_blank" rel="noopener noreferrer">Hallo Pyramiden Reisen, ich interessiere mich für 2 Stunden Quad Tour Hurghada.</a></div></div><div class="card"><h2>Kategorie</h2><p>Diese Tour gehört zu <a href="/quad-touren-hurghada.html">Quad-Touren ab Hurghada</a>. Dort stehen alle Touren dieser Art mit Preis und Dauer.</p><h2>Das passt auch dazu</h2><ul><li><a href="/quad-ausflug-hurghada24.html">Quad Safari Hurghada 2027</a></li><li><a href="/quad-ausflug-makadi-bay-vormittag-wueste.html">Quad Makadi Bay Vormittag</a></li><li><a href="/quad-ausflug.html">Quad Safari &amp; Wüsten Abenteuer Hurghada</a></li></ul></div><p>Welche Tageszeit die bessere ist, steht im Ratgeber <a href="/quad-makadi-bay-sunset-oder-vormittag-vergleich.html">Quad Makadi Bay: Sunset oder Vormittag</a>.</p>
 
 </div>
+<!-- buchung:v2 -->
 <div class="card booking-request">
 <h2>Buchungsanfrage</h2>
-<p>Datum, Personenzahl und Hotel genügen. Der Knopf öffnet WhatsApp mit Ihrer Anfrage, abgeschickt wird sie erst mit dem Senden dort. Es wird nichts berechnet und kein Platz reserviert.</p>
-<form class="tr-form" onsubmit="return trAnfrage(this)">
+<p>Datum, Personenzahl und Hotel genügen. Sie sehen hier den Preis, der auf dieser Seite steht; bestätigt wird er von uns zusammen mit der Abholzeit. Der Knopf öffnet WhatsApp mit Ihrer Anfrage, abgeschickt wird sie erst mit dem Senden dort. Gebucht wird nichts automatisch, und bezahlt wird erst vor Ort.</p>
+<form class="tr-form" data-preis="25" data-einheit="person" data-tour="2 Stunden Quad Tour Hurghada: Sunset am Meer ab 25 €">
 <label>Datum<input type="date" name="datum" required></label>
 <label>Erwachsene<input type="number" name="erwachsene" min="1" max="20" value="2" required></label>
 <label>Kinder<input type="number" name="kinder" min="0" max="10" value="0"></label>
-<label>Hotel<input type="text" name="hotel" placeholder="Hotel in Hurghada oder Marsa Alam" required></label>
+<label>Hotel oder Abholort<input type="text" name="hotel" placeholder="Hotel in Hurghada, Marsa Alam oder Abholort" required></label>
+<label class="gruppe-zeile"><input type="checkbox" name="gruppe"> Gruppe ab 6 Personen</label>
+<p class="preis-live" aria-live="polite"></p>
 <button type="submit">Anfrage per WhatsApp senden</button>
 </form>
 </div>
+<style>
+.booking-request form.tr-form{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:8px}
+.booking-request label{display:flex;flex-direction:column;font-size:14px;color:#33566f;gap:4px}
+.booking-request input[type=date],.booking-request input[type=number],.booking-request input[type=text]{padding:9px 10px;border:1px solid #cddced;border-radius:8px;font:inherit;background:#fff;color:#12324f}
+.booking-request .gruppe-zeile{flex-direction:row;align-items:center;gap:8px;grid-column:1/-1;font-size:14px;color:#33566f}
+.booking-request .gruppe-zeile input{width:18px;height:18px}
+.booking-request .preis-live{grid-column:1/-1;margin:2px 0 0;font-weight:600;color:#0b3a5a}
+.booking-request button{grid-column:1/-1;margin-top:4px;padding:13px 18px;border:0;border-radius:10px;background:#25D366;color:#fff;font-weight:bold;font-size:16px;cursor:pointer}
+.booking-request button:hover{background:#1ebe5a}
+@media(max-width:600px){.booking-request form.tr-form{grid-template-columns:1fr}}
+</style>
+<style>
+.booking-request form.tr-form{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:8px}
+.booking-request label{display:flex;flex-direction:column;font-size:14px;color:#33566f;gap:4px}
+.booking-request input[type=date],.booking-request input[type=number],.booking-request input[type=text]{padding:9px 10px;border:1px solid #cddced;border-radius:8px;font:inherit;background:#fff;color:#12324f}
+.booking-request .gruppe-zeile{flex-direction:row;align-items:center;gap:8px;grid-column:1/-1;font-size:14px;color:#33566f}
+.booking-request .gruppe-zeile input{width:18px;height:18px}
+.booking-request .preis-live{grid-column:1/-1;margin:2px 0 0;font-weight:600;color:#0b3a5a}
+.booking-request button{grid-column:1/-1;margin-top:4px;padding:13px 18px;border:0;border-radius:10px;background:#25D366;color:#fff;font-weight:bold;font-size:16px;cursor:pointer}
+.booking-request button:hover{background:#1ebe5a}
+@media(max-width:600px){.booking-request form.tr-form{grid-template-columns:1fr}}
+</style>
+
 <style>
 .booking-request form.tr-form{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:8px}
 .booking-request label{display:flex;flex-direction:column;font-size:14px;color:#33566f;gap:4px}
@@ -956,5 +982,6 @@ function trAnfrage(f){
   "url": "https://pyramidenreisen.eu/"
  }
 }</script>
+<script src="/buchung.js" defer></script>
 </body>
 </html>

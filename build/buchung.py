@@ -25,7 +25,12 @@ def preis_daten(h):
         m = re.search(r'ab (\d[\d.,]*) ?€', h)
         if m: preis = float(m.group(1).replace('.', '').replace(',', '.'))
     einheit = 'person'
-    if re.search(r'pro Boot|pro Fahrzeug|pro Gruppe', h[:20000]): einheit = 'boot'
+    b = re.sub(r'(?s)<(script|style).*?</\1>', ' ', h)
+    b = re.sub(r'(?s)<[^>]+>', ' ', b)
+    if preis is not None:
+        pv = ('%g' % preis).replace('.', ',')
+        m = re.search(r'ab ' + re.escape(pv) + r' ?€\s*pro (?:Boot|Fahrzeug|Gruppe)', b)
+        if m: einheit = 'boot'
     m = re.search(r'(\d[\d.,]*) ?€\s*pro Kind', h)
     kind = None
     if m: kind = float(m.group(1).replace('.', '').replace(',', '.'))
@@ -59,6 +64,8 @@ def main():
     for f in ziel:
         h = open(f, encoding='utf-8', errors='replace').read()
         if 'booking-request' not in h: continue
+        if f.startswith('paket-'):
+            continue  # Pakete haben eigene Preislogik (pro Person, pro Paar)
         neu = baue(h)
         if not neu:
             print('KEIN PREIS:', f, file=sys.stderr); continue

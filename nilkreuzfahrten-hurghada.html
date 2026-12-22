@@ -668,17 +668,43 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <p>Der Rabatt gilt auf den Gesamtpreis der Familienbuchung, also auf die ganze Buchung, nicht nur auf die Plätze der Kinder. Sagen Sie uns bei der Anfrage, wie viele Kinder mitkommen, dann rechnen wir Ihnen den Endpreis aus.</p>
 <p class="fam-more">Der Preis oben bleibt der Ausgangspreis; der Rabatt kommt danach ab.</p>
 </div>
+<!-- buchung:v2 -->
 <div class="card booking-request">
 <h2>Buchungsanfrage</h2>
-<p>Datum, Personenzahl und Hotel genügen. Der Knopf öffnet WhatsApp mit Ihrer Anfrage, abgeschickt wird sie erst mit dem Senden dort. Es wird nichts berechnet und kein Platz reserviert.</p>
-<form class="tr-form" onsubmit="return trAnfrage(this)">
+<p>Datum, Personenzahl und Hotel genügen. Sie sehen hier den Preis, der auf dieser Seite steht; bestätigt wird er von uns zusammen mit der Abholzeit. Der Knopf öffnet WhatsApp mit Ihrer Anfrage, abgeschickt wird sie erst mit dem Senden dort. Gebucht wird nichts automatisch, und bezahlt wird erst vor Ort.</p>
+<form class="tr-form" data-preis="531" data-einheit="person" data-tour="Nilkreuzfahrten ab Hurghada 2027">
 <label>Datum<input type="date" name="datum" required></label>
 <label>Erwachsene<input type="number" name="erwachsene" min="1" max="20" value="2" required></label>
 <label>Kinder<input type="number" name="kinder" min="0" max="10" value="0"></label>
-<label>Hotel<input type="text" name="hotel" placeholder="Hotel in Hurghada oder Marsa Alam" required></label>
+<label>Hotel oder Abholort<input type="text" name="hotel" placeholder="Hotel in Hurghada, Marsa Alam oder Abholort" required></label>
+<label class="gruppe-zeile"><input type="checkbox" name="gruppe"> Gruppe ab 6 Personen</label>
+<p class="preis-live" aria-live="polite"></p>
 <button type="submit">Anfrage per WhatsApp senden</button>
 </form>
 </div>
+<style>
+.booking-request form.tr-form{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:8px}
+.booking-request label{display:flex;flex-direction:column;font-size:14px;color:#33566f;gap:4px}
+.booking-request input[type=date],.booking-request input[type=number],.booking-request input[type=text]{padding:9px 10px;border:1px solid #cddced;border-radius:8px;font:inherit;background:#fff;color:#12324f}
+.booking-request .gruppe-zeile{flex-direction:row;align-items:center;gap:8px;grid-column:1/-1;font-size:14px;color:#33566f}
+.booking-request .gruppe-zeile input{width:18px;height:18px}
+.booking-request .preis-live{grid-column:1/-1;margin:2px 0 0;font-weight:600;color:#0b3a5a}
+.booking-request button{grid-column:1/-1;margin-top:4px;padding:13px 18px;border:0;border-radius:10px;background:#25D366;color:#fff;font-weight:bold;font-size:16px;cursor:pointer}
+.booking-request button:hover{background:#1ebe5a}
+@media(max-width:600px){.booking-request form.tr-form{grid-template-columns:1fr}}
+</style>
+<style>
+.booking-request form.tr-form{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:8px}
+.booking-request label{display:flex;flex-direction:column;font-size:14px;color:#33566f;gap:4px}
+.booking-request input[type=date],.booking-request input[type=number],.booking-request input[type=text]{padding:9px 10px;border:1px solid #cddced;border-radius:8px;font:inherit;background:#fff;color:#12324f}
+.booking-request .gruppe-zeile{flex-direction:row;align-items:center;gap:8px;grid-column:1/-1;font-size:14px;color:#33566f}
+.booking-request .gruppe-zeile input{width:18px;height:18px}
+.booking-request .preis-live{grid-column:1/-1;margin:2px 0 0;font-weight:600;color:#0b3a5a}
+.booking-request button{grid-column:1/-1;margin-top:4px;padding:13px 18px;border:0;border-radius:10px;background:#25D366;color:#fff;font-weight:bold;font-size:16px;cursor:pointer}
+.booking-request button:hover{background:#1ebe5a}
+@media(max-width:600px){.booking-request form.tr-form{grid-template-columns:1fr}}
+</style>
+
 <style>
 .booking-request form.tr-form{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:8px}
 .booking-request label{display:flex;flex-direction:column;font-size:14px;color:#33566f;gap:4px}
@@ -723,5 +749,6 @@ function trAnfrage(f){
 <p>© 2026 Pyramiden Reisen EU · Sheraton Street, Hurghada</p>
 <p><a href="/impressum.html">Impressum</a> · <a href="/stornierung.html">Stornierung</a> · <a href="/datenschutz.html">Datenschutz</a> · <a href="/agb.html">AGB</a> · <a href="/widerrufsbelehrung.html">Widerrufsbelehrung</a>  · <a href="/en/nile-cruises-hurghada.html" hreflang="en" lang="en">English</a> <span class="tr-footer-social"><a class="tr-social tr-social-youtube" href="https://www.youtube.com/@Hurghada.Marsa.Alam.Touren" target="_blank" rel="noopener me" aria-label="YouTube"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="5" width="20" height="14" rx="4" fill="#f22d39"/><path d="m10 8.5 6 3.5-6 3.5z" fill="#fff"/></svg></a><a class="tr-social tr-social-facebook" href="https://www.facebook.com/Hurghada.Marsa.Alam.Touren" target="_blank" rel="noopener me" aria-label="Facebook"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.42c0-3.03 1.79-4.7 4.53-4.7 1.31 0 2.69.24 2.69.24v2.97h-1.52c-1.49 0-1.95.93-1.95 1.88v2.26h3.32l-.53 3.49h-2.79V24C19.61 23.1 24 18.1 24 12.07Z"/></svg></a><a class="tr-social tr-social-instagram" href="https://www.instagram.com/hurghada_marsa_alam_touren" target="_blank" rel="noopener me" aria-label="Instagram"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".9" fill="currentColor" stroke="none"/></svg></a></span> · <a href="https://www.auswaertiges-amt.de" target="_blank" rel="noopener noreferrer">Auswärtiges Amt</a> · <a href="https://visa2egypt.gov.eg/eVisa/Home" target="_blank" rel="noopener noreferrer">Visa</a> · <a href="https://linktr.ee/richter.immobilien" target="_blank" rel="noopener noreferrer">Daniel Richter</a> · <a href="https://www.sc-mediahouse.com/legal/impressum" target="_blank" rel="noopener noreferrer">SC Mediahouse</a> · <a href="https://www.salzburg-airport.com/" target="_blank" rel="noopener noreferrer">Salzburg Airport</a> · <a href="/gaestestimmen.html">Gästestimmen</a> · <a href="/alle-seiten.html">Alle Seiten</a> · <a href="/links/">Alle Links</a></p>
 </footer>
+<script src="/buchung.js" defer></script>
 </body>
 </html>

@@ -697,17 +697,43 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <picture><source srcset="/images/quad-makadi-bay/quad-makadi-bay-gruppe-1200.webp" type="image/webp"><img src="/images/quad-makadi-bay/quad-makadi-bay-gruppe-1200.jpg" width="1200" height="900" fetchpriority="high" decoding="async" alt="Gäste auf Quads in der Wüste bei Makadi Bay, im Hintergrund die Berge am Horizont"></picture>
 
 </div>
+<!-- buchung:v2 -->
 <div class="card booking-request">
 <h2>Buchungsanfrage</h2>
-<p>Datum, Personenzahl und Hotel genügen. Der Knopf öffnet WhatsApp mit Ihrer Anfrage, abgeschickt wird sie erst mit dem Senden dort. Es wird nichts berechnet und kein Platz reserviert.</p>
-<form class="tr-form" onsubmit="return trAnfrage(this)">
+<p>Datum, Personenzahl und Hotel genügen. Sie sehen hier den Preis, der auf dieser Seite steht; bestätigt wird er von uns zusammen mit der Abholzeit. Der Knopf öffnet WhatsApp mit Ihrer Anfrage, abgeschickt wird sie erst mit dem Senden dort. Gebucht wird nichts automatisch, und bezahlt wird erst vor Ort.</p>
+<form class="tr-form" data-preis="25" data-einheit="person" data-tour="Quad Makadi Bay am Vormittag ab 25 € – ohne Beduinendorf">
 <label>Datum<input type="date" name="datum" required></label>
 <label>Erwachsene<input type="number" name="erwachsene" min="1" max="20" value="2" required></label>
 <label>Kinder<input type="number" name="kinder" min="0" max="10" value="0"></label>
-<label>Hotel<input type="text" name="hotel" placeholder="Hotel in Hurghada oder Marsa Alam" required></label>
+<label>Hotel oder Abholort<input type="text" name="hotel" placeholder="Hotel in Hurghada, Marsa Alam oder Abholort" required></label>
+<label class="gruppe-zeile"><input type="checkbox" name="gruppe"> Gruppe ab 6 Personen</label>
+<p class="preis-live" aria-live="polite"></p>
 <button type="submit">Anfrage per WhatsApp senden</button>
 </form>
 </div>
+<style>
+.booking-request form.tr-form{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:8px}
+.booking-request label{display:flex;flex-direction:column;font-size:14px;color:#33566f;gap:4px}
+.booking-request input[type=date],.booking-request input[type=number],.booking-request input[type=text]{padding:9px 10px;border:1px solid #cddced;border-radius:8px;font:inherit;background:#fff;color:#12324f}
+.booking-request .gruppe-zeile{flex-direction:row;align-items:center;gap:8px;grid-column:1/-1;font-size:14px;color:#33566f}
+.booking-request .gruppe-zeile input{width:18px;height:18px}
+.booking-request .preis-live{grid-column:1/-1;margin:2px 0 0;font-weight:600;color:#0b3a5a}
+.booking-request button{grid-column:1/-1;margin-top:4px;padding:13px 18px;border:0;border-radius:10px;background:#25D366;color:#fff;font-weight:bold;font-size:16px;cursor:pointer}
+.booking-request button:hover{background:#1ebe5a}
+@media(max-width:600px){.booking-request form.tr-form{grid-template-columns:1fr}}
+</style>
+<style>
+.booking-request form.tr-form{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:8px}
+.booking-request label{display:flex;flex-direction:column;font-size:14px;color:#33566f;gap:4px}
+.booking-request input[type=date],.booking-request input[type=number],.booking-request input[type=text]{padding:9px 10px;border:1px solid #cddced;border-radius:8px;font:inherit;background:#fff;color:#12324f}
+.booking-request .gruppe-zeile{flex-direction:row;align-items:center;gap:8px;grid-column:1/-1;font-size:14px;color:#33566f}
+.booking-request .gruppe-zeile input{width:18px;height:18px}
+.booking-request .preis-live{grid-column:1/-1;margin:2px 0 0;font-weight:600;color:#0b3a5a}
+.booking-request button{grid-column:1/-1;margin-top:4px;padding:13px 18px;border:0;border-radius:10px;background:#25D366;color:#fff;font-weight:bold;font-size:16px;cursor:pointer}
+.booking-request button:hover{background:#1ebe5a}
+@media(max-width:600px){.booking-request form.tr-form{grid-template-columns:1fr}}
+</style>
+
 <style>
 .booking-request form.tr-form{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:8px}
 .booking-request label{display:flex;flex-direction:column;font-size:14px;color:#33566f;gap:4px}
@@ -1073,5 +1099,6 @@ Professionelle Guides, moderne Quads und transparente Preise sorgen für ein sic
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "VideoObject", "name": "Quad oder Buggy-Abenteuer in Makadi Bay", "description": "Quad oder Buggy in Makadi Bay: Strand, Meer und Wüste.", "thumbnailUrl": "https://pyramidenreisen.eu/images/video/YAzTb5QvBGU.jpg", "uploadDate": "2026-01-11", "duration": "PT38S", "contentUrl": "https://www.youtube.com/watch?v=YAzTb5QvBGU", "embedUrl": "https://www.youtube-nocookie.com/embed/YAzTb5QvBGU", "publisher": {"@type": "Organization", "name": "Pyramiden Reisen EU", "url": "https://pyramidenreisen.eu/"}}
 </script>
+<script src="/buchung.js" defer></script>
 </body>
 </html>
