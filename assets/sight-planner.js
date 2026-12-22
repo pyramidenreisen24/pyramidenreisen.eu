@@ -1,4 +1,4 @@
-/* Merkliste / trip planner for the Luxor attraction pages of Tünnes Reisen.
+/* Merkliste / trip planner for the Luxor attraction pages of Pyramiden Reisen EU.
    Everything stays in the browser: the selection is stored in localStorage
    and only leaves the device when the visitor sends the WhatsApp or e-mail
    request themselves. No prices are calculated or promised here. */

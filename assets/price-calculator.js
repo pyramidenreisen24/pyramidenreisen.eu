@@ -1,4 +1,4 @@
-/* Preisrechner / price calculator for Tünnes Reisen tour pages.
+/* Preisrechner / price calculator for Pyramiden Reisen EU tour pages.
    One script for every page and language. Per-page data lives in a
    <script type="application/json" class="pc-data"> inside .pc.
    Nothing is sent anywhere: the estimate is computed in the browser. */
