@@ -547,7 +547,37 @@ footer a{
 </div>
 <p class="price-note"><b>Barn:</b> gratis upp till 4 år, halva priset från 5 år.<br><b>Familj och grupp:</b> specialpris, ange antalet personer i förfrågan.<br><b>Privat båt:</b> från 250 € per båt om ni vill ha båten för er själva.</p>
 <div class="cta-box"><a class="cta-wa" href="https://wa.me/201281758065?text=Hej%2C%20jag%20%C3%A4r%20intresserad%20av%20Mahmya-%C3%B6n." target="_blank" rel="noopener noreferrer">Fråga på WhatsApp</a></div>
-</div><div class="card">
+</div>
+<div class="card booking-request">
+<h2>Bokningsförfrågan</h2>
+<p>Datum, antal personer och hotell räcker. Knappen öppnar WhatsApp med din förfrågan; den skickas först när du trycker på skicka där. Inget debiteras och ingen plats reserveras.</p>
+<form class="tr-form" onsubmit="return trAnfrage(this)">
+<label>Datum<input type="date" name="datum" required></label>
+<label>Vuxna<input type="number" name="erwachsene" min="1" max="20" value="2" required></label>
+<label>Barn<input type="number" name="kinder" min="0" max="10" value="0"></label>
+<label>Hotell<input type="text" name="hotel" placeholder="Ditt hotell i Hurghada eller Marsa Alam" required></label>
+<button type="submit">Skicka förfrågan via WhatsApp</button>
+</form>
+</div>
+<style>
+.booking-request form.tr-form{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:8px}
+.booking-request label{display:flex;flex-direction:column;font-size:14px;color:#33566f;gap:4px}
+.booking-request input{padding:9px 10px;border:1px solid #cddced;border-radius:8px;font:inherit;background:#fff;color:#12324f}
+.booking-request button{grid-column:1/-1;margin-top:4px;padding:13px 18px;border:0;border-radius:10px;background:#25D366;color:#fff;font-weight:bold;font-size:16px;cursor:pointer}
+.booking-request button:hover{background:#1ebe5a}
+@media(max-width:600px){.booking-request form.tr-form{grid-template-columns:1fr}}
+</style>
+<script>
+function trAnfrage(f){
+ var t=document.title.split('|')[0].trim();
+ var d=f.datum.value, e=f.erwachsene.value, k=f.kinder.value, ho=f.hotel.value;
+ var p=d.split('-'), df=p.length===3?p[2]+'.'+p[1]+'.'+p[0]:d;
+ var m='Hej Pyramiden Reisen, jag är intresserad av: '+t+'\nDatum: '+df+'\nVuxna: '+e+'\nBarn: '+k+'\nHotell: '+ho;
+ window.open('https://wa.me/201281758065?text='+encodeURIComponent(m),'_blank');
+ return false;
+}
+</script>
+<div class="card">
 <h2>Gruppbåt eller privat båt?</h2>
 <ul class="hl">
 <li><b>Gruppbåt</b> till Mahmya i Giftun-revområdet, en plats per person</li>

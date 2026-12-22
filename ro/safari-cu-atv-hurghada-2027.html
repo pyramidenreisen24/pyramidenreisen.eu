@@ -597,7 +597,37 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <a class="cta-wa" href="https://wa.me/201281758065?text=Bun%C4%83%2C%20m%C4%83%20intereseaz%C4%83%20safariul%20cu%20ATV-ul%20%C3%AEn%20Hurghada." target="_blank" rel="noopener noreferrer">Solicitați acum pe WhatsApp</a>
 </div>
 
-</div><div class="card familie">
+</div>
+<div class="card booking-request">
+<h2>Cerere de rezervare</h2>
+<p>Data, numărul de persoane și hotelul sunt suficiente. Butonul deschide WhatsApp cu cererea dumneavoastră; ea se trimite doar când apăsați trimitere acolo. Nu se percepe nimic și nu se rezervă niciun loc.</p>
+<form class="tr-form" onsubmit="return trAnfrage(this)">
+<label>Data<input type="date" name="datum" required></label>
+<label>Adulți<input type="number" name="erwachsene" min="1" max="20" value="2" required></label>
+<label>Copii<input type="number" name="kinder" min="0" max="10" value="0"></label>
+<label>Hotel<input type="text" name="hotel" placeholder="Hotelul dumneavoastră din Hurghada sau Marsa Alam" required></label>
+<button type="submit">Trimite cererea prin WhatsApp</button>
+</form>
+</div>
+<style>
+.booking-request form.tr-form{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:8px}
+.booking-request label{display:flex;flex-direction:column;font-size:14px;color:#33566f;gap:4px}
+.booking-request input{padding:9px 10px;border:1px solid #cddced;border-radius:8px;font:inherit;background:#fff;color:#12324f}
+.booking-request button{grid-column:1/-1;margin-top:4px;padding:13px 18px;border:0;border-radius:10px;background:#25D366;color:#fff;font-weight:bold;font-size:16px;cursor:pointer}
+.booking-request button:hover{background:#1ebe5a}
+@media(max-width:600px){.booking-request form.tr-form{grid-template-columns:1fr}}
+</style>
+<script>
+function trAnfrage(f){
+ var t=document.title.split('|')[0].trim();
+ var d=f.datum.value, e=f.erwachsene.value, k=f.kinder.value, ho=f.hotel.value;
+ var p=d.split('-'), df=p.length===3?p[2]+'.'+p[1]+'.'+p[0]:d;
+ var m='Bună ziua Pyramiden Reisen, mă interesez de: '+t+'\nData: '+df+'\nAdulți: '+e+'\nCopii: '+k+'\nHotel: '+ho;
+ window.open('https://wa.me/201281758065?text='+encodeURIComponent(m),'_blank');
+ return false;
+}
+</script>
+<div class="card familie">
 <h2>Reducere pentru familii</h2>
 <p>Familiile cu copii beneficiază la această excursie de până la 40 % reducere din prețul total al rezervării. Cu cât vin mai mulți copii, cu atât reducerea este mai mare:</p>
 <ul class="fam-ladder"><li><span>1 copil</span><b>15 %</b></li><li><span>2 copii</span><b>25 %</b></li><li><span>3 copii</span><b>35 %</b></li><li><span>4 copii sau mai mulți</span><b>40 %</b></li></ul>
