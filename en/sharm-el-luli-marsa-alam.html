@@ -224,6 +224,36 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <p>The trip takes 6 hours and is not a boat day: you drive there, spend the time on the beach and in the water, and drive back in the afternoon.</p>
 <p>This is the trip for anyone who does not want to sit on a boat all day and still wants to see reef and fish. It also suits children, because they can stay in the shallow water.</p>
 </div>
+<div class="card booking-request">
+<h2>Booking request</h2>
+<p>Date, number of guests and hotel are enough. The button opens WhatsApp with your request, and it is only sent when you press send there. Nothing is charged and no place is held.</p>
+<form class="tr-form" onsubmit="return trAnfrage(this)">
+<label>Date<input type="date" name="datum" required></label>
+<label>Adults<input type="number" name="erwachsene" min="1" max="20" value="2" required></label>
+<label>Children<input type="number" name="kinder" min="0" max="10" value="0"></label>
+<label>Hotel<input type="text" name="hotel" placeholder="Your hotel in Hurghada or Marsa Alam" required></label>
+<button type="submit">Send request via WhatsApp</button>
+</form>
+</div>
+<style>
+.booking-request form.tr-form{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:8px}
+.booking-request label{display:flex;flex-direction:column;font-size:14px;color:#33566f;gap:4px}
+.booking-request input{padding:9px 10px;border:1px solid #cddced;border-radius:8px;font:inherit;background:#fff;color:#12324f}
+.booking-request button{grid-column:1/-1;margin-top:4px;padding:13px 18px;border:0;border-radius:10px;background:#25D366;color:#fff;font-weight:bold;font-size:16px;cursor:pointer}
+.booking-request button:hover{background:#1ebe5a}
+@media(max-width:600px){.booking-request form.tr-form{grid-template-columns:1fr}}
+</style>
+<script>
+function trAnfrage(f){
+ var t=document.title.split('|')[0].trim();
+ var d=f.datum.value, e=f.erwachsene.value, k=f.kinder.value, ho=f.hotel.value;
+ var p=d.split('-'), df=p.length===3?p[2]+'.'+p[1]+'.'+p[0]:d;
+ var m='Hello Pyramiden Reisen, I am interested in: '+t+'\nDate: '+df+'\nAdults: '+e+'\nChildren: '+k+'\nHotel: '+ho;
+ window.open('https://wa.me/201281758065?text='+encodeURIComponent(m),'_blank');
+ return false;
+}
+</script>
+
 
 <div class="card">
 <h2>What is included</h2>
