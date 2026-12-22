@@ -135,6 +135,15 @@
 <video:duration>38</video:duration>
 <video:family_friendly>yes</video:family_friendly>
 </video:video>
+<video:video>
+<video:thumbnail_loc>https://i.ytimg.com/vi/URcX4e4bqWs/maxresdefault.jpg</video:thumbnail_loc>
+<video:title>Quad-Tour in Makadi: durch die Wüste ans Rote Meer</video:title>
+<video:description>Mit dem Quad durch die Wüste, über die Dünen bis ans Rote Meer. Gefilmt auf der Tour.</video:description>
+<video:player_loc>https://www.youtube-nocookie.com/embed/URcX4e4bqWs</video:player_loc>
+<video:duration>46</video:duration>
+<video:publication_date>2026-12-21T20:43:38+00:00</video:publication_date>
+<video:family_friendly>yes</video:family_friendly>
+</video:video>
 </url>
 <url>
 <loc>https://pyramidenreisen.eu/fr/quad-makadi-bay-matin.html</loc>
@@ -291,6 +300,15 @@
 <video:description>Quad oder Buggy in Makadi Bay: Strand, Meer und Wüste.</video:description>
 <video:player_loc>https://www.youtube-nocookie.com/embed/YAzTb5QvBGU</video:player_loc>
 <video:duration>38</video:duration>
+<video:family_friendly>yes</video:family_friendly>
+</video:video>
+<video:video>
+<video:thumbnail_loc>https://i.ytimg.com/vi/URcX4e4bqWs/maxresdefault.jpg</video:thumbnail_loc>
+<video:title>Quad-Tour in Makadi: durch die Wüste ans Rote Meer</video:title>
+<video:description>Mit dem Quad durch die Wüste, über die Dünen bis ans Rote Meer. Gefilmt auf der Tour.</video:description>
+<video:player_loc>https://www.youtube-nocookie.com/embed/URcX4e4bqWs</video:player_loc>
+<video:duration>46</video:duration>
+<video:publication_date>2026-12-21T20:43:38+00:00</video:publication_date>
 <video:family_friendly>yes</video:family_friendly>
 </video:video>
 </url>
