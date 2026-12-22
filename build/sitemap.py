@@ -12,6 +12,25 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 BASE = 'https://pyramidenreisen.eu/'
 
+
+# Seiten, die nicht in die Sitemap gehoeren: Rechtstexte, Uebersichtslisten,
+# Partnerseiten anderer Firmen und reine Bildnachweis-Seiten. Sie bleiben live
+# und verlinkt, werden Google aber nicht zum Indexieren angeboten.
+AUSSCHLUSS = {
+    'impressum.html', 'agb.html', 'datenschutz.html', 'stornierung.html',
+    'preise.html', 'links/', 'bildnachweis.html', 'en/privacy.html', 'en/cancellation.html',
+    'alle-seiten.html', 'en/all-pages.html', 'fr/toutes-les-pages.html', 'hu/osszes-oldal.html',
+    'nl/alle-paginas.html', 'pl/wszystkie-strony.html', 'ro/toate-paginile.html', 'sv/alla-sidor.html',
+    'hg-reisen.html', 'hg-reisen-angebote.html', 'hg-reisen-kontakt.html', 'hg-reisen-kreuzfahrt.html',
+    'hg-reisen-mehr.html', 'hg-reisen-unterkunft.html', 'hg-reisen-urlaubsreisen.html',
+    'skr-reisen.html', 'tui-blue.html', 'tui-oesterreich.html', 'ab-in-den-urlaub.html',
+    'nl/hg-reisen.html', 'nl/hg-reisen-aanbod.html', 'nl/hg-reisen-contact.html', 'nl/hg-reisen-cruise.html',
+    'nl/hg-reisen-meer.html', 'nl/hg-reisen-vakanties.html', 'nl/hg-reisen-verblijf.html',
+    'nl/skr-reisen.html', 'nl/tui-blue.html', 'nl/tui-oesterreich.html', 'nl/ab-in-den-urlaub.html',
+    'daniel-richter.html', 'nl/daniel-richter.html', 'sc-mediahouse.html', 'nl/sc-mediahouse.html',
+    'widerrufsbelehrung.html',
+}
+
 def lang_of(f):
     m = re.match(r'([a-z]{2}(?:-[a-z]{2})?)/', f)
     return m.group(1) if m else 'de'
@@ -32,6 +51,9 @@ def main():
             continue
         m = re.search(r'<link rel="canonical" href="([^"]+)"', h)
         if not m or m.group(1) != url_of(f):
+            continue
+        rel = f[:-10] if f.endswith('index.html') else f
+        if rel in AUSSCHLUSS:
             continue
         urls.append(url_of(f))
     urls = sorted(set(urls))
