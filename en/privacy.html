@@ -418,7 +418,7 @@ window.addEventListener('tr-consent-granted',trLoadGA);
 var granted=false;try{granted=localStorage.getItem('tr_consent_v1')==='granted';}catch(e){}
 if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}})();
 </script>
-<script src="/assets/consent.js?v=20261222" defer></script>
+<script src="/assets/consent.js?v=20261222c" defer></script>
 <style>.tr-brandbar .tr-brandbar-badge{height:74px;width:auto;margin:-7px 0}@media (max-width:640px){.tr-brandbar .tr-brandbar-badge{height:48px;margin:-4px 0}}</style></head>
 <body>
 <div class="tr-brandbar"><a class="tr-brandbar-in" href="/en/"><picture><source srcset="/images/brand/egypt-badge.webp" type="image/webp"><img class="tr-brandbar-logo tr-brandbar-badge" src="/images/brand/egypt-badge.png" alt="Pyramiden Reisen EU" width="222" height="222"></picture><span class="tr-brandbar-text"><span class="tr-brandbar-name">Pyramiden Reisen EU</span><span class="tr-brandbar-tag">Hurghada &middot; Marsa Alam &middot; Tours</span></span></a></div>
@@ -451,20 +451,20 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 
 <div class="card">
 <h2>What this website does not do</h2>
-<p>We use no advertising networks, no social media plugins and no remarketing or advertising cookies. There are no user accounts, no newsletter and no profiles about you. Your data is not passed on or sold for advertising. The only analytics service is Google Analytics. The script for it is loaded on every page, but until you accept it runs in a mode that stores nothing that could recognise you.</p>
+<p>We use no advertising networks, no social media plugins and no remarketing or advertising cookies. There are no user accounts, no newsletter and no profiles about you. Your data is not passed on or sold for advertising. The only analytics service is Google Analytics. Its script loads only once you accept it in the banner: until you decide, no request goes to Google.</p>
 </div>
 
 <div class="card">
 <h2>What loads when you open a page</h2>
-<p>Plainly, without jargon: the page itself comes from GitHub Pages. One external script is loaded, the one from Google Analytics. Images and fonts come from this website, and the fonts are the ones already on your device.</p>
+<p>Plainly, without jargon: the page itself comes from GitHub Pages. One external script is loaded, the one from Google Analytics, and only after you have accepted it in the banner. Until you choose, no request goes to Google and no cookie is set. Images and fonts come from this website, and the fonts are the ones already on your device.</p>
 <p>What is not loaded: maps, embedded videos, fonts from Google, social media plugins, advertising networks or forms. There is no contact form anywhere on this website that sends data to a server. We keep your choice in the banner locally in your browser, not in a cookie.</p>
 </div>
 
 <div class="card">
 <h2>Google Analytics</h2>
-<p>To measure reach we use Google Analytics 4, a service of Google Ireland Ltd., Gordon House, Barrow Street, Dublin 4, Ireland. The script is loaded when you open any page, with or without consent. Until you click &ldquo;Accept&rdquo; in the banner it runs cookieless (Google Consent Mode): no cookies, no stored identifier, no recognisable profile, only cookieless measurement signals. Only your click lets it set cookies and recognise a session.</p>
+<p>To measure reach we use Google Analytics 4, a service of Google Ireland Ltd., Gordon House, Barrow Street, Dublin 4, Ireland. Without your consent the script is not loaded: no request goes to Google, no measurement data is sent and no cookie is set. Only when you click &ldquo;Accept&rdquo; in the banner does the page load the script, and Google Analytics then sets its cookies (_ga and _ga_&hellip;) and can recognise a session.</p>
 <p>What is measured: which pages are opened, for how long, which channel brought you, plus country, device, browser and language. This is used only to improve our pages. There are no advertising features, no remarketing and no sharing with ad networks. Google Analytics 4 does not store full IP addresses.</p>
-<p>The legal basis is your consent under Art. 6(1)(a) GDPR. You can withdraw it at any time: <a href="#" onclick="window.trConsentReset();return false;">change cookie settings</a>, then choose &ldquo;Decline&rdquo;, or clear this site&rsquo;s data in your browser. Our Analytics account uses the standard retention settings: user data is deleted after 2 months, event data after 14 months.</p>
+<p>The legal basis is your consent under Art. 6(1)(a) GDPR. You can withdraw it at any time: <a href="#" onclick="window.trConsentReset();return false;">change cookie settings</a>, then choose &ldquo;Decline&rdquo;. That clears the _ga cookies the site set before the page reloads; you can also clear this site&rsquo;s data in your browser at any time. Our Analytics account uses the standard retention settings: user data is deleted after 2 months, event data after 14 months.</p>
 <p>Google also processes data in the United States. That transfer relies on the EU Commission&rsquo;s standard contractual clauses and, where Google is certified, on the EU-US Data Privacy Framework. More in Google&rsquo;s privacy policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a>.</p>
 </div>
 

@@ -12,6 +12,22 @@
   };
   var t = T[lang] || T.en;
 
+  /* Withdrawal has to withdraw: deleting the stored choice alone leaves the
+     GA cookies in the browser, so clear every _ga cookie this site may have set
+     before the page reloads. */
+  function clearGaCookies() {
+    var hosts = [location.hostname, '.' + location.hostname, 'pyramidenreisen.eu', '.pyramidenreisen.eu'];
+    var parts = document.cookie ? document.cookie.split(';') : [];
+    for (var i = 0; i < parts.length; i++) {
+      var name = parts[i].split('=')[0].replace(/^\s+/, '');
+      if (!/^_ga/.test(name)) { continue; }
+      for (var h = 0; h < hosts.length; h++) {
+        document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=' + hosts[h];
+      }
+      document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/';
+    }
+  }
+
   function stored() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
 
   function decide(value) {
@@ -19,6 +35,7 @@
     if (window.gtag) {
       window.gtag('consent', 'update', { analytics_storage: value === 'granted' ? 'granted' : 'denied' });
     }
+    if (value !== 'granted') { clearGaCookies(); }
     var el = document.getElementById('tr-consent');
     if (el && el.parentNode) { el.parentNode.removeChild(el); }
     liftBubble(false);
@@ -83,6 +100,7 @@
 
   window.trConsentReset = function () {
     try { localStorage.removeItem(KEY); } catch (e) {}
+    clearGaCookies();
     location.reload();
   };
 
