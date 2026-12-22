@@ -1,0 +1,24 @@
+name: IndexNow
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Submit changed pages to IndexNow
+        run: |
+          set -e
+          git diff --name-only HEAD^ HEAD | grep -E '\.html?$' | sed -e 's|index\.html$||' -e 's|^|https://pyramidenreisen.eu/|' | sort -u > urls.txt || true
+          if [ ! -s urls.txt ]; then echo "no html changes, nothing to submit"; exit 0; fi
+          cat urls.txt
+          jq -n --arg host "pyramidenreisen.eu" --arg key "e71821f708246e691ff50daf8778ce4b" --arg kl "https://pyramidenreisen.eu/e71821f708246e691ff50daf8778ce4b.txt" --rawfile u urls.txt '{host:$host,key:$key,keyLocation:$kl,urlList:($u|split("\n")|map(select(length>0)))}' > payload.json
+          code=$(curl -sS -o resp.txt -w "%{http_code}" -X POST https://api.indexnow.org/indexnow -H "Content-Type: application/json; charset=utf-8" --data-binary @payload.json)
+          echo "IndexNow HTTP $code"
+          cat resp.txt
+          test "$code" = "200" -o "$code" = "202"
