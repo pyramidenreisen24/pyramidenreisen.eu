@@ -90,8 +90,7 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 </script>
 <script src="/assets/consent.js?v=20261222" defer></script>
 
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
  "@context": "https://schema.org",
  "@graph": [
   {
@@ -148,7 +147,26 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
     "name": "Pyramiden Reisen EU",
     "@id": "https://pyramidenreisen.eu/#organization"
    },
-   "offers": [ { "@type": "Offer", "name": "Gruppbåt", "price": "80", "priceCurrency": "EUR", "url": "https://pyramidenreisen.eu/sv/mahmya-on-hurghada.html", "availability": "https://schema.org/InStock" }, { "@type": "Offer", "name": "Privat båt, pris per båt", "price": "250", "priceCurrency": "EUR", "url": "https://pyramidenreisen.eu/sv/mahmya-on-hurghada.html", "availability": "https://schema.org/InStock" } ]
+   "offers": [
+    {
+     "@type": "Offer",
+     "name": "Gruppbåt",
+     "price": "80",
+     "priceCurrency": "EUR",
+     "url": "https://pyramidenreisen.eu/sv/mahmya-on-hurghada.html",
+     "availability": "https://schema.org/InStock",
+     "priceValidUntil": "2027-12-31"
+    },
+    {
+     "@type": "Offer",
+     "name": "Privat båt, pris per båt",
+     "price": "250",
+     "priceCurrency": "EUR",
+     "url": "https://pyramidenreisen.eu/sv/mahmya-on-hurghada.html",
+     "availability": "https://schema.org/InStock",
+     "priceValidUntil": "2027-12-31"
+    }
+   ]
   },
   {
    "@type": "FAQPage",
@@ -204,8 +222,7 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
    ]
   }
  ]
-}
-</script>
+}</script>
 <style>
 body{
  margin:0;
