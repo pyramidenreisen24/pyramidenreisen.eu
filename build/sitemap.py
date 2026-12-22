@@ -1,21 +1,15 @@
 #!/usr/bin/env python3
-"""Erzeugt sitemap.xml aus den Seiten selbst.
+"""Erzeugt einen Sitemap-Index plus eine Sitemap je Sprache, jeweils mit lastmod.
 
-Aufnahme: kein noindex, kein Meta-Refresh, Canonical zeigt auf die Seite
-selbst. Sprachen wahlweise begrenzen:
-  python3 build/sitemap.py            # alle Sprachen
-  python3 build/sitemap.py de en      # nur Deutsch und Englisch
-  python3 build/sitemap.py de         # nur Deutsch
+lastmod kommt aus dem letzten Git-Commit der Datei; gibt es keinen (neue Datei),
+aus der Dateizeit. Es wird kein Datum erfunden.
 """
-import re, os, sys, glob
+import re, os, sys, glob, subprocess, datetime
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 BASE = 'https://pyramidenreisen.eu/'
 
-
-# Seiten, die nicht in die Sitemap gehoeren: Rechtstexte, Uebersichtslisten,
-# Partnerseiten anderer Firmen und reine Bildnachweis-Seiten. Sie bleiben live
-# und verlinkt, werden Google aber nicht zum Indexieren angeboten.
 AUSSCHLUSS = {
     'impressum.html', 'agb.html', 'datenschutz.html', 'stornierung.html',
     'preise.html', 'links/', 'bildnachweis.html', 'en/privacy.html', 'en/cancellation.html',
@@ -38,13 +32,23 @@ def lang_of(f):
 def url_of(f):
     return BASE + (f[:-10] if f.endswith('index.html') else f)
 
+def lastmod(f):
+    try:
+        out = subprocess.run(['git', 'log', '-1', '--format=%cI', '--', f],
+                             capture_output=True, text=True, timeout=20).stdout.strip()
+        if out:
+            return out[:10]
+    except Exception:
+        pass
+    return datetime.date.fromtimestamp(os.path.getmtime(f)).isoformat()
+
 def main():
-    only = set(sys.argv[1:])
-    urls = []
+    per = {}
     for f in glob.glob('**/*.html', recursive=True):
         if f.startswith(('node_modules', '.git')):
             continue
-        if only and lang_of(f) not in only:
+        rel = f[:-10] if f.endswith('index.html') else f
+        if rel in AUSSCHLUSS:
             continue
         h = open(f, encoding='utf-8', errors='replace').read()
         if 'noindex' in h or 'http-equiv="refresh"' in h:
@@ -52,17 +56,26 @@ def main():
         m = re.search(r'<link rel="canonical" href="([^"]+)"', h)
         if not m or m.group(1) != url_of(f):
             continue
-        rel = f[:-10] if f.endswith('index.html') else f
-        if rel in AUSSCHLUSS:
-            continue
-        urls.append(url_of(f))
-    urls = sorted(set(urls))
-    body = ''.join('<url><loc>%s</loc></url>\n' % u for u in urls)
+        per.setdefault(lang_of(f), []).append((url_of(f), lastmod(f)))
+
+    total = 0
+    for lang, rows in sorted(per.items()):
+        rows.sort()
+        name = 'sitemap-%s.xml' % lang
+        body = ''.join('<url><loc>%s</loc><lastmod>%s</lastmod></url>\n' % (u, d) for u, d in rows)
+        with open(name, 'w', encoding='utf-8') as fh:
+            fh.write('<?xml version="1.0" encoding="UTF-8"?>\n'
+                     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + '</urlset>\n')
+        total += len(rows)
+        print('  %-16s %4d URLs' % (name, len(rows)))
+
+    today = datetime.date.today().isoformat()
+    parts = ''.join('<sitemap><loc>%s%s</loc><lastmod>%s</lastmod></sitemap>\n' % (BASE, n, today)
+                    for n in sorted('sitemap-%s.xml' % l for l in per))
     with open('sitemap.xml', 'w', encoding='utf-8') as fh:
         fh.write('<?xml version="1.0" encoding="UTF-8"?>\n'
-                 '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-                 + body + '</urlset>\n')
-    print('sitemap.xml:', len(urls), 'URLs', ('(nur %s)' % ','.join(sorted(only)) if only else '(alle Sprachen)'))
+                 '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + parts + '</sitemapindex>\n')
+    print('sitemap.xml: Index mit %d Sitemaps, %d URLs gesamt' % (len(per), total))
 
 if __name__ == '__main__':
     main()
