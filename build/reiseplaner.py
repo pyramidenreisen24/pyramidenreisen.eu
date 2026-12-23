@@ -11,7 +11,14 @@ os.chdir(ROOT)
 def main():
     rows = json.load(open('build/reiseplaner-daten.json', encoding='utf-8'))
     # nur Tagestouren mit Interesse und Preis
-    trips = [r for r in rows if r['interessen'] and r['preis'] and not r['tage']]
+    HUBS = {'bootstouren-inseln-hurghada.html','touren-hurghada.html','quad-touren-hurghada.html',
+            'schnorchelausfluege-hurghada.html','wuestensafaris-hurghada.html','kultur-geschichte-hurghada.html',
+            'private-bootstouren-hurghada.html','delfin-aktivitaeten-hurghada.html','wassersport-hurghada.html',
+            'seereisen-hurghada.html','tauchen-padi-hurghada.html','nilkreuzfahrten-hurghada.html','pakete.html'}
+    trips = [r for r in rows
+             if r['interessen'] and r['preis'] and not r['tage']
+             and r['url'].lstrip('/') not in HUBS
+             and not re.search(r'marsa-alam|safaga|el-quseir|soma-bay|port-ghalib', r['url'])]
     for t in trips:
         t['preis'] = t['preis'].replace('.', '')
     shell = open('gaestestimmen.html', encoding='utf-8').read()
