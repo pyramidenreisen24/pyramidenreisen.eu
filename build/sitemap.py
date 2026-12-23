@@ -12,7 +12,7 @@ BASE = 'https://pyramidenreisen.eu/'
 
 AUSSCHLUSS = {
     'impressum.html', 'agb.html', 'datenschutz.html', 'stornierung.html',
-    'preise.html', 'links/', 'bildnachweis.html', 'en/privacy.html', 'en/cancellation.html',
+    'links/', 'bildnachweis.html', 'en/privacy.html', 'en/cancellation.html',
     'alle-seiten.html', 'en/all-pages.html', 'fr/toutes-les-pages.html', 'hu/osszes-oldal.html',
     'nl/alle-paginas.html', 'pl/wszystkie-strony.html', 'ro/toate-paginile.html', 'sv/alla-sidor.html',
     'hg-reisen.html', 'hg-reisen-angebote.html', 'hg-reisen-kontakt.html', 'hg-reisen-kreuzfahrt.html',
@@ -23,6 +23,7 @@ AUSSCHLUSS = {
     'nl/skr-reisen.html', 'nl/tui-blue.html', 'nl/tui-oesterreich.html', 'nl/ab-in-den-urlaub.html',
     'daniel-richter.html', 'nl/daniel-richter.html', 'sc-mediahouse.html', 'nl/sc-mediahouse.html',
     'widerrufsbelehrung.html',
+    'ar/kosoof-shamsi-2027-luxor.html',
 }
 
 def lang_of(f):
@@ -60,6 +61,8 @@ def main():
 
     total = 0
     for lang, rows in sorted(per.items()):
+        if not rows:
+            continue
         rows.sort()
         name = 'sitemap-%s.xml' % lang
         body = ''.join('<url><loc>%s</loc><lastmod>%s</lastmod></url>\n' % (u, d) for u, d in rows)
