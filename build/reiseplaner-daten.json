@@ -2,1328 +2,1235 @@
  {
   "url": "/2-stunden-quadtour.html",
   "name": "2 Stunden Quad Tour Hurghada",
+  "dauer": "ca. 2 Std",
   "preis": "25",
   "einheit": "pro Person",
-  "dauer": "ca. 2 Std",
   "interessen": [
-   "meer",
    "wueste"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/abu-dabbab-ab-marsa-alam.html",
   "name": "Abu Dabbab ab Marsa Alam",
+  "dauer": "8 Stunden Dauer",
   "preis": "44",
   "einheit": "pro Person",
-  "dauer": null,
   "interessen": [
-   "meer",
-   "tauchen"
+   "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/abu-dabbab-hurghada.html",
   "name": "Abu Dabbab ab Hurghada 2027",
+  "dauer": "ca. 12 Std",
   "preis": "85",
   "einheit": "pro Person",
-  "dauer": "ca. 12 Std",
   "interessen": [
-   "meer",
-   "tauchen"
+   "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/agypten-highlights-von-hurghada.html",
   "name": "Ägypten-Highlights ab Hurghada",
+  "dauer": "3 Tage 2 Nächte",
   "preis": "365",
   "einheit": "pro Person",
-  "dauer": "3 Tage",
-  "interessen": [
-   "mehrere"
-  ],
-  "vorbuchen": true
+  "interessen": [],
+  "tage": true
  },
  {
   "url": "/alexandria-ausflug-hurghada.html",
   "name": "Alexandria ab Hurghada",
+  "dauer": "",
   "preis": null,
   "einheit": "pro Person",
-  "dauer": null,
   "interessen": [
    "kultur"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/amwaj-island-hurghada.html",
   "name": "Amwaj Island Hurghada 2027",
+  "dauer": "ca. 7 Std",
   "preis": "30",
   "einheit": "pro Person",
-  "dauer": "ca. 7 Std",
   "interessen": [
    "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/assuan-abu-simbel-marsa-alam.html",
   "name": "Assuan und Abu Simbel ab Marsa Alam in zwei Tagen ab 264 €",
+  "dauer": "2 Tage 1 Nacht",
   "preis": "264",
   "einheit": "pro Person",
-  "dauer": "2 Tage",
-  "interessen": [
-   "mehrere"
-  ],
-  "vorbuchen": true
+  "interessen": [],
+  "tage": true
  },
  {
   "url": "/assuan-abu-simbel-zwei-tage-privat-marsa-alam.html",
   "name": "Assuan und Abu Simbel ab Marsa Alam, zwei Tage ab 528 €",
+  "dauer": "2 Tage 1 Nacht in Assuan",
   "preis": "528",
   "einheit": "pro Person",
-  "dauer": "2 Tage",
-  "interessen": [
-   "mehrere"
-  ],
-  "vorbuchen": true
+  "interessen": [],
+  "tage": true
  },
  {
   "url": "/assuan-tagesausflug-marsa-alam.html",
   "name": "Assuan ab Marsa Alam",
+  "dauer": "1 Tag Dauer",
   "preis": "123",
   "einheit": "pro Person",
-  "dauer": "ganzer Tag",
   "interessen": [
    "kultur"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/assuan-und-abu-simbel-von-hurghada.html",
   "name": "Assuan und Abu Simbel ab Hurghada",
+  "dauer": "2 Tage 1 Nacht",
   "preis": "270",
   "einheit": "pro Person",
-  "dauer": "2 Tage",
   "interessen": [
-   "mehrere"
+   "kultur"
   ],
-  "vorbuchen": true
+  "tage": true
  },
  {
   "url": "/ballonfahrt-luxor.html",
   "name": "Ballonfahrt Luxor 2027",
+  "dauer": "1 Tag Dauer",
   "preis": "210",
   "einheit": "pro Person",
-  "dauer": "1 Tag",
   "interessen": [
    "kultur"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/bootstouren-inseln-hurghada.html",
   "name": "Bootstouren und Inseln in Hurghada 2027",
+  "dauer": "",
   "preis": "25",
   "einheit": "pro Person",
-  "dauer": "ca. 8 Std",
   "interessen": [
-   "meer"
+   "kultur",
+   "meer",
+   "tauchen",
+   "wueste"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/delfin-speedboot-hurghada.html",
   "name": "Delfin Speedboot Hurghada",
+  "dauer": "",
   "preis": "25",
   "einheit": "pro Person",
-  "dauer": null,
   "interessen": [
    "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/delfin-tour.html",
   "name": "Delfin Tour Hurghada ab 30 €",
+  "dauer": "5–7 Std. Dauer",
   "preis": "30",
   "einheit": "pro Person",
-  "dauer": "ganzer Tag",
   "interessen": [
-   "meer",
-   "wueste"
+   "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/dendera-abydos-marsa-alam.html",
   "name": "Dendera und Abydos ab Marsa Alam",
+  "dauer": "1 Tag Dauer",
   "preis": "83",
   "einheit": "pro Person",
-  "dauer": "ganzer Tag",
   "interessen": [
    "kultur"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/dendera-tempel-hurghada.html",
   "name": "Dendera Tempel ab Hurghada 2027",
+  "dauer": "ca. 8 Std",
   "preis": "70",
   "einheit": "pro Person",
-  "dauer": "ca. 8 Std",
   "interessen": [
    "kultur"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/dolphin-house-marsa-alam.html",
   "name": "Dolphin House ab Marsa Alam",
+  "dauer": "6 Stunden Dauer",
   "preis": "52",
   "einheit": "pro Person",
-  "dauer": null,
   "interessen": [
-   "meer",
-   "tauchen"
+   "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/drei-tage-assuan-abu-simbel-edfu-marsa-alam.html",
   "name": "Drei Tage Assuan und Abu Simbel ab Marsa Alam ab 352 €",
+  "dauer": "3 Tage 2 Nächte in Assuan",
   "preis": "352",
   "einheit": "pro Person",
-  "dauer": "3 Tage",
-  "interessen": [
-   "mehrere"
-  ],
-  "vorbuchen": true
+  "interessen": [],
+  "tage": true
  },
  {
   "url": "/drei-tage-assuan-luxor-dendera-marsa-alam.html",
   "name": "Drei Tage Assuan und Luxor ab Marsa Alam ab 660 €",
+  "dauer": "3 Tage 2 Nächte",
   "preis": "660",
   "einheit": "pro Person",
-  "dauer": "3 Tage",
-  "interessen": [
-   "mehrere"
-  ],
-  "vorbuchen": true
+  "interessen": [],
+  "tage": true
  },
  {
   "url": "/drei-tage-kairo-assuan-abu-simbel-luxor-marsa-alam.html",
   "name": "Drei Tage Kairo, Assuan, Abu Simbel und Luxor ab 748 €",
+  "dauer": "3 Tage 2 Nächte",
   "preis": "748",
   "einheit": "pro Person",
-  "dauer": "3 Tage",
-  "interessen": [
-   "mehrere"
-  ],
-  "vorbuchen": true
+  "interessen": [],
+  "tage": true
  },
  {
   "url": "/drei-tage-luxor-assuan-abu-simbel-marsa-alam.html",
   "name": "Drei Tage Luxor, Assuan und Abu Simbel ab Marsa Alam ab 484 €",
+  "dauer": "3 Tage 2 Nächte",
   "preis": "484",
   "einheit": "pro Person",
-  "dauer": "3 Tage",
-  "interessen": [
-   "mehrere"
-  ],
-  "vorbuchen": true
+  "interessen": [],
+  "tage": true
  },
  {
   "url": "/eden-island-hurghada.html",
   "name": "Eden Island Hurghada 2027",
+  "dauer": "ca. 8 Std",
   "preis": "70",
   "einheit": "pro Person",
-  "dauer": "ca. 8 Std",
   "interessen": [
    "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/edfu-kom-ombo-marsa-alam.html",
   "name": "Edfu und Kom Ombo ab Marsa Alam",
+  "dauer": "1 Tag Dauer",
   "preis": "114",
   "einheit": "pro Person",
-  "dauer": "ganzer Tag",
   "interessen": [
    "kultur"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/el-gouna-stadtfuehrung.html",
   "name": "El Gouna Stadtführung ab Hurghada 2027",
+  "dauer": "ca. 4 Std",
   "preis": "18",
   "einheit": "pro Person",
-  "dauer": "ca. 4 Std",
   "interessen": [
-   "meer",
-   "kultur",
-   "wueste"
+   "kultur"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/el-quseir-stadtrundfahrt-marsa-alam.html",
   "name": "El Quseir ab Marsa Alam",
+  "dauer": "5 Stunden Dauer",
   "preis": "22",
   "einheit": "pro Person",
-  "dauer": null,
   "interessen": [
    "kultur"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/fishing-hurghada.html",
   "name": "Angeln in Hurghada 2027",
+  "dauer": "ca. 8 Std",
   "preis": "340",
   "einheit": "pro Boot",
-  "dauer": "ca. 8 Std",
   "interessen": [
    "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/geisterstadt-umm-al-huwaytat.html",
   "name": "Geisterstadt Umm Al Huwaytat 2027",
+  "dauer": "ca. 5 Std",
   "preis": "40",
   "einheit": "pro Person",
-  "dauer": "ca. 5 Std",
   "interessen": [
    "wueste"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/giftun-speedboot.html",
   "name": "Giftun Insel Hurghada",
+  "dauer": "",
   "preis": "70",
   "einheit": "pro Person",
-  "dauer": null,
   "interessen": [
    "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/glasbodenboot-hurghada.html",
   "name": "Glasbodenboot Hurghada 2027",
+  "dauer": "ca. 2 Std",
   "preis": "25",
   "einheit": "pro Person",
-  "dauer": "ca. 2 Std",
   "interessen": [
-   "meer",
-   "tauchen"
+   "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/halb-u-boot-marsa-alam.html",
   "name": "Halb-U-Boot ab Marsa Alam",
+  "dauer": "2 Stunden Dauer",
   "preis": "44",
   "einheit": "pro Person",
-  "dauer": null,
   "interessen": [
-   "meer",
-   "tauchen"
+   "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/hamata-inseln-marsa-alam.html",
   "name": "Hamata-Inseln ab Marsa Alam",
+  "dauer": "8 Stunden Dauer",
   "preis": "61",
   "einheit": "pro Person",
-  "dauer": null,
   "interessen": [
-   "meer",
-   "tauchen"
+   "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/hula-hula-island-hurghada.html",
   "name": "Hula Hula Island Hurghada 2027",
+  "dauer": "ca. 8 Std",
   "preis": "25",
   "einheit": "pro Person",
-  "dauer": "ca. 8 Std",
   "interessen": [
    "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/hurghada-grand-aquarium.html",
   "name": "Hurghada Grand Aquarium 2027",
+  "dauer": "2–3 Std",
   "preis": "40",
   "einheit": "pro Person",
-  "dauer": null,
   "interessen": [
-   "meer",
    "kultur"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/jeep-safari-marsa-alam.html",
   "name": "Jeep-Safari ab Marsa Alam",
+  "dauer": "7 Stunden Dauer",
   "preis": "52",
   "einheit": "pro Person",
-  "dauer": null,
   "interessen": [
    "wueste"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/kairo-alexandria-zwei-tage.html",
   "name": "Kairo &amp; Alexandria in 2 Tagen ab Hurghada 2027",
+  "dauer": "2 Tage Dauer",
   "preis": "150",
   "einheit": "pro Person",
-  "dauer": "2 Tage",
   "interessen": [
    "kultur"
   ],
-  "vorbuchen": true
+  "tage": true
  },
  {
   "url": "/kairo-assuan-abu-simbel-zwei-tage-marsa-alam.html",
   "name": "Kairo, Assuan und Abu Simbel in zwei Tagen ab 422 €",
+  "dauer": "2 Tage 1 Nacht in Assuan",
   "preis": "422",
   "einheit": "pro Person",
-  "dauer": "2 Tage",
-  "interessen": [
-   "mehrere"
-  ],
-  "vorbuchen": true
+  "interessen": [],
+  "tage": true
  },
  {
   "url": "/kairo-drei-tage-marsa-alam.html",
   "name": "Kairo in drei Tagen ab Marsa Alam ab 528 €",
+  "dauer": "3 Tage 2 Nächte in Gizeh",
   "preis": "528",
   "einheit": "pro Person",
-  "dauer": "3 Tage",
-  "interessen": [
-   "mehrere"
-  ],
-  "vorbuchen": true
+  "interessen": [],
+  "tage": true
  },
  {
   "url": "/kairo-kloester-zwei-tage.html",
   "name": "Kairo &amp; Klöster in 2 Tagen ab Hurghada 2027",
+  "dauer": "2 Tage Dauer",
   "preis": "145",
   "einheit": "pro Person",
-  "dauer": "2 Tage",
   "interessen": [
    "kultur"
   ],
-  "vorbuchen": true
+  "tage": true
  },
  {
   "url": "/kairo-luxor-zwei-tage-marsa-alam.html",
   "name": "Kairo und Luxor in zwei Tagen ab Marsa Alam ab 448 €",
+  "dauer": "2 Tage 1 Nacht in Luxor",
   "preis": "448",
   "einheit": "pro Person",
-  "dauer": "2 Tage",
-  "interessen": [
-   "mehrere"
-  ],
-  "vorbuchen": true
+  "interessen": [],
+  "tage": true
  },
  {
   "url": "/kairo-tagesausflug-marsa-alam.html",
   "name": "Kairo ab Marsa Alam",
+  "dauer": "20 Stunden Dauer",
   "preis": "264",
   "einheit": "pro Person",
-  "dauer": null,
   "interessen": [
    "kultur"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/kairo-zwei-tage.html",
   "name": "Kairo in 2 Tagen ab Hurghada 2027",
+  "dauer": "2 Tage Dauer",
   "preis": "155",
   "einheit": "pro Person",
-  "dauer": "2 Tage",
   "interessen": [
-   "meer",
-   "kultur",
-   "wueste"
+   "kultur"
   ],
-  "vorbuchen": true
+  "tage": true
  },
  {
   "url": "/kamelritt-marsa-alam.html",
   "name": "Kamelritt ab Marsa Alam",
+  "dauer": "",
   "preis": "26",
   "einheit": "pro Person",
-  "dauer": null,
   "interessen": [
    "wueste"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/katamaran-el-gouna.html",
   "name": "Katamaran El Gouna 2027",
+  "dauer": "ca. 3 Std",
   "preis": "70",
   "einheit": "pro Person",
-  "dauer": "ca. 3 Std",
   "interessen": [
    "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/kloester-antonius-paulus-hurghada.html",
   "name": "Klöster St. Antonius &amp; St. Paulus ab Hurghada 2027",
+  "dauer": "ca. 11 Std",
   "preis": "50",
   "einheit": "pro Person",
-  "dauer": "ca. 11 Std",
   "interessen": [
    "kultur"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/kultur-geschichte-hurghada.html",
   "name": "Kultur & Geschichte ab Hurghada 2027",
+  "dauer": "",
   "preis": "70",
   "einheit": "pro Person",
-  "dauer": "ca. 8 Std",
   "interessen": [
-   "kultur"
+   "kultur",
+   "meer",
+   "tauchen",
+   "wueste"
   ],
-  "vorbuchen": true
+  "tage": false
  },
  {
   "url": "/luxor-assuan-abu-simbel-zwei-tage-marsa-alam.html",
   "name": "Luxor, Assuan und Abu Simbel in zwei Tagen ab 352 €",
+  "dauer": "2 Tage 1 Nacht in Assuan",
   "preis": "352",
   "einheit": "pro Person",
-  "dauer": "2 Tage",
-  "interessen": [
-   "mehrere"
-  ],
-  "vorbuchen": true
+  "interessen": [],
+  "tage": true
  },
  {
   "url": "/luxor-ausflug-tal-der-koenige-karnak.html",
   "name": "Luxor Ausflug ab Hurghada ab 81 €",
+  "dauer": "Ganzer Tag",
   "preis": "81",
   "einheit": "pro Person",
-  "dauer": "ganzer Tag",
   "interessen": [
-   "kultur",
-   "tauchen"
+   "kultur"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/luxor-kairo-zwei-tage-marsa-alam.html",
   "name": "Luxor und Kairo in zwei Tagen ab Marsa Alam ab 528 €",
+  "dauer": "2 Tage 1 Nacht in Luxor",
   "preis": "528",
   "einheit": "pro Person",
-  "dauer": "2 Tage",
-  "interessen": [
-   "mehrere"
-  ],
-  "vorbuchen": true
+  "interessen": [],
+  "tage": true
  },
  {
   "url": "/luxor-tagesausflug-marsa-alam.html",
   "name": "Luxor ab Marsa Alam",
+  "dauer": "1 Tag Dauer",
   "preis": "123",
   "einheit": "pro Person",
-  "dauer": "ganzer Tag",
   "interessen": [
    "kultur"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/luxor-und-kairo-zwei-tage-mit-flug.html",
   "name": "Luxor und Kairo in zwei Tagen mit Flug ab Hurghada ab 293 €",
+  "dauer": "2 Tage 1 Nacht",
   "preis": "293",
   "einheit": "pro Person",
-  "dauer": "2 Tage",
   "interessen": [
-   "mehrere"
+   "kultur"
   ],
-  "vorbuchen": true
+  "tage": true
  },
  {
   "url": "/luxor-westufer-zwei-tage-marsa-alam.html",
   "name": "Luxor zwei Tage ab Marsa Alam",
+  "dauer": "2 Tage 1 Nacht im Hotel",
   "preis": "176",
   "einheit": "pro Person",
-  "dauer": "2 Tage",
-  "interessen": [
-   "mehrere"
-  ],
-  "vorbuchen": true
+  "interessen": [],
+  "tage": true
  },
  {
   "url": "/luxor-zwei-tage-heissluftballon-marsa-alam.html",
   "name": "Luxor zwei Tage mit Heißluftballon ab Marsa Alam ab 264 €",
+  "dauer": "2 Tage 1 Nacht im 5-Sterne-Hotel",
   "preis": "264",
   "einheit": "pro Person",
-  "dauer": "2 Tage",
-  "interessen": [
-   "mehrere"
-  ],
-  "vorbuchen": true
+  "interessen": [],
+  "tage": true
  },
  {
   "url": "/luxor-zwei-tage.html",
   "name": "Luxor in 2 Tagen ab Hurghada 2027",
+  "dauer": "2 Tage Dauer",
   "preis": "135",
   "einheit": "pro Person",
-  "dauer": "2 Tage",
   "interessen": [
    "kultur"
   ],
-  "vorbuchen": true
+  "tage": true
  },
  {
   "url": "/magawish-island-hurghada.html",
   "name": "Magawish Island Hurghada 2027",
+  "dauer": "ca. 8 Std",
   "preis": "30",
   "einheit": "pro Person",
-  "dauer": "ca. 8 Std",
   "interessen": [
    "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/mahmya-insel-hurghada.html",
   "name": "Mahmya Insel ab Hurghada",
+  "dauer": "8 Stunden Dauer",
   "preis": "80",
   "einheit": "pro Person",
-  "dauer": "ganzer Tag",
   "interessen": [
-   "meer",
-   "wueste"
+   "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/mini-egypt-park-hurghada.html",
   "name": "Mini Egypt Park Hurghada 2027",
+  "dauer": "2 Std",
   "preis": "40",
   "einheit": "pro Person",
-  "dauer": null,
   "interessen": [
    "kultur"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/nefertari-seascope-marsa-alam.html",
   "name": "Nefertari Seascope ab Marsa Alam",
+  "dauer": "3,5 Stunden Dauer",
   "preis": "70",
   "einheit": "pro Person",
-  "dauer": null,
   "interessen": [
-   "meer",
-   "tauchen"
+   "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/nilkreuzfahrt-2-tage-mit-abu-simbel-marsa-alam.html",
   "name": "Nilkreuzfahrt ab Marsa Alam",
+  "dauer": "2 Tage 1 Nacht",
   "preis": "352",
   "einheit": "pro Person",
-  "dauer": "2 Tage",
   "interessen": [
-   "mehrere"
+   "kultur"
   ],
-  "vorbuchen": true
+  "tage": true
  },
  {
   "url": "/nilkreuzfahrt-3-naechte-marsa-alam.html",
   "name": "Nilkreuzfahrt ab Marsa Alam",
+  "dauer": "4 Tage 3 Nächte",
   "preis": "660",
   "einheit": "pro Person",
-  "dauer": "4 Tage",
   "interessen": [
-   "mehrere"
+   "kultur"
   ],
-  "vorbuchen": true
+  "tage": true
  },
  {
   "url": "/nilkreuzfahrt-3-naechte.html",
   "name": "Nilkreuzfahrt 3 Nächte 2027",
+  "dauer": "",
   "preis": "531",
   "einheit": "pro Person",
-  "dauer": "5 Tage",
   "interessen": [
-   "meer",
-   "wueste"
+   "kultur"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/nilkreuzfahrt-5-tage.html",
   "name": "Nilkreuzfahrt 5 Tage 2027",
+  "dauer": "",
   "preis": "616",
   "einheit": "pro Person",
-  "dauer": "5 Tage",
   "interessen": [
-   "meer",
-   "wueste"
+   "kultur"
   ],
-  "vorbuchen": true
+  "tage": false
  },
  {
   "url": "/nilkreuzfahrt-vier-naechte-marsa-alam.html",
   "name": "Nilkreuzfahrt ab Marsa Alam",
+  "dauer": "5 Tage 4 Nächte an Bord",
   "preis": "616",
   "einheit": "pro Person",
-  "dauer": "5 Tage",
   "interessen": [
-   "mehrere"
+   "kultur"
   ],
-  "vorbuchen": true
+  "tage": true
  },
  {
   "url": "/nilkreuzfahrten-hurghada.html",
   "name": "Nilkreuzfahrten ab Hurghada 2027",
+  "dauer": "",
   "preis": "531",
   "einheit": "pro Person",
-  "dauer": null,
   "interessen": [
-   "mehrere"
+   "kultur",
+   "meer",
+   "tauchen",
+   "wueste"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/orange-bay-hurghada.html",
   "name": "Orange Bay Hurghada 2027",
+  "dauer": "",
   "preis": "20",
   "einheit": "pro Person",
-  "dauer": "ganzer Tag",
   "interessen": [
-   "meer",
-   "wueste"
+   "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/ozirea-island-hurghada.html",
   "name": "Ozirea Island Hurghada 2027",
+  "dauer": "ca. 7 Std",
   "preis": "40",
   "einheit": "pro Person",
-  "dauer": "ca. 7 Std",
   "interessen": [
    "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/padi-advanced-hurghada.html",
   "name": "PADI Advanced Open Water Hurghada 2027",
+  "dauer": "2 Tage Dauer",
   "preis": "45",
   "einheit": "pro Person",
-  "dauer": "2 Tage",
   "interessen": [
-   "meer",
-   "wueste",
    "tauchen"
   ],
-  "vorbuchen": true
+  "tage": true
  },
  {
   "url": "/padi-open-water-hurghada.html",
   "name": "PADI Open Water Hurghada 2027",
+  "dauer": "3 Tage Dauer",
   "preis": "45",
   "einheit": "pro Person",
-  "dauer": "3 Tage",
   "interessen": [
-   "meer",
-   "wueste",
    "tauchen"
   ],
-  "vorbuchen": true
+  "tage": true
  },
  {
   "url": "/paket-drei-inseln-pass.html",
   "name": "Drei-Inseln-Pass Hurghada",
+  "dauer": "3 Tage",
   "preis": "25",
   "einheit": "pro Person",
-  "dauer": "3 Tage",
-  "interessen": [
-   "meer",
-   "tauchen"
-  ],
-  "vorbuchen": true
+  "interessen": [],
+  "tage": true
  },
  {
   "url": "/paket-familie.html",
   "name": "Familien-Paket Hurghada",
+  "dauer": "3 Tage",
   "preis": "20",
   "einheit": "pro Person",
-  "dauer": "3 Tage",
-  "interessen": [
-   "meer",
-   "tauchen"
-  ],
-  "vorbuchen": true
+  "interessen": [],
+  "tage": true
  },
  {
   "url": "/paket-flitterwochen.html",
   "name": "Flitterwochen in Hurghada",
+  "dauer": "2 Tage",
   "preis": "340",
   "einheit": "pro Boot",
-  "dauer": "2 Tage",
-  "interessen": [
-   "meer",
-   "tauchen"
-  ],
-  "vorbuchen": true
+  "interessen": [],
+  "tage": true
  },
  {
   "url": "/paket-inseltag-wuestenabend.html",
   "name": "Inseltag und Wüstenabend in Hurghada",
+  "dauer": "2 Tage",
   "preis": "45",
   "einheit": "pro Person",
-  "dauer": "2 Tage",
-  "interessen": [
-   "meer",
-   "wueste",
-   "tauchen"
-  ],
-  "vorbuchen": true
+  "interessen": [],
+  "tage": true
  },
  {
   "url": "/paket-luxor-kairo.html",
   "name": "Luxor und Kairo ab Hurghada",
+  "dauer": "2 Tage",
   "preis": "90",
   "einheit": "pro Person",
-  "dauer": "2 Tage",
-  "interessen": [
-   "meer",
-   "kultur",
-   "tauchen"
-  ],
-  "vorbuchen": true
+  "interessen": [],
+  "tage": true
  },
  {
   "url": "/paket-tauchen-schnorcheln.html",
   "name": "Tauchen und Schnorcheln in Hurghada",
+  "dauer": "2 Tage",
   "preis": "80",
   "einheit": "pro Person",
-  "dauer": "2 Tage",
-  "interessen": [
-   "meer",
-   "tauchen"
-  ],
-  "vorbuchen": true
+  "interessen": [],
+  "tage": true
  },
  {
   "url": "/paradise-island-hurghada.html",
   "name": "Paradise Island Hurghada 2027",
+  "dauer": "ca. 8 Std",
   "preis": "45",
   "einheit": "pro Person",
-  "dauer": "ca. 8 Std",
   "interessen": [
    "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/parasailing-hurghada.html",
   "name": "Parasailing Hurghada 2027",
+  "dauer": "ca. 1 Std",
   "preis": "25",
   "einheit": "pro Person",
-  "dauer": "ca. 1 Std",
   "interessen": [
    "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/pferde-reiten-hurghada.html",
   "name": "Reiten in Hurghada 2027",
+  "dauer": "2 Std Reitzeit",
   "preis": "25",
   "einheit": "pro Person",
-  "dauer": null,
   "interessen": [
-   "meer",
    "wueste"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/preise.html",
   "name": "Preisliste 2027",
+  "dauer": "",
   "preis": "25",
   "einheit": "pro Person",
-  "dauer": "2 Tage",
-  "interessen": [
-   "meer",
-   "wueste",
-   "tauchen"
-  ],
-  "vorbuchen": false
+  "interessen": [],
+  "tage": false
  },
  {
   "url": "/private-boot-hurghada.html",
   "name": "Private Bootstour Hurghada 2027",
+  "dauer": "ca. 8 Std",
   "preis": "340",
   "einheit": "pro Boot",
-  "dauer": "ganzer Tag",
   "interessen": [
-   "meer",
-   "tauchen"
+   "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/private-bootstouren-hurghada.html",
   "name": "Private Bootstouren und Speedboote ab Hurghada",
+  "dauer": "",
   "preis": "340",
   "einheit": "pro Boot",
-  "dauer": "ganzer Tag",
   "interessen": [
    "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/private-speedboot-inselhopping-hurghada.html",
   "name": "Privates Speedboot Hurghada",
+  "dauer": "",
   "preis": "340",
   "einheit": "pro Boot",
-  "dauer": "ganzer Tag",
   "interessen": [
    "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/privater-schnorchelausflug-speedboot-orange-bay.html",
   "name": "Privater Schnorchelausflug Orange Bay ab 25 € pro Person",
+  "dauer": "",
   "preis": "25",
   "einheit": "pro Person",
-  "dauer": null,
   "interessen": [
    "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/pyramidenausflug.html",
   "name": "Pyramiden Tour ab Hurghada",
+  "dauer": "Ganzer Tag Dauer",
   "preis": "90",
   "einheit": "pro Person",
-  "dauer": null,
   "interessen": [
-   "mehrere"
+   "kultur"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/quad-ausflug-hurghada24.html",
   "name": "Quad Safari Hurghada ab 40 € pro Gruppe",
+  "dauer": "ca. 2 Std",
   "preis": "40",
   "einheit": "pro Gruppe",
-  "dauer": "ca. 2 Std",
   "interessen": [
-   "kultur",
    "wueste"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/quad-ausflug-makadi-bay-vormittag-wueste.html",
   "name": "Quad Makadi Bay am Vormittag ab 25 € – ohne Beduinendorf",
+  "dauer": "2 Std",
   "preis": "25",
   "einheit": "pro Person",
-  "dauer": "ganzer Tag",
   "interessen": [
-   "meer",
    "wueste"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/quad-ausflug.html",
   "name": "Quad Ausflug Hurghada ab 30 € pro Person",
+  "dauer": "ca. 5 Std. Dauer",
   "preis": "30",
   "einheit": "pro Person",
-  "dauer": "ca. 5 Std.",
   "interessen": [
    "wueste"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/quad-safari-marsa-alam.html",
   "name": "Quad-Safari ab Marsa Alam",
+  "dauer": "3 Stunden Dauer",
   "preis": "35",
   "einheit": "pro Person",
-  "dauer": null,
   "interessen": [
    "wueste"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/safaga-hafen-luxor-tagesausflug.html",
   "name": "Luxor ab Safaga Hafen",
+  "dauer": "13–14 Std. ab Hafen bis Rückkehr",
   "preis": "81",
   "einheit": "pro Person",
-  "dauer": null,
-  "interessen": [
-   "meer"
-  ],
-  "vorbuchen": false
+  "interessen": [],
+  "tage": false
  },
  {
   "url": "/safaga-hafen-luxor-zwei-tage.html",
   "name": "Luxor in zwei Tagen ab Safaga Hafen",
+  "dauer": "2 Tage 1 Übernachtung in Luxor",
   "preis": "135",
   "einheit": "pro Person",
-  "dauer": "2 Tage",
-  "interessen": [
-   "mehrere"
-  ],
-  "vorbuchen": true
+  "interessen": [],
+  "tage": true
  },
  {
   "url": "/safaga-hafen-reiten-strand.html",
   "name": "Reiten am Strand ab Safaga Hafen",
+  "dauer": "2 Std. Reitzeit",
   "preis": "25",
   "einheit": "pro Person",
-  "dauer": null,
-  "interessen": [
-   "meer"
-  ],
-  "vorbuchen": false
+  "interessen": [],
+  "tage": false
  },
  {
   "url": "/safaga-hafen-schnorcheln-orange-bay.html",
   "name": "Schnorcheln ab Safaga Hafen",
+  "dauer": "6–7 Std. ab Hafen bis Rückkehr",
   "preis": "25",
   "einheit": "pro Person",
-  "dauer": null,
-  "interessen": [
-   "meer"
-  ],
-  "vorbuchen": false
+  "interessen": [],
+  "tage": false
  },
  {
   "url": "/sakkara-memphis-dahshur.html",
   "name": "Sakkara, Memphis & Dahshur 2027",
+  "dauer": "ca. 16 Std",
   "preis": "80",
   "einheit": "pro Person",
-  "dauer": "ca. 16 Std",
   "interessen": [
    "kultur"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/sakkara-serapeum.html",
   "name": "Sakkara & Serapeum 2027",
+  "dauer": "ca. 18 Std",
   "preis": "80",
   "einheit": "pro Person",
-  "dauer": "ca. 18 Std",
   "interessen": [
    "kultur"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/sataya-delfinriff-marsa-alam.html",
   "name": "Sataya Delfinriff ab Marsa Alam",
+  "dauer": "13 Stunden Dauer",
   "preis": "65",
   "einheit": "pro Person",
-  "dauer": null,
   "interessen": [
-   "meer",
-   "tauchen"
+   "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/sataya-nachttauchfahrt-marsa-alam.html",
   "name": "Sataya Nachttauchfahrt ab Marsa Alam",
+  "dauer": "2 Tage 1 Nacht an Bord",
   "preis": "264",
   "einheit": "pro Person",
-  "dauer": "2 Tage",
-  "interessen": [
-   "meer",
-   "tauchen"
-  ],
-  "vorbuchen": true
+  "interessen": [],
+  "tage": true
  },
  {
   "url": "/sataya-uebernachtung-marsa-alam.html",
   "name": "Sataya Delfinriff mit Übernachtung ab Marsa Alam ab 176 €",
+  "dauer": "2 Tage 1 Nacht an Bord",
   "preis": "176",
   "einheit": "pro Person",
-  "dauer": "2 Tage",
-  "interessen": [
-   "meer"
-  ],
-  "vorbuchen": true
+  "interessen": [],
+  "tage": true
  },
  {
   "url": "/schnorchelausfluege-hurghada.html",
   "name": "Schnorchelausflüge ab Hurghada",
+  "dauer": "",
   "preis": "25",
   "einheit": "pro Person",
-  "dauer": "ca. 7 Std",
   "interessen": [
    "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/schnuppertauchen-hurghada.html",
   "name": "Schnuppertauchen Hurghada 2027",
+  "dauer": "ca. 8 Std",
   "preis": "45",
   "einheit": "pro Person",
-  "dauer": "ca. 8 Std",
   "interessen": [
-   "meer",
-   "wueste",
    "tauchen"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/sharm-el-luli-marsa-alam.html",
   "name": "Sharm El Luli ab Marsa Alam",
+  "dauer": "6 Stunden Dauer",
   "preis": "30",
   "einheit": "pro Person",
-  "dauer": null,
   "interessen": [
-   "meer",
-   "tauchen"
+   "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/sharm-el-luli-wadi-el-qulaan-marsa-alam.html",
   "name": "Sharm El Luli und Wadi El Qulaan",
+  "dauer": "7 Stunden Dauer",
   "preis": "66",
   "einheit": "pro Person",
-  "dauer": null,
   "interessen": [
-   "meer",
-   "tauchen"
+   "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/sharm-el-naga-hurghada.html",
   "name": "Sharm El Naga Hurghada 2027",
+  "dauer": "ca. 7 Std",
   "preis": "35",
   "einheit": "pro Person",
-  "dauer": "ca. 7 Std",
   "interessen": [
    "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/speedboot-tour-hurghada.html",
   "name": "Speedboot Hurghada",
+  "dauer": "",
   "preis": "25",
   "einheit": "pro Person",
-  "dauer": "ganzer Tag",
   "interessen": [
-   "meer",
-   "wueste"
+   "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/submarine-magawish-hurghada.html",
   "name": "Submarine Hurghada 2027",
+  "dauer": "ca. 6,5 Std",
   "preis": "30",
   "einheit": "pro Person",
-  "dauer": "ganzer Tag",
   "interessen": [
    "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/sunset-quad-safari-marsa-alam.html",
   "name": "Sonnenuntergangs-Quad ab Marsa Alam",
+  "dauer": "7 Stunden Dauer",
   "preis": "51",
   "einheit": "pro Person",
-  "dauer": null,
   "interessen": [
    "wueste"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/tauchen-marsa-alam-tagesausflug.html",
   "name": "Tauchen ab Marsa Alam",
+  "dauer": "1 Tag Dauer",
   "preis": "70",
   "einheit": "pro Person",
-  "dauer": "1 Tag",
   "interessen": [
-   "meer",
-   "tauchen"
+   "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/tauchen-padi-hurghada.html",
   "name": "Tauchen & PADI in Hurghada 2027",
+  "dauer": "",
   "preis": "45",
   "einheit": "pro Person",
-  "dauer": "ca. 8 Std",
   "interessen": [
-   "tauchen"
+   "kultur",
+   "meer",
+   "tauchen",
+   "wueste"
   ],
-  "vorbuchen": true
+  "tage": false
  },
  {
   "url": "/touren-hurghada.html",
   "name": "Alle Touren ab Hurghada 2027",
+  "dauer": "",
   "preis": "20",
   "einheit": "pro Person",
-  "dauer": "ca. 12 Std",
   "interessen": [
-   "meer",
    "kultur",
-   "wueste",
-   "tauchen"
+   "meer",
+   "tauchen",
+   "wueste"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/um-dalfa-jeep-safari.html",
   "name": "Jeep-Safari Hurghada 2027",
+  "dauer": "ca. 6 Std",
   "preis": "40",
   "einheit": "pro Person",
-  "dauer": "ca. 6 Std",
   "interessen": [
    "wueste"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/utopia-island-hurghada.html",
   "name": "Utopia Island Hurghada 2027",
+  "dauer": "ca. 8 Std",
   "preis": "60",
   "einheit": "pro Person",
-  "dauer": "ca. 8 Std",
   "interessen": [
    "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/vier-tage-luxor-dendera-abydos-marsa-alam.html",
   "name": "Vier Tage Luxor, Dendera und Abydos ab Marsa Alam ab 440 €",
+  "dauer": "4 Tage 3 Nächte im 5-Sterne-Hotel",
   "preis": "440",
   "einheit": "pro Person",
-  "dauer": "4 Tage",
-  "interessen": [
-   "mehrere"
-  ],
-  "vorbuchen": true
+  "interessen": [],
+  "tage": true
  },
  {
   "url": "/wadi-el-gemal-marsa-alam.html",
   "name": "Wadi El Gemal ab Marsa Alam",
+  "dauer": "8 Stunden Dauer",
   "preis": "52",
   "einheit": "pro Person",
-  "dauer": null,
   "interessen": [
-   "meer",
    "wueste"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/wadi-el-gemal-privat-marsa-alam.html",
   "name": "Wadi El Gemal privat ab Marsa Alam",
+  "dauer": "1 Tag Dauer",
   "preis": "132",
   "einheit": "pro Person",
-  "dauer": "ganzer Tag",
   "interessen": [
-   "meer",
    "wueste"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/waves-island-hurghada.html",
   "name": "Waves Island Hurghada 2027",
+  "dauer": "ca. 8 Std",
   "preis": "40",
   "einheit": "pro Person",
-  "dauer": "ca. 8 Std",
   "interessen": [
    "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/white-island-hurghada.html",
   "name": "White Island Hurghada",
+  "dauer": "",
   "preis": "25",
   "einheit": "pro Person",
-  "dauer": "ganzer Tag",
   "interessen": [
-   "meer",
-   "wueste"
+   "meer"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/wuestensafaris-hurghada.html",
   "name": "Wüstensafaris Hurghada 2027",
+  "dauer": "",
   "preis": "30",
   "einheit": "pro Person",
-  "dauer": "ca. 5 Std",
   "interessen": [
+   "kultur",
+   "meer",
+   "tauchen",
    "wueste"
   ],
-  "vorbuchen": false
+  "tage": false
  },
  {
   "url": "/zwei-tage-kairo-marsa-alam-mit-flug.html",
   "name": "Kairo in zwei Tagen ab Marsa Alam mit Flug ab 484 €",
+  "dauer": "2 Tage 1 Nacht",
   "preis": "484",
   "einheit": "pro Person",
-  "dauer": "2 Tage",
-  "interessen": [
-   "mehrere"
-  ],
-  "vorbuchen": true
+  "interessen": [],
+  "tage": true
  },
  {
   "url": "/zwei-tage-luxor-marsa-alam.html",
   "name": "Luxor in zwei Tagen ab Marsa Alam",
+  "dauer": "2 Tage 1 Nacht",
   "preis": "220",
   "einheit": "pro Person",
-  "dauer": "2 Tage",
-  "interessen": [
-   "mehrere"
-  ],
-  "vorbuchen": true
+  "interessen": [],
+  "tage": true
  }
 ]
