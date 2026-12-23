@@ -85,9 +85,10 @@ Jede Tour führt zu ihrer eigenen Seite mit dem Anfrageformular.</p>
     for (var d=1; d<=days; d++){
       if (d===1){ plan.push({day:d, free:true, text:'Ankunft. Nichts buchen: Transfer, Visum, Zimmer.'}); continue; }
       var pick;
-      if (d%2===0 && longT.length){ pick = longT[li++ % longT.length]; }
-      else if (shortT.length){ pick = shortT[si++ % shortT.length]; }
-      else { pick = longT[li++ % longT.length]; }
+      if (d%2===0 && li<longT.length){ pick = longT[li++]; }
+      else if (si<shortT.length){ pick = shortT[si++]; }
+      else if (li<longT.length){ pick = longT[li++]; }
+      else { plan.push({day:d, free:true, text:'Freier Tag. Wenn Sie möchten, suchen wir eine zweite Tour heraus.'}); continue; }
       plan.push({day:d, trip:pick});
     }
     out.innerHTML = plan.map(function(p){
@@ -97,7 +98,7 @@ Jede Tour führt zu ihrer eigenen Seite mit dem Anfrageformular.</p>
         + (t.dauer? ' · '+t.dauer : '') + (t.preis? ' · ab '+t.preis+' € '+t.einheit : '') + '</li>';
     }).join('');
     note.textContent = 'Vorschlag aus '+trips.length+' Touren, die zu Ihrer Auswahl passen. '
-      + 'Lange Tage und kurze Tage wechseln sich ab. Nichts davon ist gebucht.';
+      + 'Jede Tour steht einmal im Plan, lange und kurze Tage wechseln sich ab. Nichts davon ist gebucht.';
   }
   document.getElementById('rp-go').addEventListener('click', build);
   build();
