@@ -19,8 +19,16 @@ LABEL = {'meer': 'Inseln, Riffe und Boote', 'wueste': 'Wüste und Wadi',
 ORDER = ['meer', 'wueste', 'kultur', 'tauchen']
 
 
+HUBS = {'touren-hurghada.html', 'bootstouren-inseln-hurghada.html', 'quad-touren-hurghada.html',
+        'schnorchelausfluege-hurghada.html', 'wuestensafaris-hurghada.html', 'kultur-geschichte-hurghada.html',
+        'private-bootstouren-hurghada.html', 'delfin-aktivitaeten-hurghada.html', 'wassersport-hurghada.html',
+        'seereisen-hurghada.html', 'tauchen-padi-hurghada.html', 'nilkreuzfahrten-hurghada.html', 'pakete.html',
+        'preise.html'}
+
+
 def load():
     rows = json.load(open('build/reiseplaner-daten.json', encoding='utf-8'))
+    rows = [r for r in rows if r['url'].lstrip('/') not in HUBS]
     for r in rows:
         r['_file'] = r['url'].lstrip('/')
         r['_html'] = open(r['_file'], encoding='utf-8', errors='replace').read() if os.path.exists(r['_file']) else ''
