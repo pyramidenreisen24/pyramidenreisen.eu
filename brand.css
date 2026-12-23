@@ -3,3 +3,6 @@
 
 /* Mobil-Pass 23.12.2026: Lesbarkeit und Tippflaechen */
 @media (max-width:640px){span.tcard-badge,.tcard-badge{font-size:12px;padding:3px 10px;}.tr-brandbar-tag{font-size:11.5px;letter-spacing:.04em;}.tr-footer{font-size:14px;line-height:1.6;}.tr-footer a{display:inline-block;padding:6px 2px;}.tr-footer p{margin:0 0 10px;}}@media (max-width:640px){.tr-footer .tr-footer-social a{display:inline-grid;min-width:40px;min-height:40px;place-items:center;}.tr-footer .tr-social{min-width:34px;min-height:34px;}.tr-footer .tr-social svg{width:18px;height:18px;}.tr-footer .tr-social-youtube svg{width:26px;height:26px;}}
+
+/* main-Element: .container behaelt seine bisherige Breite */
+body>main.container{max-width:none;margin:0;padding:0}
