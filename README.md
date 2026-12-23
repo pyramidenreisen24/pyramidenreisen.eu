@@ -1,32 +1,27 @@
-🇪🇬 Pyramiden Reisen EU
+# Pyramiden Reisen EU
 
-Ägypten Reisen | Luxor Ausflug | Hurghada Abenteuer | Assuan Kulturreisen | Grand Museum Besichtigung | Pyramiden Touren | Quad | Deutschsprachige Betreuung
+Lizenzierter ägyptischer Reiseveranstalter in Hurghada (Lizenz Nr. 2466 des ägyptischen Ministeriums für Tourismus, ausgestellt am 10.03.2023). Wir organisieren Tagesausflüge und mehrtägige Reisen in Hurghada und Marsa Alam für deutschsprachige Gäste aus Deutschland, Österreich, der Schweiz und dem übrigen Europa.
 
-Ihr ägyptologisches Abenteuer beginnt hier.
-Wir verbinden antike Schätze mit modernem Luxus und schaffen mit außergewöhnlichem Service eine perfekte Balance aus Komfort und Entdeckung.
+Website: https://pyramidenreisen.eu
 
-Als Team erfahrener Reiseleiter bieten wir maßgeschneiderte Reisepläne, exklusive Unterkünfte und reibungslose Transfers – individuell abgestimmt auf Ihre Wünsche.
+## Was wir anbieten
 
-⭐ Warum Pyramiden Reisen EU?
+- Tagesausflüge: Inseln und Bootstouren, Schnorcheln und Tauchen, Wüstensafaris, Kultur in Luxor und Kairo
+- Mehrtägige Reisen und Nilkreuzfahrten
+- Private Touren und Gruppentouren
+- Abholung am Hotel in Hurghada, Makadi Bay, Sahl Hasheesh, El Gouna, Soma Bay, Safaga, El Quseir und Marsa Alam
 
-- ✅ 24/7 Kundenservice
-- ✅ Deutschsprachige Betreuung
-- ✅ Höchste Qualitäts- und Sicherheitsstandards
-- ✅ Faire Preise ohne versteckte Kosten
-- ✅ Keine Kaffeefahrten
-- ✅ Maximale Flexibilität
-- ✅ Exklusive Erlebnisse statt Massenabfertigung
+## Wie wir arbeiten
 
-📍 Unsere Abholgebiete
+- Keine Anzahlung: bezahlt wird vor Ort nach der Tour.
+- Die Preise stehen auf der jeweiligen Tour-Seite und werden mit der Anfrage bestätigt.
+- Die Anfrage läuft über WhatsApp oder E-Mail; gebucht wird nichts automatisch.
+- Stornierung: mehr als 48 Stunden vor der Abholung kostenlos, 48 bis 24 Stunden vorher 50 % des Tourpreises, weniger als 24 Stunden vorher 100 %.
 
-Hurghada • Makadi Bay • Sahl Hasheesh • El Gouna • Soma Bay • Safaga • El Quseir • Marsa Alam
+## Aufbau des Repositories
 
-Dank organisiertem Transfer können Sie an allen Ausflügen teilnehmen.
-
----
-
-✨ Entdecken Sie mit uns das mystische Ägypten – Ihr Tor zu zeitlosen Wundern.
-
-📲 Kontakt jederzeit per WhatsApp
-
-🌐 Website: https://pyramidenreisen.eu
+- Statische Seiten, eine Sprache pro Seite, jede Sprachfassung als eigene Datei; verbunden über Canonical und hreflang.
+- `brand.css` und die Seiten unter `assets/` liefern Layout, Navigation und die Buchungsanfrage.
+- `build/` enthält die Generatoren: `sitemap.py` (Sitemap-Index mit einer Datei je Sprache), `reiseplaner.py` (Reiseplaner), `saison2027.py` (Saison-Seite), `qualifier.py` (die beiden Listen-Seiten), `ziele.py` und `kategorien.py` (Zählungen auf der Startseite und den Kategorie-Seiten).
+- `_internal/` enthält Prüfskripte, darunter `seo/family_discount_all.py`.
+- `.github/scripts/check_sitemap.py` prüft die Sitemap vor jedem Push: sie darf ein `urlset` oder ein `sitemapindex` sein, muss vollständig schließen und darf keine doppelten oder fehlenden `loc` enthalten.
