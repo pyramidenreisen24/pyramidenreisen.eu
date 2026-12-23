@@ -65,6 +65,8 @@ Jede Tour führt zu ihrer eigenen Seite mit dem Anfrageformular.</p>
 <h2>Ihr Vorschlag</h2>
 <p id="rp-note" class="rp-note"></p>
 <ol id="rp-plan" class="rp-plan"></ol>
+<p style="margin-top:14px"><a id="rp-send" class="rp-send" href="#" rel="noopener">Diese Woche per WhatsApp anfragen</a></p>
+<p class="rp-note" style="margin-top:8px">Der Knopf öffnet WhatsApp mit dem Plan als Text. Abgeschickt wird erst mit dem Senden dort, gebucht ist damit nichts.</p>
 </div>
 <script id="rp-data" type="application/json">__DATA__</script>
 <script>
@@ -99,6 +101,9 @@ Jede Tour führt zu ihrer eigenen Seite mit dem Anfrageformular.</p>
       return '<li><b>Tag '+p.day+':</b> <a href="'+t.url+'">'+t.name+'</a>'
         + (t.dauer? ' · '+t.dauer : '') + (t.preis? ' · ab '+t.preis+' € '+t.einheit : '') + '</li>';
     }).join('');
+    var lines = plan.filter(function(p){return p.trip}).map(function(p){return 'Tag '+p.day+': '+p.trip.name.replace(/&amp;/g,'&');});
+    var msg = 'Hallo, ich interessiere mich für diese Woche in Hurghada:\n' + lines.join('\n') + '\n\nMein Hotel: \nMein Zeitraum: ';
+    document.getElementById('rp-send').href = 'https://wa.me/201026134719?text=' + encodeURIComponent(msg);
     note.textContent = 'Vorschlag aus '+trips.length+' Touren, die zu Ihrer Auswahl passen. '
       + 'Jede Tour steht einmal im Plan, lange und kurze Tage wechseln sich ab. Nichts davon ist gebucht.';
   }
@@ -116,6 +121,7 @@ Jede Tour führt zu ihrer eigenen Seite mit dem Anfrageformular.</p>
 .rp-plan{padding-left:20px;display:grid;gap:8px}
 .rp-plan a{color:#0077b6;font-weight:600;text-decoration:none}
 .rp-note{color:#33566f;font-size:14px}
+.rp-send{display:inline-block;padding:12px 18px;border-radius:10px;background:#25D366;color:#fff;font-weight:bold;text-decoration:none}
 </style>
 '''.replace('__DATA__', json.dumps(trips, ensure_ascii=False))
     page = head + top + body + foot
