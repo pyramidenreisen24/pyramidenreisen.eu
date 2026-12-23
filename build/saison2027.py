@@ -75,7 +75,8 @@ def main():
     b.append('<h1>Saison 2027 in Hurghada: was 2027 läuft und was es kostet</h1>')
     b.append('<div class="card"><p>Diese Seite sammelt die Touren, die bei uns für 2027 ausgezeichnet sind, '
              'nach Art sortiert, jede mit ihrer Dauer und dem Preis, der auf ihrer eigenen Seite steht. '
-             'Feste Abfahrten gibt es nicht: Sie nennen uns Ihr Datum, wir stimmen die Abholung mit Ihnen ab. '
+             'Bei den Tagestouren gibt es keine festen Abfahrten: Sie nennen uns Ihr Datum, wir stimmen die Abholung mit Ihnen ab. '
+             'Bei den Mehrtagesreisen und Nilkreuzfahrten gibt es feste Abfahrtstage; sie stehen auf der jeweiligen Seite. '
              'Was hier steht, ist eine Übersicht und keine Verfügbarkeit. Gebucht wird nichts auf dieser Seite.</p>'
              '<p>Wie die Saison 2027 abläuft, hängt an Ihrer Reisezeit und an dem, was Sie sehen wollen: '
              'Die Inseltage liegen im Roten Meer, die Wüstentouren am Nachmittag und am Abend, die Kulturtage '
@@ -99,7 +100,8 @@ def main():
     if mehr:
         mehr.sort(key=lambda t: t['name'].lower())
         b.append('<div class="card"><h2>Mehrtagesreisen 2027</h2>'
-                 '<p>Zwei bis fünf Tage, mit Übernachtung. Der Ablauf steht auf jeder Seite Tag für Tag.</p><ul class="clean">')
+                 '<p>Zwei bis fünf Tage, mit Übernachtung. Der Ablauf steht auf jeder Seite Tag für Tag, '
+                 'die Abfahrtstage ebenfalls.</p><ul class="clean">')
         b.extend(li(t) for t in mehr)
         b.append('</ul></div>')
 
@@ -118,8 +120,9 @@ def main():
 
     b.append('<div class="card"><h2>Häufige Fragen zur Saison 2027</h2>'
              '<h3>Gibt es feste Termine für 2027?</h3>'
-             '<p>Nein. Jede Tour findet an dem Tag statt, den Sie nennen. Wir prüfen die Abholzeit an Ihrem Hotel '
-             'und bestätigen sie zusammen mit dem Preis.</p>'
+             '<p>Bei den Tagestouren nein: Jede findet an dem Tag statt, den Sie nennen. Wir prüfen die Abholzeit an Ihrem Hotel '
+             'und bestätigen sie zusammen mit dem Preis. Bei den Mehrtagesreisen und Nilkreuzfahrten gibt es feste Abfahrtstage, '
+             'die auf der jeweiligen Seite stehen.</p>'
              '<h3>Sind die Preise für 2027 fest?</h3>'
              '<p>Der Preis auf der jeweiligen Tour-Seite ist der Ausgangspreis. Bestätigt wird er mit der Anfrage, '
              'zusammen mit der Abholzeit. Was zusätzlich kostet, steht auf der Tour-Seite unter „Nicht im Preis“.</p>'
