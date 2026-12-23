@@ -10,5 +10,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: sitemap.xml must parse and end with </urlset>
+      - name: sitemap.xml must parse (index or urlset) with no duplicate or missing loc
         run: python3 .github/scripts/check_sitemap.py sitemap.xml
