@@ -42,6 +42,8 @@ def shell_for(title, desc, canonical, nav_label):
     head_end = shell.find('</head>')
     head, top = shell[:head_end], shell[head_end:shell.find('<h1')]
     foot = shell[shell.find('<footer'):]
+    if '<main' in top and '</main>' not in foot:
+        foot = '</main>\n' + foot
     head = re.sub(r'(?is)<title>.*?</title>', '<title>%s</title>' % title, head, count=1)
     head = re.sub(r'(?is)(<meta name="description" content=")[^"]*(")',
                   lambda m: m.group(1) + desc + m.group(2), head, count=1)

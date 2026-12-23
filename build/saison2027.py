@@ -55,6 +55,8 @@ def main():
     head_end = shell.find('</head>')
     head, top = shell[:head_end], shell[head_end:shell.find('<h1')]
     foot = shell[shell.find('<footer'):]
+    if '<main' in top and '</main>' not in foot:
+        foot = '</main>\n' + foot
 
     title = 'Saison 2027 in Hurghada: Touren mit Preis für 2027'
     desc = ('Die Saison 2027 in Hurghada: Inseln, Wüste, Kultur, Tauchen und Mehrtagesreisen, '

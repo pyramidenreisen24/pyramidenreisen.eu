@@ -26,6 +26,8 @@ def main():
     head = shell[:head_end]
     top = shell[head_end:shell.find('<h1')]
     foot = shell[shell.find('<footer'):]
+    if '<main' in top and '</main>' not in foot:
+        foot = '</main>\n' + foot
     head = re.sub(r'(?is)<title>.*?</title>',
                   '<title>Reiseplaner: Ihre Woche in Hurghada aus unseren Touren</title>', head, count=1)
     desc = ('Reiseplaner für Hurghada: Sie wählen Tage und Interessen, die Seite schlägt eine Woche aus unseren '
