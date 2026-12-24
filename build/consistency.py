@@ -68,9 +68,10 @@ def main():
         for m in re.finditer(r'wa\.me/(\d{6,15})', t):
             if m.group(1) not in WA_OK:
                 issues.append((p, 'WhatsApp-Nummer', m.group(1)))
-        # 7) Markenname
-        if re.search(r'T[üu]nnes', x):
-            issues.append((p, 'Markenname', 'alter Markenname im Text'))
+        # 7) Markenname: Tünnes Reisen ist seit 24.12.2026 eine Marke von Pyramiden Reisen EU,
+        #    erlaubt nur im Impressum (Markenordnung) und im Header-Logo.
+        if re.search(r'T[üu]nnes', x) and p != 'impressum.html' and 'tr-brandbar' not in t:
+            issues.append((p, 'Markenname', 'Tünnes ausserhalb von Impressum und Logo'))
     if '--json' in sys.argv:
         print(json.dumps(issues, ensure_ascii=False, indent=1)); return
     from collections import Counter
