@@ -429,7 +429,22 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 
 <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Startseite</a></li><li><a href="/bootstouren-inseln-hurghada.html">Bootstouren &amp; Inseln</a></li><li aria-current="page">Mahmya Insel ab Hurghada</li></ol></nav>
 
-<h1>Mahmya Insel ab Hurghada</h1><p style="margin:12px 0 0"><a class="btn" href="#buchung" style="display:inline-block;text-decoration:none;background:#0077b6;color:#fff;padding:12px 20px;border-radius:8px;font-weight:700;text-decoration:none">Preis prüfen und anfragen</a></p>
+<h1>Mahmya Insel ab Hurghada</h1>
+<!-- buchung:v2 -->
+<div class="card booking-request">
+<h2>Buchungsanfrage</h2>
+<p>Datum, Personenzahl und Hotel genügen, dazu Name, Telefon und E-Mail, damit wir antworten können. Sie sehen vor dem Senden den Preis, der auf dieser Seite steht; bestätigt wird er von uns zusammen mit der Abholzeit. Gebucht wird nichts automatisch, und bezahlt wird erst vor Ort.</p>
+<p class="payment-note" style="margin:10px 0 0;font-size:14px;color:#0b3a5a">Zahlung vor Ort in bar, Euro oder Ägyptische Pfund. Keine Vorauszahlung.</p><p class="cancel-note" style="margin:6px 0 0;font-size:14px;color:#0b3a5a">Kostenlose Stornierung mehr als 48 Stunden vor dem Ausflug.</p>
+<form class="tr-form" id="buchung" style="scroll-margin-top:80px" data-preis="80" data-einheit="person" data-kind="40" data-tour="Mahmya Insel ab Hurghada: Gruppenboot ab 80 €">
+<label>Datum<input type="date" name="datum" required></label>
+<label>Erwachsene<input type="number" name="erwachsene" min="1" max="20" value="2" required></label>
+<label>Kinder<input type="number" name="kinder" min="0" max="10" value="0"></label>
+<label>Hotel oder Abholort<input type="text" name="hotel" placeholder="Hotel in Hurghada, Marsa Alam oder Abholort" required></label>
+<label class="gruppe-zeile"><input type="checkbox" name="gruppe"> Gruppe ab 6 Personen</label>
+<p class="preis-live" aria-live="polite"></p>
+<button type="submit">Anfrage per WhatsApp senden</button>
+</form>
+</div>
 
 <picture><source srcset="/images/mahmya-eigene-fotos/mahmya-sign-960-480.webp 480w, /images/mahmya-eigene-fotos/mahmya-sign-960.webp 960w" type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img srcset="/images/mahmya-eigene-fotos/mahmya-sign-960-480.webp 480w, /images/mahmya-eigene-fotos/mahmya-sign-960.webp 960w" sizes="(max-width: 700px) 340px, 480px" src="/images/mahmya-eigene-fotos/mahmya-sign-960.webp" width="960" height="640" style="max-width:690px;width:100%;height:auto;display:block;margin:14px auto 0" loading="eager" decoding="async" alt="Die Mahmya-Insel mit dem Schriftzug Mahmya auf einer Düne, Strandhütten und türkisblauem Meer"></picture>
 
@@ -447,21 +462,7 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <p class="price-note"><b>Kinder:</b> bis 4 Jahre frei, ab 5 Jahren zum halben Preis.<br><b>Familie und Gruppe:</b> Sonderpreis, sagen Sie uns bei der Anfrage die Personenzahl.<br><b>Privates Boot:</b> ab 250 € pro Boot, wenn Sie allein fahren wollen. <b>Zwei Varianten:</b> Gruppenboot 80 € pro Person (40 € pro Kind), privates Boot ab 250 € pro Boot für Ihre Gruppe allein – der Bootspreis wird nicht pro Person gerechnet.</p>
 <div class="cta-box"><a class="cta-wa" href="https://wa.me/201026134719?text=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20die%20Tour%20%22Mahmya%20Insel%20ab%20Hurghada%22." target="_blank" rel="noopener noreferrer">Jetzt per WhatsApp anfragen</a></div>
 </div>
-<!-- buchung:v2 -->
-<div class="card booking-request">
-<h2>Buchungsanfrage</h2>
-<p>Datum, Personenzahl und Hotel genügen, dazu Name, Telefon und E-Mail, damit wir antworten können. Sie sehen vor dem Senden den Preis, der auf dieser Seite steht; bestätigt wird er von uns zusammen mit der Abholzeit. Gebucht wird nichts automatisch, und bezahlt wird erst vor Ort.</p>
-<p class="payment-note" style="margin:10px 0 0;font-size:14px;color:#0b3a5a">Zahlung vor Ort in bar, Euro oder Ägyptische Pfund. Keine Vorauszahlung.</p><p class="cancel-note" style="margin:6px 0 0;font-size:14px;color:#0b3a5a">Kostenlose Stornierung mehr als 48 Stunden vor dem Ausflug.</p>
-<form class="tr-form" id="buchung" style="scroll-margin-top:80px" data-preis="80" data-einheit="person" data-kind="40" data-tour="Mahmya Insel ab Hurghada: Gruppenboot ab 80 €">
-<label>Datum<input type="date" name="datum" required></label>
-<label>Erwachsene<input type="number" name="erwachsene" min="1" max="20" value="2" required></label>
-<label>Kinder<input type="number" name="kinder" min="0" max="10" value="0"></label>
-<label>Hotel oder Abholort<input type="text" name="hotel" placeholder="Hotel in Hurghada, Marsa Alam oder Abholort" required></label>
-<label class="gruppe-zeile"><input type="checkbox" name="gruppe"> Gruppe ab 6 Personen</label>
-<p class="preis-live" aria-live="polite"></p>
-<button type="submit">Anfrage per WhatsApp senden</button>
-</form>
-</div>
+
 <style>
 .booking-request form.tr-form{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:8px}
 .booking-request label{display:flex;flex-direction:column;font-size:14px;color:#33566f;gap:4px}

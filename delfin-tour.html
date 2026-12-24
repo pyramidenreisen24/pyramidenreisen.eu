@@ -437,7 +437,22 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <div class="container">
 
 <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Startseite</a></li><li><a href="/bootstouren-inseln-hurghada.html">Bootstouren &amp; Inseln</a></li><li aria-current="page">Delfin Tour Hurghada 2027</li></ol></nav>
-<h1> Delfin Tour Hurghada 2027</h1><p style="margin:12px 0 0"><a class="btn" href="#buchung" style="display:inline-block;text-decoration:none;background:#0077b6;color:#fff;padding:12px 20px;border-radius:8px;font-weight:700;text-decoration:none">Preis prüfen und anfragen</a></p>
+<h1> Delfin Tour Hurghada 2027</h1>
+<!-- buchung:v2 -->
+<div class="card booking-request">
+<h2>Buchungsanfrage</h2>
+<p>Datum, Personenzahl und Hotel genügen, dazu Name, Telefon und E-Mail, damit wir antworten können. Sie sehen vor dem Senden den Preis, der auf dieser Seite steht; bestätigt wird er von uns zusammen mit der Abholzeit. Gebucht wird nichts automatisch, und bezahlt wird erst vor Ort.</p>
+<p class="payment-note" style="margin:10px 0 0;font-size:14px;color:#0b3a5a">Zahlung vor Ort in bar, Euro oder Ägyptische Pfund. Keine Vorauszahlung.</p><p class="cancel-note" style="margin:6px 0 0;font-size:14px;color:#0b3a5a">Kostenlose Stornierung mehr als 48 Stunden vor dem Ausflug.</p>
+<form class="tr-form" id="buchung" style="scroll-margin-top:80px" data-preis="30" data-einheit="person" data-tour="Delfin Tour Hurghada ab 30 €: Delfine im Roten Meer">
+<label>Datum<input type="date" name="datum" required></label>
+<label>Erwachsene<input type="number" name="erwachsene" min="1" max="20" value="2" required></label>
+<label>Kinder<input type="number" name="kinder" min="0" max="10" value="0"></label>
+<label>Hotel oder Abholort<input type="text" name="hotel" placeholder="Hotel in Hurghada, Marsa Alam oder Abholort" required></label>
+<label class="gruppe-zeile"><input type="checkbox" name="gruppe"> Gruppe ab 6 Personen</label>
+<p class="preis-live" aria-live="polite"></p>
+<button type="submit">Anfrage per WhatsApp senden</button>
+</form>
+</div>
 
 <div class="card hero">
 
@@ -455,21 +470,7 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 </div>
 
 </div>
-<!-- buchung:v2 -->
-<div class="card booking-request">
-<h2>Buchungsanfrage</h2>
-<p>Datum, Personenzahl und Hotel genügen, dazu Name, Telefon und E-Mail, damit wir antworten können. Sie sehen vor dem Senden den Preis, der auf dieser Seite steht; bestätigt wird er von uns zusammen mit der Abholzeit. Gebucht wird nichts automatisch, und bezahlt wird erst vor Ort.</p>
-<p class="payment-note" style="margin:10px 0 0;font-size:14px;color:#0b3a5a">Zahlung vor Ort in bar, Euro oder Ägyptische Pfund. Keine Vorauszahlung.</p><p class="cancel-note" style="margin:6px 0 0;font-size:14px;color:#0b3a5a">Kostenlose Stornierung mehr als 48 Stunden vor dem Ausflug.</p>
-<form class="tr-form" id="buchung" style="scroll-margin-top:80px" data-preis="30" data-einheit="person" data-tour="Delfin Tour Hurghada ab 30 €: Delfine im Roten Meer">
-<label>Datum<input type="date" name="datum" required></label>
-<label>Erwachsene<input type="number" name="erwachsene" min="1" max="20" value="2" required></label>
-<label>Kinder<input type="number" name="kinder" min="0" max="10" value="0"></label>
-<label>Hotel oder Abholort<input type="text" name="hotel" placeholder="Hotel in Hurghada, Marsa Alam oder Abholort" required></label>
-<label class="gruppe-zeile"><input type="checkbox" name="gruppe"> Gruppe ab 6 Personen</label>
-<p class="preis-live" aria-live="polite"></p>
-<button type="submit">Anfrage per WhatsApp senden</button>
-</form>
-</div>
+
 <style>
 .booking-request form.tr-form{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:8px}
 .booking-request label{display:flex;flex-direction:column;font-size:14px;color:#33566f;gap:4px}
