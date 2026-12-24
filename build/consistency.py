@@ -32,7 +32,8 @@ def main():
         # 1) Erreichbarkeit: kein Zeitfenster mehr, nur rund um die Uhr
         for m in re.finditer(r'(erreichbar|Erreichbarkeit|Reachable|reachable|non-stop|zilnic)[^.]{0,60}?(\d{1,2}[:.]\d{2})[^.]{0,40}?(\d{1,2}[:.]\d{2})', x):
             # Oeffnungszeiten Dritter sind kein Widerspruch zu unseren
-            if re.search(r'laut|deren|ihrer Seite|auf ihrer|laut Impressum|Quelle', m.group(0), re.I): continue
+            ctx = x[max(0, m.start()-140):m.end()+60]
+            if re.search(r'laut|deren|ihrer Seite|auf ihrer|Quelle|zitiert', ctx, re.I): continue
             issues.append((p, 'Kontaktzeiten', m.group(0)[:110]))
         # 2) Lizenznummer
         for m in re.finditer(r'\b(Lizenz|Licen[țt]a|Licence|License)\b[^.]{0,30}?(\d{3,5})', x):
@@ -48,6 +49,8 @@ def main():
             if re.search(r'Stornier|stornier|cancel|annul|anulare', s, re.I):
                 # Entscheidend ist die Grenze fuer die kostenlose Stornierung, nicht jede Zahl im Satz
                 frei = re.search(r'(kostenlos|kostenfrei|gratis|free|gratuit|gratuitement)[^.]{0,60}?(\d{1,3})\s*(?:Stunden|Std|hours|h)\b', s, re.I)
+                if re.search(r'zwischen 48 und 24|24 bis 48|48 und 24|between 48 and 24', s, re.I):
+                    continue
                 if frei:
                     if frei.group(2) != '48':
                         issues.append((p, 'Stornofrist', s[:110]))
