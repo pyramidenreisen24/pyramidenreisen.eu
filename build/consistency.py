@@ -1,0 +1,70 @@
+#!/usr/bin/env python3
+"""Widerspruchspruefung: vergleicht wiederkehrende Fakten ueber alle Seiten.
+Meldet Seiten, die von der festgelegten Fassung abweichen. Aendert nichts.
+Aufruf: python3 build/consistency.py [--json]
+"""
+import re, os, sys, glob, json
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SKIP = ('build/', '_internal/')
+WA_OK = {'201026134719', '201281758065'}
+
+def pages():
+    for f in glob.glob(ROOT + '/**/*.html', recursive=True):
+        p = os.path.relpath(f, ROOT).replace(os.sep, '/')
+        if p.startswith(SKIP): continue
+        yield p
+
+def text(p):
+    t = open(os.path.join(ROOT, p), encoding='utf-8', errors='ignore').read()
+    t = re.sub(r'<(script|style)[^>]*>.*?</\1>', '', t, flags=re.S)
+    t = re.sub(r'<[^>]+>', ' ', t)
+    return re.sub(r'\s+', ' ', t)
+
+def main():
+    issues = []
+    for p in pages():
+        t = open(os.path.join(ROOT, p), encoding='utf-8', errors='ignore').read()
+        if re.search(r'http-equiv=["\']?refresh', t, re.I): continue
+        x = text(p)
+        # 1) Erreichbarkeit: kein Zeitfenster mehr, nur rund um die Uhr
+        for m in re.finditer(r'(erreichbar|Erreichbarkeit|Reachable|reachable|non-stop|zilnic)[^.]{0,60}?(\d{1,2}[:.]\d{2})[^.]{0,40}?(\d{1,2}[:.]\d{2})', x):
+            issues.append((p, 'Kontaktzeiten', m.group(0)[:110]))
+        # 2) Lizenznummer
+        for m in re.finditer(r'\b(Lizenz|Licen[țt]a|Licence|License)\b[^.]{0,30}?(\d{3,5})', x):
+            if m.group(2) != '2466':
+                issues.append((p, 'Lizenznummer', m.group(0)[:110]))
+        # 3) Zahlungssatz
+        if re.search(r'Zahlung vor Ort|Bezahlt wird vor Ort|Payment on site|Plata la fa|Betaling ter plaatse|Betalning p[åa] plats|Fizet[ée]s a helysz', x):
+            if not re.search(r'Keine Vorauszahlung|No prepayment|F[ăa]r[ăa] avans|Aucun acompte|Geen vooruitbetaling|Ingen f[öo]rskottsbetalning|Bez zaliczki|El[őo]leg n[ée]lk[üu]l|ohne Vorauszahlung|no deposit|No deposit', x):
+                issues.append((p, 'Zahlungssatz', 'Zahlung genannt, aber ohne "Keine Vorauszahlung"'))
+        # 4) Stornofrist
+        for s in re.split(r'(?<=[.!?])\s+', x):
+            if re.search(r'Stornier|stornier|cancel|annul|anulare', s, re.I):
+                for m in re.finditer(r'(\d{1,3})\s*(?:Stunden|Std|hours|h)\b', s, re.I):
+                    if m.group(1) != '48':
+                        issues.append((p, 'Stornofrist', s[:110]))
+        # 5) Quad-Preis: Standard-Quad ab Hurghada = 25
+        if re.search(r'quad', p, re.I) and 'makadi' not in p and 'marsa' not in p and 'privat' not in p:
+            dp = re.search(r'class="tr-form"[^>]*data-preis="([\d.,]+)"', t)
+            if dp and float(dp.group(1).replace(',', '.')) != 25:
+                issues.append((p, 'Quad-Preis', 'data-preis=%s, erwartet 25' % dp.group(1)))
+        # 6) WhatsApp-Nummern
+        for m in re.finditer(r'wa\.me/(\d{6,15})', t):
+            if m.group(1) not in WA_OK:
+                issues.append((p, 'WhatsApp-Nummer', m.group(1)))
+        # 7) Markenname
+        if re.search(r'T[üu]nnes', x):
+            issues.append((p, 'Markenname', 'alter Markenname im Text'))
+    if '--json' in sys.argv:
+        print(json.dumps(issues, ensure_ascii=False, indent=1)); return
+    from collections import Counter
+    c = Counter(k for _, k, _ in issues)
+    print('Seiten geprueft. Abweichungen: %d' % len(issues))
+    for k, v in c.most_common():
+        print('  %-18s %d' % (k, v))
+    for p, k, d in issues[:40]:
+        print('   %-40s %-18s %s' % (p, k, d))
+
+if __name__ == '__main__':
+    main()
