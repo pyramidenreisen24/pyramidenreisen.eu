@@ -226,7 +226,7 @@ function trAnfrage(f){
  var t=document.title.split('|')[0].trim();
  var d=f.datum.value, e=f.erwachsene.value, k=f.kinder.value, ho=f.hotel.value;
  var p=d.split('-'), df=p.length===3?p[2]+'.'+p[1]+'.'+p[0]:d;
- var m='Hallo Pyramiden Reisen, ich interessiere mich für: '+t+'\nDatum: '+df+'\nErwachsene: '+e+'\nKinder: '+k+'\nHotel: '+ho;
+ var m='Hallo Pyramiden Reisen EU, ich interessiere mich für: '+t+'\nDatum: '+df+'\nErwachsene: '+e+'\nKinder: '+k+'\nHotel: '+ho;
  window.open('https://wa.me/201026134719?text='+encodeURIComponent(m),'_blank');
  return false;
 }
