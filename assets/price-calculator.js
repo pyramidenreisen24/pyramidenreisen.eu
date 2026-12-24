@@ -345,15 +345,6 @@
     }
     grid.appendChild(field(t('children'), kidsIn));
 
-    var langIn = el('select');
-    (cfg.languages && cfg.languages.length ? cfg.languages : [lang]).forEach(function (code) {
-      var o = el('option', null, NAMES[code] || code.toUpperCase());
-      o.value = code;
-      if (code === state.lang) { o.selected = true; }
-      langIn.appendChild(o);
-    });
-    grid.appendChild(field(t('lang'), langIn));
-
     var hotelIn = el('input');
     hotelIn.type = 'text';
     hotelIn.placeholder = t('hotelPh');
@@ -495,7 +486,6 @@
       lines.push(t('mAdults') + ': ' + state.adults);
       lines.push(t('mChildren') + ': ' + (state.ages.length ? state.ages.length + ' (' + state.ages.join(', ') + ' ' + t('years') + ')' : t('mNone')));
       lines.push(t('mHotel') + ': ' + (state.hotel || '–'));
-      lines.push(t('mLang') + ': ' + (NAMES[state.lang] || state.lang));
       var picked = (cfg.extras || []).filter(function (x) { return state.extras[x.id]; }).map(function (x) { return x.label; });
       if (picked.length) { lines.push(t('mExtras') + ': ' + picked.join(', ')); }
       lines.push('');
