@@ -12,3 +12,10 @@
 
 .positioning-sub{font-size:17px;font-weight:600;color:#0b3a5a;margin:6px 0 0;}
 @media(max-width:700px){.positioning-sub{font-size:15px;}}
+
+.hero-portrait{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;background:#0b3a5a;padding:0!important}
+.hero.hero-portrait .hero-portrait-bg{position:absolute;inset:0;width:100%!important;height:100%!important;object-fit:cover!important;filter:blur(18px) saturate(1.05) brightness(.92);transform:scale(1.12)}
+.hero.hero-portrait .hero-portrait-fg{position:relative;height:100%!important;width:auto!important;max-width:100%;object-fit:contain!important;box-shadow:0 6px 26px rgba(0,0,0,.35)}
+@media(max-width:700px){.hero.hero-portrait{aspect-ratio:4/3}}
+
+.hero-caption{font-size:13px;color:#4a6b88;margin:8px 0 0;}
