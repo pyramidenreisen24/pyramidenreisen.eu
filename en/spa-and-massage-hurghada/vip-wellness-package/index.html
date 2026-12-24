@@ -596,6 +596,19 @@ footer a{
 </div>
 
 
+<div class="card booking-request">
+<h2>Booking request</h2>
+<p>Date, number of guests and hotel are enough. You see the price that is on this page; we confirm it together with the pickup time. The button opens WhatsApp with your request, and it is only sent when you press send there. Nothing is booked automatically, and you pay on site after the trip.</p>
+<form class="tr-form" data-preis="60" data-einheit="person" data-kind="30" data-tour="VIP wellness and spa package">
+<label>Date<input type="date" name="datum" required></label>
+<label>Adults<input type="number" name="erwachsene" min="1" max="20" value="2" required></label>
+<label>Children<input type="number" name="kinder" min="0" max="10" value="0"></label>
+<label>Hotel or pickup point<input type="text" name="hotel" placeholder="Your hotel in Hurghada or Marsa Alam" required></label>
+<label class="gruppe-zeile"><input type="checkbox" name="gruppe"> Group of 6 or more</label>
+<p class="preis-live" aria-live="polite"></p>
+<button type="submit">Send request via WhatsApp</button>
+</form>
+</div>
 </main>
 
 <footer class="tr-footer">
@@ -658,5 +671,6 @@ footer a{
  ]
 }
 </script>
+<script src="/buchung.js" defer></script>
 </body>
 </html>

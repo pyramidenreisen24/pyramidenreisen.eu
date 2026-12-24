@@ -233,12 +233,14 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <div class="card hero"><img srcset="/images/schnuppertauchen-hurghada/hero-480.webp 480w, /images/schnuppertauchen-hurghada/hero-720.webp 720w, /images/schnuppertauchen-hurghada/hero-960.webp 960w, /images/schnuppertauchen-hurghada/hero.webp 1200w" sizes="100vw" src="/images/schnuppertauchen-hurghada/hero.webp" alt="Taucher am Riff vor Hurghada beim Schnuppertauchen" fetchpriority="high" decoding="async"></div>
 <div class="card booking-request">
 <h2>Buchungsanfrage</h2>
-<p>Datum, Personenzahl und Hotel genügen. Der Knopf öffnet WhatsApp mit Ihrer Anfrage, abgeschickt wird sie erst mit dem Senden dort. Es wird nichts berechnet und kein Platz reserviert.</p>
-<form class="tr-form" onsubmit="return trAnfrage(this)">
+<p>Datum, Personenzahl und Hotel genügen. Sie sehen hier den Preis, der auf dieser Seite steht; bestätigt wird er von uns zusammen mit der Abholzeit. Der Knopf öffnet WhatsApp mit Ihrer Anfrage, abgeschickt wird sie erst mit dem Senden dort. Gebucht wird nichts automatisch, und bezahlt wird erst vor Ort.</p>
+<form class="tr-form" data-preis="80" data-einheit="boot" data-kind="40" data-tour="Tauchen und Schnorcheln: Schnuppertauchen und Paradise Island">
 <label>Datum<input type="date" name="datum" required></label>
 <label>Erwachsene<input type="number" name="erwachsene" min="1" max="20" value="2" required></label>
 <label>Kinder<input type="number" name="kinder" min="0" max="10" value="0"></label>
 <label>Hotel<input type="text" name="hotel" placeholder="Hotel in Hurghada oder Marsa Alam" required></label>
+<label class="gruppe-zeile"><input type="checkbox" name="gruppe"> Gruppe ab 6 Personen</label>
+<p class="preis-live" aria-live="polite"></p>
 <button type="submit">Anfrage per WhatsApp senden</button>
 </form>
 </div>
@@ -358,6 +360,7 @@ function trAnfrage(f){
   "url": "https://pyramidenreisen.eu/"
  }
 }</script>
+<script src="/buchung.js" defer></script>
 </body>
 </html>
 

@@ -467,11 +467,13 @@ footer a{
 <div class="card booking-request">
 <h2>Demande de réservation</h2>
 <p>La date, le nombre de personnes et l'hôtel suffisent. Le bouton ouvre WhatsApp avec votre demande ; elle n'est envoyée qu'en appuyant sur envoyer là-bas. Rien n'est facturé et aucune place n'est réservée.</p>
-<form class="tr-form" onsubmit="return trAnfrage(this)">
+<form class="tr-form" data-preis="40" data-einheit="person" data-tour="Safari en jeep à Om Dalfa">
 <label>Date<input type="date" name="datum" required></label>
 <label>Adultes<input type="number" name="erwachsene" min="1" max="20" value="2" required></label>
 <label>Enfants<input type="number" name="kinder" min="0" max="10" value="0"></label>
 <label>Hôtel<input type="text" name="hotel" placeholder="Votre hôtel à Hurghada ou Marsa Alam" required></label>
+<label class="gruppe-zeile"><input type="checkbox" name="gruppe"> Gruppe ab 6 Personen</label>
+<p class="preis-live" aria-live="polite"></p>
 <button type="submit">Envoyer la demande via WhatsApp</button>
 </form>
 </div>
@@ -554,5 +556,6 @@ function trAnfrage(f){
   }
  ]
 }</script>
+<script src="/buchung.js" defer></script>
 </body>
 </html>
