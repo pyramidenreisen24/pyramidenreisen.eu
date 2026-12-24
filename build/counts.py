@@ -23,6 +23,9 @@ META = {
     'luxor-ausfluege-hurghada.html': [(r'(\d+)( Touren mit Preisen)', 'self'),
                                       (r'(\d+)( Touren im Überblick)', 'self')],
     'marsa-alam-ausfluege.html': [(r'(\d+)( Touren zur Auswahl)', 'self')],
+    'kairo-ausfluege-hurghada.html': [(r'(\d+)( Touren mit Preisen)', 'self'),
+                                      (r'(\d+)( Touren im Überblick)', 'self')],
+    'bootstouren-inseln-hurghada.html': [(r'allen (\d+)( Touren)', 'self')],
 }
 
 def pages():
@@ -45,9 +48,27 @@ def write(p, t):
 def catalogue(all_pages):
     return {p for p in all_pages if TRIP_RE.search(read(p))}
 
+CROSS_HEAD = re.compile(r'<h2[^>]*>\s*(Weitere M\u00f6glichkeiten|Das passt auch dazu|Weiterlesen|Das k\u00f6nnte|Mehr zu|Auch interessant|Lesen Sie auch)[^<]*</h2>', re.I)
+
+def strip_crosslinks(main):
+    """Querverweise zaehlen nicht: Bloecke mit xsell/readnext und alles ab einer
+    Querverweis-Ueberschrift bis zur naechsten h2."""
+    main = re.sub(r'<a [^>]*class="xsell[^"]*".*?</a>', '', main, flags=re.S)
+    main = re.sub(r'<div class="xsell[^"]*">.*?</div>\s*</div>', '', main, flags=re.S)
+    main = re.sub(r'<div class="readnext">.*?</div>', '', main, flags=re.S)
+    while True:
+        m = CROSS_HEAD.search(main)
+        if not m:
+            break
+        nxt = re.search(r'<h2[^>]*>', main[m.end():])
+        end = m.end() + (nxt.start() if nxt else len(main) - m.end())
+        main = main[:m.start()] + main[end:]
+    return main
+
 def linked_trips(page, cat):
     t = read(page)
-    main = t.split('</main>')[0]
+    body = t[t.find('<main'):t.find('</main>')] if '<main' in t else t
+    main = strip_crosslinks(body)
     found = set()
     for m in re.finditer(r'href="(/[^"#?]+\.html)"', main):
         target = m.group(1).lstrip('/')
