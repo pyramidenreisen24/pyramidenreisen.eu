@@ -547,7 +547,8 @@ table.compare td.name{font-weight:bold;color:#023e8a;}
 }
 </style>
 <style>
-table.preise{width:100%;border-collapse:collapse;margin:14px 0 4px;font-size:.95rem}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.preise{width:100%;min-width:520px;border-collapse:collapse;margin:14px 0 4px;font-size:.95rem}
 table.preise th,table.preise td{text-align:left;padding:8px 10px;border-bottom:1px solid #e3ecf5;vertical-align:top}
 table.preise th{font-size:.85rem;text-transform:uppercase;letter-spacing:.03em;color:#5a7386}
 table.preise tr:hover{background:#f7fafd}
@@ -693,6 +694,7 @@ table.preise td b{color:#12324f}
 
 <h2>Der Vergleich auf einen Blick</h2>
 
+<div class="table-scroll" style="overflow-x:auto;max-width:100%">
 <table class="preise">
 <thead><tr><th></th><th>Reiseleitung im Hotel</th><th>Strandverkäufer</th><th>Direkt bei uns</th></tr></thead>
 <tbody>
@@ -704,6 +706,7 @@ table.preise td b{color:#12324f}
 <tr><td><b>Was Sie schriftlich haben</b></td><td>die Buchung im Hotel</td><td>oft nur eine Quittung</td><td>Preis und Abholzeit per WhatsApp</td></tr>
 </tbody>
 </table>
+</div>
 
 </div>
 
