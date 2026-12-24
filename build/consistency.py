@@ -18,6 +18,8 @@ def pages():
 def text(p):
     t = open(os.path.join(ROOT, p), encoding='utf-8', errors='ignore').read()
     t = re.sub(r'<(script|style)[^>]*>.*?</\1>', '', t, flags=re.S)
+    # Blockende als Satzgrenze, damit Navigation und Fliesstext nicht verschmelzen
+    t = re.sub(r'</(p|li|div|h[1-6]|td|th|details|summary|section|article)>|<br\s*/?>', '. ', t, flags=re.I)
     t = re.sub(r'<[^>]+>', ' ', t)
     return re.sub(r'\s+', ' ', t)
 
@@ -29,6 +31,8 @@ def main():
         x = text(p)
         # 1) Erreichbarkeit: kein Zeitfenster mehr, nur rund um die Uhr
         for m in re.finditer(r'(erreichbar|Erreichbarkeit|Reachable|reachable|non-stop|zilnic)[^.]{0,60}?(\d{1,2}[:.]\d{2})[^.]{0,40}?(\d{1,2}[:.]\d{2})', x):
+            # Oeffnungszeiten Dritter sind kein Widerspruch zu unseren
+            if re.search(r'laut|deren|ihrer Seite|auf ihrer|laut Impressum|Quelle', m.group(0), re.I): continue
             issues.append((p, 'Kontaktzeiten', m.group(0)[:110]))
         # 2) Lizenznummer
         for m in re.finditer(r'\b(Lizenz|Licen[țt]a|Licence|License)\b[^.]{0,30}?(\d{3,5})', x):
@@ -42,14 +46,21 @@ def main():
         # 4) Stornofrist
         for s in re.split(r'(?<=[.!?])\s+', x):
             if re.search(r'Stornier|stornier|cancel|annul|anulare', s, re.I):
-                for m in re.finditer(r'(\d{1,3})\s*(?:Stunden|Std|hours|h)\b', s, re.I):
-                    if m.group(1) != '48':
+                # Entscheidend ist die Grenze fuer die kostenlose Stornierung, nicht jede Zahl im Satz
+                frei = re.search(r'(kostenlos|kostenfrei|gratis|free|gratuit|gratuitement)[^.]{0,60}?(\d{1,3})\s*(?:Stunden|Std|hours|h)\b', s, re.I)
+                if frei:
+                    if frei.group(2) != '48':
                         issues.append((p, 'Stornofrist', s[:110]))
+                elif not re.search(r'\b48\b', s):
+                    for m in re.finditer(r'(\d{1,3})\s*(?:Stunden|Std|hours|h)\b', s, re.I):
+                        if m.group(1) != '48':
+                            issues.append((p, 'Stornofrist', s[:110]))
+                            break
         # 5) Quad-Preis: Standard-Quad ab Hurghada = 25
         if re.search(r'quad', p, re.I) and 'makadi' not in p and 'marsa' not in p and 'privat' not in p:
-            dp = re.search(r'class="tr-form"[^>]*data-preis="([\d.,]+)"', t)
-            if dp and float(dp.group(1).replace(',', '.')) != 25:
-                issues.append((p, 'Quad-Preis', 'data-preis=%s, erwartet 25' % dp.group(1)))
+            dp = re.search(r'class="tr-form"[^>]*data-preis="([\d.,]+)"[^>]*data-einheit="([^"]*)"', t)
+            if dp and dp.group(2) != 'gruppe' and float(dp.group(1).replace(',', '.')) != 25:
+                issues.append((p, 'Quad-Preis', 'data-preis=%s pro %s, erwartet 25 pro Person' % (dp.group(1), dp.group(2))))
         # 6) WhatsApp-Nummern
         for m in re.finditer(r'wa\.me/(\d{6,15})', t):
             if m.group(1) not in WA_OK:
