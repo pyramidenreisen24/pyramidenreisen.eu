@@ -36,7 +36,8 @@ def main():
                 issues.append((p, 'Lizenznummer', m.group(0)[:110]))
         # 3) Zahlungssatz
         if re.search(r'Zahlung vor Ort|Bezahlt wird vor Ort|Payment on site|Plata la fa|Betaling ter plaatse|Betalning p[åa] plats|Fizet[ée]s a helysz', x):
-            if not re.search(r'Keine Vorauszahlung|No prepayment|F[ăa]r[ăa] avans|Aucun acompte|Geen vooruitbetaling|Ingen f[öo]rskottsbetalning|Bez zaliczki|El[őo]leg n[ée]lk[üu]l|ohne Vorauszahlung|no deposit|No deposit', x):
+            # Bedeutung statt Wortlaut: jede Sprache darf den Satz anders formulieren.
+            if not re.search(r'keine Vorauszahlung|ohne Vorauszahlung|keine Anzahlung|ohne Anzahlung|Anzahlung[^.]{0,30}(nicht|keine)|no prepayment|no deposit|no advance payment|f[ăa]r[ăa] avans|f[ăa]r[ăa] plat[ăa] [îi]n avans|fara avans|aucun acompte|sans acompte|geen vooruitbetaling|geen aanbetaling|zonder aanbetaling|ingen f[öo]rskottsbetalning|utan f[öo]rskott|bez zaliczki|bez zadatku|el[őo]leg n[ée]lk[üu]l|nincs el[őo]leg', x, re.I):
                 issues.append((p, 'Zahlungssatz', 'Zahlung genannt, aber ohne "Keine Vorauszahlung"'))
         # 4) Stornofrist
         for s in re.split(r'(?<=[.!?])\s+', x):

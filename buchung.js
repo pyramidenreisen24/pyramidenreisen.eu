@@ -20,6 +20,7 @@
     de: { wa: '201026134719', dec: ',', priv: '/datenschutz.html',
       ask: 'Preis auf Anfrage.', group: 'Gruppe ab 6 Personen: Preis auf Anfrage, wir nennen ihn mit der Bestätigung.',
       boat: function (p) { return 'Preis: ab ' + p + ' pro Boot, unabhängig von der Personenzahl.'; },
+      grp: function (p) { return 'Preis: ab ' + p + ' pro Gruppe, unabhängig von der Personenzahl.'; },
       est: function (sum, e, k, kt) { return 'Voraussichtlicher Preis: ' + sum + ' für ' + e + (e === 1 ? ' Erwachsenen' : ' Erwachsene') + (k > 0 ? ' und ' + k + (k === 1 ? ' Kind' : ' Kinder') : '') + kt + '. Gezahlt wird vor Ort, jetzt wird nichts berechnet.'; },
       kid: function (p) { return ', Kinder ' + p + ' pro Kind'; }, kidAsk: ', Kinder auf Anfrage',
       hello: 'Hallo Pyramiden Reisen, ich interessiere mich für: ', date: 'Datum', adults: 'Erwachsene', children: 'Kinder', hotel: 'Hotel',
@@ -38,6 +39,7 @@
     en: { wa: '201281758065', dec: '.', priv: '/en/privacy.html',
       ask: 'Price on request.', group: 'Group of 6 or more: price on request, we will quote it with the confirmation.',
       boat: function (p) { return 'Price: from ' + p + ' per boat, whatever the number of guests.'; },
+      grp: function (p) { return 'Price: from ' + p + ' per group, whatever the number of guests.'; },
       est: function (sum, e, k, kt) { return 'Estimated price: ' + sum + ' for ' + e + (e === 1 ? ' adult' : ' adults') + (k > 0 ? ' and ' + k + (k === 1 ? ' child' : ' children') : '') + kt + '. You pay on site after the trip, nothing is charged now.'; },
       kid: function (p) { return ', children ' + p + ' each'; }, kidAsk: ', children on request',
       hello: 'Hello Pyramiden Reisen, I am interested in: ', date: 'Date', adults: 'Adults', children: 'Children', hotel: 'Hotel',
@@ -56,6 +58,7 @@
     ro: { wa: '201281758065', dec: ',', priv: '/datenschutz.html',
       ask: 'Preț la cerere.', group: 'Grup de la 6 persoane: preț la cerere, îl comunicăm odată cu confirmarea.',
       boat: function (p) { return 'Preț: de la ' + p + ' pe barcă, indiferent de numărul de persoane.'; },
+      grp: function (p) { return 'Preț: de la ' + p + ' pe grup, indiferent de numărul de persoane.'; },
       est: function (sum, e, k, kt) { return 'Preț estimativ: ' + sum + ' pentru ' + e + (e === 1 ? ' adult' : ' adulți') + (k > 0 ? ' și ' + k + (k === 1 ? ' copil' : ' copii') : '') + kt + '. Plata se face la fața locului, acum nu se percepe nimic.'; },
       kid: function (p) { return ', copii ' + p + ' de copil'; }, kidAsk: ', copii la cerere',
       hello: 'Bună ziua Pyramiden Reisen, mă interesează: ', date: 'Data', adults: 'Adulți', children: 'Copii', hotel: 'Hotel',
@@ -74,6 +77,7 @@
     fr: { wa: '201281758065', dec: ',', priv: '/datenschutz.html',
       ask: 'Prix sur demande.', group: 'Groupe de 6 personnes ou plus : prix sur demande, nous le communiquons avec la confirmation.',
       boat: function (p) { return 'Prix : à partir de ' + p + ' par bateau, quel que soit le nombre de personnes.'; },
+      grp: function (p) { return 'Prix : à partir de ' + p + ' par groupe, quel que soit le nombre de personnes.'; },
       est: function (sum, e, k, kt) { return 'Prix estimé : ' + sum + ' pour ' + e + (e === 1 ? ' adulte' : ' adultes') + (k > 0 ? ' et ' + k + (k === 1 ? ' enfant' : ' enfants') : '') + kt + '. Le paiement se fait sur place, rien n\u2019est débité maintenant.'; },
       kid: function (p) { return ', enfants ' + p + ' par enfant'; }, kidAsk: ', enfants sur demande',
       hello: 'Bonjour Pyramiden Reisen, je suis intéressé par : ', date: 'Date', adults: 'Adultes', children: 'Enfants', hotel: 'Hôtel',
@@ -92,6 +96,7 @@
     hu: { wa: '201281758065', dec: ',', priv: '/datenschutz.html',
       ask: 'Ár kérésre.', group: '6 fős vagy nagyobb csoport: ár kérésre, a visszaigazolással együtt küldjük.',
       boat: function (p) { return 'Ár: ' + p + '-tól hajónként, a létszámtól függetlenül.'; },
+      grp: function (p) { return 'Ár: ' + p + '-tól csoportonként, a létszámtól függetlenül.'; },
       est: function (sum, e, k, kt) { return 'Becsült ár: ' + sum + ' összesen ' + e + ' felnőtt' + (k > 0 ? ' és ' + k + ' gyerek' : '') + kt + '. Fizetés a helyszínen, most nem terhelünk semmit.'; },
       kid: function (p) { return ', gyerek ' + p + ' gyerekenként'; }, kidAsk: ', gyerekek kérésre',
       hello: 'Jó napot Pyramiden Reisen, érdeklődöm a következő iránt: ', date: 'Dátum', adults: 'Felnőttek', children: 'Gyerekek', hotel: 'Szálloda',
@@ -110,6 +115,7 @@
     sv: { wa: '201281758065', dec: ',', priv: '/datenschutz.html',
       ask: 'Pris på förfrågan.', group: 'Grupp från 6 personer: pris på förfrågan, vi anger det med bekräftelsen.',
       boat: function (p) { return 'Pris: från ' + p + ' per båt, oavsett antal personer.'; },
+      grp: function (p) { return 'Pris: från ' + p + ' per grupp, oavsett antal personer.'; },
       est: function (sum, e, k, kt) { return 'Beräknat pris: ' + sum + ' för ' + e + ' vuxna' + (k > 0 ? ' och ' + k + ' barn' : '') + kt + '. Betalning på plats, inget debiteras nu.'; },
       kid: function (p) { return ', barn ' + p + ' per barn'; }, kidAsk: ', barn på förfrågan',
       hello: 'Hej Pyramiden Reisen, jag är intresserad av: ', date: 'Datum', adults: 'Vuxna', children: 'Barn', hotel: 'Hotell',
@@ -128,6 +134,7 @@
     nl: { wa: '201281758065', dec: ',', priv: '/datenschutz.html',
       ask: 'Prijs op aanvraag.', group: 'Groep vanaf 6 personen: prijs op aanvraag, we noemen die bij de bevestiging.',
       boat: function (p) { return 'Prijs: vanaf ' + p + ' per boot, ongeacht het aantal personen.'; },
+      grp: function (p) { return 'Prijs: vanaf ' + p + ' per groep, ongeacht het aantal personen.'; },
       est: function (sum, e, k, kt) { return 'Verwachte prijs: ' + sum + ' voor ' + e + ' volwassenen' + (k > 0 ? ' en ' + k + ' kinderen' : '') + kt + '. Betalen ter plaatse, nu wordt niets afgeschreven.'; },
       kid: function (p) { return ', kinderen ' + p + ' per kind'; }, kidAsk: ', kinderen op aanvraag',
       hello: 'Hallo Pyramiden Reisen, ik ben geïnteresseerd in: ', date: 'Datum', adults: 'Volwassenen', children: 'Kinderen', hotel: 'Hotel',
@@ -146,6 +153,7 @@
     pl: { wa: '201281758065', dec: ',', priv: '/datenschutz.html',
       ask: 'Cena na zapytanie.', group: 'Grupa od 6 osób: cena na zapytanie, podamy ją przy potwierdzeniu.',
       boat: function (p) { return 'Cena: od ' + p + ' za łódź, niezależnie od liczby osób.'; },
+      grp: function (p) { return 'Cena: od ' + p + ' za grupę, niezależnie od liczby osób.'; },
       est: function (sum, e, k, kt) { return 'Szacowana cena: ' + sum + ' za ' + e + ' dorosłych' + (k > 0 ? ' i ' + k + ' dzieci' : '') + kt + '. Płatność na miejscu, teraz nic nie pobieramy.'; },
       kid: function (p) { return ', dzieci ' + p + ' za dziecko'; }, kidAsk: ', dzieci na zapytanie',
       hello: 'Dzień dobry Pyramiden Reisen, interesuje mnie: ', date: 'Data', adults: 'Dorośli', children: 'Dzieci', hotel: 'Hotel',
@@ -217,7 +225,8 @@
       var g = (gruppe && gruppe.checked) || (e + k) >= 6;
       var txt;
       if (!isFinite(preis)) { txt = L.ask; }
-      else if (g && einheit !== 'boot') { txt = L.group; }
+      else if (g && einheit !== 'boot' && einheit !== 'gruppe') { txt = L.group; }
+      else if (einheit === 'gruppe') { txt = L.grp(euro(preis)); }
       else if (einheit === 'boot') { var bw = bootWahl(); txt = L.boat(euro(bw && isFinite(bw.preis) ? bw.preis : preis)); }
       else {
         var summe = e * preis, kinderText = '';
