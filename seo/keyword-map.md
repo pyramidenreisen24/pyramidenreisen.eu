@@ -27,7 +27,7 @@ Vorgaben von Dib:
 | `/alle-seiten.html` | de | Alle Seiten Übersicht aller Touren 2027 |
 | `/amwaj-island-hurghada.html` | de | Amwaj Island Hurghada 2027 Bootstour mit Schnorcheln |
 | `/assuan-abu-simbel-marsa-alam.html` | de | Assuan und Abu Simbel ab Marsa Alam in zwei Tagen ab 264 |
-| `/assuan-abu-simbel-zwei-tage-privat-marsa-alam.html` | de | Assuan und Abu Simbel ab Marsa Alam zwei Tage ab 528 |
+| `/assuan-abu-simbel-zwei-tage-privat-marsa-alam.html` | de | Assuan und Abu Simbel privat ab Marsa Alam zwei Tage ab 528 |
 | `/assuan-sehenswuerdigkeiten.html` | de | Sehenswürdigkeiten in Assuan Philae Staudamm Obelisk |
 | `/assuan-staudamm.html` | de | Assuan Staudamm Besuch Aussicht und was Sie sehen |
 | `/assuan-tagesausflug-marsa-alam.html` | de | Assuan ab Marsa Alam 123 pro Person ein ganzer Tag |
@@ -103,7 +103,6 @@ Vorgaben von Dib:
 | `/kairo-ausfluege-hurghada.html` | de | Kairo Ausflüge ab Hurghada 8 Touren mit Preisen |
 | `/kairo-drei-tage-marsa-alam.html` | de | Kairo in drei Tagen ab Marsa Alam ab 528 |
 | `/kairo-kloester-zwei-tage.html` | de | Kairo Klöster in 2 Tagen ab Hurghada 2027 145 |
-| `/kairo-luxor-zwei-tage-marsa-alam.html` | de | Kairo und Luxor in zwei Tagen ab Marsa Alam ab 448 |
 | `/kairo-sehenswuerdigkeiten.html` | de | Sehenswürdigkeiten in Kairo Eintritt Zeiten Touren |
 | `/kairo-tagesausflug-marsa-alam.html` | de | Kairo ab Marsa Alam 264 pro Person mit dem Flug |
 | `/kairo-zwei-tage.html` | de | Kairo in 2 Tagen ab Hurghada 2027 ab 155 |
@@ -148,10 +147,10 @@ Vorgaben von Dib:
 | `/mumifizierungsmuseum.html` | de | Mumifizierungsmuseum Luxor Eintritt 220 EGP Zeiten |
 | `/nefertari-seascope-marsa-alam.html` | de | Nefertari Seascope ab Marsa Alam 70 3 5 Stunden |
 | `/nilkreuzfahrt-2-tage-mit-abu-simbel-marsa-alam.html` | de | Nilkreuzfahrt ab Marsa Alam 2 Tage mit Abu Simbel ab 352 |
-| `/nilkreuzfahrt-3-naechte-marsa-alam.html` | de | Nilkreuzfahrt ab Marsa Alam 4 Tage 3 Nächte ab 660 |
+| `/nilkreuzfahrt-3-naechte-marsa-alam.html` | de | Nilkreuzfahrt ab Marsa Alam 4 Tage 3 Nächte Assuan Luxor ab 660 |
 | `/nilkreuzfahrt-3-naechte.html` | de | Nilkreuzfahrt 3 Nächte 2027 Assuan nach Luxor 531 |
 | `/nilkreuzfahrt-5-tage.html` | de | Nilkreuzfahrt 5 Tage 2027 Luxor nach Assuan 616 |
-| `/nilkreuzfahrt-vier-naechte-marsa-alam.html` | de | Nilkreuzfahrt ab Marsa Alam 5 Tage 4 Nächte ab 616 |
+| `/nilkreuzfahrt-vier-naechte-marsa-alam.html` | de | Nilkreuzfahrt ab Marsa Alam 5 Tage 4 Nächte Luxor Assuan ab 616 |
 | `/nilkreuzfahrten-hurghada.html` | de | Nilkreuzfahrten ab Hurghada 2027 Luxor Assuan 5 Sterne |
 | `/nilkreuzfahrten-marsa-alam.html` | de | Nilkreuzfahrten ab Marsa Alam 2027 drei Fahrten im Vergleich |
 | `/nubisches-dorf.html` | de | Nubisches Dorf bei Assuan Besuch Boot und was Sie sehen |
