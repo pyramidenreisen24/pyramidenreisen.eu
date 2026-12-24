@@ -1,136 +1,358 @@
-/* Buchungsanfrage: rechnet den Endpreis aus den Preisen der Seite und
-   schickt die Anfrage per WhatsApp. Es wird nichts berechnet und nichts
-   gebucht: die Anfrage ist eine Anfrage, die Bestaetigung kommt von uns.
+/* Buchungsanfrage: rechnet den Endpreis aus den Preisen der Seite, nimmt die
+   Anfrage auf und zeigt eine Bestaetigung mit Referenznummer. Es wird nichts
+   gebucht und nichts online bezahlt: die Anfrage ist eine Anfrage, die
+   Bestaetigung kommt von uns, gezahlt wird vor Ort.
+   Zustellung: BOOKING_CONFIG.endpoint. Ist dort eine Adresse eingetragen, geht
+   die Anfrage per POST als JSON dorthin. Ist das Feld leer, wird die Anfrage
+   im Browser zusammengestellt und mit E-Mail (erster Weg) oder WhatsApp
+   (zweiter Weg) abgeschickt. Es ist kein Schluessel und kein Konto noetig.
    Sprache kommt aus <html lang>, WhatsApp-Nummer je Sprachgruppe. */
 (function () {
   'use strict';
+  var BOOKING_CONFIG = {
+    endpoint: '',                          /* z. B. 'https://…/anfrage' – leer = E-Mail/WhatsApp */
+    email: 'pyramidenreisende@gmail.com',  /* erste Zustellung, wenn kein endpoint gesetzt ist */
+    whatsapp: true                         /* WhatsApp als zweiter Weg anbieten */
+  };
+  window.BOOKING_CONFIG = BOOKING_CONFIG;
+
   var T = {
-    de: { wa: '201026134719', dec: ',',
+    de: { wa: '201026134719', dec: ',', priv: '/datenschutz.html',
       ask: 'Preis auf Anfrage.', group: 'Gruppe ab 6 Personen: Preis auf Anfrage, wir nennen ihn mit der Bestätigung.',
       boat: function (p) { return 'Preis: ab ' + p + ' pro Boot, unabhängig von der Personenzahl.'; },
       est: function (sum, e, k, kt) { return 'Voraussichtlicher Preis: ' + sum + ' für ' + e + (e === 1 ? ' Erwachsenen' : ' Erwachsene') + (k > 0 ? ' und ' + k + (k === 1 ? ' Kind' : ' Kinder') : '') + kt + '. Gezahlt wird vor Ort, jetzt wird nichts berechnet.'; },
       kid: function (p) { return ', Kinder ' + p + ' pro Kind'; }, kidAsk: ', Kinder auf Anfrage',
       hello: 'Hallo Pyramiden Reisen, ich interessiere mich für: ', date: 'Datum', adults: 'Erwachsene', children: 'Kinder', hotel: 'Hotel',
+      name: 'Name', phone: 'Telefon oder WhatsApp', mail: 'E-Mail', send: 'Anfrage senden',
       groupYes: 'Gruppe ab 6 Personen: ja', confirm: 'Bitte bestätigen Sie mir Abholzeit, Preis und eventuelle Rabatte für mein Datum.',
-      chat: 'Preis und eventuelle Rabatte für dein Datum bestätigen wir im Chat – je nach Tag und Verfügbarkeit.' },
-    en: { wa: '201281758065', dec: '.',
+      chat: 'Preis und eventuelle Rabatte für Ihr Datum bestätigen wir im Chat – je nach Tag und Verfügbarkeit.',
+      okTitle: 'Ihre Anfrage ist vorbereitet', ref: 'Ihre Referenznummer',
+      okNote: 'Das ist eine Anfrage, keine Buchung. Wir bestätigen Ihnen Abholzeit und Preis.',
+      okHelp: 'Bitte senden Sie die Anfrage mit einem der beiden Wege ab. Unsere Antwort kommt per E-Mail oder WhatsApp.',
+      sendMail: 'Per E-Mail senden', sendWa: 'Per WhatsApp senden',
+      pay: 'Bezahlt wird vor Ort, in Euro oder in ägyptischen Pfund.',
+      privacy: 'Ihre Angaben verwenden wir nur für diese Anfrage.', privacyLink: 'Datenschutz',
+      err: 'Das hat nicht geklappt. Bitte senden Sie die Anfrage per E-Mail oder WhatsApp.',
+      subject: 'Buchungsanfrage ' },
+    en: { wa: '201281758065', dec: '.', priv: '/en/privacy.html',
       ask: 'Price on request.', group: 'Group of 6 or more: price on request, we will quote it with the confirmation.',
       boat: function (p) { return 'Price: from ' + p + ' per boat, whatever the number of guests.'; },
       est: function (sum, e, k, kt) { return 'Estimated price: ' + sum + ' for ' + e + (e === 1 ? ' adult' : ' adults') + (k > 0 ? ' and ' + k + (k === 1 ? ' child' : ' children') : '') + kt + '. You pay on site after the trip, nothing is charged now.'; },
       kid: function (p) { return ', children ' + p + ' each'; }, kidAsk: ', children on request',
       hello: 'Hello Pyramiden Reisen, I am interested in: ', date: 'Date', adults: 'Adults', children: 'Children', hotel: 'Hotel',
+      name: 'Name', phone: 'Phone or WhatsApp', mail: 'Email', send: 'Send request',
       groupYes: 'Group of 6 or more: yes', confirm: 'Please confirm the pickup time, the price and any discount for my date.',
-      chat: 'We confirm the price and any discount for your date in the chat – it depends on the day and on availability.' },
-    ro: { wa: '201281758065', dec: ',',
+      chat: 'We confirm the price and any discount for your date in the chat – it depends on the day and on availability.',
+      okTitle: 'Your request is ready', ref: 'Your reference number',
+      okNote: 'This is a request, not a booking. We confirm the pickup time and the price.',
+      okHelp: 'Please send the request one of these two ways. We reply by email or WhatsApp.',
+      sendMail: 'Send by email', sendWa: 'Send by WhatsApp',
+      pay: 'You pay on site, in euro or Egyptian pounds.',
+      privacy: 'We use your details only for this request.', privacyLink: 'Privacy',
+      err: 'That did not work. Please send the request by email or WhatsApp.',
+      subject: 'Booking request ' },
+    ro: { wa: '201281758065', dec: ',', priv: '/datenschutz.html',
       ask: 'Preț la cerere.', group: 'Grup de la 6 persoane: preț la cerere, îl comunicăm odată cu confirmarea.',
       boat: function (p) { return 'Preț: de la ' + p + ' pe barcă, indiferent de numărul de persoane.'; },
       est: function (sum, e, k, kt) { return 'Preț estimativ: ' + sum + ' pentru ' + e + (e === 1 ? ' adult' : ' adulți') + (k > 0 ? ' și ' + k + (k === 1 ? ' copil' : ' copii') : '') + kt + '. Plata se face la fața locului, acum nu se percepe nimic.'; },
       kid: function (p) { return ', copii ' + p + ' de copil'; }, kidAsk: ', copii la cerere',
       hello: 'Bună ziua Pyramiden Reisen, mă interesează: ', date: 'Data', adults: 'Adulți', children: 'Copii', hotel: 'Hotel',
+      name: 'Nume', phone: 'Telefon sau WhatsApp', mail: 'E-mail', send: 'Trimiteți cererea',
       groupYes: 'Grup de la 6 persoane: da', confirm: 'Vă rog să-mi confirmați ora de preluare, prețul și eventualele reduceri pentru data mea.',
-      chat: 'Prețul și eventualele reduceri pentru data ta le confirmăm în chat – în funcție de zi și de disponibilitate.' },
-    fr: { wa: '201281758065', dec: ',',
+      chat: 'Prețul și eventualele reduceri pentru data dumneavoastră le confirmăm în chat – în funcție de zi și de disponibilitate.',
+      okTitle: 'Cererea dumneavoastră este pregătită', ref: 'Numărul dumneavoastră de referință',
+      okNote: 'Este o cerere, nu o rezervare. Vă confirmăm ora de preluare și prețul.',
+      okHelp: 'Vă rugăm să trimiteți cererea pe una dintre cele două căi. Răspunsul nostru vine prin e-mail sau WhatsApp.',
+      sendMail: 'Trimiteți prin e-mail', sendWa: 'Trimiteți prin WhatsApp',
+      pay: 'Plata se face la fața locului, în euro sau în lire egiptene.',
+      privacy: 'Folosim datele dumneavoastră doar pentru această cerere.', privacyLink: 'Confidențialitate',
+      err: 'Nu a funcționat. Vă rugăm să trimiteți cererea prin e-mail sau WhatsApp.',
+      subject: 'Cerere de rezervare ' },
+    fr: { wa: '201281758065', dec: ',', priv: '/datenschutz.html',
       ask: 'Prix sur demande.', group: 'Groupe de 6 personnes ou plus : prix sur demande, nous le communiquons avec la confirmation.',
       boat: function (p) { return 'Prix : à partir de ' + p + ' par bateau, quel que soit le nombre de personnes.'; },
       est: function (sum, e, k, kt) { return 'Prix estimé : ' + sum + ' pour ' + e + (e === 1 ? ' adulte' : ' adultes') + (k > 0 ? ' et ' + k + (k === 1 ? ' enfant' : ' enfants') : '') + kt + '. Le paiement se fait sur place, rien n\u2019est débité maintenant.'; },
       kid: function (p) { return ', enfants ' + p + ' par enfant'; }, kidAsk: ', enfants sur demande',
       hello: 'Bonjour Pyramiden Reisen, je suis intéressé par : ', date: 'Date', adults: 'Adultes', children: 'Enfants', hotel: 'Hôtel',
+      name: 'Nom', phone: 'Téléphone ou WhatsApp', mail: 'E-mail', send: 'Envoyer la demande',
       groupYes: 'Groupe de 6 personnes ou plus : oui', confirm: 'Merci de me confirmer l\u2019heure de prise en charge, le prix et les réductions éventuelles pour ma date.',
-      chat: 'Nous confirmons le prix et les réductions éventuelles pour votre date dans la conversation – selon le jour et les disponibilités.' },
-    hu: { wa: '201281758065', dec: ',',
+      chat: 'Nous confirmons le prix et les réductions éventuelles pour votre date dans la conversation – selon le jour et les disponibilités.',
+      okTitle: 'Votre demande est prête', ref: 'Votre numéro de référence',
+      okNote: 'Il s\u2019agit d\u2019une demande, pas d\u2019une réservation. Nous vous confirmons l\u2019heure de prise en charge et le prix.',
+      okHelp: 'Merci d\u2019envoyer la demande par l\u2019un de ces deux moyens. Notre réponse arrive par e-mail ou WhatsApp.',
+      sendMail: 'Envoyer par e-mail', sendWa: 'Envoyer par WhatsApp',
+      pay: 'Le paiement se fait sur place, en euros ou en livres égyptiennes.',
+      privacy: 'Nous utilisons vos données uniquement pour cette demande.', privacyLink: 'Confidentialité',
+      err: 'Cela n\u2019a pas fonctionné. Merci d\u2019envoyer la demande par e-mail ou WhatsApp.',
+      subject: 'Demande de réservation ' },
+    hu: { wa: '201281758065', dec: ',', priv: '/datenschutz.html',
       ask: 'Ár kérésre.', group: '6 fős vagy nagyobb csoport: ár kérésre, a visszaigazolással együtt küldjük.',
       boat: function (p) { return 'Ár: ' + p + '-tól hajónként, a létszámtól függetlenül.'; },
       est: function (sum, e, k, kt) { return 'Becsült ár: ' + sum + ' összesen ' + e + ' felnőtt' + (k > 0 ? ' és ' + k + ' gyerek' : '') + kt + '. Fizetés a helyszínen, most nem terhelünk semmit.'; },
       kid: function (p) { return ', gyerek ' + p + ' gyerekenként'; }, kidAsk: ', gyerekek kérésre',
       hello: 'Jó napot Pyramiden Reisen, érdeklődöm a következő iránt: ', date: 'Dátum', adults: 'Felnőttek', children: 'Gyerekek', hotel: 'Szálloda',
+      name: 'Név', phone: 'Telefon vagy WhatsApp', mail: 'E-mail', send: 'Kérés elküldése',
       groupYes: '6 fős vagy nagyobb csoport: igen', confirm: 'Kérem, erősítse meg a felvétel idejét, az árat és az esetleges kedvezményt a dátumomra.',
-      chat: 'Az árat és az esetleges kedvezményt a dátumodra a chatben erősítjük meg – a nap és a szabad helyek függvényében.' },
-    sv: { wa: '201281758065', dec: ',',
+      chat: 'Az árat és az esetleges kedvezményt a dátumára a chatben erősítjük meg – a nap és a szabad helyek függvényében.',
+      okTitle: 'A kérése elkészült', ref: 'Az Ön hivatkozási száma',
+      okNote: 'Ez egy kérés, nem foglalás. A felvétel idejét és az árat visszaigazoljuk.',
+      okHelp: 'Kérjük, küldje el a kérést a két mód valamelyikén. Válaszunk e-mailben vagy WhatsAppon érkezik.',
+      sendMail: 'Küldés e-mailben', sendWa: 'Küldés WhatsAppon',
+      pay: 'Fizetés a helyszínen, euróban vagy egyiptomi fontban.',
+      privacy: 'Adatait csak erre a kérésre használjuk.', privacyLink: 'Adatvédelem',
+      err: 'Nem sikerült. Kérjük, küldje el a kérést e-mailben vagy WhatsAppon.',
+      subject: 'Foglalási kérés ' },
+    sv: { wa: '201281758065', dec: ',', priv: '/datenschutz.html',
       ask: 'Pris på förfrågan.', group: 'Grupp från 6 personer: pris på förfrågan, vi anger det med bekräftelsen.',
       boat: function (p) { return 'Pris: från ' + p + ' per båt, oavsett antal personer.'; },
       est: function (sum, e, k, kt) { return 'Beräknat pris: ' + sum + ' för ' + e + ' vuxna' + (k > 0 ? ' och ' + k + ' barn' : '') + kt + '. Betalning på plats, inget debiteras nu.'; },
       kid: function (p) { return ', barn ' + p + ' per barn'; }, kidAsk: ', barn på förfrågan',
       hello: 'Hej Pyramiden Reisen, jag är intresserad av: ', date: 'Datum', adults: 'Vuxna', children: 'Barn', hotel: 'Hotell',
+      name: 'Namn', phone: 'Telefon eller WhatsApp', mail: 'E-post', send: 'Skicka förfrågan',
       groupYes: 'Grupp från 6 personer: ja', confirm: 'Bekräfta gärna upphämtningstid, pris och eventuell rabatt för mitt datum.',
-      chat: 'Priset och eventuell rabatt för ditt datum bekräftar vi i chatten – beroende på dag och tillgänglighet.' },
-    nl: { wa: '201281758065', dec: ',',
+      chat: 'Priset och eventuell rabatt för ert datum bekräftar vi i chatten – beroende på dag och tillgänglighet.',
+      okTitle: 'Er förfrågan är klar', ref: 'Ert referensnummer',
+      okNote: 'Det är en förfrågan, inte en bokning. Vi bekräftar upphämtningstid och pris.',
+      okHelp: 'Skicka förfrågan på något av de två sätten. Vårt svar kommer via e-post eller WhatsApp.',
+      sendMail: 'Skicka via e-post', sendWa: 'Skicka via WhatsApp',
+      pay: 'Betalning sker på plats, i euro eller egyptiska pund.',
+      privacy: 'Vi använder era uppgifter endast för denna förfrågan.', privacyLink: 'Dataskydd',
+      err: 'Det gick inte. Skicka förfrågan via e-post eller WhatsApp.',
+      subject: 'Bokningsförfrågan ' },
+    nl: { wa: '201281758065', dec: ',', priv: '/datenschutz.html',
       ask: 'Prijs op aanvraag.', group: 'Groep vanaf 6 personen: prijs op aanvraag, we noemen die bij de bevestiging.',
       boat: function (p) { return 'Prijs: vanaf ' + p + ' per boot, ongeacht het aantal personen.'; },
       est: function (sum, e, k, kt) { return 'Verwachte prijs: ' + sum + ' voor ' + e + ' volwassenen' + (k > 0 ? ' en ' + k + ' kinderen' : '') + kt + '. Betalen ter plaatse, nu wordt niets afgeschreven.'; },
       kid: function (p) { return ', kinderen ' + p + ' per kind'; }, kidAsk: ', kinderen op aanvraag',
       hello: 'Hallo Pyramiden Reisen, ik ben geïnteresseerd in: ', date: 'Datum', adults: 'Volwassenen', children: 'Kinderen', hotel: 'Hotel',
+      name: 'Naam', phone: 'Telefoon of WhatsApp', mail: 'E-mail', send: 'Aanvraag versturen',
       groupYes: 'Groep vanaf 6 personen: ja', confirm: 'Bevestig graag de ophaaltijd, de prijs en eventuele korting voor mijn datum.',
-      chat: 'De prijs en eventuele korting voor jouw datum bevestigen we in de chat – afhankelijk van de dag en de beschikbaarheid.' },
-    pl: { wa: '201281758065', dec: ',',
+      chat: 'De prijs en eventuele korting voor uw datum bevestigen we in de chat – afhankelijk van de dag en de beschikbaarheid.',
+      okTitle: 'Uw aanvraag is klaar', ref: 'Uw referentienummer',
+      okNote: 'Dit is een aanvraag, geen boeking. We bevestigen de ophaaltijd en de prijs.',
+      okHelp: 'Verstuur de aanvraag via een van deze twee wegen. Ons antwoord komt per e-mail of WhatsApp.',
+      sendMail: 'Per e-mail versturen', sendWa: 'Per WhatsApp versturen',
+      pay: 'U betaalt ter plaatse, in euro of Egyptische pond.',
+      privacy: 'We gebruiken uw gegevens alleen voor deze aanvraag.', privacyLink: 'Privacy',
+      err: 'Dat lukte niet. Verstuur de aanvraag per e-mail of WhatsApp.',
+      subject: 'Boekingsaanvraag ' },
+    pl: { wa: '201281758065', dec: ',', priv: '/datenschutz.html',
       ask: 'Cena na zapytanie.', group: 'Grupa od 6 osób: cena na zapytanie, podamy ją przy potwierdzeniu.',
       boat: function (p) { return 'Cena: od ' + p + ' za łódź, niezależnie od liczby osób.'; },
       est: function (sum, e, k, kt) { return 'Szacowana cena: ' + sum + ' za ' + e + ' dorosłych' + (k > 0 ? ' i ' + k + ' dzieci' : '') + kt + '. Płatność na miejscu, teraz nic nie pobieramy.'; },
       kid: function (p) { return ', dzieci ' + p + ' za dziecko'; }, kidAsk: ', dzieci na zapytanie',
       hello: 'Dzień dobry Pyramiden Reisen, interesuje mnie: ', date: 'Data', adults: 'Dorośli', children: 'Dzieci', hotel: 'Hotel',
+      name: 'Imię i nazwisko', phone: 'Telefon lub WhatsApp', mail: 'E-mail', send: 'Wyślij zapytanie',
       groupYes: 'Grupa od 6 osób: tak', confirm: 'Proszę o potwierdzenie godziny odbioru, ceny i ewentualnych rabatów na moją datę.',
-      chat: 'Cenę i ewentualne rabaty dla Twojej daty potwierdzamy na czacie – w zależności od dnia i dostępności.' }
+      chat: 'Cenę i ewentualne rabaty dla Państwa daty potwierdzamy na czacie – w zależności od dnia i dostępności.',
+      okTitle: 'Państwa zapytanie jest gotowe', ref: 'Numer referencyjny',
+      okNote: 'To zapytanie, nie rezerwacja. Potwierdzamy godzinę odbioru i cenę.',
+      okHelp: 'Prosimy wysłać zapytanie jedną z tych dwóch dróg. Odpowiedź przychodzi e-mailem lub przez WhatsApp.',
+      sendMail: 'Wyślij e-mailem', sendWa: 'Wyślij przez WhatsApp',
+      pay: 'Płatność na miejscu, w euro lub w funtach egipskich.',
+      privacy: 'Państwa dane wykorzystujemy tylko do tego zapytania.', privacyLink: 'Prywatność',
+      err: 'Nie udało się. Prosimy wysłać zapytanie e-mailem lub przez WhatsApp.',
+      subject: 'Zapytanie o rezerwację ' }
   };
+
   var lang = (document.documentElement.lang || 'de').slice(0, 2).toLowerCase();
   var L = T[lang] || T.en;
+
   function euro(n) {
     var s = (Math.round(n * 100) / 100).toFixed(n % 1 ? 2 : 0);
     if (L.dec === ',') { s = s.replace('.', ','); }
     return s + ' €';
   }
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  function ref() {
+    var d = new Date(), p = function (n) { return (n < 10 ? '0' : '') + n; };
+    var ymd = String(d.getFullYear()).slice(2) + p(d.getMonth() + 1) + p(d.getDate());
+    var chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789', s = '', buf = [];
+    if (window.crypto && window.crypto.getRandomValues) { var a = new Uint32Array(4); window.crypto.getRandomValues(a); buf = [a[0], a[1], a[2], a[3]]; }
+    else { for (var i = 0; i < 4; i++) buf.push(Math.floor(Math.random() * 4294967296)); }
+    for (var j = 0; j < 4; j++) { s += chars.charAt(Math.floor((buf[j] / 4294967296) * chars.length)); }
+    return 'PR-' + ymd + '-' + s;
+  }
+
   function init(form) {
     var preis = parseFloat(form.getAttribute('data-preis') || '');
+    var einheit = form.getAttribute('data-einheit') || 'person';
+    var kindPreis = parseFloat(form.getAttribute('data-kind') || '');
     var bootSel = form.querySelector('[name="boot"]');
+    var out = form.querySelector('.preis-live');
+    var gruppe = form.querySelector('[name="gruppe"]');
+    if (gruppe && gruppe.parentNode && gruppe.parentNode.className.indexOf('gruppe-zeile') > -1) { gruppe.parentNode.parentNode.removeChild(gruppe.parentNode); gruppe = null; }
+    var btn = form.querySelector('button[type="submit"]');
+    if (form.getAttribute('onsubmit')) { form.removeAttribute('onsubmit'); }
+    if (!out) {
+      out = el('p', 'preis-live');
+      out.setAttribute('aria-live', 'polite');
+      form.insertBefore(out, btn);
+    }
+    var hatKinder = !!form.querySelector('[name="kinder"]');
+
     function bootWahl() {
       if (!bootSel) return null;
       var o = bootSel.options[bootSel.selectedIndex];
       var v = o ? parseFloat(o.getAttribute('data-preis') || '') : NaN;
       return { preis: v, text: o ? o.textContent.trim() : '' };
     }
-    var einheit = form.getAttribute('data-einheit') || 'person';
-    var kindPreis = parseFloat(form.getAttribute('data-kind') || '');
-    var out = form.querySelector('.preis-live');
-    var gruppe = form.querySelector('[name="gruppe"]');
     function kalk() {
-      if (!out) return;
-      var e = parseInt(form.erwachsene.value || '0', 10) || 0;
-      var k = parseInt(form.kinder.value || '0', 10) || 0;
+      if (!out) return '';
+      var e = parseInt(form.erwachsene && form.erwachsene.value || '0', 10) || 0;
+      var k = parseInt(form.kinder && form.kinder.value || '0', 10) || 0;
       var g = (gruppe && gruppe.checked) || (e + k) >= 6;
-      if (!isFinite(preis)) { out.textContent = L.ask; return; }
-      if (g && einheit !== 'boot') { out.textContent = L.group; return; }
-      if (einheit === 'boot') { var bw = bootWahl(); out.textContent = L.boat(euro(bw && isFinite(bw.preis) ? bw.preis : preis)); return; }
-      var summe = e * preis, kinderText = '';
-      if (k > 0) {
-        if (isFinite(kindPreis)) { summe += k * kindPreis; kinderText = L.kid(euro(kindPreis)); }
-        else { kinderText = L.kidAsk; }
+      var txt;
+      if (!isFinite(preis)) { txt = L.ask; }
+      else if (g && einheit !== 'boot') { txt = L.group; }
+      else if (einheit === 'boot') { var bw = bootWahl(); txt = L.boat(euro(bw && isFinite(bw.preis) ? bw.preis : preis)); }
+      else {
+        var summe = e * preis, kinderText = '';
+        if (k > 0) {
+          if (isFinite(kindPreis)) { summe += k * kindPreis; kinderText = L.kid(euro(kindPreis)); }
+          else { kinderText = L.kidAsk; }
+        }
+        txt = L.est(euro(summe), e, k, kinderText);
       }
-      out.textContent = L.est(euro(summe), e, k, kinderText);
+      out.textContent = txt;
+      return txt;
     }
-    if (out && out.parentNode && L.chat) {
-      var chatEl = document.createElement('p');
-      chatEl.className = 'preis-chat';
+    if (out && out.parentNode && L.chat && !form.querySelector('.preis-chat')) {
+      var chatEl = el('p', 'preis-chat', L.chat);
       chatEl.style.cssText = 'font-size:13px;line-height:1.5;color:#33566f;margin:6px 0 0';
-      chatEl.textContent = L.chat;
       out.parentNode.insertBefore(chatEl, out.nextSibling);
     }
     ['erwachsene', 'kinder'].forEach(function (n) { if (form[n]) form[n].addEventListener('input', kalk); });
     if (gruppe) gruppe.addEventListener('change', kalk);
     if (bootSel) bootSel.addEventListener('change', kalk);
     kalk();
+
+    /* Felder ergaenzen: Name, Telefon, E-Mail – nichts weiteres. */
+    function addField(name, type, label, ac) {
+      if (form[name]) return;
+      var lab = el('label', null, label);
+      var inp = document.createElement('input');
+      inp.type = type; inp.name = name; inp.required = true; inp.autocomplete = ac;
+      lab.appendChild(inp);
+      form.insertBefore(lab, btn);
+    }
+    addField('name', 'text', L.name, 'name');
+    addField('telefon', 'tel', L.phone, 'tel');
+    addField('email', 'email', L.mail, 'email');
+    if (btn) btn.textContent = L.send;
+
+    function daten() {
+      var d = form.datum ? form.datum.value : '';
+      var p = d.split('-');
+      return {
+        ref: ref(),
+        tour: ((document.querySelector('h1') ? document.querySelector('h1').textContent : '') || form.getAttribute('data-tour') || document.title).trim(),
+        datum: d,
+        datum_anzeige: p.length === 3 ? p[2] + '.' + p[1] + '.' + p[0] : d,
+        erwachsene: form.erwachsene ? form.erwachsene.value : '',
+        kinder: hatKinder && form.kinder ? form.kinder.value : '0',
+        hotel: form.hotel ? form.hotel.value : '',
+        name: form.name ? form.name.value.trim() : '',
+        telefon: form.telefon ? form.telefon.value.trim() : '',
+        email: form.email ? form.email.value.trim() : '',
+        boot: bootWahl() ? bootWahl().text : '',
+        preis: out ? out.textContent : '',
+        einheit: einheit,
+        sprache: lang,
+        seite: location.href.split('#')[0],
+        zahlung: 'vor Ort'
+      };
+    }
+    function nachricht(d) {
+      var m = L.hello + d.tour + '\n' + L.date + ': ' + d.datum_anzeige + '\n' + L.adults + ': ' + d.erwachsene + '\n' + L.children + ': ' + d.kinder + '\n' + L.hotel + ': ' + d.hotel + '\n' + L.name + ': ' + d.name + '\n' + L.phone + ': ' + d.telefon + '\n' + L.mail + ': ' + d.email;
+      if (d.boot) m += '\n' + 'Boot: ' + d.boot;
+      if (parseInt(d.erwachsene, 10) + parseInt(d.kinder, 10) >= 6) m += '\n' + L.groupYes;
+      if (d.preis) m += '\n' + d.preis;
+      m += '\n' + L.ref + ': ' + d.ref + '\n' + L.confirm;
+      return m;
+    }
+
+    function zeigeBestaetigung(d) {
+      var box = el('div', 'anfrage-ok');
+      box.setAttribute('role', 'status');
+      box.style.cssText = 'border:1px solid #bfd8e8;background:#f4fbff;border-radius:10px;padding:16px 18px;margin:10px 0 0';
+      box.appendChild(el('p', null, L.okTitle)).style.cssText = 'font-weight:700;margin:0 0 6px;font-size:17px';
+      var r = el('p', null, L.ref + ': ' + d.ref);
+      r.style.cssText = 'margin:0 0 10px;font-size:17px';
+      var strong = el('strong', null, d.ref);
+      r.textContent = L.ref + ': ';
+      r.appendChild(strong);
+      box.appendChild(r);
+      var ul = el('ul');
+      ul.style.cssText = 'margin:0 0 10px;padding-left:18px;line-height:1.6';
+      [d.tour, L.date + ': ' + d.datum_anzeige, L.adults + ': ' + d.erwachsene + (hatKinder ? ', ' + L.children + ': ' + d.kinder : ''), L.hotel + ': ' + d.hotel, d.preis].forEach(function (x) {
+        if (x) ul.appendChild(el('li', null, x));
+      });
+      box.appendChild(ul);
+      box.appendChild(el('p', null, L.okNote)).style.cssText = 'margin:0 0 8px';
+      box.appendChild(el('p', null, L.pay)).style.cssText = 'margin:0 0 12px';
+
+      var m = nachricht(d);
+      var links = el('p');
+      links.style.cssText = 'margin:0 0 8px;display:flex;flex-wrap:wrap;gap:8px';
+      var mail = el('a', null, L.sendMail);
+      mail.href = 'mailto:' + BOOKING_CONFIG.email + '?subject=' + encodeURIComponent(L.subject + d.ref + ' – ' + d.tour) + '&body=' + encodeURIComponent(m);
+      mail.style.cssText = 'display:inline-block;background:#0077b6;color:#fff;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:600';
+      links.appendChild(mail);
+      if (BOOKING_CONFIG.whatsapp) {
+        var wa = el('a', null, L.sendWa);
+        wa.href = 'https://wa.me/' + L.wa + '?text=' + encodeURIComponent(m);
+        wa.target = '_blank'; wa.rel = 'noopener';
+        wa.style.cssText = 'display:inline-block;background:#25d366;color:#083b21;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:600';
+        links.appendChild(wa);
+      }
+      box.appendChild(links);
+      box.appendChild(el('p', null, L.okHelp)).style.cssText = 'margin:0 0 8px;font-size:14px;line-height:1.5';
+      var pv = el('p');
+      pv.style.cssText = 'margin:0;font-size:13px;line-height:1.5;color:#33566f';
+      pv.appendChild(document.createTextNode(L.privacy + ' '));
+      var a = el('a', null, L.privacyLink);
+      a.href = L.priv;
+      pv.appendChild(a);
+      box.appendChild(pv);
+
+      form.style.display = 'none';
+      form.parentNode.insertBefore(box, form.nextSibling);
+      if (box.scrollIntoView) box.scrollIntoView({ block: 'nearest' });
+      return box;
+    }
+    function zeigeFehler() {
+      if (form.querySelector('.anfrage-err')) return;
+      var p = el('p', 'anfrage-err', L.err);
+      p.style.cssText = 'margin:8px 0 0;color:#a3231b';
+      form.appendChild(p);
+    }
+
     form.addEventListener('submit', function (ev) {
       ev.preventDefault();
-      var t = (form.getAttribute('data-tour') || document.title.split('|')[0]).trim();
-      var d = form.datum.value, e = form.erwachsene.value, k = form.kinder.value, ho = form.hotel.value;
-      var p = d.split('-');
-      var df = p.length === 3 ? p[2] + '.' + p[1] + '.' + p[0] : d;
-      var m = L.hello + t + '\n' + L.date + ': ' + df + '\n' + L.adults + ': ' + e + '\n' + L.children + ': ' + k + '\n' + L.hotel + ': ' + ho;
-      if (bootSel && bootWahl().text) m += '\nBoot: ' + bootWahl().text;
-      if (gruppe && gruppe.checked) m += '\n' + L.groupYes;
-      if (out && out.textContent) m += '\n' + out.textContent.replace(/\. /g, '.\n');
-      if (L.chat) m += '\n' + L.chat;
-      m += '\n' + L.confirm;
-      window.open('https://wa.me/' + L.wa + '?text=' + encodeURIComponent(m), '_blank');
-      return false;
+      var d = daten();
+      if (!BOOKING_CONFIG.endpoint) { zeigeBestaetigung(d); return; }
+      if (btn) { btn.disabled = true; }
+      fetch(BOOKING_CONFIG.endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(d)
+      }).then(function (r) {
+        if (!r.ok) { throw new Error('HTTP ' + r.status); }
+        return r.json().catch(function () { return {}; });
+      }).then(function (res) {
+        if (res && res.reference) { d.ref = String(res.reference); }
+        zeigeBestaetigung(d);
+      }).catch(function () {
+        if (btn) { btn.disabled = false; }
+        zeigeFehler();
+      });
     });
   }
-  document.querySelectorAll('form.tr-form[data-preis]').forEach(init);
+  document.querySelectorAll('form.tr-form').forEach(init);
 })();

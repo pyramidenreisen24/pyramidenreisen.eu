@@ -412,6 +412,6 @@ function trAnfrage(f){
 document.addEventListener('click',function(e){var a=e.target.closest('.yt-facade');if(!a||a.dataset.loaded)return;e.preventDefault();var id=a.getAttribute('data-id');var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=a.getAttribute('data-title')||'Video';f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';f.allowFullscreen=true;f.loading='lazy';a.dataset.loaded='1';a.innerHTML='';a.appendChild(f);});
 </script>
 
-<script src="/buchung.js" defer></script>
+<script src="/buchung.js?v=20261224a" defer></script>
 </body>
 </html>
