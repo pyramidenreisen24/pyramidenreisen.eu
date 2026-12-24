@@ -71,6 +71,13 @@
   }
   function init(form) {
     var preis = parseFloat(form.getAttribute('data-preis') || '');
+    var bootSel = form.querySelector('[name="boot"]');
+    function bootWahl() {
+      if (!bootSel) return null;
+      var o = bootSel.options[bootSel.selectedIndex];
+      var v = o ? parseFloat(o.getAttribute('data-preis') || '') : NaN;
+      return { preis: v, text: o ? o.textContent.trim() : '' };
+    }
     var einheit = form.getAttribute('data-einheit') || 'person';
     var kindPreis = parseFloat(form.getAttribute('data-kind') || '');
     var out = form.querySelector('.preis-live');
@@ -82,7 +89,7 @@
       var g = (gruppe && gruppe.checked) || (e + k) >= 6;
       if (!isFinite(preis)) { out.textContent = L.ask; return; }
       if (g) { out.textContent = L.group; return; }
-      if (einheit === 'boot') { out.textContent = L.boat(euro(preis)); return; }
+      if (einheit === 'boot') { var bw = bootWahl(); out.textContent = L.boat(euro(bw && isFinite(bw.preis) ? bw.preis : preis)); return; }
       var summe = e * preis, kinderText = '';
       if (k > 0) {
         if (isFinite(kindPreis)) { summe += k * kindPreis; kinderText = L.kid(euro(kindPreis)); }
@@ -92,6 +99,7 @@
     }
     ['erwachsene', 'kinder'].forEach(function (n) { if (form[n]) form[n].addEventListener('input', kalk); });
     if (gruppe) gruppe.addEventListener('change', kalk);
+    if (bootSel) bootSel.addEventListener('change', kalk);
     kalk();
     form.addEventListener('submit', function (ev) {
       ev.preventDefault();
@@ -100,6 +108,7 @@
       var p = d.split('-');
       var df = p.length === 3 ? p[2] + '.' + p[1] + '.' + p[0] : d;
       var m = L.hello + t + '\n' + L.date + ': ' + df + '\n' + L.adults + ': ' + e + '\n' + L.children + ': ' + k + '\n' + L.hotel + ': ' + ho;
+      if (bootSel && bootWahl().text) m += '\nBoot: ' + bootWahl().text;
       if (gruppe && gruppe.checked) m += '\n' + L.groupYes;
       if (out && out.textContent) m += '\n' + out.textContent.replace(/\. /g, '.\n');
       m += '\n' + L.confirm;
