@@ -112,7 +112,111 @@ var granted=false;try{granted=localStorage.getItem('tr_consent_v1')==='granted';
 if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}})();
 </script>
 <script src="/assets/consent.js?v=20261222c" defer></script>
-</head>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TouristTrip",
+   "@id": "https://pyramidenreisen.eu/padi-open-water-marsa-alam.html#trip",
+   "name": "PADI Open Water Diver ab Marsa Alam",
+   "description": "PADI Open Water Diver ab Marsa Alam: 570 € pro Person, drei Tage mit Theorie, Übungen im Flachwasser und vier Tauchgängen vom Boot.",
+   "url": "https://pyramidenreisen.eu/padi-open-water-marsa-alam.html",
+   "itinerary": {
+    "@type": "ItemList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Tag 1: Theorie und Übungen im flachen Wasser"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Tag 2: zwei Tauchgänge vom Boot"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Tag 3: zwei Tauchgänge vom Boot, Zertifizierung"
+     }
+    ]
+   },
+   "offers": {
+    "@type": "Offer",
+    "price": "570",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://pyramidenreisen.eu/padi-open-water-marsa-alam.html",
+    "description": "PADI Open Water Diver ab Marsa Alam: 570 € pro Person, drei Tage mit Theorie, Übungen im Flachwasser und vier Tauchgängen vom Boot.",
+    "priceValidUntil": "2027-12-31"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Startseite",
+     "item": "https://pyramidenreisen.eu/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Marsa Alam",
+     "item": "https://pyramidenreisen.eu/marsa-alam-ausfluege.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "PADI Open Water Diver ab Marsa Alam",
+     "item": "https://pyramidenreisen.eu/padi-open-water-marsa-alam.html"
+    }
+   ]
+  }
+ ]
+}
+</script><script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Was kostet der PADI Open Water Kurs?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "570 € pro Person für drei Tage, inklusive Tauchlehrer, Material, Leihausrüstung, vier Tauchgängen vom Boot und Mittagessen an Bord."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Wie lange dauert der Kurs?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Drei Tage: ein Tag Theorie und Übungen im Flachwasser, zwei Tage mit je zwei Tauchgängen vom Boot."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Muss ich schwimmen können?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Ja, Grundkenntnisse im Schwimmen gehören zur Voraussetzung. Sagen Sie es bei der Anfrage, wenn Sie unsicher sind, dann klären wir es vorher."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Bekomme ich ein Zertifikat?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Ja, nach Abschluss des Kurses die PADI Open Water Diver Zertifizierung."
+   }
+  }
+ ]
+}
+</script></head>
 
 <body>
 <div class="tr-brandbar"><a class="tr-brandbar-in" href="/"><picture><source srcset="/images/brand/tuennes-reisen.webp" type="image/webp"><img class="tr-brandbar-logo" src="/images/brand/tuennes-reisen.png" alt="Pyramiden Reisen EU" width="480" height="211"></picture><span class="tr-brandbar-text"><span class="tr-brandbar-name">Pyramiden Reisen EU</span><span class="tr-brandbar-tag">Hurghada &middot; Marsa Alam &middot; Touren</span></span></a></div>
@@ -196,112 +300,8 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <script>
 document.addEventListener('click',function(e){var a=e.target.closest('.yt-facade');if(!a||a.dataset.loaded)return;e.preventDefault();var id=a.getAttribute('data-id');var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=a.getAttribute('data-title')||'Video';f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';f.allowFullscreen=true;f.loading='lazy';a.dataset.loaded='1';a.innerHTML='';a.appendChild(f);});
 </script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "TouristTrip",
-   "@id": "https://pyramidenreisen.eu/padi-open-water-marsa-alam.html#trip",
-   "name": "PADI Open Water Diver ab Marsa Alam",
-   "description": "PADI Open Water Diver ab Marsa Alam: 570 € pro Person, drei Tage mit Theorie, Übungen im Flachwasser und vier Tauchgängen vom Boot.",
-   "url": "https://pyramidenreisen.eu/padi-open-water-marsa-alam.html",
-   "itinerary": {
-    "@type": "ItemList",
-    "itemListElement": [
-     {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Tag 1: Theorie und Übungen im flachen Wasser"
-     },
-     {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Tag 2: zwei Tauchgänge vom Boot"
-     },
-     {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "Tag 3: zwei Tauchgänge vom Boot, Zertifizierung"
-     }
-    ]
-   },
-   "offers": {
-    "@type": "Offer",
-    "price": "570",
-    "priceCurrency": "EUR",
-    "availability": "https://schema.org/InStock",
-    "url": "https://pyramidenreisen.eu/padi-open-water-marsa-alam.html",
-    "description": "PADI Open Water Diver ab Marsa Alam: 570 € pro Person, drei Tage mit Theorie, Übungen im Flachwasser und vier Tauchgängen vom Boot.",
-    "priceValidUntil": "2027-12-31"
-   }
-  },
-  {
-   "@type": "BreadcrumbList",
-   "itemListElement": [
-    {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Startseite",
-     "item": "https://pyramidenreisen.eu/"
-    },
-    {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Marsa Alam",
-     "item": "https://pyramidenreisen.eu/marsa-alam-ausfluege.html"
-    },
-    {
-     "@type": "ListItem",
-     "position": 3,
-     "name": "PADI Open Water Diver ab Marsa Alam",
-     "item": "https://pyramidenreisen.eu/padi-open-water-marsa-alam.html"
-    }
-   ]
-  }
- ]
-}
-</script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "FAQPage",
- "mainEntity": [
-  {
-   "@type": "Question",
-   "name": "Was kostet der PADI Open Water Kurs?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "570 € pro Person für drei Tage, inklusive Tauchlehrer, Material, Leihausrüstung, vier Tauchgängen vom Boot und Mittagessen an Bord."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Wie lange dauert der Kurs?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Drei Tage: ein Tag Theorie und Übungen im Flachwasser, zwei Tage mit je zwei Tauchgängen vom Boot."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Muss ich schwimmen können?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Ja, Grundkenntnisse im Schwimmen gehören zur Voraussetzung. Sagen Sie es bei der Anfrage, wenn Sie unsicher sind, dann klären wir es vorher."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Bekomme ich ein Zertifikat?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Ja, nach Abschluss des Kurses die PADI Open Water Diver Zertifizierung."
-   }
-  }
- ]
-}
-</script>
+
+
 <script src="/buchung.js" defer></script>
 </body>
 </html>

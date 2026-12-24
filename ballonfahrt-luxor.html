@@ -564,7 +564,9 @@ var granted=false;try{granted=localStorage.getItem('tr_consent_v1')==='granted';
 if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}})();
 </script>
 <script src="/assets/consent.js?v=20261222c" defer></script>
-</head>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "VideoObject", "name": "Ballonfahrt Luxor: Sonnenaufgang über dem Tal der Könige", "description": "Sonnenaufgang über Luxor: Ballonfahrt über dem Tal der Könige.", "thumbnailUrl": "https://pyramidenreisen.eu/images/video/ujxFCEgkDtM.jpg", "uploadDate": "2026-12-19", "duration": "PT16S", "contentUrl": "https://www.youtube.com/watch?v=ujxFCEgkDtM", "embedUrl": "https://www.youtube-nocookie.com/embed/ujxFCEgkDtM", "publisher": {"@type": "Organization", "name": "Pyramiden Reisen EU", "url": "https://pyramidenreisen.eu/"}}
+</script></head>
 
 <body>
 <div class="tr-brandbar"><a class="tr-brandbar-in" href="/"><picture><source srcset="/images/brand/tuennes-reisen.webp" type="image/webp"><img class="tr-brandbar-logo" src="/images/brand/tuennes-reisen.png" alt="Pyramiden Reisen EU" width="480" height="211"></picture><span class="tr-brandbar-text"><span class="tr-brandbar-name">Pyramiden Reisen EU</span><span class="tr-brandbar-tag">Hurghada &middot; Marsa Alam &middot; Touren</span></span></a></div>
@@ -892,9 +894,7 @@ Preis ab <span>210 €</span> pro Person
 <script>
 document.addEventListener('click',function(e){var a=e.target.closest('.yt-facade');if(!a||a.dataset.loaded)return;e.preventDefault();var id=a.getAttribute('data-id');var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=a.getAttribute('data-title')||'Video';f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';f.allowFullscreen=true;f.loading='lazy';a.dataset.loaded='1';a.innerHTML='';a.appendChild(f);});
 </script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "Ballonfahrt Luxor: Sonnenaufgang über dem Tal der Könige", "description": "Sonnenaufgang über Luxor: Ballonfahrt über dem Tal der Könige.", "thumbnailUrl": "https://pyramidenreisen.eu/images/video/ujxFCEgkDtM.jpg", "uploadDate": "2026-12-19", "duration": "PT16S", "contentUrl": "https://www.youtube.com/watch?v=ujxFCEgkDtM", "embedUrl": "https://www.youtube-nocookie.com/embed/ujxFCEgkDtM", "publisher": {"@type": "Organization", "name": "Pyramiden Reisen EU", "url": "https://pyramidenreisen.eu/"}}
-</script>
+
 <script src="/buchung.js" defer></script>
 </body>
 </html>

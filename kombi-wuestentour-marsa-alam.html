@@ -112,7 +112,113 @@ var granted=false;try{granted=localStorage.getItem('tr_consent_v1')==='granted';
 if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}})();
 </script>
 <script src="/assets/consent.js?v=20261222c" defer></script>
-</head>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TouristTrip",
+   "@id": "https://pyramidenreisen.eu/kombi-wuestentour-marsa-alam.html#trip",
+   "name": "Kombi-Wüstentour ab Marsa Alam",
+   "description": "Kombi-Wüstentour ab Marsa Alam: 60 € pro Person, Jeep 4x4, Quad, Kamelritt, Beduinendorf und Grillabend in der Wüste, Transfer inklusive.",
+   "url": "https://pyramidenreisen.eu/kombi-wuestentour-marsa-alam.html",
+   "itinerary": {
+    "@type": "ItemList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Abholung am Hotel in Marsa Alam"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Jeep-Fahrt in die Wüste"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Quad-Strecke durch die Dünen"
+     },
+     {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Beduinendorf und Kamelritt"
+     },
+     {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Grillessen, Rückfahrt zum Hotel"
+     }
+    ]
+   },
+   "offers": {
+    "@type": "Offer",
+    "price": "60",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://pyramidenreisen.eu/kombi-wuestentour-marsa-alam.html",
+    "description": "Kombi-Wüstentour ab Marsa Alam: 60 € pro Person, Jeep 4x4, Quad, Kamelritt, Beduinendorf und Grillabend in der Wüste, Transfer inklusive.",
+    "priceValidUntil": "2027-12-31"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Startseite",
+     "item": "https://pyramidenreisen.eu/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Marsa Alam",
+     "item": "https://pyramidenreisen.eu/marsa-alam-ausfluege.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Kombi-Wüstentour ab Marsa Alam",
+     "item": "https://pyramidenreisen.eu/kombi-wuestentour-marsa-alam.html"
+    }
+   ]
+  }
+ ]
+}
+</script><script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Was kostet die Kombi-Wüstentour?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "60 € pro Person, inklusive Abholung, Jeep, Quad, Kamelritt, Beduinendorf und Grillessen."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Kann ich nur Quad fahren?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Ja. Dann ist die Quad-Tour ab Marsa Alam die passende Seite, ohne Jeep und ohne Grillabend."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Ist die Tour für Kinder geeignet?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Kinder fahren auf dem Quad mit und reiten auf dem Kamel. Sagen Sie uns das Alter bei der Anfrage, dann sagen wir Ihnen, was für Ihr Kind passt."
+   }
+  }
+ ]
+}
+</script></head>
 
 <body>
 <div class="tr-brandbar"><a class="tr-brandbar-in" href="/"><picture><source srcset="/images/brand/tuennes-reisen.webp" type="image/webp"><img class="tr-brandbar-logo" src="/images/brand/tuennes-reisen.png" alt="Pyramiden Reisen EU" width="480" height="211"></picture><span class="tr-brandbar-text"><span class="tr-brandbar-name">Pyramiden Reisen EU</span><span class="tr-brandbar-tag">Hurghada &middot; Marsa Alam &middot; Touren</span></span></a></div>
@@ -195,114 +301,8 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <script>
 document.addEventListener('click',function(e){var a=e.target.closest('.yt-facade');if(!a||a.dataset.loaded)return;e.preventDefault();var id=a.getAttribute('data-id');var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=a.getAttribute('data-title')||'Video';f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';f.allowFullscreen=true;f.loading='lazy';a.dataset.loaded='1';a.innerHTML='';a.appendChild(f);});
 </script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "TouristTrip",
-   "@id": "https://pyramidenreisen.eu/kombi-wuestentour-marsa-alam.html#trip",
-   "name": "Kombi-Wüstentour ab Marsa Alam",
-   "description": "Kombi-Wüstentour ab Marsa Alam: 60 € pro Person, Jeep 4x4, Quad, Kamelritt, Beduinendorf und Grillabend in der Wüste, Transfer inklusive.",
-   "url": "https://pyramidenreisen.eu/kombi-wuestentour-marsa-alam.html",
-   "itinerary": {
-    "@type": "ItemList",
-    "itemListElement": [
-     {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Abholung am Hotel in Marsa Alam"
-     },
-     {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Jeep-Fahrt in die Wüste"
-     },
-     {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "Quad-Strecke durch die Dünen"
-     },
-     {
-      "@type": "ListItem",
-      "position": 4,
-      "name": "Beduinendorf und Kamelritt"
-     },
-     {
-      "@type": "ListItem",
-      "position": 5,
-      "name": "Grillessen, Rückfahrt zum Hotel"
-     }
-    ]
-   },
-   "offers": {
-    "@type": "Offer",
-    "price": "60",
-    "priceCurrency": "EUR",
-    "availability": "https://schema.org/InStock",
-    "url": "https://pyramidenreisen.eu/kombi-wuestentour-marsa-alam.html",
-    "description": "Kombi-Wüstentour ab Marsa Alam: 60 € pro Person, Jeep 4x4, Quad, Kamelritt, Beduinendorf und Grillabend in der Wüste, Transfer inklusive.",
-    "priceValidUntil": "2027-12-31"
-   }
-  },
-  {
-   "@type": "BreadcrumbList",
-   "itemListElement": [
-    {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Startseite",
-     "item": "https://pyramidenreisen.eu/"
-    },
-    {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Marsa Alam",
-     "item": "https://pyramidenreisen.eu/marsa-alam-ausfluege.html"
-    },
-    {
-     "@type": "ListItem",
-     "position": 3,
-     "name": "Kombi-Wüstentour ab Marsa Alam",
-     "item": "https://pyramidenreisen.eu/kombi-wuestentour-marsa-alam.html"
-    }
-   ]
-  }
- ]
-}
-</script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "FAQPage",
- "mainEntity": [
-  {
-   "@type": "Question",
-   "name": "Was kostet die Kombi-Wüstentour?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "60 € pro Person, inklusive Abholung, Jeep, Quad, Kamelritt, Beduinendorf und Grillessen."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Kann ich nur Quad fahren?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Ja. Dann ist die Quad-Tour ab Marsa Alam die passende Seite, ohne Jeep und ohne Grillabend."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Ist die Tour für Kinder geeignet?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Kinder fahren auf dem Quad mit und reiten auf dem Kamel. Sagen Sie uns das Alter bei der Anfrage, dann sagen wir Ihnen, was für Ihr Kind passt."
-   }
-  }
- ]
-}
-</script>
+
+
 <script src="/buchung.js" defer></script>
 </body>
 </html>

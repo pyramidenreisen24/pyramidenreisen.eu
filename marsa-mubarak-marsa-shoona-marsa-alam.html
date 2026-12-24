@@ -112,7 +112,122 @@ var granted=false;try{granted=localStorage.getItem('tr_consent_v1')==='granted';
 if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}})();
 </script>
 <script src="/assets/consent.js?v=20261222c" defer></script>
-</head>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TouristTrip",
+   "@id": "https://pyramidenreisen.eu/marsa-mubarak-marsa-shoona-marsa-alam.html#trip",
+   "name": "Marsa Mubarak und Marsa Shoona ab Marsa Alam",
+   "description": "Marsa Mubarak und Marsa Shoona ab Marsa Alam: 55 € pro Person, zwei Buchten, zwei Schnorchelgänge, Mittagessen an Bord und Transfer vom Hotel.",
+   "url": "https://pyramidenreisen.eu/marsa-mubarak-marsa-shoona-marsa-alam.html",
+   "touristType": "Schnorchler, Familien",
+   "itinerary": {
+    "@type": "ItemList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Abholung am Hotel in Marsa Alam"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Bootsfahrt nach Marsa Shoona, erster Schnorchelgang"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Mittagessen an Bord"
+     },
+     {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Marsa Mubarak, zweiter Schnorchelgang"
+     },
+     {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Rückfahrt zum Hotel"
+     }
+    ]
+   },
+   "offers": {
+    "@type": "Offer",
+    "price": "55",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://pyramidenreisen.eu/marsa-mubarak-marsa-shoona-marsa-alam.html",
+    "description": "55 € pro Person, ganzer Tag, inklusive Abholung, Bootsfahrt, zwei Schnorchelgängen, Ausrüstung und Mittagessen an Bord",
+    "priceValidUntil": "2027-12-31"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Startseite",
+     "item": "https://pyramidenreisen.eu/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Marsa Alam",
+     "item": "https://pyramidenreisen.eu/marsa-alam-ausfluege.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Marsa Mubarak und Marsa Shoona",
+     "item": "https://pyramidenreisen.eu/marsa-mubarak-marsa-shoona-marsa-alam.html"
+    }
+   ]
+  }
+ ]
+}
+</script><script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Was kostet der Ausflug zu Marsa Mubarak und Marsa Shoona?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "55 € pro Person für den ganzen Tag, inklusive Abholung am Hotel in Marsa Alam, Bootsfahrt, zwei Schnorchelgängen, Ausrüstung und Mittagessen an Bord."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Sehe ich dort sicher einen Dugong?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Nein. In Marsa Mubarak leben Dugongs, aber sie sind scheu und nicht planbar. Meeresschildkröten sieht man häufiger."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Wo ist der Unterschied zu Abu Dabbab?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Abu Dabbab erreichen Sie von Land aus, mit Strand. Marsa Mubarak und Marsa Shoona sind zwei Buchten, die nur mit dem Boot erreichbar sind."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Muss ich schwimmen können?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sie sollten sich im Wasser wohlfühlen. Schwimmwesten sind an Bord und im Preis enthalten."
+   }
+  }
+ ]
+}
+</script></head>
 
 <body>
 <div class="tr-brandbar"><a class="tr-brandbar-in" href="/"><picture><source srcset="/images/brand/tuennes-reisen.webp" type="image/webp"><img class="tr-brandbar-logo" src="/images/brand/tuennes-reisen.png" alt="Pyramiden Reisen EU" width="480" height="211"></picture><span class="tr-brandbar-text"><span class="tr-brandbar-name">Pyramiden Reisen EU</span><span class="tr-brandbar-tag">Hurghada &middot; Marsa Alam &middot; Touren</span></span></a></div>
@@ -218,123 +333,8 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <script>
 document.addEventListener('click',function(e){var a=e.target.closest('.yt-facade');if(!a||a.dataset.loaded)return;e.preventDefault();var id=a.getAttribute('data-id');var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=a.getAttribute('data-title')||'Video';f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';f.allowFullscreen=true;f.loading='lazy';a.dataset.loaded='1';a.innerHTML='';a.appendChild(f);});
 </script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "TouristTrip",
-   "@id": "https://pyramidenreisen.eu/marsa-mubarak-marsa-shoona-marsa-alam.html#trip",
-   "name": "Marsa Mubarak und Marsa Shoona ab Marsa Alam",
-   "description": "Marsa Mubarak und Marsa Shoona ab Marsa Alam: 55 € pro Person, zwei Buchten, zwei Schnorchelgänge, Mittagessen an Bord und Transfer vom Hotel.",
-   "url": "https://pyramidenreisen.eu/marsa-mubarak-marsa-shoona-marsa-alam.html",
-   "touristType": "Schnorchler, Familien",
-   "itinerary": {
-    "@type": "ItemList",
-    "itemListElement": [
-     {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Abholung am Hotel in Marsa Alam"
-     },
-     {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Bootsfahrt nach Marsa Shoona, erster Schnorchelgang"
-     },
-     {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "Mittagessen an Bord"
-     },
-     {
-      "@type": "ListItem",
-      "position": 4,
-      "name": "Marsa Mubarak, zweiter Schnorchelgang"
-     },
-     {
-      "@type": "ListItem",
-      "position": 5,
-      "name": "Rückfahrt zum Hotel"
-     }
-    ]
-   },
-   "offers": {
-    "@type": "Offer",
-    "price": "55",
-    "priceCurrency": "EUR",
-    "availability": "https://schema.org/InStock",
-    "url": "https://pyramidenreisen.eu/marsa-mubarak-marsa-shoona-marsa-alam.html",
-    "description": "55 € pro Person, ganzer Tag, inklusive Abholung, Bootsfahrt, zwei Schnorchelgängen, Ausrüstung und Mittagessen an Bord",
-    "priceValidUntil": "2027-12-31"
-   }
-  },
-  {
-   "@type": "BreadcrumbList",
-   "itemListElement": [
-    {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Startseite",
-     "item": "https://pyramidenreisen.eu/"
-    },
-    {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Marsa Alam",
-     "item": "https://pyramidenreisen.eu/marsa-alam-ausfluege.html"
-    },
-    {
-     "@type": "ListItem",
-     "position": 3,
-     "name": "Marsa Mubarak und Marsa Shoona",
-     "item": "https://pyramidenreisen.eu/marsa-mubarak-marsa-shoona-marsa-alam.html"
-    }
-   ]
-  }
- ]
-}
-</script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "FAQPage",
- "mainEntity": [
-  {
-   "@type": "Question",
-   "name": "Was kostet der Ausflug zu Marsa Mubarak und Marsa Shoona?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "55 € pro Person für den ganzen Tag, inklusive Abholung am Hotel in Marsa Alam, Bootsfahrt, zwei Schnorchelgängen, Ausrüstung und Mittagessen an Bord."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Sehe ich dort sicher einen Dugong?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Nein. In Marsa Mubarak leben Dugongs, aber sie sind scheu und nicht planbar. Meeresschildkröten sieht man häufiger."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Wo ist der Unterschied zu Abu Dabbab?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Abu Dabbab erreichen Sie von Land aus, mit Strand. Marsa Mubarak und Marsa Shoona sind zwei Buchten, die nur mit dem Boot erreichbar sind."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Muss ich schwimmen können?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Sie sollten sich im Wasser wohlfühlen. Schwimmwesten sind an Bord und im Preis enthalten."
-   }
-  }
- ]
-}
-</script>
+
+
 <script src="/buchung.js" defer></script>
 </body>
 </html>

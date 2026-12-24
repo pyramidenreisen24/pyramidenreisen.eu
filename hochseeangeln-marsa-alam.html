@@ -112,7 +112,104 @@ var granted=false;try{granted=localStorage.getItem('tr_consent_v1')==='granted';
 if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}})();
 </script>
 <script src="/assets/consent.js?v=20261222c" defer></script>
-</head>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TouristTrip",
+   "@id": "https://pyramidenreisen.eu/hochseeangeln-marsa-alam.html#trip",
+   "name": "Hochseeangeln ab Marsa Alam",
+   "description": "Hochseeangeln ab Marsa Alam: Bootstag mit zwei Angelplätzen, Schnorchelstopp und Mittagessen an Bord, Transfer vom Hotel, Preis auf Anfrage.",
+   "url": "https://pyramidenreisen.eu/hochseeangeln-marsa-alam.html",
+   "itinerary": {
+    "@type": "ItemList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Abholung am Hotel in Marsa Alam"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Fahrt zum ersten Angelplatz"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Schnorchelstopp"
+     },
+     {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Zweiter Angelplatz und Mittagessen an Bord"
+     },
+     {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Rückfahrt zum Hotel"
+     }
+    ]
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Startseite",
+     "item": "https://pyramidenreisen.eu/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Marsa Alam",
+     "item": "https://pyramidenreisen.eu/marsa-alam-ausfluege.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Hochseeangeln ab Marsa Alam",
+     "item": "https://pyramidenreisen.eu/hochseeangeln-marsa-alam.html"
+    }
+   ]
+  }
+ ]
+}
+</script><script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Was kostet das Hochseeangeln?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Das hängt von der Personenzahl und vom Boot ab. Sagen Sie uns bei der Anfrage, wie viele mitkommen und wann Sie fahren wollen, dann nennen wir Ihnen den Preis, bevor Sie buchen."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Brauche ich einen Angelschein?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Nein. Für die Fahrt mit unserem Boot ist keiner nötig; die Crew führt die Aufsicht."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Kann jemand mitkommen, der nicht angeln will?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Ja. An Bord kann man schnorcheln, schwimmen oder an Deck bleiben."
+   }
+  }
+ ]
+}
+</script></head>
 
 <body>
 <div class="tr-brandbar"><a class="tr-brandbar-in" href="/"><picture><source srcset="/images/brand/tuennes-reisen.webp" type="image/webp"><img class="tr-brandbar-logo" src="/images/brand/tuennes-reisen.png" alt="Pyramiden Reisen EU" width="480" height="211"></picture><span class="tr-brandbar-text"><span class="tr-brandbar-name">Pyramiden Reisen EU</span><span class="tr-brandbar-tag">Hurghada &middot; Marsa Alam &middot; Touren</span></span></a></div>
@@ -190,105 +287,8 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <script>
 document.addEventListener('click',function(e){var a=e.target.closest('.yt-facade');if(!a||a.dataset.loaded)return;e.preventDefault();var id=a.getAttribute('data-id');var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=a.getAttribute('data-title')||'Video';f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';f.allowFullscreen=true;f.loading='lazy';a.dataset.loaded='1';a.innerHTML='';a.appendChild(f);});
 </script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "TouristTrip",
-   "@id": "https://pyramidenreisen.eu/hochseeangeln-marsa-alam.html#trip",
-   "name": "Hochseeangeln ab Marsa Alam",
-   "description": "Hochseeangeln ab Marsa Alam: Bootstag mit zwei Angelplätzen, Schnorchelstopp und Mittagessen an Bord, Transfer vom Hotel, Preis auf Anfrage.",
-   "url": "https://pyramidenreisen.eu/hochseeangeln-marsa-alam.html",
-   "itinerary": {
-    "@type": "ItemList",
-    "itemListElement": [
-     {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Abholung am Hotel in Marsa Alam"
-     },
-     {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Fahrt zum ersten Angelplatz"
-     },
-     {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "Schnorchelstopp"
-     },
-     {
-      "@type": "ListItem",
-      "position": 4,
-      "name": "Zweiter Angelplatz und Mittagessen an Bord"
-     },
-     {
-      "@type": "ListItem",
-      "position": 5,
-      "name": "Rückfahrt zum Hotel"
-     }
-    ]
-   }
-  },
-  {
-   "@type": "BreadcrumbList",
-   "itemListElement": [
-    {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Startseite",
-     "item": "https://pyramidenreisen.eu/"
-    },
-    {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Marsa Alam",
-     "item": "https://pyramidenreisen.eu/marsa-alam-ausfluege.html"
-    },
-    {
-     "@type": "ListItem",
-     "position": 3,
-     "name": "Hochseeangeln ab Marsa Alam",
-     "item": "https://pyramidenreisen.eu/hochseeangeln-marsa-alam.html"
-    }
-   ]
-  }
- ]
-}
-</script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "FAQPage",
- "mainEntity": [
-  {
-   "@type": "Question",
-   "name": "Was kostet das Hochseeangeln?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Das hängt von der Personenzahl und vom Boot ab. Sagen Sie uns bei der Anfrage, wie viele mitkommen und wann Sie fahren wollen, dann nennen wir Ihnen den Preis, bevor Sie buchen."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Brauche ich einen Angelschein?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Nein. Für die Fahrt mit unserem Boot ist keiner nötig; die Crew führt die Aufsicht."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Kann jemand mitkommen, der nicht angeln will?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Ja. An Bord kann man schnorcheln, schwimmen oder an Deck bleiben."
-   }
-  }
- ]
-}
-</script>
+
+
 <script src="/buchung.js" defer></script>
 </body>
 </html>

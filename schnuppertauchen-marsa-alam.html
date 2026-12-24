@@ -112,7 +112,108 @@ var granted=false;try{granted=localStorage.getItem('tr_consent_v1')==='granted';
 if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}})();
 </script>
 <script src="/assets/consent.js?v=20261222c" defer></script>
-</head>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TouristTrip",
+   "@id": "https://pyramidenreisen.eu/schnuppertauchen-marsa-alam.html#trip",
+   "name": "Schnuppertauchen ab Marsa Alam",
+   "description": "Schnuppertauchen ab Marsa Alam: 115 € pro Person, ein Tag mit Theorie, Übungen im Flachwasser und Tauchgängen vom Boot, ohne Vorkenntnisse.",
+   "url": "https://pyramidenreisen.eu/schnuppertauchen-marsa-alam.html",
+   "itinerary": {
+    "@type": "ItemList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Abholung am Hotel in Marsa Alam"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Theorie und Übungen im flachen Wasser"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Tauchgänge vom Boot"
+     },
+     {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Rückfahrt zum Hotel"
+     }
+    ]
+   },
+   "offers": {
+    "@type": "Offer",
+    "price": "115",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://pyramidenreisen.eu/schnuppertauchen-marsa-alam.html",
+    "description": "Schnuppertauchen ab Marsa Alam: 115 € pro Person, ein Tag mit Theorie, Übungen im Flachwasser und Tauchgängen vom Boot, ohne Vorkenntnisse.",
+    "priceValidUntil": "2027-12-31"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Startseite",
+     "item": "https://pyramidenreisen.eu/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Marsa Alam",
+     "item": "https://pyramidenreisen.eu/marsa-alam-ausfluege.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Schnuppertauchen ab Marsa Alam",
+     "item": "https://pyramidenreisen.eu/schnuppertauchen-marsa-alam.html"
+    }
+   ]
+  }
+ ]
+}
+</script><script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Was kostet das Schnuppertauchen?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "115 € pro Person für einen Tag, inklusive Tauchlehrer, Leihausrüstung, Übungen und Tauchgängen vom Boot."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Brauche ich Vorkenntnisse?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Nein. Der Kurs ist für Einsteiger gedacht. Schwimmen sollten Sie können."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Kann ich danach weiter tauchen?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Ja. Mit dem PADI Scuba Diver können Sie anschließend den Open Water Kurs machen; beide Kurse stehen auf eigenen Seiten."
+   }
+  }
+ ]
+}
+</script></head>
 
 <body>
 <div class="tr-brandbar"><a class="tr-brandbar-in" href="/"><picture><source srcset="/images/brand/tuennes-reisen.webp" type="image/webp"><img class="tr-brandbar-logo" src="/images/brand/tuennes-reisen.png" alt="Pyramiden Reisen EU" width="480" height="211"></picture><span class="tr-brandbar-text"><span class="tr-brandbar-name">Pyramiden Reisen EU</span><span class="tr-brandbar-tag">Hurghada &middot; Marsa Alam &middot; Touren</span></span></a></div>
@@ -191,109 +292,8 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <script>
 document.addEventListener('click',function(e){var a=e.target.closest('.yt-facade');if(!a||a.dataset.loaded)return;e.preventDefault();var id=a.getAttribute('data-id');var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=a.getAttribute('data-title')||'Video';f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';f.allowFullscreen=true;f.loading='lazy';a.dataset.loaded='1';a.innerHTML='';a.appendChild(f);});
 </script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "TouristTrip",
-   "@id": "https://pyramidenreisen.eu/schnuppertauchen-marsa-alam.html#trip",
-   "name": "Schnuppertauchen ab Marsa Alam",
-   "description": "Schnuppertauchen ab Marsa Alam: 115 € pro Person, ein Tag mit Theorie, Übungen im Flachwasser und Tauchgängen vom Boot, ohne Vorkenntnisse.",
-   "url": "https://pyramidenreisen.eu/schnuppertauchen-marsa-alam.html",
-   "itinerary": {
-    "@type": "ItemList",
-    "itemListElement": [
-     {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Abholung am Hotel in Marsa Alam"
-     },
-     {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Theorie und Übungen im flachen Wasser"
-     },
-     {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "Tauchgänge vom Boot"
-     },
-     {
-      "@type": "ListItem",
-      "position": 4,
-      "name": "Rückfahrt zum Hotel"
-     }
-    ]
-   },
-   "offers": {
-    "@type": "Offer",
-    "price": "115",
-    "priceCurrency": "EUR",
-    "availability": "https://schema.org/InStock",
-    "url": "https://pyramidenreisen.eu/schnuppertauchen-marsa-alam.html",
-    "description": "Schnuppertauchen ab Marsa Alam: 115 € pro Person, ein Tag mit Theorie, Übungen im Flachwasser und Tauchgängen vom Boot, ohne Vorkenntnisse.",
-    "priceValidUntil": "2027-12-31"
-   }
-  },
-  {
-   "@type": "BreadcrumbList",
-   "itemListElement": [
-    {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Startseite",
-     "item": "https://pyramidenreisen.eu/"
-    },
-    {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Marsa Alam",
-     "item": "https://pyramidenreisen.eu/marsa-alam-ausfluege.html"
-    },
-    {
-     "@type": "ListItem",
-     "position": 3,
-     "name": "Schnuppertauchen ab Marsa Alam",
-     "item": "https://pyramidenreisen.eu/schnuppertauchen-marsa-alam.html"
-    }
-   ]
-  }
- ]
-}
-</script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "FAQPage",
- "mainEntity": [
-  {
-   "@type": "Question",
-   "name": "Was kostet das Schnuppertauchen?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "115 € pro Person für einen Tag, inklusive Tauchlehrer, Leihausrüstung, Übungen und Tauchgängen vom Boot."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Brauche ich Vorkenntnisse?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Nein. Der Kurs ist für Einsteiger gedacht. Schwimmen sollten Sie können."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Kann ich danach weiter tauchen?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Ja. Mit dem PADI Scuba Diver können Sie anschließend den Open Water Kurs machen; beide Kurse stehen auf eigenen Seiten."
-   }
-  }
- ]
-}
-</script>
+
+
 <script src="/buchung.js" defer></script>
 </body>
 </html>
