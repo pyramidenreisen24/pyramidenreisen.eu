@@ -200,6 +200,24 @@
     var einheit = form.getAttribute('data-einheit') || 'person';
     var kindPreis = parseFloat(form.getAttribute('data-kind') || '');
     var bootSel = form.querySelector('[name="boot"]');
+    var tourSel = form.querySelector('[name="tour"]');
+    function syncTour() {
+      if (!tourSel || !bootSel) return;
+      var o = tourSel.options[tourSel.selectedIndex];
+      var list = [];
+      try { list = JSON.parse(o.getAttribute('data-boot') || '[]'); } catch (e) { list = []; }
+      if (!list.length) return;
+      bootSel.innerHTML = '';
+      for (var i = 0; i < list.length; i++) {
+        var op = document.createElement('option');
+        op.setAttribute('data-preis', list[i].preis);
+        op.textContent = list[i].label;
+        bootSel.appendChild(op);
+      }
+      form.setAttribute('data-preis', list[0].preis);
+      preis = parseFloat(list[0].preis) || preis;
+      if (typeof kalk === 'function') kalk();
+    }
     var out = form.querySelector('.preis-live');
     var gruppe = form.querySelector('[name="gruppe"]');
     if (gruppe && gruppe.parentNode && gruppe.parentNode.className.indexOf('gruppe-zeile') > -1) { gruppe.parentNode.parentNode.removeChild(gruppe.parentNode); gruppe = null; }
@@ -244,6 +262,7 @@
       chatEl.style.cssText = 'font-size:13px;line-height:1.5;color:#33566f;margin:6px 0 0';
       out.parentNode.insertBefore(chatEl, out.nextSibling);
     }
+    if (tourSel) { tourSel.addEventListener('change', syncTour); syncTour(); }
     ['erwachsene', 'kinder'].forEach(function (n) { if (form[n]) form[n].addEventListener('input', kalk); });
     if (gruppe) gruppe.addEventListener('change', kalk);
     if (bootSel) bootSel.addEventListener('change', kalk);
@@ -268,7 +287,8 @@
       var p = d.split('-');
       return {
         ref: ref(),
-        tour: ((document.querySelector('h1') ? document.querySelector('h1').textContent : '') || form.getAttribute('data-tour') || document.title).trim(),
+        tour: (((document.querySelector('h1') ? document.querySelector('h1').textContent : '') || form.getAttribute('data-tour') || document.title).trim()
+               + (tourSel && tourSel.options[tourSel.selectedIndex] ? ' – ' + tourSel.options[tourSel.selectedIndex].textContent.trim() : '')),
         datum: d,
         datum_anzeige: p.length === 3 ? p[2] + '.' + p[1] + '.' + p[0] : d,
         erwachsene: form.erwachsene ? form.erwachsene.value : '',
