@@ -19,3 +19,12 @@
 @media(max-width:700px){.hero.hero-portrait{aspect-ratio:4/3}}
 
 .hero-caption{font-size:13px;color:#4a6b88;margin:8px 0 0;}
+
+/* Kontrast-Fix 24.12.2026: WhatsApp- und Formular-Knoepfe, Breadcrumbs, Bildunterschriften, Links im Text.
+   Ziel 4,5:1. Vorher: weisser Text auf #25D366 = 1,98:1, Grau #5a7a8c auf #f4fbff = 4,37:1. */
+a.cta-wa,.ec-cta,.tcard-wa,.cta.wa,.lb-btn-wa,.rp-send,.tr-form button,form.tr-form button{background:#0E7A3F !important;color:#ffffff !important}
+a.cta-wa:hover,.ec-cta:hover,.tcard-wa:hover,.lb-btn-wa:hover,.rp-send:hover,.tr-form button:hover{background:#0B6633 !important}
+nav.breadcrumbs,nav.breadcrumbs a,nav.breadcrumbs li,.breadcrumbs,.breadcrumbs a,.breadcrumbs li{color:#4D6875 !important}
+figcaption,.gallery figcaption,figure figcaption,blockquote cite,cite{color:#4D6875 !important}
+.rat-item span,.rat-grid span,.readnext a span,table.compare td::before,.smallnote,.lang-switch,.cta-note,.sightlist .sl-sub,.article-source,.ec-cta-note,.ec-crumbs,.hub-item span{color:#4D6875 !important}
+main p a:not(.cta-wa):not(.btn):not(.button){text-decoration:underline !important;text-underline-offset:2px}
