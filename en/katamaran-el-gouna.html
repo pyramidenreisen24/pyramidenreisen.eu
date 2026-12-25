@@ -595,7 +595,7 @@ function trAnfrage(f){
  var t=document.title.split('|')[0].trim();
  var d=f.datum.value, e=f.erwachsene.value, k=f.kinder.value, ho=f.hotel.value;
  var p=d.split('-'), df=p.length===3?p[2]+'.'+p[1]+'.'+p[0]:d;
- var m='Hello Pyramiden Reisen, I am interested in: '+t+'\nDate: '+df+'\nAdults: '+e+'\nChildren: '+k+'\nHotel: '+ho;
+ var m='Hello Tünnes Reisen, I am interested in: '+t+'\nDate: '+df+'\nAdults: '+e+'\nChildren: '+k+'\nHotel: '+ho;
  window.open('https://wa.me/201281758065?text='+encodeURIComponent(m),'_blank');
  return false;
 }
