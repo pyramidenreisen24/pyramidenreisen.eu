@@ -81,7 +81,7 @@ TRUST = ('<div class="card"><h2>Was bei uns gilt</h2>'
          '<p class="value-line" style="margin:10px 0 12px;font-weight:600;color:#0b3a5a">Was Sie hier buchen, '
          'ist das, was Sie bekommen: Abholung inklusive, Betreuung auf Deutsch, bezahlt wird erst vor Ort nach der Tour.</p>'
          '<ul><li>Offiziell lizenziert: Tourismuslizenz Nr. 2466 des ägyptischen Tourismusministeriums, '
-         'ausgestellt am 10.03.2023. Nachweis im <a href="/impressum.html">Impressum</a>.</li>'
+         'Nachweis im <a href="/impressum.html">Impressum</a>.</li>'
          '<li>Stornierung: mehr als 48 Stunden vor der Abholung kostenlos, danach gestaffelt.</li></ul></div>')
 
 

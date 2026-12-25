@@ -1,6 +1,6 @@
 # Pyramiden Reisen EU
 
-Lizenzierter ägyptischer Reiseveranstalter in Hurghada (Lizenz Nr. 2466 des ägyptischen Ministeriums für Tourismus, ausgestellt am 10.03.2023). Wir organisieren Tagesausflüge und mehrtägige Reisen in Hurghada und Marsa Alam für deutschsprachige Gäste aus Deutschland, Österreich, der Schweiz und dem übrigen Europa.
+Lizenzierter ägyptischer Reiseveranstalter in Hurghada (Lizenz Nr. 2466 des ägyptischen Ministeriums für Tourismus). Wir organisieren Tagesausflüge und mehrtägige Reisen in Hurghada und Marsa Alam für deutschsprachige Gäste aus Deutschland, Österreich, der Schweiz und dem übrigen Europa.
 
 Website: https://pyramidenreisen.eu
 
