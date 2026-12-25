@@ -28,3 +28,9 @@ nav.breadcrumbs,nav.breadcrumbs a,nav.breadcrumbs li,.breadcrumbs,.breadcrumbs a
 figcaption,.gallery figcaption,figure figcaption,blockquote cite,cite{color:#4D6875 !important}
 .rat-item span,.rat-grid span,.readnext a span,table.compare td::before,.smallnote,.lang-switch,.cta-note,.sightlist .sl-sub,.article-source,.ec-cta-note,.ec-crumbs,.hub-item span{color:#4D6875 !important}
 main p a:not(.cta-wa):not(.btn):not(.button){text-decoration:underline !important;text-underline-offset:2px}
+
+/* Video vertikal (9:16) */
+.yt-facade-vert{max-width:320px;margin:0 auto}
+.yt-facade-vert img{aspect-ratio:9/16}
+.yt-facade-vert iframe{aspect-ratio:9/16}
+@media(max-width:700px){.yt-facade-vert{max-width:290px}}
