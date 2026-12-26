@@ -59,8 +59,8 @@ def main():
                         if m.group(1) != '48':
                             issues.append((p, 'Stornofrist', s[:110]))
                             break
-        # 5) Quad-Preis: Standard-Quad ab Hurghada = 25
-        if re.search(r'quad', p, re.I) and 'makadi' not in p and 'marsa' not in p and 'privat' not in p:
+        # 5) Quad-Preis: 2-Stunden-Quad ab Hurghada = 25 (Safari-Seiten: 30 laut /preise.html)
+        if re.search(r'quad', p, re.I) and not re.search(r'makadi|marsa|privat|safari|szafari', p, re.I):
             dp = re.search(r'class="tr-form"[^>]*data-preis="([\d.,]+)"[^>]*data-einheit="([^"]*)"', t)
             if dp and dp.group(2) != 'gruppe' and float(dp.group(1).replace(',', '.')) != 25:
                 issues.append((p, 'Quad-Preis', 'data-preis=%s pro %s, erwartet 25 pro Person' % (dp.group(1), dp.group(2))))
