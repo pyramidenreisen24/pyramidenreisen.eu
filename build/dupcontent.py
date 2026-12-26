@@ -54,7 +54,7 @@ def main():
     args = ap.parse_args()
 
     if args.paths:
-        files = [Path(p) for p in args.paths]
+        files = [(ROOT / p).resolve() for p in args.paths]
     else:
         files = sorted(p for p in ROOT.rglob("*.html") if ".git" not in p.parts)
 
