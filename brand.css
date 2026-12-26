@@ -38,3 +38,9 @@ main p a:not(.cta-wa):not(.btn):not(.button){text-decoration:underline !importan
 .tr-footer-logo{margin:0 0 14px;text-align:left}@media (max-width:640px){.tr-footer-logo img{height:44px !important}}
 
 img.btn-wa-ico{width:1.05em !important;height:1.05em !important;aspect-ratio:auto !important;object-fit:contain;display:inline-block !important;vertical-align:-0.16em;margin:0 .4em 0 0 !important}
+
+/* Fuss 27.12.2026: keine Trennpunkte am Zeilenanfang/-ende, Luft fuer den WhatsApp-Knopf */
+.tr-footer .tr-flinks a{margin:0 .38em}
+.tr-footer .tr-flinks .tr-langs a{margin:0 .24em}
+.tr-footer .tr-footer-social{margin:0 .4em}
+@media (min-width:641px){.tr-footer{padding-right:110px}}
