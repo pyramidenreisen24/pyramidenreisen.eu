@@ -36,3 +36,5 @@ main p a:not(.cta-wa):not(.btn):not(.button){text-decoration:underline !importan
 @media(max-width:700px){.yt-facade-vert{max-width:290px}}
 
 .tr-footer-logo{margin:0 0 14px;text-align:left}@media (max-width:640px){.tr-footer-logo img{height:44px !important}}
+
+.btn-wa-ico{width:1.05em;height:1.05em;vertical-align:-0.16em;margin-right:.4em;display:inline-block}
