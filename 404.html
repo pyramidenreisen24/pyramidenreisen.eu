@@ -59,6 +59,17 @@ var granted=false;try{granted=localStorage.getItem('tr_consent_v1')==='granted';
 if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}})();
 </script>
 <script src="/assets/consent.js?v=20261225b" defer></script>
+<style>
+.container{max-width:820px;margin:0 auto;padding:28px 20px 40px}
+.container h1{font-size:clamp(26px,4vw,34px);line-height:1.25;color:#023e8a;margin:0 0 14px}
+.container p{font-size:1rem;line-height:1.7;color:#24384a;margin:0 0 10px}
+.container .card{background:#fff;border:1px solid #e3ecf5;border-radius:14px;padding:18px 20px;margin-top:18px}
+.container .card h2{font-size:1.2rem;color:#023e8a;margin:0 0 10px}
+.container ul.clean{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 24px}
+.container ul.clean li{padding-left:22px;position:relative}
+.container ul.clean li::before{content:"\2713";position:absolute;left:0;top:0;color:#1a9e57;font-weight:700}
+@media(max-width:600px){.container ul.clean{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <div class="tr-brandbar"><a class="tr-brandbar-in" href="/"><picture><source srcset="/images/brand/tuennes-reisen.webp" type="image/webp"><img class="tr-brandbar-logo" src="/images/brand/tuennes-reisen.png" alt="Tünnes Reisen – by Pyramiden Reisen EU" width="480" height="211" loading="eager"></picture><span class="tr-brandbar-text"><span class="tr-brandbar-name">by Pyramiden Reisen EU</span><span class="tr-brandbar-tag">Deutschsprachige Betreuung. Persönlich. Transparent. Ohne Vorauszahlung.</span></span></a></div>
