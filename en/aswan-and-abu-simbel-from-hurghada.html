@@ -12,6 +12,7 @@
 
 <link rel="alternate" hreflang="de" href="https://pyramidenreisen.eu/assuan-und-abu-simbel-von-hurghada.html">
 <link rel="alternate" hreflang="en" href="https://pyramidenreisen.eu/en/aswan-and-abu-simbel-from-hurghada.html">
+<link rel="alternate" hreflang="en" href="https://pyramidenreisen.eu/en/aswan-and-abu-simbel-from-hurghada.html">
 <link rel="alternate" hreflang="x-default" href="https://pyramidenreisen.eu/assuan-und-abu-simbel-von-hurghada.html">
 <link rel="canonical" href="https://pyramidenreisen.eu/en/aswan-and-abu-simbel-from-hurghada.html">
 
@@ -523,7 +524,7 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <p class="tour-format"><b>How you travel:</b> A private trip with your own vehicle and an English-speaking Egyptologist, hotel pickup included; payment is on site.</p>
 <p class="price-note"><b>Who runs the trip:</b> our partners in Aswan, Luxor and Cairo. Train, flights, hotels, the Egyptologist and all transfers run through them. We take your enquiry, agree the schedule with you and stay your contact before and during the trip.</p>
 <p class="price-link"><a href="#buchung">See the price</a></p>
-<div class="cta-box"><p class="tr-trust-lead">Since February 2010 for guests on the Red Sea</p><ul class="tr-trust"><li>Tourism licence no. 2466</li><li>Team of 20</li><li>Over 9,000 guests</li><li>8 languages</li><li>Pay on site, no deposit</li><li>Hotel pickup included</li></ul><p class="tr-trust-note">English-speaking support, language confirmed at booking.</p><a class="cta-wa" href="https://wa.me/201281758065?text=Hello%2C%20I%20have%20a%20question%20about%20a%20trip%20from%20Marsa%20Alam." target="_blank" rel="noopener noreferrer"><img class="btn-wa-ico" src="/icons/whatsapp-btn.svg" alt="" width="18" height="18">Ask without obligation</a></div>
+<div class="cta-box"><a class="cta-wa" href="https://wa.me/201281758065?text=Hello%2C%20I%20have%20a%20question%20about%20a%20trip%20from%20Marsa%20Alam." target="_blank" rel="noopener noreferrer"><img class="btn-wa-ico" src="/icons/whatsapp-btn.svg" alt="" width="18" height="18">Ask without obligation</a></div>
 </div>
 <!-- buchung:v2 -->
 <div class="card booking-request">
@@ -576,8 +577,13 @@ function trAnfrage(f){
  var t=document.title.split('|')[0].trim();
  var d=f.datum.value, e=f.erwachsene.value, k=f.kinder.value, ho=f.hotel.value;
  var p=d.split('-'), df=p.length===3?p[2]+'.'+p[1]+'.'+p[0]:d;
- var m='Hallo Pyramiden Reisen EU, ich interessiere mich für: '+t+'\nDate: '+df+'\nAdults: '+e+'\nChildren: '+k+'\nHotel: '+ho;
- window.open('https://wa.me/201281758065?text=Hello%2C%20I%20have%20a%20question%20about%20a%20trip%20from%20Marsa%20Alam."card familie">
+ var m='Hello, I am interested in: '+t+'\nDate: '+df+'\nAdults: '+e+'\nChildren: '+k+'\nHotel: '+ho;
+ window.open('https://wa.me/201281758065?text=Hello%2C%20I%20have%20a%20question%20about%20a%20trip%20from%20Marsa%20Alam.'+encodeURIComponent(m),'_blank');
+ return false;
+}
+</script>
+
+<div class="card familie">
 <h2>Groups and families</h2>
 <p>For larger groups and families we work out a group price. Tell us with your enquiry how many people are coming and we will name the price for your group.</p>
 </div>
