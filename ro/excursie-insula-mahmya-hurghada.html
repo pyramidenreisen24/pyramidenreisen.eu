@@ -441,7 +441,7 @@ footer a{
 .readnext a span{color:#5a7a8c;font-size:12.5px}
 @media(max-width:600px){.readnext{grid-template-columns:1fr}}
 </style>
-<link rel="stylesheet" href="/brand.css?v=20261227-trust4">
+<link rel="stylesheet" href="/brand.css?v=20261227-trust5">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16.png">
@@ -482,7 +482,7 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 
 <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/ro/">Acasă</a></li><li><a href="/ro/insule-si-excursii-cu-barca.html">Excursii cu barca și insule</a></li><li aria-current="page">Insula Mahmya</li></ol></nav>
 
-<h1>Insula Mahmya din Hurghada</h1><p style="margin:12px 0 0"><a class="btn" href="#buchung" style="display:inline-block;text-decoration:none;background:#0077b6;color:#fff;padding:12px 20px;border-radius:8px;font-weight:700;text-decoration:none">Vezi prețul și trimite cererea</a></p>
+<h1>Insula Mahmya din Hurghada</h1><p class="price-link"><a href="#buchung">Vezi prețul</a></p>
 
 <picture><source srcset="/images/mahmya-eigene-fotos/mahmya-beach-huts-960-480.webp 480w, /images/mahmya-eigene-fotos/mahmya-beach-huts-960.webp 960w" type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img srcset="/images/mahmya-eigene-fotos/mahmya-beach-huts-960-480.webp 480w, /images/mahmya-eigene-fotos/mahmya-beach-huts-960.webp 960w" sizes="(max-width: 700px) 340px, 480px" src="/images/mahmya-eigene-fotos/mahmya-beach-huts-960.webp" width="960" height="640" style="max-width:690px;width:100%;height:auto;display:block;margin:14px auto 0" loading="eager" decoding="async" alt="Vedere de sus asupra colibelor din stuf și umbrelelor de pe plaja Mahmya, cu apă turcoază"></picture>
 
@@ -501,7 +501,7 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <p>Data, numărul de persoane și hotelul sunt suficiente, plus numele, telefonul și adresa de e-mail, ca să vă putem răspunde. Vedeți prețul din această pagină înainte de trimitere; îl confirmăm împreună cu ora de preluare. Nimic nu se rezervă automat și plata se face la fața locului.</p>
 <p class="payment-note" style="margin:10px 0 0;font-size:14px;color:#0b3a5a">Plata la fața locului, în numerar, euro sau lire egiptene. Fără avans.</p><p class="cancel-note" style="margin:6px 0 0;font-size:14px;color:#0b3a5a">Anulare gratuită cu mai mult de 48 de ore înainte de excursie.</p>
 <form class="tr-form" id="buchung" style="scroll-margin-top:80px" data-preis="76" data-einheit="person" data-tour="Insula Mahmya din Hurghada">
-<label>Data<input type="date" name="datum" required></label>
+<label>Data<input type="date" name="datum" required><span class="date-hint">ZZ.LL.AAAA</span></label>
 <label>Adulți<input type="number" name="erwachsene" min="1" max="20" value="2" required></label>
 <label>Copii<input type="number" name="kinder" min="0" max="10" value="0"></label>
 <label>Hotel<input type="text" name="hotel" placeholder="Hotelul dumneavoastră din Hurghada sau Marsa Alam" required></label>
