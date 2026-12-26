@@ -91,6 +91,7 @@ var granted=false;try{granted=localStorage.getItem('tr_consent_v1')==='granted';
 if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}})();
 </script>
 <script src="/assets/consent.js?v=20261225b" defer></script>
+<script src="/buchung.js?v=20261224a" defer></script>
 
 
 <style>
@@ -500,6 +501,80 @@ footer a{
 .gs blockquote{margin:0 0 14px;padding:0 0 0 14px;border-left:3px solid #e3ecf5;font-size:1rem;line-height:1.7;color:#12324f;max-width:70ch}
 .gs cite{display:block;margin-top:4px;font-style:normal;font-size:.88rem;color:#5b7891}
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://pyramidenreisen.eu/#organization",
+   "telephone": "201281758065",
+   "sameAs": [
+    "https://www.youtube.com/@Hurghada.Marsa.Alam.Touren",
+    "https://www.facebook.com/Hurghada.Marsa.Alam.Touren",
+    "https://www.instagram.com/hurghada_marsa_alam_touren"
+   ],
+   "name": "Pyramiden Reisen EU",
+   "url": "https://pyramidenreisen.eu/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://pyramidenreisen.eu/images/brand/og-card.png"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Sheraton Street",
+    "addressLocality": "Hurghada",
+    "addressRegion": "Red Sea Governorate",
+    "postalCode": "84511",
+    "addressCountry": "EG"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://pyramidenreisen.eu/#website",
+   "url": "https://pyramidenreisen.eu/",
+   "name": "Pyramiden Reisen EU",
+   "inLanguage": "nl"
+  },
+  {
+   "@type": "TouristTrip",
+   "name": "White Island Hurghada – de witte zandbank per speedboot",
+   "url": "https://pyramidenreisen.eu/nl/witte-island-hurghada.html",
+   "description": "Speedboottocht van Hurghada naar de witte zandbank (White Island) in de open Rode Zee, met een snorkelstop bij het koraalrif en ophalen bij het hotel.",
+   "image": [
+    "https://pyramidenreisen.eu/images/white-island-hurghada/white-island-speedboot-hero-aerial.jpg",
+    "https://pyramidenreisen.eu/images/white-island-hurghada/white-island-sandbank-vom-wasser.jpg",
+    "https://pyramidenreisen.eu/images/white-island-hurghada/white-island-sandbank-flachwasser-boot.jpg",
+    "https://pyramidenreisen.eu/images/white-island-hurghada/white-island-sandbank-sandherz.jpg"
+   ],
+   "inLanguage": "nl",
+   "touristType": "Eiland- en snorkeltocht",
+   "provider": {
+    "@id": "https://pyramidenreisen.eu/#organization"
+   },
+   "itinerary": {
+    "@type": "ItemList",
+    "itemListElement": [
+     { "@type": "ListItem", "position": 1, "name": "Ophalen bij het hotel in Hurghada" },
+     { "@type": "ListItem", "position": 2, "name": "Met de speedboot de open zee op" },
+     { "@type": "ListItem", "position": 3, "name": "Stop bij de zandbank" },
+     { "@type": "ListItem", "position": 4, "name": "Snorkelen bij het koraalrif" },
+     { "@type": "ListItem", "position": 5, "name": "Tijd op White Island" },
+     { "@type": "ListItem", "position": 6, "name": "Terug naar Hurghada" }
+    ]
+   },
+   "offers": {
+    "@type": "Offer",
+    "price": "25",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "priceValidUntil": "2027-12-31",
+    "url": "https://pyramidenreisen.eu/nl/witte-island-hurghada.html"
+   }
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <div class="tr-brandbar"><a class="tr-brandbar-in" href="/nl/"><picture><source srcset="/images/brand/tuennes-reisen.webp" type="image/webp"><img class="tr-brandbar-logo" src="/images/brand/tuennes-reisen.png" alt="Tünnes Reisen – by Pyramiden Reisen EU" width="480" height="211" loading="eager"></picture><span class="tr-brandbar-text"><span class="tr-brandbar-name">by Pyramiden Reisen EU</span><span class="tr-brandbar-tag">Persoonlijk. Transparant. Zonder vooruitbetaling. Ophalen bij het hotel inbegrepen.</span></span></a></div>
@@ -519,6 +594,28 @@ footer a{
 <div class="cta-box"><a class="cta-wa" href="https://wa.me/201281758065?text=Hallo%2C%20ik%20ben%20geinteresseerd%20in%20White%20Island%20Hurghada%3A%20de%20witte%20zandbank%20in%20de%20Rode%20Zee%20%28vanaf%2025%20euro%20per%20persoon%29." target="_blank" rel="noopener noreferrer">Vraag de excursie aan</a>
 <p class="cta-note">24 uur per dag. De datum, het aantal personen en je hotel zijn genoeg.</p></div>
 
+<div class="card booking-request">
+<h2>Boekingsaanvraag</h2>
+<p>De datum, het aantal personen en je hotel zijn genoeg, samen met je naam, telefoon en e-mail zodat we kunnen antwoorden. Je ziet de prijs die op deze pagina staat voordat je verstuurt; we bevestigen die samen met de ophaaltijd. Er wordt niets automatisch geboekt en je betaalt ter plaatse.</p>
+<p class="payment-note" style="margin:10px 0 0;font-size:14px;color:#0b3a5a">Betalen ter plaatse, contant, in euro of in Egyptische pond. Geen aanbetaling.</p><p class="cancel-note" style="margin:6px 0 0;font-size:14px;color:#0b3a5a">Gratis annuleren tot meer dan 48 uur voor de excursie.</p>
+<form class="tr-form" id="buchung" style="scroll-margin-top:80px" data-preis="25" data-einheit="person" data-tour="White Island Hurghada – de witte zandbank in de open Rode Zee">
+<label>Datum<input type="date" name="datum" required></label>
+<label>Volwassenen<input type="number" name="erwachsene" min="1" max="20" value="2" required></label>
+<label>Kinderen<input type="number" name="kinder" min="0" max="10" value="0"></label>
+<label>Hotel<input type="text" name="hotel" placeholder="Je hotel in Hurghada of Marsa Alam" required></label>
+<label class="gruppe-zeile"><input type="checkbox" name="gruppe"> Groep vanaf 6 personen</label>
+<p class="preis-live" aria-live="polite"></p>
+<button type="submit">Aanvraag via WhatsApp versturen</button>
+</form>
+</div>
+<style>
+.booking-request form.tr-form{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:8px}
+.booking-request label{display:flex;flex-direction:column;font-size:14px;color:#33566f;gap:4px}
+.booking-request input{padding:9px 10px;border:1px solid #cddced;border-radius:8px;font:inherit;background:#fff;color:#12324f}
+.booking-request button{grid-column:1/-1;margin-top:4px;padding:13px 18px;border:0;border-radius:10px;background:#25D366;color:#fff;font-weight:bold;font-size:16px;cursor:pointer}
+.booking-request button:hover{background:#1ebe5a}
+@media(max-width:600px){.booking-request form.tr-form{grid-template-columns:1fr}}
+</style>
 <div class="card">
 <h2>Wat de excursie is</h2>
 <p>White Island is een natuurlijke zandbank midden in de Rode Zee, alleen per boot bereikbaar. Het zand is heel licht en het water turquoise en ondiep.</p>
