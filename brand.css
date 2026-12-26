@@ -51,3 +51,5 @@ img.btn-wa-ico{width:1.05em !important;height:1.05em !important;aspect-ratio:aut
 .tr-trust-lead{text-align:center;font-size:15px;font-weight:700;color:#0b3a5a;margin:0 0 10px}
 @media(max-width:640px){.tr-trust-lead{font-size:14px;margin-bottom:8px}}
 @media(min-width:900px){.tr-trust{display:grid;grid-template-columns:repeat(3,max-content);justify-content:center;gap:8px 10px}}
+.tr-trust-note{text-align:center;font-size:13px;color:#4a6a83;margin:6px 0 14px}
+@media(max-width:640px){.tr-trust-note{font-size:12px;margin:4px 0 12px}}
