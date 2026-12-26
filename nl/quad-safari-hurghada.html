@@ -447,7 +447,7 @@ footer a{
    "name": "Heb ik een rijbewijs nodig?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Zeg het bij je aanvraag, dan bevestigen we voor de boeking welk document ter plaatse nodig is."
+    "text": "Nee. Voor de tour krijg je een veiligheidsinstructie met een proefrit, ervaring is niet nodig."
    }
   },
   {
@@ -473,10 +473,125 @@ footer a{
     "@type": "Answer",
     "text": "Ter plaatse. Een aanbetaling is niet nodig."
    }
+  },
+  {
+   "@type": "Question",
+   "name": "Hoe lang duurt de tour?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "De tour duurt ongeveer 5 uur. De exacte tijd stemmen we bij de boeking met je af."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is de tour privé of met andere gasten?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "De tour is privé te boeken, dan rijdt de groep alleen voor jou. Schrijf ons wat je wilt."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Hoe kan ik jullie bereiken?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Via WhatsApp rond de klok; het kantoor is dagelijks van 6 tot 22 uur bezet. Datum, aantal personen en hotel zijn genoeg voor de aanvraag."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Kan ik als beginner rijden?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Ja, dat gaat zonder problemen."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Vanaf welke leeftijd mag ik zelf rijden?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Vanaf 16 jaar. Jongere gasten rijden mee als passagier bij een volwassene."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Kunnen kinderen mee?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Ja, als passagier bij een volwassene. Tot vier jaar gratis, vanaf vijf jaar de helft van de prijs. Noem bij de aanvraag de leeftijd van de kinderen."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Wat moet ik aantrekken?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Dichte schoenen, een zonnebril en een doek tegen het stof. Helm en veiligheidsuitrusting krijg je ter plaatse."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Ochtend of zonsondergang – wat is beter?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "In de ochtend is het koeler en rustiger, in de middag eindigt de tour met de zonsondergang. De start hangt af van het seizoen: in december rond 15 uur, in juli rond 17.45 uur."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Zijn er verborgen kosten?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Nee. In de prijs zitten hoteltransfer, instructie, helm en veiligheidsuitrusting en de gids. Je betaalt pas ter plaatse na de excursie."
+   }
   }
  ]
 }
-</script></head>
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://pyramidenreisen.eu/#organization",
+   "name": "Pyramiden Reisen EU",
+   "url": "https://pyramidenreisen.eu/"
+  },
+  {
+   "@type": "TouristTrip",
+   "@id": "https://pyramidenreisen.eu/nl/quad-safari-hurghada.html#trip",
+   "name": "Quadsafari en woestijnavontuur in Hurghada",
+   "description": "Quadsafari in Hurghada: rijden door de woestijn, een rit op een kameel en een BBQ-diner in het bedoeïenenkamp. Ophalen bij het hotel, betalen ter plaatse.",
+   "url": "https://pyramidenreisen.eu/nl/quad-safari-hurghada.html",
+   "image": "https://pyramidenreisen.eu/images/quad-makadi-bay/quad-makadi-bay-gruppe-wueste-hero.jpg",
+   "inLanguage": "nl",
+   "offers": {
+    "@type": "Offer",
+    "price": "25",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://pyramidenreisen.eu/nl/quad-safari-hurghada.html#buchung"
+   },
+   "provider": {
+    "@id": "https://pyramidenreisen.eu/#organization"
+   }
+  }
+ ]
+}
+</script>
+<style>
+.booking-request form.tr-form{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:8px}
+.booking-request label{display:flex;flex-direction:column;font-size:14px;color:#33566f;gap:4px}
+.booking-request input{padding:9px 10px;border:1px solid #cddced;border-radius:8px;font:inherit;background:#fff;color:#12324f}
+.booking-request button{grid-column:1/-1;margin-top:4px;padding:13px 18px;border:0;border-radius:10px;background:#25D366;color:#fff;font-weight:bold;font-size:16px;cursor:pointer}
+.booking-request button:hover{background:#1ebe5a}
+.booking-request .gruppe-zeile{flex-direction:row;align-items:center;gap:8px}
+.booking-request .preis-live{grid-column:1/-1;margin:0;font-size:14px;color:#0b3a5a}
+@media(max-width:600px){.booking-request form.tr-form{grid-template-columns:1fr}}
+</style>
+</head>
 <body>
 <div class="tr-brandbar"><a class="tr-brandbar-in" href="/nl/"><picture><source srcset="/images/brand/tuennes-reisen.webp" type="image/webp"><img class="tr-brandbar-logo" src="/images/brand/tuennes-reisen.png" alt="Tünnes Reisen – by Pyramiden Reisen EU" width="480" height="211" loading="eager"></picture><span class="tr-brandbar-text"><span class="tr-brandbar-name">by Pyramiden Reisen EU</span><span class="tr-brandbar-tag">Persoonlijk. Transparant. Zonder vooruitbetaling. Ophalen bij het hotel inbegrepen.</span></span></a></div>
 <nav class="tr-nav"><input type="checkbox" id="tr-navtoggle" class="tr-navtoggle"><label for="tr-navtoggle" class="tr-navburger">Menu</label><div class="tr-nav-in"><a href="/nl/alle-excursies.html">Excursies</a><a href="/nl/">Home</a><a href="/nl/hg-reisen.html">HG-Reisen</a><a href="/nl/hg-reisen-vakanties.html">Vakanties</a><a href="/nl/hg-reisen-verblijf.html">Verblijf</a><a href="/nl/hg-reisen-cruise.html">Cruise</a><a href="/nl/hg-reisen-meer.html">Meer</a><a href="/nl/hg-reisen-aanbod.html">Aanbod</a><a href="/nl/hg-reisen-contact.html">Contact</a></div></nav>
@@ -527,7 +642,22 @@ footer a{
 </style>
 <div class="card faq">
 <h2>Veelgestelde vragen</h2>
-<details><summary>Wat kost de quadsafari?</summary><p>25 € per persoon. Betalen ter plaatse, zonder aanbetaling.</p></details><details><summary>Heb ik een rijbewijs nodig?</summary><p>Zeg het bij je aanvraag, dan bevestigen we voor de boeking welk document ter plaatse nodig is.</p></details><details><summary>Word ik bij het hotel opgehaald?</summary><p>Ja, ophalen in Hurghada en terugbrengen zijn inbegrepen.</p></details><details><summary>Zitten kameel en eten in het programma?</summary><p>Ja, de kameelrit en het BBQ-diner in het bedoeïenenkamp horen bij het programma.</p></details><details><summary>Hoe betaal ik?</summary><p>Ter plaatse. Een aanbetaling is niet nodig.</p></details>
+<details><summary>Wat kost de quadsafari?</summary><p>25 € per persoon. Betalen ter plaatse, zonder aanbetaling.</p></details><details><summary>Heb ik een rijbewijs nodig?</summary><p>Nee. Voor de tour krijg je een veiligheidsinstructie met een proefrit, ervaring is niet nodig.</p></details><details><summary>Word ik bij het hotel opgehaald?</summary><p>Ja, ophalen in Hurghada en terugbrengen zijn inbegrepen.</p></details><details><summary>Zitten kameel en eten in het programma?</summary><p>Ja, de kameelrit en het BBQ-diner in het bedoeïenenkamp horen bij het programma.</p></details><details><summary>Hoe betaal ik?</summary><p>Ter plaatse. Een aanbetaling is niet nodig.</p></details><details><summary>Hoe lang duurt de tour?</summary><p>De tour duurt ongeveer 5 uur. De exacte tijd stemmen we bij de boeking met je af.</p></details><details><summary>Is de tour privé of met andere gasten?</summary><p>De tour is privé te boeken, dan rijdt de groep alleen voor jou. Schrijf ons wat je wilt.</p></details><details><summary>Hoe kan ik jullie bereiken?</summary><p>Via WhatsApp rond de klok; het kantoor is dagelijks van 6 tot 22 uur bezet. Datum, aantal personen en hotel zijn genoeg voor de aanvraag.</p></details><details><summary>Kan ik als beginner rijden?</summary><p>Ja, dat gaat zonder problemen.</p></details><details><summary>Vanaf welke leeftijd mag ik zelf rijden?</summary><p>Vanaf 16 jaar. Jongere gasten rijden mee als passagier bij een volwassene.</p></details><details><summary>Kunnen kinderen mee?</summary><p>Ja, als passagier bij een volwassene. Tot vier jaar gratis, vanaf vijf jaar de helft van de prijs. Noem bij de aanvraag de leeftijd van de kinderen.</p></details><details><summary>Wat moet ik aantrekken?</summary><p>Dichte schoenen, een zonnebril en een doek tegen het stof. Helm en veiligheidsuitrusting krijg je ter plaatse.</p></details><details><summary>Ochtend of zonsondergang – wat is beter?</summary><p>In de ochtend is het koeler en rustiger, in de middag eindigt de tour met de zonsondergang. De start hangt af van het seizoen: in december rond 15 uur, in juli rond 17.45 uur.</p></details><details><summary>Zijn er verborgen kosten?</summary><p>Nee. In de prijs zitten hoteltransfer, instructie, helm en veiligheidsuitrusting en de gids. Je betaalt pas ter plaatse na de excursie.</p></details>
+</div>
+
+<div class="card booking-request">
+<h2>Aanvraag voor de boeking</h2>
+<p>De datum, het aantal personen en je hotel zijn genoeg, samen met je naam, telefoon en e-mail zodat we kunnen antwoorden. Je ziet de prijs die op deze pagina staat voordat je verstuurt; we bevestigen die samen met de ophaaltijd. Er wordt niets automatisch geboekt en je betaalt ter plaatse.</p>
+<p class="payment-note" style="margin:10px 0 0;font-size:14px;color:#0b3a5a">Betalen ter plaatse, contant, in euro of in Egyptische pond. Geen aanbetaling.</p><p class="cancel-note" style="margin:6px 0 0;font-size:14px;color:#0b3a5a">Gratis annuleren tot meer dan 48 uur voor de excursie.</p>
+<form class="tr-form" id="buchung" style="scroll-margin-top:80px" data-preis="25" data-einheit="person" data-kind="12.5" data-tour="Quadsafari Hurghada vanaf 25 euro per persoon">
+<label>Datum<input type="date" name="datum" required></label>
+<label>Volwassenen<input type="number" name="erwachsene" min="1" max="20" value="2" required></label>
+<label>Kinderen<input type="number" name="kinder" min="0" max="10" value="0"></label>
+<label>Hotel<input type="text" name="hotel" placeholder="Je hotel in Hurghada" required></label>
+<label class="gruppe-zeile"><input type="checkbox" name="gruppe"> Groep vanaf 6 personen</label>
+<p class="preis-live" aria-live="polite"></p>
+<button type="submit">Aanvraag via WhatsApp versturen</button>
+</form>
 </div>
 
 <div class="card">
@@ -541,5 +671,6 @@ footer a{
 <p><span class="legal-note">De juridische teksten zijn in het Duits en het Engels.</span><br><a href="/warum-pyramiden-reisen-eu.html">Warum wir&nbsp;·</a> <a href="/impressum.html">Impressum&nbsp;·</a> <a href="/en/cancellation.html">Annulering&nbsp;·</a> <a href="/en/privacy.html">Privacy&nbsp;·</a> <span class="tr-langs"><a href="/" hreflang="de" lang="de">Deutsch</a> &middot; <a href="/en/" hreflang="en" lang="en">English</a> &middot; <a href="/fr/" hreflang="fr" lang="fr">Français</a> &middot; <a href="/ro/" hreflang="ro" lang="ro">Română</a> &middot; <a href="/hu/" hreflang="hu" lang="hu">Magyar</a> &middot; <a href="/nl/" hreflang="nl" lang="nl">Nederlands</a> &middot; <a href="/sv/" hreflang="sv" lang="sv">Svenska</a> &middot; <a href="/pl/" hreflang="pl" lang="pl">Polski</a></span> <span class="tr-footer-social"><a class="tr-social tr-social-youtube" href="https://www.youtube.com/@Hurghada.Marsa.Alam.Touren" target="_blank" rel="noopener me" aria-label="YouTube"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="5" width="20" height="14" rx="4" fill="#f22d39"/><path d="m10 8.5 6 3.5-6 3.5z" fill="#fff"/></svg></a><a class="tr-social tr-social-facebook" href="https://www.facebook.com/Hurghada.Marsa.Alam.Touren" target="_blank" rel="noopener me" aria-label="Facebook"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.42c0-3.03 1.79-4.7 4.53-4.7 1.31 0 2.69.24 2.69.24v2.97h-1.52c-1.49 0-1.95.93-1.95 1.88v2.26h3.32l-.53 3.49h-2.79V24C19.61 23.1 24 18.1 24 12.07Z"/></svg></a><a class="tr-social tr-social-instagram" href="https://www.instagram.com/hurghada_marsa_alam_touren" target="_blank" rel="noopener me" aria-label="Instagram"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".9" fill="currentColor" stroke="none"/></svg></a></span> <a href="https://www.auswaertiges-amt.de" target="_blank" rel="noopener noreferrer">Reseinformation&nbsp;·</a> <a href="https://visa2egypt.gov.eg/eVisa/Home" target="_blank" rel="noopener noreferrer">Visum</a></p>
 </footer>
 
+<script src="/buchung.js?v=20261224a" defer></script>
 </body>
 </html>
