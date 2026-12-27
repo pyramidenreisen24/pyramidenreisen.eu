@@ -37,6 +37,10 @@ NAMEN = {
   "Durchfahrt am Nil": "Áthaladás a Nílusnál",
   "Tempel von Dendera": "Denderai templom",
   "Die besterhaltene Tempelanlage Ägyptens": "Egyiptom legjobb állapotban fennmaradt temploma",
+  "Route: Hotel, Abu Tig Marina und Downtown El Gouna": "Útvonal: szálloda, Abu Tig Marina és Downtown El Gouna",
+  "Hafen mit Yachten und Promenade": "Kikötő jachtokkal és sétány",
+  "Downtown El Gouna": "Downtown El Gouna",
+  "Zentrum mit Läden, Plätzen und Lagunen": "Központ üzletekkel, terekkel és lagúnákkal",
  },
 }
 
