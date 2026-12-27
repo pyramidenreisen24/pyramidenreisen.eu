@@ -23,6 +23,69 @@ ABHOLORTE = ['Hurghada', 'El Gouna', 'Makadi Bay', 'Sahl Hasheesh', 'Soma Bay',
              'Safaga', 'El Quseir', 'Marsa Alam', 'Port Ghalib', 'Luxor', 'Kairo',
              'Anderer Ort']
 
+
+# Beschriftungen je Sprache. Die dritte Vertrauenszeile verspricht in keiner
+# Sprache einen deutschsprachigen Guide; auf Deutsch steht dort die Betreuung,
+# in allen anderen die Sprache bei der Buchung.
+L = {
+ 'de': dict(h2='Buchungsanfrage', datum='Datum', erw='Erwachsene', kind='Kinder',
+   alter='Alter der Kinder', alter_ph='z. B. 4 und 7', ort='Abholort', ort_ph='Bitte wählen',
+   hotel='Hotel', hotel_ph='Hotelname', name='Name', tel='Telefon', mail='E-Mail',
+   msg='Nachricht (optional)', btn='Anfrage senden',
+   trust=['Zahlung vor Ort, keine Vorauszahlung', 'Kostenlose Stornierung bis 48 Stunden vorher', 'Deutschsprachige Betreuung'],
+   unit={'person': 'pro Person', 'boot': 'pro Boot', 'gruppe': 'pro Gruppe'},
+   ds='Ihre Angaben verwenden wir nur für diese Anfrage.', ds_link='Datenschutz', ds_href='/datenschutz.html'),
+ 'en': dict(h2='Booking request', datum='Date', erw='Adults', kind='Children',
+   alter="Children's ages", alter_ph='e.g. 4 and 7', ort='Pickup', ort_ph='Please choose',
+   hotel='Hotel', hotel_ph='Hotel name', name='Name', tel='Phone', mail='Email',
+   msg='Message (optional)', btn='Send request',
+   trust=['Payment on site, no prepayment', 'Free cancellation up to 48 hours before', 'Language confirmed at booking'],
+   unit={'person': 'per person', 'boot': 'per boat', 'gruppe': 'per group'},
+   ds='We use your details only for this request.', ds_link='Privacy', ds_href='/en/privacy.html'),
+ 'ro': dict(h2='Cerere de rezervare', datum='Data', erw='Adulți', kind='Copii',
+   alter='Vârsta copiilor', alter_ph='de ex. 4 și 7', ort='Locul de preluare', ort_ph='Alegeți',
+   hotel='Hotel', hotel_ph='Numele hotelului', name='Nume', tel='Telefon', mail='E-mail',
+   msg='Mesaj (opțional)', btn='Trimiteți cererea',
+   trust=['Plata la fața locului, fără avans', 'Anulare gratuită până la 48 de ore înainte', 'Limba confirmată la rezervare'],
+   unit={'person': 'pe persoană', 'boot': 'pe barcă', 'gruppe': 'pe grup'},
+   ds='Folosim datele dumneavoastră doar pentru această cerere.', ds_link='Confidențialitate', ds_href='/datenschutz.html'),
+ 'fr': dict(h2='Demande de réservation', datum='Date', erw='Adultes', kind='Enfants',
+   alter='Âge des enfants', alter_ph='p. ex. 4 et 7', ort='Lieu de prise en charge', ort_ph='Choisir',
+   hotel='Hôtel', hotel_ph="Nom de l'hôtel", name='Nom', tel='Téléphone', mail='E-mail',
+   msg='Message (facultatif)', btn='Envoyer la demande',
+   trust=['Paiement sur place, sans acompte', 'Annulation gratuite jusqu\'à 48 heures avant', 'Langue confirmée à la réservation'],
+   unit={'person': 'par personne', 'boot': 'par bateau', 'gruppe': 'par groupe'},
+   ds='Nous utilisons vos données uniquement pour cette demande.', ds_link='Confidentialité', ds_href='/datenschutz.html'),
+ 'hu': dict(h2='Foglalási kérés', datum='Dátum', erw='Felnőttek', kind='Gyerekek',
+   alter='Gyerekek életkora', alter_ph='pl. 4 és 7', ort='Felvétel helye', ort_ph='Válasszon',
+   hotel='Szálloda', hotel_ph='Szálloda neve', name='Név', tel='Telefon', mail='E-mail',
+   msg='Üzenet (nem kötelező)', btn='Kérés elküldése',
+   trust=['Fizetés a helyszínen, előleg nélkül', 'Ingyenes lemondás 48 óráig', 'A nyelv a foglaláskor megerősítve'],
+   unit={'person': 'személyenként', 'boot': 'hajónként', 'gruppe': 'csoportonként'},
+   ds='Adatait csak erre a kérésre használjuk.', ds_link='Adatvédelem', ds_href='/datenschutz.html'),
+ 'sv': dict(h2='Bokningsförfrågan', datum='Datum', erw='Vuxna', kind='Barn',
+   alter='Barnens ålder', alter_ph='t.ex. 4 och 7', ort='Upphämtning', ort_ph='Välj',
+   hotel='Hotell', hotel_ph='Hotellets namn', name='Namn', tel='Telefon', mail='E-post',
+   msg='Meddelande (valfritt)', btn='Skicka förfrågan',
+   trust=['Betalning på plats, ingen förskottsbetalning', 'Gratis avbokning upp till 48 timmar innan', 'Språk bekräftas vid bokning'],
+   unit={'person': 'per person', 'boot': 'per båt', 'gruppe': 'per grupp'},
+   ds='Vi använder era uppgifter endast för denna förfrågan.', ds_link='Dataskydd', ds_href='/datenschutz.html'),
+ 'nl': dict(h2='Boekingsaanvraag', datum='Datum', erw='Volwassenen', kind='Kinderen',
+   alter='Leeftijd van de kinderen', alter_ph='bv. 4 en 7', ort='Ophaalplaats', ort_ph='Kies',
+   hotel='Hotel', hotel_ph='Naam van het hotel', name='Naam', tel='Telefoon', mail='E-mail',
+   msg='Bericht (optioneel)', btn='Aanvraag versturen',
+   trust=['Betaling ter plaatse, geen vooruitbetaling', 'Gratis annuleren tot 48 uur vooraf', 'Taal bij boeking bevestigd'],
+   unit={'person': 'per persoon', 'boot': 'per boot', 'gruppe': 'per groep'},
+   ds='We gebruiken uw gegevens alleen voor deze aanvraag.', ds_link='Privacy', ds_href='/datenschutz.html'),
+ 'pl': dict(h2='Zapytanie o rezerwację', datum='Data', erw='Dorośli', kind='Dzieci',
+   alter='Wiek dzieci', alter_ph='np. 4 i 7', ort='Miejsce odbioru', ort_ph='Wybierz',
+   hotel='Hotel', hotel_ph='Nazwa hotelu', name='Imię', tel='Telefon', mail='E-mail',
+   msg='Wiadomość (opcjonalnie)', btn='Wyślij zapytanie',
+   trust=['Płatność na miejscu, bez zaliczki', 'Bezpłatna anulacja do 48 godzin wcześniej', 'Język potwierdzany przy rezerwacji'],
+   unit={'person': 'za osobę', 'boot': 'za łódź', 'gruppe': 'za grupę'},
+   ds='Używamy Twoich danych tylko do tego zapytania.', ds_link='Prywatność', ds_href='/datenschutz.html'),
+}
+
 STYLE = """<style>
 .booking-request{padding:18px 20px}
 .booking-request h2{font-size:1.12rem;margin:0 0 4px}
@@ -107,7 +170,8 @@ def preis_daten(h):
     return preis, einheit, kind
 
 
-def baue(h):
+def baue(h, lang='de'):
+    lb = L[lang]
     preis, einheit, kind = preis_daten(h)
     if preis is None:
         return None
@@ -118,48 +182,52 @@ def baue(h):
         attrs += ' data-kind="%g"' % kind
     attrs += ' data-tour="%s"' % tour.replace('"', '')
 
-    einheit_text = {'person': 'pro Person', 'boot': 'pro Boot', 'gruppe': 'pro Gruppe'}[einheit]
-    kind_zeile = '<p class="br-kind">Kinder %s</p>\n' % euro(kind) if kind else ''
+    kind_zeile = '<p class="br-kind">%s %s</p>\n' % (lb['kind'], euro(kind)) if kind else ''
     opts = '\n'.join('<option value="%s">%s</option>' % (o, o) for o in ABHOLORTE)
+    trust = '\n'.join('<li>%s</li>' % t for t in lb['trust'])
 
-    block = MARK + '''
+    block = MARK + """
 <div class="card booking-request" id="buchungsanfrage">
-<h2>Buchungsanfrage</h2>
+<h2>%(h2)s</h2>
 <p class="br-preis"><span class="br-ab">ab</span><strong>%(preis)s</strong><span class="br-einheit">%(einheit)s</span></p>
 %(kind)s<ul class="br-vertrauen">
-<li>Zahlung vor Ort, keine Vorauszahlung</li>
-<li>Kostenlose Stornierung bis 48 Stunden vorher</li>
-<li>Deutschsprachige Betreuung</li>
+%(trust)s
 </ul>
 <form class="tr-form" id="buchung" style="scroll-margin-top:96px" %(attrs)s>
-<label>Datum<input type="date" name="datum" required></label>
+<label>%(datum)s<input type="date" name="datum" required></label>
 <div class="br-zwei">
-<label>Erwachsene<input type="number" name="erwachsene" min="1" max="20" value="2" required></label>
-<label>Kinder<input type="number" name="kinder" min="0" max="10" value="0"></label>
+<label>%(erw)s<input type="number" name="erwachsene" min="1" max="20" value="2" required></label>
+<label>%(kind_l)s<input type="number" name="kinder" min="0" max="10" value="0"></label>
 </div>
-<label class="kinderalter-feld" hidden>Alter der Kinder<input type="text" name="kinderalter" placeholder="z. B. 4 und 7" inputmode="numeric"></label>
-<label>Abholort<select name="abholort" required><option value="">Bitte wählen</option>
+<label class="kinderalter-feld" hidden>%(alter)s<input type="text" name="kinderalter" placeholder="%(alter_ph)s" inputmode="numeric"></label>
+<label>%(ort)s<select name="abholort" required><option value="">%(ort_ph)s</option>
 %(opts)s
 </select></label>
-<label>Hotel<input type="text" name="hotel" placeholder="Hotelname" required></label>
+<label>%(hotel)s<input type="text" name="hotel" placeholder="%(hotel_ph)s" required></label>
 <div class="br-zwei">
-<label>Name<input type="text" name="name" autocomplete="name" required></label>
-<label>Telefon<input type="tel" name="telefon" autocomplete="tel" required></label>
+<label>%(name)s<input type="text" name="name" autocomplete="name" required></label>
+<label>%(tel)s<input type="tel" name="telefon" autocomplete="tel" required></label>
 </div>
-<label>E-Mail<input type="email" name="email" autocomplete="email" required></label>
-<label>Nachricht (optional)<textarea name="nachricht" rows="2"></textarea></label>
+<label>%(mail)s<input type="email" name="email" autocomplete="email" required></label>
+<label>%(msg)s<textarea name="nachricht" rows="2"></textarea></label>
 <p class="preis-live" aria-live="polite"></p>
-<button type="submit">Anfrage senden</button>
-<p class="br-datenschutz">Ihre Angaben verwenden wir nur für diese Anfrage. <a href="/datenschutz.html">Datenschutz</a></p>
+<button type="submit">%(btn)s</button>
+<p class="br-datenschutz">%(ds)s <a href="%(ds_href)s">%(ds_link)s</a></p>
 </form>
 </div>
-''' % {'preis': euro(preis), 'einheit': einheit_text, 'kind': kind_zeile, 'attrs': attrs, 'opts': opts}
+""" % {'h2': lb['h2'], 'preis': euro(preis), 'einheit': lb['unit'][einheit], 'kind': kind_zeile,
+       'trust': trust, 'attrs': attrs, 'datum': lb['datum'], 'erw': lb['erw'], 'kind_l': lb['kind'],
+       'alter': lb['alter'], 'alter_ph': lb['alter_ph'], 'ort': lb['ort'], 'ort_ph': lb['ort_ph'],
+       'opts': opts, 'hotel': lb['hotel'], 'hotel_ph': lb['hotel_ph'], 'name': lb['name'],
+       'tel': lb['tel'], 'mail': lb['mail'], 'msg': lb['msg'], 'btn': lb['btn'],
+       'ds': lb['ds'], 'ds_link': lb['ds_link'], 'ds_href': lb['ds_href']}
     return block + STYLE
 
 
 def entferne_alte_stile(h):
     """Entfernt alle vom Generator geschriebenen <style>-Bloecke (auch Dubletten)."""
-    return re.sub(r'(?s)<style>\s*\.booking-request form\.tr-form\{display:grid.*?</style>\s*', '', h)
+    h = re.sub(r'(?s)<style>(?:(?!</style>)[\s\S])*?main\.tour>\.booking-request[\s\S]*?</style>\s*', '', h)
+    return re.sub(r'(?s)<style>\s*\.booking-request form\.tr-form\{display:grid[\s\S]*?</style>\s*', '', h)
 
 
 def alter_block(h):
@@ -197,6 +265,10 @@ def main():
     ziel = sys.argv[1:] or sorted(glob.glob('*.html'))
     n = 0
     for f in ziel:
+        teile = os.path.normpath(f).split(os.sep)
+        lang = teile[0] if len(teile) > 1 and teile[0] in L else 'de'
+        if lang not in L:
+            continue
         h = open(f, encoding='utf-8', errors='replace').read()
         if 'booking-request' not in h:
             continue
@@ -216,7 +288,7 @@ def main():
         if mi < 0 or me < 0 or not (mi < start < me):
             print('ANFRAGE AUSSERHALB MAIN, uebersprungen:', f, file=sys.stderr)
             continue
-        neu = baue(h)
+        neu = baue(h, lang)
         if not neu:
             print('KEIN PREIS:', f, file=sys.stderr)
             continue
