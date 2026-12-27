@@ -162,6 +162,12 @@ def main():
         else:
             exp = base
         checked += 1
+        # Kategorieseiten listen mehrere Touren. Ihre Kachel "ab X EUR" nennt den
+        # guenstigsten Eintrag der Liste, nicht den Preis einer einzelnen Tour;
+        # verglichen wird dort nur das Preisfeld, das die Seite selbst bucht.
+        # Tourseiten haben einen Preisblock; Kategorieseiten nicht. Bei ihnen
+        # nennt die Kachel "ab X EUR" den guenstigsten Eintrag der Liste.
+        is_category = "price-hero-amount" not in d["html"]
         # Je Art der Preisstelle zaehlt der kleinste Wert: das ist der "ab"-Preis,
         # den die Seite verspricht. Seiten mit mehreren Angeboten (Kurslisten,
         # mehrere Kreuzfahrten) melden so keinen Fehler, solange ihr Einstiegspreis
@@ -169,8 +175,11 @@ def main():
         # liegt, weil ein zu billiger Preis die gefaehrliche Richtung ist.
         per_kind = defaultdict(list)
         for kind, val in spots:
-            if val is not None:
-                per_kind[kind].append(val)
+            if val is None:
+                continue
+            if is_category and kind in ("fact", "tabelle"):
+                continue
+            per_kind[kind].append(val)
         for kind, vals in per_kind.items():
             if kind == "tabelle":
                 # Preistabellen listen oft mehrere Produkte (z.B. Kursstufen).
