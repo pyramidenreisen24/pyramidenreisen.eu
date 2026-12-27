@@ -14,6 +14,11 @@ NAMEN = {
   "Ablegen": "Indulás",
   "Magawish Island": "Magawish sziget",
   "Insel mit Strand und Riff davor": "Sziget strandra és előtte zátony",
+  "Route: Giftun-Nationalpark und Eden Island": "Útvonal: Giftun nemzeti park és Eden sziget",
+  "Giftun-Nationalpark": "Giftun nemzeti park",
+  "Riff- und Schnorchelgebiet": "Zátony- és snorkelterület",
+  "Eden Island": "Eden sziget",
+  "Strand mit Liegen und Buffet": "Strand napozóágyakkal és büfével",
  },
 }
 
