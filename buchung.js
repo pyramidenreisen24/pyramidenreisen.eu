@@ -24,6 +24,8 @@
       est: function (sum, e, k, kt) { return 'Voraussichtlicher Preis: ' + sum + ' für ' + e + (e === 1 ? ' Erwachsenen' : ' Erwachsene') + (k > 0 ? ' und ' + k + (k === 1 ? ' Kind' : ' Kinder') : '') + kt + '. Gezahlt wird vor Ort, jetzt wird nichts berechnet.'; },
       kid: function (p) { return ', Kinder ' + p + ' pro Kind'; }, kidAsk: ', Kinder auf Anfrage',
       hello: 'Hallo Tünnes Reisen, ich interessiere mich für: ', date: 'Datum', adults: 'Erwachsene', children: 'Kinder', hotel: 'Hotel',
+      abholort: 'Abholort', kinderalter: 'Alter der Kinder', nachricht: 'Nachricht',
+      kidAlter: function (zahlt, frei, p) { var t = []; if (zahlt) t.push(zahlt + (zahlt === 1 ? ' Kind' : ' Kinder') + ' ab 5 Jahren zum halben Preis (' + p + ')'); if (frei) t.push(frei + (frei === 1 ? ' Kind' : ' Kinder') + ' bis 4 Jahre frei'); return ', ' + t.join(', '); },
       name: 'Name', phone: 'Telefon oder WhatsApp', mail: 'E-Mail', send: 'Anfrage senden',
       groupYes: 'Gruppe ab 6 Personen: ja', confirm: 'Bitte bestätigen Sie mir Abholzeit, Preis und eventuelle Rabatte für mein Datum.',
       chat: 'Preis und eventuelle Rabatte für Ihr Datum bestätigen wir im Chat – je nach Tag und Verfügbarkeit.',
@@ -229,6 +231,15 @@
       form.insertBefore(out, btn);
     }
     var hatKinder = !!form.querySelector('[name="kinder"]');
+    var alterFeld = form.querySelector('.kinderalter-feld');
+    function zeigeAlter() {
+      if (!alterFeld) return;
+      var k = parseInt(form.kinder && form.kinder.value || '0', 10) || 0;
+      if (k > 0) { alterFeld.removeAttribute('hidden'); }
+      else { alterFeld.setAttribute('hidden', ''); if (form.kinderalter) { form.kinderalter.value = ''; } }
+    }
+    if (form.kinder) { form.kinder.addEventListener('input', zeigeAlter); form.kinder.addEventListener('change', zeigeAlter); }
+    zeigeAlter();
 
     function bootWahl() {
       if (!bootSel) return null;
@@ -249,7 +260,14 @@
       else {
         var summe = e * preis, kinderText = '';
         if (k > 0) {
-          if (isFinite(kindPreis)) { summe += k * kindPreis; kinderText = L.kid(euro(kindPreis)); }
+          var halb = isFinite(kindPreis) ? kindPreis : preis / 2;
+          var alter = ((form.kinderalter && form.kinderalter.value) || '').match(/\d{1,2}/g) || [];
+          if (L.kidAlter && alter.length === k) {
+            var zahlt = 0, ai;
+            for (ai = 0; ai < alter.length; ai++) { if (parseInt(alter[ai], 10) >= 5) { zahlt++; } }
+            summe += zahlt * halb;
+            kinderText = L.kidAlter(zahlt, k - zahlt, euro(halb));
+          } else if (isFinite(kindPreis)) { summe += k * kindPreis; kinderText = L.kid(euro(kindPreis)); }
           else { kinderText = L.kidAsk; }
         }
         txt = L.est(euro(summe), e, k, kinderText);
@@ -264,6 +282,7 @@
     }
     if (tourSel) { tourSel.addEventListener('change', syncTour); syncTour(); }
     ['erwachsene', 'kinder'].forEach(function (n) { if (form[n]) form[n].addEventListener('input', kalk); });
+    if (form.kinderalter) form.kinderalter.addEventListener('input', kalk);
     if (gruppe) gruppe.addEventListener('change', kalk);
     if (bootSel) bootSel.addEventListener('change', kalk);
     kalk();
@@ -293,6 +312,9 @@
         datum_anzeige: p.length === 3 ? p[2] + '.' + p[1] + '.' + p[0] : d,
         erwachsene: form.erwachsene ? form.erwachsene.value : '',
         kinder: hatKinder && form.kinder ? form.kinder.value : '0',
+        kinderalter: form.kinderalter ? form.kinderalter.value.trim() : '',
+        abholort: form.abholort ? form.abholort.value : '',
+        nachricht: form.nachricht ? form.nachricht.value.trim() : '',
         hotel: form.hotel ? form.hotel.value : '',
         name: form.name ? form.name.value.trim() : '',
         telefon: form.telefon ? form.telefon.value.trim() : '',
@@ -306,7 +328,8 @@
       };
     }
     function nachricht(d) {
-      var m = L.hello + d.tour + '\n' + L.date + ': ' + d.datum_anzeige + '\n' + L.adults + ': ' + d.erwachsene + '\n' + L.children + ': ' + d.kinder + '\n' + L.hotel + ': ' + d.hotel + '\n' + L.name + ': ' + d.name + '\n' + L.phone + ': ' + d.telefon + '\n' + L.mail + ': ' + d.email;
+      var m = L.hello + d.tour + '\n' + L.date + ': ' + d.datum_anzeige + '\n' + L.adults + ': ' + d.erwachsene + '\n' + L.children + ': ' + d.kinder + (d.kinderalter ? ' (' + d.kinderalter + ')' : '') + '\n' + (L.abholort || 'Abholort') + ': ' + d.abholort + '\n' + L.hotel + ': ' + d.hotel + '\n' + L.name + ': ' + d.name + '\n' + L.phone + ': ' + d.telefon + '\n' + L.mail + ': ' + d.email;
+      if (d.nachricht) m += '\n' + (L.nachricht || 'Nachricht') + ': ' + d.nachricht;
       if (d.boot) m += '\n' + 'Boot: ' + d.boot;
       if (parseInt(d.erwachsene, 10) + parseInt(d.kinder, 10) >= 6) m += '\n' + L.groupYes;
       if (d.preis) m += '\n' + d.preis;
@@ -327,7 +350,7 @@
       box.appendChild(r);
       var ul = el('ul');
       ul.style.cssText = 'margin:0 0 10px;padding-left:18px;line-height:1.6';
-      [d.tour, L.date + ': ' + d.datum_anzeige, L.adults + ': ' + d.erwachsene + (hatKinder ? ', ' + L.children + ': ' + d.kinder : ''), L.hotel + ': ' + d.hotel, d.preis].forEach(function (x) {
+      [d.tour, L.date + ': ' + d.datum_anzeige, L.adults + ': ' + d.erwachsene + (hatKinder ? ', ' + L.children + ': ' + d.kinder : ''), L.hotel + ': ' + d.hotel, d.abholort ? (L.abholort || 'Abholort') + ': ' + d.abholort : '', d.preis].forEach(function (x) {
         if (x) ul.appendChild(el('li', null, x));
       });
       box.appendChild(ul);
@@ -393,6 +416,7 @@
       if (btn) { btn.disabled = true; }
       var payload = {
         reference: d.ref, trip: d.tour, date: d.datum, adults: d.erwachsene, children: d.kinder,
+        children_ages: d.kinderalter, pickup: d.abholort, message: d.nachricht,
         hotel: d.hotel, name: d.name, phone: d.telefon, email: d.email, price: d.preis,
         page: d.seite, language: d.sprache
       };

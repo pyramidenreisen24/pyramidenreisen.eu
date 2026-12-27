@@ -464,7 +464,7 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <nav class="tr-nav"><input type="checkbox" id="tr-navtoggle" class="tr-navtoggle"><label for="tr-navtoggle" class="tr-navburger">Menü</label><div class="tr-nav-in"><a href="/bootstouren-inseln-hurghada.html">Bootstouren &amp; Inseln</a><a href="/wuestensafaris-hurghada.html">Wüstensafaris</a><a href="/kultur-geschichte-hurghada.html">Kultur &amp; Geschichte</a><a href="/tauchen-padi-hurghada.html">Tauchen &amp; PADI</a><a href="/nilkreuzfahrten-hurghada.html">Nilkreuzfahrten</a><a href="/marsa-alam-ausfluege.html">Marsa Alam</a><a href="/touren-hurghada.html">Alle Touren</a><a href="/sonnenfinsternis-2027-luxor.html">Sonnenfinsternis 2027</a><a href="/fluege-aegypten.html">Flüge</a></div></nav>
 
 
-<main class="container">
+<main class="tour container">
 <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Startseite</a></li><li><a href="/wuestensafaris-hurghada.html">Wüstensafaris</a></li><li><a href="/quad-ausflug-makadi-bay-vormittag-wueste.html">Quad Makadi Bay</a></li><li aria-current="page">Quad Makadi Bay privat</li></ol></nav>
 <h1>Wüstensafaris Hurghada: Quad Makadi Bay privat – die Tour nur für Ihre Gruppe</h1>
 <div class="card hero">
@@ -505,22 +505,88 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <h2>Die geteilte Tour</h2>
 <p>Wer mit anderen Gästen fahren möchte, nimmt die geteilte Tour: <a href="/quad-ausflug-makadi-bay-vormittag-wueste.html">Quad Makadi Bay</a> mit allen drei Abfahrten, 25 € pro Person.</p>
 </div>
-<div class="card booking-request">
+<!-- buchung:v3 -->
+<div class="card booking-request" id="buchungsanfrage">
 <h2>Buchungsanfrage</h2>
-<p>Datum, Personenzahl und Hotel genügen, dazu Name, Telefon und E-Mail, damit wir antworten können. Sie sehen vor dem Senden den Preis, der auf dieser Seite steht; bestätigt wird er von uns zusammen mit der Abholzeit. Gebucht wird nichts automatisch, und bezahlt wird erst vor Ort.</p>
-<p class="payment-note" style="margin:10px 0 0;font-size:14px;color:#0b3a5a">Zahlung vor Ort in bar, Euro oder Ägyptische Pfund. Keine Vorauszahlung.</p><p class="cancel-note" style="margin:6px 0 0;font-size:14px;color:#0b3a5a">Kostenlose Stornierung mehr als 48 Stunden vor dem Ausflug.</p>
-<p class="price-link"><a href="#buchung">Preis berechnen</a></p>
-<div class="card"><h3 style="margin-top:22px;">Nicht inklusive</h3><ul><li>Schal und Schutzbrille gegen den Staub</li><li>Persönliche Ausgaben</li><li>Trinkgeld</li><li>Fotos, die vor Ort angeboten werden</li></ul></div><form class="tr-form" id="buchung" style="scroll-margin-top:80px" data-preis="30" data-einheit="person" data-tour="Quad Makadi Bay privat ab 30 € pro Person">
-<label>Datum<input type="date" name="datum" required><span class="date-hint">TT.MM.JJJJ</span></label>
+<p class="br-preis"><span class="br-ab">ab</span><strong>30 €</strong><span class="br-einheit">pro Person</span></p>
+<ul class="br-vertrauen">
+<li>Zahlung vor Ort, keine Vorauszahlung</li>
+<li>Kostenlose Stornierung bis 48 Stunden vorher</li>
+<li>Deutschsprachige Betreuung</li>
+</ul>
+<form class="tr-form" id="buchung" style="scroll-margin-top:96px" data-preis="30" data-einheit="person" data-tour="Quad Makadi Bay privat: Quad Tour ab 30 € pro Person">
+<label>Datum<input type="date" name="datum" required></label>
+<div class="br-zwei">
 <label>Erwachsene<input type="number" name="erwachsene" min="1" max="20" value="2" required></label>
 <label>Kinder<input type="number" name="kinder" min="0" max="10" value="0"></label>
-<label>Hotel oder Abholort<input type="text" name="hotel" placeholder="Hotel in Hurghada, Marsa Alam oder Abholort" required></label>
-<label class="gruppe-zeile"><input type="checkbox" name="gruppe"> Gruppe ab 6 Personen</label>
+</div>
+<label class="kinderalter-feld" hidden>Alter der Kinder<input type="text" name="kinderalter" placeholder="z. B. 4 und 7" inputmode="numeric"></label>
+<label>Abholort<select name="abholort" required><option value="">Bitte wählen</option>
+<option value="Hurghada">Hurghada</option>
+<option value="El Gouna">El Gouna</option>
+<option value="Makadi Bay">Makadi Bay</option>
+<option value="Sahl Hasheesh">Sahl Hasheesh</option>
+<option value="Soma Bay">Soma Bay</option>
+<option value="Safaga">Safaga</option>
+<option value="El Quseir">El Quseir</option>
+<option value="Marsa Alam">Marsa Alam</option>
+<option value="Port Ghalib">Port Ghalib</option>
+<option value="Luxor">Luxor</option>
+<option value="Kairo">Kairo</option>
+<option value="Anderer Ort">Anderer Ort</option>
+</select></label>
+<label>Hotel<input type="text" name="hotel" placeholder="Hotelname" required></label>
+<div class="br-zwei">
+<label>Name<input type="text" name="name" autocomplete="name" required></label>
+<label>Telefon<input type="tel" name="telefon" autocomplete="tel" required></label>
+</div>
+<label>E-Mail<input type="email" name="email" autocomplete="email" required></label>
+<label>Nachricht (optional)<textarea name="nachricht" rows="2"></textarea></label>
 <p class="preis-live" aria-live="polite"></p>
-<button type="submit">Anfrage per WhatsApp senden</button>
+<button type="submit">Anfrage senden</button>
+<p class="br-datenschutz">Ihre Angaben verwenden wir nur für diese Anfrage. <a href="/datenschutz.html">Datenschutz</a></p>
 </form>
 </div>
-<div class="card"><h2>Quad-Touren im Verbund</h2><p>Alle Quad-Touren hängen zusammen: dieselbe Wüste, dieselben Guides, nur andere Dauer und Gruppe. Was am besten passt, steht auf der jeweiligen Seite.</p><ul>
+<style>
+.booking-request{padding:18px 20px}
+.booking-request h2{font-size:1.12rem;margin:0 0 4px}
+.br-preis{margin:0;display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+.br-preis strong{font-size:1.85rem;line-height:1.05;color:#0b3a5a;font-weight:700}
+.br-ab{font-size:.85rem;color:#33566f}
+.br-einheit{font-size:.95rem;color:#33566f}
+.br-kind{margin:2px 0 0;font-size:.9rem;color:#33566f}
+.br-vertrauen{list-style:none;margin:10px 0 12px;padding:0;display:grid;gap:4px;font-size:.86rem;line-height:1.35;color:#33566f}
+.br-vertrauen li{padding-left:19px;position:relative}
+.br-vertrauen li::before{content:"\2713";position:absolute;left:0;top:0;color:#1a7f4b;font-weight:700}
+.booking-request form.tr-form{display:grid;grid-template-columns:1fr;gap:9px;margin-top:4px}
+.booking-request .br-zwei{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.booking-request label{display:flex;flex-direction:column;font-size:13px;color:#33566f;gap:3px}
+.booking-request input,.booking-request select,.booking-request textarea{padding:9px 10px;border:1px solid #cddced;border-radius:8px;font:inherit;font-size:15px;background:#fff;color:#12324f;width:100%;box-sizing:border-box}
+.booking-request textarea{resize:vertical;min-height:56px}
+.booking-request .date-hint{display:none}
+.booking-request label[hidden]{display:none}
+.booking-request .preis-live{margin:2px 0 0;font-weight:600;font-size:14px;color:#0b3a5a}
+.booking-request button{margin-top:2px;padding:13px 18px;border:0;border-radius:10px;background:#25D366;color:#fff;font-weight:bold;font-size:16px;cursor:pointer}
+.booking-request button:hover{background:#1ebe5a}
+.booking-request .br-datenschutz{margin:0;font-size:12px;line-height:1.4;color:#5a7288}
+@media(min-width:1001px){
+  main.tour{max-width:1180px;display:grid;grid-template-columns:minmax(0,1fr) 366px;column-gap:34px;align-items:start}
+  main.tour::before{content:"";grid-column:1/-1;grid-row:1;height:0}
+  main.tour>nav{grid-column:1/-1;grid-row:1}
+  main.tour>h1{grid-column:1/-1;grid-row:2}
+  main.tour>.card.hero{grid-column:1;grid-row:3}
+  main.tour>*{grid-column:1;min-width:0}
+  main.tour>.booking-request{grid-column:2;grid-row:3/span 200;position:sticky;top:84px;align-self:start;box-sizing:border-box;max-height:calc(100vh - 120px);overflow:auto}
+}
+@media(max-width:1000px){
+  main.tour{display:flex;flex-direction:column}
+  main.tour>*{order:5}
+  main.tour>nav{order:1}
+  main.tour>h1{order:2}
+  main.tour>.card.hero{order:3}
+  main.tour>.booking-request{order:4;position:static;max-height:none}
+}
+</style><div class="card"><h2>Quad-Touren im Verbund</h2><p>Alle Quad-Touren hängen zusammen: dieselbe Wüste, dieselben Guides, nur andere Dauer und Gruppe. Was am besten passt, steht auf der jeweiligen Seite.</p><ul>
 <li><a href="/quad-ausflug.html">Quad Hurghada: Quad fahren in der Wüste</a></li><li><a href="/quad-ausflug-makadi-bay-vormittag-wueste.html">Quad Safari Makadi Bay am Vormittag</a></li><li><a href="/quad-ausflug-makadi-bay-vormittag-wueste.html">Quad Makadi Vormittag: zwei Stunden Wüste</a></li><li><a href="/quad-makadi-nachmittag.html">Quad Makadi Nachmittag: zwei Stunden Wüste</a></li><li><a href="/quad-makadi-sonnenuntergang.html">Quad Makadi Sonnenuntergang: zwei Stunden</a></li><li><a href="/quad-ausflug-hurghada24.html">Quad Safari Hurghada für die ganze Gruppe ab 40 €</a></li><li><a href="/quad-ausflug.html">Quad-Touren ab Hurghada im Überblick</a></li>
 </ul></div>
 </main>
