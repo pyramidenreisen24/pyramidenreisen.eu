@@ -19,6 +19,8 @@ NAMEN = {
   "Riff- und Schnorchelgebiet": "Zátony- és snorkelterület",
   "Eden Island": "Eden sziget",
   "Strand mit Liegen und Buffet": "Strand napozóágyakkal és büfével",
+  "Lage: Hotel und Mini Egypt Park": "Fekvés: szálloda és Mini Egypt Park",
+  "Ägyptens Sehenswürdigkeiten im Miniaturformat": "Egyiptom nevezetességei kicsinyítve",
  },
 }
 
