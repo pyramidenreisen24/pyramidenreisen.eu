@@ -32,6 +32,11 @@ NAMEN = {
   "Das älteste Kloster Ägyptens": "Egyiptom legrégebbi kolostora",
   "Kloster St. Paulus": "Szent Pál-kolostor",
   "Rund 30 Kilometer südlich": "Körülbelül 30 kilométerre délre",
+  "Route: über Qena zum Tempel von Dendera": "Útvonal: Qenán át a denderai templomhoz",
+  "Qena": "Qena",
+  "Durchfahrt am Nil": "Áthaladás a Nílusnál",
+  "Tempel von Dendera": "Denderai templom",
+  "Die besterhaltene Tempelanlage Ägyptens": "Egyiptom legjobb állapotban fennmaradt temploma",
  },
 }
 
