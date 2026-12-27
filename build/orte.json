@@ -1,0 +1,358 @@
+{
+ "El Gouna": {
+  "nachbarn": [
+   "Hurghada"
+  ],
+  "seite": "/el-gouna-ausfluege.html",
+  "sprachen": {
+   "de": "/el-gouna-ausfluege.html",
+   "en": "/en/el-gouna-trips.html",
+   "fr": "/fr/excursions-el-gouna.html",
+   "ro": "/ro/excursii-din-el-gouna.html"
+  },
+  "touren": [
+   "delfin-tour.html",
+   "dendera-tempel-hurghada.html",
+   "el-gouna-stadtfuehrung.html",
+   "glasbodenboot-hurghada.html",
+   "katamaran-el-gouna.html",
+   "luxor-ausflug-tal-der-koenige-karnak.html",
+   "orange-bay-hurghada.html",
+   "paradise-island-hurghada.html",
+   "pferde-reiten-hurghada.html",
+   "pyramidenausflug.html",
+   "sharm-el-naga-hurghada.html",
+   "um-dalfa-jeep-safari.html",
+   "utopia-island-hurghada.html",
+   "wuestensafaris-hurghada.html"
+  ]
+ },
+ "El Quseir": {
+  "nachbarn": [
+   "Safaga",
+   "Port Ghalib"
+  ],
+  "seite": "/el-quseir-ausfluege.html",
+  "sprachen": {
+   "de": "/el-quseir-ausfluege.html",
+   "en": "/en/el-quseir-trips.html"
+  },
+  "touren": [
+   "nilkreuzfahrt-2-tage-mit-abu-simbel-marsa-alam.html",
+   "sataya-delfinriff-marsa-alam.html"
+  ]
+ },
+ "Hurghada": {
+  "nachbarn": [
+   "Makadi Bay",
+   "Sahl Hasheesh",
+   "Soma Bay",
+   "El Gouna"
+  ],
+  "seite": "/touren-hurghada.html",
+  "sprachen": {
+   "de": "/touren-hurghada.html",
+   "en": "/en/tours-hurghada.html",
+   "fr": "/fr/toutes-les-excursions.html",
+   "hu": "/hu/osszes-kirandulas.html",
+   "nl": "/nl/alle-excursies.html",
+   "pl": "/pl/wszystkie-wycieczki.html",
+   "sv": "/sv/alla-utflykter.html"
+  },
+  "touren": [
+   "2-stunden-quadtour.html",
+   "abu-dabbab-hurghada.html",
+   "agypten-highlights-von-hurghada.html",
+   "amwaj-island-hurghada.html",
+   "assuan-und-abu-simbel-von-hurghada.html",
+   "ballonfahrt-luxor.html",
+   "delfin-speedboot-hurghada.html",
+   "delfin-tour.html",
+   "dendera-tempel-hurghada.html",
+   "eden-island-hurghada.html",
+   "el-gouna-stadtfuehrung.html",
+   "fishing-hurghada.html",
+   "geisterstadt-umm-al-huwaytat.html",
+   "giftun-speedboot.html",
+   "glasbodenboot-hurghada.html",
+   "hula-hula-island-hurghada.html",
+   "hurghada-grand-aquarium.html",
+   "kairo-alexandria-zwei-tage.html",
+   "kairo-kloester-zwei-tage.html",
+   "kairo-zwei-tage.html",
+   "katamaran-el-gouna.html",
+   "kloester-antonius-paulus-hurghada.html",
+   "kultur-geschichte-hurghada.html",
+   "luxor-ausflug-tal-der-koenige-karnak.html",
+   "luxor-und-kairo-zwei-tage-mit-flug.html",
+   "luxor-zwei-tage.html",
+   "magawish-island-hurghada.html",
+   "mahmya-insel-hurghada.html",
+   "mini-egypt-park-hurghada.html",
+   "nilkreuzfahrt-3-naechte.html",
+   "nilkreuzfahrt-5-tage.html",
+   "nilkreuzfahrten-hurghada.html",
+   "orange-bay-hurghada.html",
+   "ozirea-island-hurghada.html",
+   "padi-advanced-hurghada.html",
+   "padi-open-water-hurghada.html",
+   "paket-drei-inseln-pass.html",
+   "paket-familie.html",
+   "paket-flitterwochen.html",
+   "paket-inseltag-wuestenabend.html",
+   "paket-luxor-kairo.html",
+   "paradise-island-hurghada.html",
+   "parasailing-hurghada.html",
+   "pferde-reiten-hurghada.html",
+   "private-boot-hurghada.html",
+   "private-speedboot-4-stunden-hurghada.html",
+   "private-speedboot-inselhopping-hurghada.html",
+   "pyramidenausflug.html",
+   "quad-ausflug-hurghada24.html",
+   "quad-ausflug-makadi-bay-vormittag-wueste.html",
+   "quad-ausflug.html",
+   "quad-makadi-nachmittag.html",
+   "quad-makadi-privat.html",
+   "quad-makadi-sonnenuntergang.html",
+   "safaga-hafen-luxor-tagesausflug.html",
+   "safaga-hafen-luxor-zwei-tage.html",
+   "safaga-hafen-reiten-strand.html",
+   "safaga-hafen-schnorcheln-orange-bay.html",
+   "sakkara-memphis-dahshur.html",
+   "sakkara-serapeum.html",
+   "sharm-el-naga-hurghada.html",
+   "speedboot-tour-hurghada.html",
+   "submarine-magawish-hurghada.html",
+   "um-dalfa-jeep-safari.html",
+   "utopia-island-hurghada.html",
+   "waves-island-hurghada.html",
+   "white-island-hurghada.html",
+   "wuestensafaris-hurghada.html"
+  ]
+ },
+ "Kairo": {
+  "nachbarn": [
+   "Alexandria",
+   "Luxor"
+  ],
+  "seite": "/kairo-ausfluege-hurghada.html",
+  "sprachen": {
+   "de": "/kairo-ausfluege-hurghada.html",
+   "en": "/en/cairo-trips-hurghada.html",
+   "ro": "/ro/excursii-la-cairo-din-hurghada.html",
+   "sv": "/sv/kairo-utflykter-hurghada.html"
+  },
+  "touren": [
+   "assuan-und-abu-simbel-von-hurghada.html",
+   "kairo-alexandria-zwei-tage.html",
+   "kairo-kloester-zwei-tage.html",
+   "kairo-zwei-tage.html",
+   "kultur-geschichte-hurghada.html",
+   "luxor-und-kairo-zwei-tage-mit-flug.html",
+   "pyramidenausflug.html",
+   "sakkara-memphis-dahshur.html",
+   "sakkara-serapeum.html"
+  ]
+ },
+ "Luxor": {
+  "nachbarn": [
+   "Assuan",
+   "Kairo"
+  ],
+  "seite": "/luxor-ausfluege-hurghada.html",
+  "sprachen": {
+   "de": "/luxor-ausfluege-hurghada.html",
+   "en": "/en/luxor-trips-hurghada.html",
+   "ro": "/ro/excursii-la-luxor-din-hurghada.html",
+   "sv": "/sv/luxor-utflykter-hurghada.html"
+  },
+  "touren": [
+   "ballonfahrt-luxor.html",
+   "kultur-geschichte-hurghada.html",
+   "luxor-ausflug-tal-der-koenige-karnak.html",
+   "luxor-und-kairo-zwei-tage-mit-flug.html",
+   "luxor-zwei-tage.html"
+  ]
+ },
+ "Makadi Bay": {
+  "nachbarn": [
+   "Hurghada",
+   "Sahl Hasheesh",
+   "Soma Bay"
+  ],
+  "seite": "/makadi-bay-ausfluege.html",
+  "sprachen": {
+   "de": "/makadi-bay-ausfluege.html",
+   "en": "/en/makadi-bay-trips.html",
+   "fr": "/fr/excursions-makadi-bay.html",
+   "ro": "/ro/excursii-din-makadi-bay.html"
+  },
+  "touren": [
+   "2-stunden-quadtour.html",
+   "delfin-tour.html",
+   "glasbodenboot-hurghada.html",
+   "luxor-ausflug-tal-der-koenige-karnak.html",
+   "mahmya-insel-hurghada.html",
+   "orange-bay-hurghada.html",
+   "pyramidenausflug.html",
+   "quad-ausflug-hurghada24.html",
+   "quad-ausflug-makadi-bay-vormittag-wueste.html",
+   "quad-ausflug.html",
+   "quad-makadi-nachmittag.html",
+   "quad-makadi-privat.html",
+   "quad-makadi-sonnenuntergang.html",
+   "um-dalfa-jeep-safari.html",
+   "wuestensafaris-hurghada.html"
+  ]
+ },
+ "Marsa Alam": {
+  "nachbarn": [
+   "Port Ghalib",
+   "El Quseir"
+  ],
+  "seite": "/marsa-alam-ausfluege.html",
+  "sprachen": {
+   "de": "/marsa-alam-ausfluege.html",
+   "en": "/en/marsa-alam-trips.html",
+   "ro": "/ro/excursii-din-marsa-alam.html"
+  },
+  "touren": [
+   "abu-dabbab-ab-marsa-alam.html",
+   "assuan-abu-simbel-marsa-alam.html",
+   "assuan-abu-simbel-zwei-tage-privat-marsa-alam.html",
+   "assuan-tagesausflug-marsa-alam.html",
+   "dendera-abydos-marsa-alam.html",
+   "dolphin-house-marsa-alam.html",
+   "drei-inseln-marsa-alam.html",
+   "drei-tage-assuan-abu-simbel-edfu-marsa-alam.html",
+   "drei-tage-assuan-luxor-dendera-marsa-alam.html",
+   "drei-tage-kairo-assuan-abu-simbel-luxor-marsa-alam.html",
+   "drei-tage-luxor-assuan-abu-simbel-marsa-alam.html",
+   "edfu-kom-ombo-marsa-alam.html",
+   "el-quseir-stadtrundfahrt-marsa-alam.html",
+   "halb-u-boot-marsa-alam.html",
+   "hamata-inseln-marsa-alam.html",
+   "hochseeangeln-marsa-alam.html",
+   "jeep-safari-marsa-alam.html",
+   "kairo-assuan-abu-simbel-zwei-tage-marsa-alam.html",
+   "kairo-drei-tage-marsa-alam.html",
+   "kairo-tagesausflug-marsa-alam.html",
+   "kamelritt-marsa-alam.html",
+   "kombi-wuestentour-marsa-alam.html",
+   "luxor-assuan-abu-simbel-zwei-tage-marsa-alam.html",
+   "luxor-kairo-zwei-tage-marsa-alam.html",
+   "luxor-tagesausflug-marsa-alam.html",
+   "luxor-westufer-zwei-tage-marsa-alam.html",
+   "luxor-zwei-tage-heissluftballon-marsa-alam.html",
+   "marsa-mubarak-marsa-shoona-marsa-alam.html",
+   "nefertari-seascope-marsa-alam.html",
+   "nilkreuzfahrt-2-tage-mit-abu-simbel-marsa-alam.html",
+   "nilkreuzfahrt-3-naechte-marsa-alam.html",
+   "nilkreuzfahrt-vier-naechte-marsa-alam.html",
+   "padi-open-water-marsa-alam.html",
+   "quad-safari-marsa-alam.html",
+   "sataya-delfinriff-marsa-alam.html",
+   "sataya-uebernachtung-marsa-alam.html",
+   "sharm-el-luli-marsa-alam.html",
+   "sharm-el-luli-wadi-el-qulaan-marsa-alam.html",
+   "sunset-quad-safari-marsa-alam.html",
+   "vier-tage-luxor-dendera-abydos-marsa-alam.html",
+   "wadi-el-gemal-marsa-alam.html",
+   "wadi-el-gemal-privat-marsa-alam.html",
+   "wuestensafaris-hurghada.html",
+   "zwei-tage-kairo-marsa-alam-mit-flug.html",
+   "zwei-tage-luxor-marsa-alam.html"
+  ]
+ },
+ "Port Ghalib": {
+  "nachbarn": [
+   "El Quseir",
+   "Marsa Alam"
+  ],
+  "seite": "/port-ghalib-ausfluege.html",
+  "sprachen": {
+   "de": "/port-ghalib-ausfluege.html",
+   "en": "/en/port-ghalib-trips.html"
+  },
+  "touren": [
+   "nilkreuzfahrt-2-tage-mit-abu-simbel-marsa-alam.html",
+   "sataya-delfinriff-marsa-alam.html"
+  ]
+ },
+ "Safaga": {
+  "nachbarn": [
+   "Soma Bay",
+   "El Quseir"
+  ],
+  "seite": "/safaga-ausfluege.html",
+  "sprachen": {
+   "de": "/safaga-ausfluege.html",
+   "en": "/en/safaga-trips.html",
+   "ro": "/ro/excursii-din-safaga.html"
+  },
+  "touren": [
+   "pferde-reiten-hurghada.html",
+   "private-speedboot-4-stunden-hurghada.html",
+   "private-speedboot-inselhopping-hurghada.html",
+   "safaga-hafen-luxor-tagesausflug.html",
+   "safaga-hafen-luxor-zwei-tage.html",
+   "safaga-hafen-reiten-strand.html",
+   "safaga-hafen-schnorcheln-orange-bay.html",
+   "speedboot-tour-hurghada.html"
+  ]
+ },
+ "Sahl Hasheesh": {
+  "nachbarn": [
+   "Hurghada",
+   "Makadi Bay",
+   "Soma Bay"
+  ],
+  "seite": "/sahl-hasheesh-ausfluege.html",
+  "sprachen": {
+   "de": "/sahl-hasheesh-ausfluege.html",
+   "en": "/en/sahl-hasheesh-trips.html",
+   "fr": "/fr/excursions-sahl-hasheesh.html",
+   "ro": "/ro/excursii-din-sahl-hasheesh.html"
+  },
+  "touren": [
+   "2-stunden-quadtour.html",
+   "delfin-tour.html",
+   "dendera-tempel-hurghada.html",
+   "glasbodenboot-hurghada.html",
+   "luxor-ausflug-tal-der-koenige-karnak.html",
+   "orange-bay-hurghada.html",
+   "padi-open-water-hurghada.html",
+   "paradise-island-hurghada.html",
+   "pferde-reiten-hurghada.html",
+   "pyramidenausflug.html",
+   "quad-ausflug-makadi-bay-vormittag-wueste.html",
+   "um-dalfa-jeep-safari.html",
+   "wuestensafaris-hurghada.html"
+  ]
+ },
+ "Soma Bay": {
+  "nachbarn": [
+   "Hurghada",
+   "Safaga",
+   "Sahl Hasheesh"
+  ],
+  "seite": "/soma-bay-ausfluege.html",
+  "sprachen": {
+   "de": "/soma-bay-ausfluege.html",
+   "en": "/en/soma-bay-trips.html",
+   "fr": "/fr/excursions-soma-bay.html",
+   "ro": "/ro/excursii-din-soma-bay.html"
+  },
+  "touren": [
+   "2-stunden-quadtour.html",
+   "delfin-tour.html",
+   "glasbodenboot-hurghada.html",
+   "luxor-ausflug-tal-der-koenige-karnak.html",
+   "orange-bay-hurghada.html",
+   "pferde-reiten-hurghada.html",
+   "pyramidenausflug.html",
+   "quad-ausflug-makadi-bay-vormittag-wueste.html",
+   "wuestensafaris-hurghada.html"
+  ]
+ }
+}
