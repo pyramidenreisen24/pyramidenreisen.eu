@@ -49,7 +49,7 @@ out.append('<h1>Welcher Ausflug ab Hurghada passt zu mir?</h1>')
 out.append('<p style="font-size:1.05rem;margin:0 0 10px">Abholung in Hurghada, El Gouna, Makadi Bay, Sahl Hasheesh, Soma Bay und Safaga. Diese Seite hilft bei der Entscheidung – die vollständige Liste mit Preis und Dauer steht auf <a href="/touren-hurghada.html">allen Touren ab Hurghada</a>.</p>')
 out.append('''<div class="card">
 <p>Hurghada ist unser Ausgangspunkt: Von hier fahren wir die Inseln im Roten Meer an, die Wüste hinter der Stadt, und die langen Tagestouren nach Kairo und Luxor. Abgeholt wird am Hotel, und zwar nicht nur in Hurghada selbst, sondern auch in El Gouna, Makadi Bay, Sahl Hasheesh, Soma Bay und Safaga. Bezahlt wird erst vor Ort, nach der Tour.</p>
-<p>Diese Seite ist der Überblick: alle Touren, nach Thema gruppiert, mit Preis und einem Satz dazu, was Sie erwartet. Was auf einer Tour genau enthalten ist, steht auf der jeweiligen Tourseite – dort steht auch, was nicht im Preis steckt.</p>
+<p>Diese Seite hilft bei der Entscheidung: welche Art von Ausflug zu Ihnen passt, was sie kostet, wie lange Sie unterwegs sind und was Sie mitnehmen sollten. Die vollständige Liste aller Touren mit Preis und Dauer steht auf einer eigenen Seite; hier führen die sechs Gruppen dorthin, und was auf einer Tour enthalten ist, steht auf ihrer Tourseite.</p>
 <p>Gebucht wird über WhatsApp: Sie schreiben uns Termin, Personenzahl und Hotel, wir bestätigen Abholzeit und Preis. Eine Anzahlung verlangen wir nicht.</p>
 </div>''')
 
