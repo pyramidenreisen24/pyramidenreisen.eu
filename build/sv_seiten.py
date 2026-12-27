@@ -79,7 +79,7 @@ out.append('<p style="font-size:1.05rem;margin:0 0 10px">Marsa Alam ligger söde
 out.append('''<div class="card">
 <h2>Vad som går från Marsa Alam</h2>
 <p>Abu Dabbab, den grunda viken med sjögräsängarna, ligger söder om Marsa Alam. Härifrån är resan betydligt kortare än från Hurghada, och priset lägre. Skriv vilket hotell du bor på, så säger vi priset innan bokning.</p>
-<p>Utflykterna från Marsa Alam drivs av vår partner på plats, som står för båt, förare och guide; bokningen går via oss. Det som utgår från Hurghada står på turernas egna sidor. Bor du i Marsa Alam, skriv till oss ändå: vi säger vad som går härifrån och vad som inte gör det.</p>
+<p>Utflykterna från Marsa Alam startar på plats, inte med transfer från Hurghada. Vid bokning säger vi vilka hotell vi hämtar på och vilken tid. Det som utgår från Hurghada står på turernas egna sidor. Bor du i Marsa Alam, skriv till oss ändå: vi säger vad som går härifrån och vad som inte gör det.</p>
 </div>''')
 out.append('''<div class="card">
 <h2>Restider: hur länge transfern tar</h2>
