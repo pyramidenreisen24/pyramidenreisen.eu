@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Excursii din Safaga</title>
+
+<meta name="description" content="Excursii din Safaga: ce pornește de la hotelurile din Safaga, cu prețuri și preluare de la hotel.">
+
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+<meta property="og:title" content="Excursii din Safaga">
+<meta property="og:description" content="Excursii din Safaga: ce pornește de la hotelurile din Safaga, cu prețuri și preluare de la hotel.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pyramiden Reisen EU">
+<meta property="og:url" content="https://pyramidenreisen.eu/ro/excursii-din-safaga.html">
+<meta property="og:locale" content="ro_RO">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Excursii din Safaga">
+<meta name="twitter:description" content="Excursii din Safaga: ce pornește de la hotelurile din Safaga, cu prețuri și preluare de la hotel.">
+<meta name="twitter:image" content="https://pyramidenreisen.eu/images/safaga-ausfluege/hero.jpg">
+<meta name="twitter:image:alt" content="Blick über Safaga mit den Bergen des Roten Meeres im Hintergrund">
+<meta property="og:image" content="https://pyramidenreisen.eu/images/safaga-ausfluege/hero.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="480">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Blick über Safaga mit den Bergen des Roten Meeres im Hintergrund">
+
+<style>
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f4fbff;
+ color:#222;
+ line-height:1.7;
+}
+
+.breadcrumbs{
+ font-size:13px;
+ color:#5a7a8c;
+ padding:14px 0 0;
+}
+
+.breadcrumbs ol{
+ list-style:none;
+ margin:0;
+ padding:0;
+ display:flex;
+ flex-wrap:wrap;
+ gap:6px;
+}
+
+.breadcrumbs li+li::before{
+ content:"›";
+ margin-right:6px;
+ color:#9db4c2;
+}
+
+.topbar{
+ background:#ffb703;
+ text-align:center;
+ padding:12px;
+ font-weight:bold;
+}
+
+.container{
+ max-width:900px;
+ margin:auto;
+ padding:20px;
+}
+
+h1{
+ text-align:center;
+ color:#023e8a;
+ font-size:32px;
+ line-height:1.3;
+}
+
+h2{
+ color:#0077b6;
+ margin-top:0;
+}
+
+h3{
+ color:#023e8a;
+ margin-bottom:4px;
+}
+
+.card{
+ background:#fff;
+ padding:20px;
+ margin-top:18px;
+ border-radius:12px;
+ box-shadow:0 3px 10px rgba(0,0,0,0.08);
+}
+
+a{
+ color:#0077b6;
+ text-decoration:none;
+}
+
+a:hover{
+ text-decoration:underline;
+}
+
+.button{
+ display:inline-block;
+ margin-top:15px;
+ padding:12px 18px;
+ background:#ffb703;
+ color:#000;
+ font-weight:bold;
+ border-radius:8px;
+}
+
+.button:hover{
+ background:#faa307;
+ text-decoration:none;
+}
+
+ul{
+ padding-left:18px;
+}
+
+ul.clean{
+ list-style:none;
+ padding-left:0;
+}
+
+li{
+ margin-bottom:6px;
+}
+
+/* HERO */
+
+.hero img{
+ width:100%;
+ height:340px;
+ object-fit:cover;
+ object-position:center 50%;
+ display:block;
+ border-radius:12px;
+}
+
+.facts{
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:10px;
+ margin-top:16px;
+ text-align:center;
+}
+
+.fact{
+ background:#e8f4fb;
+ border-radius:10px;
+ padding:10px 8px;
+ font-size:14px;
+ line-height:1.35;
+}
+
+.fact b{
+ display:block;
+ color:#023e8a;
+ font-size:16px;
+}
+
+.cta-box{
+ text-align:center;
+ margin-top:16px;
+}
+
+.cta-wa{
+ display:inline-block;
+ background:#25D366;
+ color:#fff;
+ font-weight:bold;
+ padding:15px 26px;
+ border-radius:10px;
+ font-size:17px;
+}
+
+.cta-wa:hover{
+ background:#1ebe5a;
+ text-decoration:none;
+}
+
+.cta-mail{
+ display:inline-block;
+ margin-top:10px;
+ color:#0077b6;
+ font-size:15px;
+}
+
+/* PREIS */
+
+.price-box{
+ text-align:center;
+ background:#e8f9f1;
+ color:#0a7f5a;
+ border-radius:10px;
+ padding:16px;
+ font-weight:bold;
+ font-size:18px;
+}
+
+.price-box span{
+ font-size:26px;
+ color:#023e8a;
+}
+
+/* GALERIE */
+
+.gallery{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:12px;
+ margin-top:16px;
+}
+
+.gallery figure{
+ margin:0;
+}
+
+.gallery img{
+ width:100%;
+ aspect-ratio:4/3;
+ object-fit:cover;
+ height:auto;
+ display:block;
+ border-radius:10px;
+}
+
+.gallery.single{
+ grid-template-columns:1fr;
+}
+
+.gallery figcaption{
+ font-size:13px;
+ color:#555;
+ padding-top:6px;
+}
+
+/* FAQ */
+
+.faq p{
+ margin:0 0 16px;
+}
+
+/* WHATSAPP BUTTON */
+
+.whatsapp-button{
+ position:fixed;
+ right:20px;
+ bottom:25px;
+ width:62px;
+ height:62px;
+ background:#25D366;
+ border-radius:50%;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ z-index:9999;
+ box-shadow:0 4px 15px rgba(0,0,0,0.3);
+ transition:transform 0.3s ease;
+ animation:whatsappFloat 2.2s infinite ease-in-out;
+}
+
+.whatsapp-button:hover{
+ transform:scale(1.12);
+ text-decoration:none;
+}
+
+.whatsapp-button svg{
+ width:34px;
+ height:34px;
+ fill:#fff;
+}
+
+@keyframes whatsappFloat{
+ 0%,100%{transform:translateY(0);}
+ 50%{transform:translateY(-7px);}
+}
+
+.whatsapp-button::after{
+ content:"";
+ position:absolute;
+ width:100%;
+ height:100%;
+ border-radius:50%;
+ border:3px solid #25D366;
+ animation:whatsappPulse 2s infinite;
+ box-sizing:border-box;
+}
+
+@keyframes whatsappPulse{
+ 0%{transform:scale(1);opacity:.7;}
+ 70%{transform:scale(1.35);opacity:0;}
+ 100%{transform:scale(1.35);opacity:0;}
+}
+
+/* FOOTER */
+
+footer{
+ text-align:center;
+ padding:25px 15px;
+ background:#023e8a;
+ color:white;
+ margin-top:20px;
+ font-size:14px;
+}
+
+footer .links{
+ margin-top:10px;
+ font-size:12px;
+ opacity:.75;
+}
+
+footer a{
+ color:white;
+}
+
+/* Mobile */
+@media(max-width:600px){
+
+ .container{
+ padding:15px;
+ }
+
+ h1{
+ font-size:25px;
+ }
+
+ .facts{
+ grid-template-columns:repeat(2,1fr);
+ }
+
+ .hero img{
+ height:240px;
+ }
+
+ .gallery{
+ grid-template-columns:1fr;
+ }
+
+ .whatsapp-button{
+ width:58px;
+ height:58px;
+ right:15px;
+ bottom:20px;
+ }
+
+ .whatsapp-button svg{
+ width:31px;
+ height:31px;
+ }
+}
+.hero picture,.gallery picture{display:block}
+@media(max-width:600px){
+ .whatsapp-button{right:12px;bottom:12px;width:50px;height:50px;box-shadow:0 3px 10px rgba(0,0,0,0.25)}
+ .whatsapp-button svg{width:26px;height:26px}
+ body{padding-bottom:78px}
+}
+
+/* CATEGORY NAV */
+
+</style>
+
+<link rel="stylesheet" href="/brand.css?v=20261227-trust5">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/icons/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/icons/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/icons/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#023e8a">
+<style>
+/* tr-layout-v1 */
+.container > .card:not(.hero), .wrap > .card:not(.hero){background:transparent;box-shadow:none;border-radius:0;border-top:1px solid #e3ecf5;padding:44px 0;margin:0}
+.container > .card.hero + .card{border-top:0;padding-top:34px}
+.card:not(.hero) h2{font-size:1.4rem;line-height:1.3;color:#023e8a;margin:0 0 14px;letter-spacing:-.01em}
+.card:not(.hero) h3{font-size:1rem;color:#023e8a;margin:22px 0 8px}
+.card:not(.hero) p{font-size:1rem;line-height:1.75;color:#24384a;max-width:68ch}
+.card:not(.hero) ul.clean{display:grid;grid-template-columns:1fr 1fr;gap:10px 30px;list-style:none;padding:0;margin:18px 0 0}
+.card:not(.hero) ul.clean li{position:relative;padding-left:30px;font-size:.98rem;line-height:1.55;color:#24384a}
+.card:not(.hero) ul.clean li::before{content:"\2713";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:#e6f7ee;color:#1a9e57;font-size:.78rem;font-weight:700;display:grid;place-items:center}
+.card:not(.hero) ol{counter-reset:st;list-style:none;padding:0;margin:20px 0 0}
+.card:not(.hero) ol li{counter-increment:st;position:relative;padding:0 0 22px 44px;font-size:1rem;line-height:1.6;color:#24384a}
+.card:not(.hero) ol li::before{content:counter(st);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:#eaf6fb;color:#0077b6;font-weight:700;display:grid;place-items:center;font-size:.9rem}
+.card:not(.hero) ol li::after{content:"";position:absolute;left:13px;top:32px;bottom:4px;width:2px;background:#e3ecf5}
+.card:not(.hero) ol li:last-child::after{display:none}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.gallery figure{margin:0}
+.gallery img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block}
+.gallery figcaption{font-size:.82rem;color:#5a7a8c;margin-top:8px;line-height:1.45}
+.card.faq details{border-top:1px solid #e3ecf5;padding:0}
+.card.faq details:last-of-type{border-bottom:1px solid #e3ecf5}
+.card.faq summary{list-style:none;cursor:pointer;padding:18px 34px 18px 0;position:relative;font-weight:700;color:#023e8a;font-size:1rem}
+.card.faq summary::-webkit-details-marker{display:none}
+.card.faq summary::after{content:"+";position:absolute;right:6px;top:15px;font-size:1.3rem;font-weight:400;color:#0077b6}
+.card.faq details[open] summary::after{content:"\2212"}
+.card.faq p{padding:0 34px 18px 0;margin:0}
+@media(max-width:760px){
+ .container > .card:not(.hero), .wrap > .card:not(.hero){padding:32px 0}
+ .card:not(.hero) h2{font-size:1.25rem}
+ .card:not(.hero) ul.clean{grid-template-columns:1fr}
+ .gallery{grid-template-columns:1fr 1fr}
+}
+</style>
+<style>
+/* hub-cards */
+.tour-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:22px}
+.tour-card{display:flex;flex-direction:column;border:1px solid #e3ecf5;border-radius:14px;overflow:hidden;text-decoration:none;background:#fff}
+.tour-card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
+.tour-card-b{padding:14px 16px 16px}
+.tour-card-b h3{margin:0 0 6px;font-size:1.02rem;color:#023e8a}
+.tour-card-b span{font-size:.9rem;color:#3c5b70}
+.tour-card-b b{display:block;margin-top:8px;color:#0b3a5a}
+.tour-list{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:10px 30px}
+.tour-list li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #eaf1f7;padding:8px 0}
+.tour-list a{color:#0077b6;text-decoration:none;font-weight:600}
+.tour-list span{color:#0b3a5a;font-weight:700;white-space:nowrap}
+@media(max-width:900px){.tour-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.tour-grid{grid-template-columns:1fr}.tour-list{grid-template-columns:1fr}}
+</style>
+<!-- Google Analytics 4 (G-KTVJSBFE71), consent mode v2: no analytics storage until the visitor accepts -->
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',functionality_storage:'granted',security_storage:'granted',wait_for_update:500});
+(function(){function trLoadGA(){if(window.__trGaLoaded)return;window.__trGaLoaded=1;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-KTVJSBFE71';document.head.appendChild(s);gtag('js',new Date());gtag('config','G-KTVJSBFE71');}
+window.trLoadAnalytics=trLoadGA;
+window.addEventListener('tr-consent-granted',trLoadGA);
+var granted=false;try{granted=localStorage.getItem('tr_consent_v1')==='granted';}catch(e){}
+if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}})();
+</script>
+<script src="/assets/consent.js?v=20261227a" defer></script>
+<link rel="alternate" hreflang="de" href="https://pyramidenreisen.eu/safaga-ausfluege.html">
+<link rel="alternate" hreflang="ro" href="https://pyramidenreisen.eu/ro/excursii-din-safaga.html">
+<link rel="alternate" hreflang="en" href="https://pyramidenreisen.eu/en/safaga-trips.html">
+<link rel="alternate" hreflang="x-default" href="https://pyramidenreisen.eu/safaga-ausfluege.html">
+<link rel="canonical" href="https://pyramidenreisen.eu/ro/excursii-din-safaga.html">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Excursii din Safaga",
+   "item": "https://pyramidenreisen.eu/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Toate excursiile",
+   "item": "https://pyramidenreisen.eu/touren-hurghada.html"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Excursii din Safaga",
+   "item": "https://pyramidenreisen.eu/safaga-ausfluege.html"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "@id": "https://pyramidenreisen.eu/safaga-ausfluege.html#faq",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Pot rezerva din Safaga ca pasager de croazieră?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Da. Vă întâmpinăm în portul Safaga și planificăm ziua după orele de staționare ale vaporului. Excursiile de la port sunt în listă."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Cine mă preia în Safaga?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Vă preluăm de la hotel în Safaga. Transferul este inclus la toate excursiile de pe această pagină. Spuneți-ne hotelul la cerere."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Cât costă o excursie din Safaga?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Das private Speedboot de la 24 € pro Person, Dauer nach Wunsch, das Inselhopping de la 323 € pe barcă für acht Stunden, Reiten de la 24 € pro Person, der Transfer de la aeroport ab 15 € pro Person. Bezahlt wird erst vor Ort."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Există transfer de la aeroport la Safaga?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Ja. Der private Transfer vom Flughafen Hurghada zu den Hotels in Safaga kostet ab 15 € pro Person."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Pot merge din Safaga la insule?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Da, cu barca rapidă privată. Barca este a dumneavoastră și a grupului, căpitanul merge pe traseul pe care îl alegeți."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Ce este cu El Quseir, Port Ghalib și Marsa Alam?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Pentru aceste destinații spunem prețul la cerere. Spuneți-ne destinația și numărul de persoane, apoi primiți prețul."
+   }
+  }
+ ]
+}
+</script>
+<style>@media(max-width:640px){.whatsapp-button{display:none}}</style>
+</head>
+<body>
+
+<div class="tr-brandbar"><a class="tr-brandbar-in" href="/"><img class="tr-brandbar-logo" src="/images/brand/tuennes-reisen-lockup.svg" alt="Tünnes Reisen by Pyramiden Reisen EU" width="414" height="120" loading="eager"><span class="tr-brandbar-text"><span class="tr-brandbar-tag">Personal. Transparent. Fără avans. Transfer de la hotel inclus.</span></span></a></div>
+
+<nav class="tr-nav"><input type="checkbox" id="tr-navtoggle" class="tr-navtoggle"><label for="tr-navtoggle" class="tr-navburger">Meniu</label><div class="tr-nav-in"><a href="/ro/insule-si-excursii-cu-barca.html">Excursii cu barca și insule</a><a href="/ro/safari-in-desert-hurghada.html">Safari în deșert</a><a href="/ro/cultura-si-istorie-hurghada.html">Cultură și istorie</a><a href="/ro/scufundari-si-padi-hurghada.html">Scufundări și PADI</a><a href="/ro/excursii-din-marsa-alam.html">Marsa Alam</a><a href="/ro/croaziere-pe-nil-hurghada.html">Croaziere pe Nil</a><a href="/ro/">Toate excursiile</a><a href="/ro/eclipsa-solara-2027-luxor.html">Eclipsa 2027</a></div></nav>
+
+<main class="container">
+
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+<ol><li><a href="/">Acasă</a></li><li>Toate excursiile</li><li aria-current="page">Excursii din Safaga</li></ol>
+</nav>
+
+<h1>Excursii din Safaga</h1>
+
+
+<div class="trust-badges" style="display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 2px"><span style="display:inline-flex;align-items:center;gap:6px;background:#eef7f1;border:1px solid #cfe6d8;border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600;color:#0b3a5a">&#10003; Licențiat oficial</span><span style="display:inline-flex;align-items:center;gap:6px;background:#eef7f1;border:1px solid #cfe6d8;border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600;color:#0b3a5a">Plata la fața locului</span><span style="display:inline-flex;align-items:center;gap:6px;background:#eef7f1;border:1px solid #cfe6d8;border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600;color:#0b3a5a">Preluare la port inclusă</span><span style="display:inline-flex;align-items:center;gap:6px;background:#eef7f1;border:1px solid #cfe6d8;border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600;color:#0b3a5a">Asistență în limba română</span></div>
+<p class="value-line" style="margin:10px 0 12px;font-weight:600;color:#0b3a5a">Ce rezervați aici este ce primiți: preluare inclusă, asistență în limba română, plata la fața locului după excursie.</p><div class="card hero">
+<picture><source srcset="/images/safaga-ausfluege/hero-480.webp 480w, /images/safaga-ausfluege/hero-720.webp 720w, /images/safaga-ausfluege/hero-960.webp 960w, /images/safaga-ausfluege/hero.webp 1200w" type="image/webp" sizes="100vw"><img srcset="/images/safaga-ausfluege/hero-480.webp 480w, /images/safaga-ausfluege/hero-720.webp 720w, /images/safaga-ausfluege/hero-960.webp 960w, /images/safaga-ausfluege/hero.webp 1200w" sizes="100vw" src="/images/safaga-ausfluege/hero.webp" width="1200" height="480" fetchpriority="high" decoding="async" alt="Blick über Safaga mit den Bergen des Roten Meeres im Hintergrund" loading="lazy"></picture>
+<div class="facts"><div class="fact"><b>de la 24 €</b>de persoană</div><div class="fact"><b>2–8 h</b>în funcție de excursie</div><div class="fact"><b>Hotel</b>Preluare din Safaga</div><div class="fact"><b>Fără avans</b>Plata la fața locului</div></div>
+<div class="cta-box"><p class="tr-trust-lead">Din februarie 2010 pentru oaspeții de pe Marea Roșie</p><ul class="tr-trust"><li>Licență de turism nr. 2466</li><li>Echipă de 20 de persoane</li><li>Peste 9.000 de oaspeți</li><li>8 limbi</li><li>Plata la fața locului, fără avans</li><li>Preluare de la hotel inclusă</li></ul><p class="tr-trust-note">Asistență în limba română, limba se confirmă la rezervare.</p><a class="cta-wa" href="https://wa.me/201281758065?text=Bun%C4%83%2C%20am%20o%20%C3%AEntrebare%20despre%20o%20excursie." target="_blank" rel="noopener noreferrer"><img class="btn-wa-ico" src="/icons/whatsapp-btn.svg" alt="" width="18" height="18">Solicitați fără obligații</a></div>
+</div><div class="card familie">
+<h2>Grupuri și familii</h2>
+<p>Pentru grupuri mai mari și familii calculăm un preț de grup. Spuneți-ne la cerere câte persoane vin, apoi vă spunem prețul pentru grupul dumneavoastră.</p>
+</div>
+<style>
+.familie .fam-ladder{list-style:none;padding:0;margin:14px 0 10px;display:grid;gap:0;max-width:460px}
+.familie .fam-ladder li{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid #e3ecf5;padding:8px 0;font-size:.98rem;color:#12324f}
+.familie .fam-ladder b{color:#0b3a5a;white-space:nowrap}
+.familie p.fam-more{font-size:.92rem;color:#4a6b88;margin:6px 0 0}
+</style>
+
+<div class="card">
+<h2>Safaga: ce se poate de aici</h2>
+<p>Safaga este la sud de Hurghada, cam la jumătatea drumului spre Marsa Alam. Bărcile noastre rapide vă preiau de la hotel în Safaga; drumul până la Hurghada la barcă face parte din transfer și este inclus în preț.</p>
+<p>Mult ce pornește din Hurghada este, din Safaga, un drum mai lung. De aceea pe această pagină sunt doar excursiile care dau Safaga ca loc de preluare: bărcile rapide private, călăria și transferul de la aeroport. Plata se face la fața locului, după excursie.</p>
+</div>
+
+<div class="card">
+<h2>Excursii din Safaga</h2>
+<ul class="tour-list"><li><a href="/ro/excursie-privata-insule-barca-rapida-hurghada.html">Barcă rapidă privată, insule</a><span>de la 323 € pe barcă</span></li><li><a href="/ro/barca-rapida-privata-4-ore-hurghada.html">Excursie privată de snorkeling Orange Bay</a><span>de la 171 € pe barcă</span></li><li><a href="/ro/tur-cu-barca-rapida-hurghada.html">Excursie cu barca rapidă din Hurghada</a><span>de la 24 € de persoană</span></li><li><a href="/ro/excursie-calarie-hurghada.html">Călărie pe plajă</a><span>de la 24 € de persoană</span></li><li><a href="/ro/transfer-hurghada.html">Transfer de la aeroport</a><span>de la 14 € de persoană</span></li></ul>
+</div>
+
+<div class="card">
+<h2>Croazieră: excursii de la portul Safaga</h2>
+<p>Cine stă cu vaporul în Safaga nu are nevoie de transfer de la hotel: vă întâmpinăm în port. Luxor este de aici mai aproape decât de orice alt port de la Marea Roșie, iar pentru escale mai scurte sunt călăria pe plajă sau o zi pe apă.</p>
+<ul class="tour-list"><li>Luxor într-o zi din portul Safaga<span>de la 76 € de persoană</span></li><li>Luxor în două zile din portul Safaga<span>de la 128 € de persoană</span></li><li>Călărie pe plajă din portul Safaga<span>de la 24 € de persoană</span></li><li>Snorkeling din portul Safaga, barcă rapidă privată<span>de la 24 € de persoană</span></li></ul>
+</div>
+
+<div class="card">
+<h2>Cum decurge ziua din Safaga</h2>
+<p>Cele trei excursii cu barca rapidă dau Safaga ca loc de preluare; transferul este inclus în preț. Sunteți preluați de la hotel.</p>
+<p>La călărie, transferul de la hotelul din Safaga este inclus în preț. Transferul privat de la aeroport costă de la 14 € de persoană.</p>
+<p>Pentru El Quseir, Port Ghalib și Marsa Alam spunem prețul la cerere: <a href="/ro/transfer-hurghada.html">Transfer Hurghada</a>.</p>
+</div>
+
+<div class="card">
+<h2>Plata</h2>
+<p>Plata se face la fața locului, după excursie.</p>
+</div>
+<div class="card faq"><h2>Întrebări frecvente</h2><details><summary>Pot rezerva din Safaga ca pasager de croazieră?</summary><p>Da. Vă întâmpinăm în portul Safaga și planificăm ziua după orele de staționare ale vaporului. Excursiile de la port sunt în listă.</p></details><details><summary>Cine mă preia în Safaga?</summary><p>Vă preluăm de la hotel în Safaga. Transferul este inclus la toate excursiile de pe această pagină. Spuneți-ne hotelul la cerere.</p></details><details><summary>Cât costă o excursie din Safaga?</summary><p>Barca rapidă privată de la 24 € de persoană, cu durata după dorință, turul insulelor de la 323 € pe barcă pentru opt ore, iar restul excursiilor au prețul de pe paginile lor.</p></details><details><summary>Există transfer de la aeroport la Safaga?</summary><p>Da. Transferul privat de la aeroportul Hurghada la hotelurile din Safaga costă de la 14 € de persoană.</p></details><details><summary>Pot merge din Safaga la insule?</summary><p>Da, cu barca rapidă privată. Barca este a dumneavoastră și a grupului, căpitanul merge pe traseul pe care îl alegeți.</p></details><details><summary>Ce este cu El Quseir, Port Ghalib și Marsa Alam?</summary><p>Pentru aceste destinații spunem prețul la cerere. Spuneți-ne destinația și numărul de persoane, apoi primiți prețul.</p></details></div>
+<div class="card">
+<h2>De citit înainte de rezervare</h2>
+<ul class="clean"><li><a href="/ro/transfer-hurghada.html">Transfer aeroportul Hurghada</a></li><li><a href="/ro/tur-cu-barca-rapida-hurghada.html">Barcă rapidă Hurghada: traseu și prețuri</a></li><li><a href="/ro/insule-si-excursii-cu-barca.html">Excursiile cu barca și insulele, în comparație</a></li></ul>
+</div>
+</main>
+
+<footer class="tr-footer">
+<p>Sheraton Street, Hurghada&nbsp;· Licență de turism nr. 2466</p>
+<p class="tr-flinks"><span class="legal-note">Textele juridice sunt în germană și engleză.</span><br>Date legale (Impressum) Anulare Confidențialitate <span class="tr-langs"><a href="/" hreflang="de" lang="de">Deutsch</a> <a href="/en/" hreflang="en" lang="en">English</a> <a href="/fr/" hreflang="fr" lang="fr">Français</a> <a href="/ro/" hreflang="ro" lang="ro">Română</a> <a href="/hu/" hreflang="hu" lang="hu">Magyar</a> <a href="/nl/" hreflang="nl" lang="nl">Nederlands</a> <a href="/sv/" hreflang="sv" lang="sv">Svenska</a> <a href="/pl/" hreflang="pl" lang="pl">Polski</a></span> <span class="tr-footer-social"><a class="tr-social tr-social-youtube" href="https://www.youtube.com/@Hurghada.Marsa.Alam.Touren" target="_blank" rel="noopener me" aria-label="YouTube"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="5" width="20" height="14" rx="4" fill="#f22d39"/><path d="m10 8.5 6 3.5-6 3.5z" fill="#fff"/></svg></a><a class="tr-social tr-social-facebook" href="https://www.facebook.com/Hurghada.Marsa.Alam.Touren" target="_blank" rel="noopener me" aria-label="Facebook"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.42c0-3.03 1.79-4.7 4.53-4.7 1.31 0 2.69.24 2.69.24v2.97h-1.52c-1.49 0-1.95.93-1.95 1.88v2.26h3.32l-.53 3.49h-2.79V24C19.61 23.1 24 18.1 24 12.07Z"/></svg></a><a class="tr-social tr-social-instagram" href="https://www.instagram.com/hurghada_marsa_alam_touren" target="_blank" rel="noopener me" aria-label="Instagram"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".9" fill="currentColor" stroke="none"/></svg></a></span> <a href="https://www.auswaertiges-amt.de" target="_blank" rel="noopener noreferrer">Ministerul de Externe</a> <a href="https://visa2egypt.gov.eg/eVisa/Home" target="_blank" rel="noopener noreferrer">Viză</a></p>
+</footer>
+</body>
+</html>
