@@ -3,20 +3,21 @@
 Sprachen und Dateien kommen aus der Alternate-Liste der deutschen Seite selbst."""
 import re, sys
 de, hu_url = sys.argv[1], sys.argv[2]
+LANG = sys.argv[3] if len(sys.argv) > 3 else "hu"
 s = open(de, encoding='utf-8').read()
 urls = re.findall(r'<link rel="alternate" hreflang="([a-z-]+)" href="([^"]+)">', s)
-line = '<link rel="alternate" hreflang="hu" href="%s">' % hu_url
+line = '<link rel="alternate" hreflang="%s" href="%s">' % (LANG, hu_url)
 seen = 0
 for lang, u in urls:
-    if lang in ('hu', 'x-default'):
+    if lang in (LANG, 'x-default'):
         continue
     path = u.replace('https://pyramidenreisen.eu/', '') or 'index.html'
     try:
         t = open(path, encoding='utf-8').read()
     except FileNotFoundError:
         print("  !! fehlt:", path); continue
-    if re.search(r'<link rel="alternate" hreflang="hu" href=', t):
-        t2 = re.sub(r'<link rel="alternate" hreflang="hu" href="[^"]*">', line, t)
+    if re.search(r'<link rel="alternate" hreflang="%s" href=' % LANG, t):
+        t2 = re.sub(r'<link rel="alternate" hreflang="%s" href="[^"]*">' % LANG, line, t)
     else:
         m = re.search(r'<link rel="alternate" hreflang="[a-z-]+" href="[^"]*">\n(?=<link rel="canonical")', t)
         if not m:
