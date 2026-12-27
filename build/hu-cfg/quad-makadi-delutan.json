@@ -21,7 +21,7 @@
   ],
   [
    "Sivatagi szafarik",
-   "https://pyramidenreisen.eu/hu/osszes-kirandulas.html"
+   "https://pyramidenreisen.eu/hu/wuestensafaris-hurgada.html"
   ],
   [
    "Quad Makadi délután",
@@ -90,6 +90,7 @@
  },
  "links": {
   "/bootstouren-inseln-hurghada.html": "/hu/osszes-kirandulas.html",
-  "/stornierung.html": "/hu/lemondas.html"
+  "/stornierung.html": "/hu/lemondas.html",
+  "/wuestensafaris-hurghada.html": "/hu/wuestensafaris-hurgada.html"
  }
 }
