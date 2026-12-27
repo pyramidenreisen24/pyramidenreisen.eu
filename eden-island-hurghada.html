@@ -574,6 +574,7 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 </script>
 <script src="/assets/consent.js?v=20261227a" defer></script>
 <style>@media(max-width:640px){.whatsapp-button{display:none}}</style>
+<link rel="stylesheet" href="/assets/trip-map.css?v=20261227a">
 </head>
 
 <body>
@@ -745,6 +746,26 @@ function trAnfrage(f){
 </ol>
 
 </div>
+<!-- tr-map:start -->
+<div class="card tripmap" id="route">
+<h2>Route: Giftun-Nationalpark und Eden Island</h2>
+<p>Die Fahrt geht durch den Nationalpark um Giftun herum zur Eden Island. Die Karte zeigt die Punkte der Tour. Die Linie führt am Ende zum Ausgangspunkt zurück.</p>
+<div class="tr-map" role="region" aria-label="Karte der Route" data-map="{&quot;stops&quot;:[{&quot;name&quot;:&quot;Hotelabholung in Hurghada&quot;,&quot;lat&quot;:27.22256,&quot;lon&quot;:33.83071},{&quot;name&quot;:&quot;Marina Hurghada&quot;,&quot;lat&quot;:27.22552,&quot;lon&quot;:33.84205,&quot;note&quot;:&quot;Ablegen&quot;},{&quot;name&quot;:&quot;Giftun-Nationalpark&quot;,&quot;lat&quot;:27.22383,&quot;lon&quot;:33.92694,&quot;note&quot;:&quot;Riff- und Schnorchelgebiet&quot;},{&quot;name&quot;:&quot;Eden Island&quot;,&quot;lat&quot;:27.18112,&quot;lon&quot;:33.95702,&quot;note&quot;:&quot;Strand mit Liegen und Buffet&quot;}],&quot;line&quot;:[[27.22256,33.83071],[27.22552,33.84205],[27.22383,33.92694],[27.18112,33.95702],[27.22256,33.83071]]}">
+<div class="tr-map-fallback">
+<p>Die Karte lädt erst auf Klick, weil sie Kartenkacheln von OpenStreetMap abruft. Bis dahin, und ohne JavaScript, stehen alle Stationen als Liste unter der Karte.</p>
+<button type="button" class="tr-map-load">Karte laden</button>
+</div>
+</div>
+<ol class="tr-map-stops">
+<li><b>Hotelabholung in Hurghada</b></li>
+<li><b>Marina Hurghada</b> <span>Ablegen</span></li>
+<li><b>Giftun-Nationalpark</b> <span>Riff- und Schnorchelgebiet</span></li>
+<li><b>Eden Island</b> <span>Strand mit Liegen und Buffet</span></li>
+</ol>
+<p class="tr-map-note">Schematische Route, keine exakte Boots- oder Fahrstrecke. Kartendaten: &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>-Mitwirkende.</p>
+</div>
+<!-- tr-map:end -->
+
 
 <div class="card">
 
@@ -890,5 +911,6 @@ Preis ab <span>70 €</span> pro Person
 </footer>
 
 <script src="/buchung.js?v=20261224a" defer></script>
+<script src="/assets/trip-map.js?v=20261227a" defer></script>
 </body>
 </html>

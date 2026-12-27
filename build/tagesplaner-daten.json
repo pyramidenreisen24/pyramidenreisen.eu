@@ -1,0 +1,452 @@
+[
+ {
+  "url": "/2-stunden-quadtour.html",
+  "name": "2 Stunden Quad Tour Hurghada",
+  "interessen": [
+   "wueste"
+  ],
+  "dauer": "2 Stunden",
+  "einheit": "pro Person",
+  "preis": "25"
+ },
+ {
+  "url": "/abu-dabbab-hurghada.html",
+  "name": "Abu Dabbab ab Hurghada 2027",
+  "interessen": [
+   "meer"
+  ],
+  "dauer": "ca. 12 Std",
+  "einheit": "pro Person",
+  "preis": "85"
+ },
+ {
+  "url": "/amwaj-island-hurghada.html",
+  "name": "Amwaj Island Hurghada 2027",
+  "interessen": [
+   "meer"
+  ],
+  "dauer": "ca. 7 Std",
+  "einheit": "pro Person",
+  "preis": "30"
+ },
+ {
+  "url": "/ballonfahrt-luxor.html",
+  "name": "Ballonfahrt Luxor 2027",
+  "interessen": [
+   "kultur"
+  ],
+  "dauer": "",
+  "einheit": "pro Person",
+  "preis": "210"
+ },
+ {
+  "url": "/delfin-speedboot-hurghada.html",
+  "name": "Delfin Speedboot Hurghada",
+  "interessen": [
+   "meer"
+  ],
+  "dauer": "",
+  "einheit": "pro Person",
+  "preis": "25"
+ },
+ {
+  "url": "/delfin-tour.html",
+  "name": "Delfin Tour Hurghada ab 30 €",
+  "interessen": [
+   "meer"
+  ],
+  "dauer": "5–7 Stunden",
+  "einheit": "pro Person",
+  "preis": "30"
+ },
+ {
+  "url": "/dendera-tempel-hurghada.html",
+  "name": "Dendera Tempel ab Hurghada 2027",
+  "interessen": [
+   "kultur"
+  ],
+  "dauer": "ca. 8 Std",
+  "einheit": "pro Person",
+  "preis": "70"
+ },
+ {
+  "url": "/eden-island-hurghada.html",
+  "name": "Eden Island Hurghada 2027",
+  "interessen": [
+   "meer"
+  ],
+  "dauer": "ca. 8 Std",
+  "einheit": "pro Person",
+  "preis": "70"
+ },
+ {
+  "url": "/el-gouna-stadtfuehrung.html",
+  "name": "El Gouna Stadtführung ab Hurghada 2027",
+  "interessen": [
+   "kultur"
+  ],
+  "dauer": "ca. 4 Std",
+  "einheit": "pro Person",
+  "preis": "18"
+ },
+ {
+  "url": "/fishing-hurghada.html",
+  "name": "Angeln in Hurghada 2027",
+  "interessen": [
+   "meer"
+  ],
+  "dauer": "Ganzer Tag",
+  "einheit": "pro Boot",
+  "preis": "340"
+ },
+ {
+  "url": "/geisterstadt-umm-al-huwaytat.html",
+  "name": "Geisterstadt Umm Al Huwaytat 2027",
+  "interessen": [
+   "wueste"
+  ],
+  "dauer": "2 Stunden",
+  "einheit": "pro Person",
+  "preis": "40"
+ },
+ {
+  "url": "/giftun-speedboot.html",
+  "name": "Giftun Insel Hurghada",
+  "interessen": [
+   "meer"
+  ],
+  "dauer": "8 Stunden",
+  "einheit": "pro Person",
+  "preis": "70"
+ },
+ {
+  "url": "/glasbodenboot-hurghada.html",
+  "name": "Glasbodenboot Hurghada 2027",
+  "interessen": [
+   "meer"
+  ],
+  "dauer": "ca. 2 Std",
+  "einheit": "pro Person",
+  "preis": "25"
+ },
+ {
+  "url": "/hula-hula-island-hurghada.html",
+  "name": "Hula Hula Island Hurghada 2027",
+  "interessen": [
+   "meer"
+  ],
+  "dauer": "4 Stunden",
+  "einheit": "pro Person",
+  "preis": "25"
+ },
+ {
+  "url": "/hurghada-grand-aquarium.html",
+  "name": "Hurghada Grand Aquarium 2027",
+  "interessen": [
+   "kultur"
+  ],
+  "dauer": "",
+  "einheit": "pro Person",
+  "preis": "40"
+ },
+ {
+  "url": "/katamaran-el-gouna.html",
+  "name": "Katamaran El Gouna 2027",
+  "interessen": [
+   "meer"
+  ],
+  "dauer": "ca. 3 Std",
+  "einheit": "pro Person",
+  "preis": "70"
+ },
+ {
+  "url": "/kloester-antonius-paulus-hurghada.html",
+  "name": "Klöster St. Antonius &amp; St. Paulus ab Hurghada 2027",
+  "interessen": [
+   "kultur"
+  ],
+  "dauer": "ca. 11 Std",
+  "einheit": "pro Person",
+  "preis": "50"
+ },
+ {
+  "url": "/luxor-ausflug-tal-der-koenige-karnak.html",
+  "name": "Luxor Ausflug ab Hurghada ab 81 €",
+  "interessen": [
+   "kultur"
+  ],
+  "dauer": "Ganzer Tag",
+  "einheit": "pro Person",
+  "preis": "81"
+ },
+ {
+  "url": "/magawish-island-hurghada.html",
+  "name": "Magawish Island Hurghada 2027",
+  "interessen": [
+   "meer"
+  ],
+  "dauer": "",
+  "einheit": "pro Person",
+  "preis": "30"
+ },
+ {
+  "url": "/mahmya-insel-hurghada.html",
+  "name": "Mahmya Insel ab Hurghada",
+  "interessen": [
+   "meer"
+  ],
+  "dauer": "5 bis 7 Stunden",
+  "einheit": "pro Person",
+  "preis": "80"
+ },
+ {
+  "url": "/mini-egypt-park-hurghada.html",
+  "name": "Mini Egypt Park Hurghada 2027",
+  "interessen": [
+   "kultur"
+  ],
+  "dauer": "",
+  "einheit": "pro Person",
+  "preis": "40"
+ },
+ {
+  "url": "/nilkreuzfahrt-3-naechte.html",
+  "name": "Nilkreuzfahrt 3 Nächte 2027",
+  "interessen": [
+   "kultur"
+  ],
+  "dauer": "2 Stunden",
+  "einheit": "pro Person",
+  "preis": "531"
+ },
+ {
+  "url": "/nilkreuzfahrt-5-tage.html",
+  "name": "Nilkreuzfahrt 5 Tage 2027",
+  "interessen": [
+   "kultur"
+  ],
+  "dauer": "2 Stunden",
+  "einheit": "pro Person",
+  "preis": "616"
+ },
+ {
+  "url": "/orange-bay-hurghada.html",
+  "name": "Orange Bay Hurghada 2027",
+  "interessen": [
+   "meer"
+  ],
+  "dauer": "",
+  "einheit": "pro Person",
+  "preis": "20"
+ },
+ {
+  "url": "/ozirea-island-hurghada.html",
+  "name": "Ozirea Island Hurghada 2027",
+  "interessen": [
+   "meer"
+  ],
+  "dauer": "4 Stunden",
+  "einheit": "pro Person",
+  "preis": "40"
+ },
+ {
+  "url": "/paradise-island-hurghada.html",
+  "name": "Paradise Island Hurghada 2027",
+  "interessen": [
+   "meer"
+  ],
+  "dauer": "ca. 8 Std",
+  "einheit": "pro Person",
+  "preis": "45"
+ },
+ {
+  "url": "/parasailing-hurghada.html",
+  "name": "Parasailing Hurghada 2027",
+  "interessen": [
+   "meer"
+  ],
+  "dauer": "Ganzer Tag",
+  "einheit": "pro Person",
+  "preis": "25"
+ },
+ {
+  "url": "/pferde-reiten-hurghada.html",
+  "name": "Reiten in Hurghada 2027",
+  "interessen": [
+   "wueste"
+  ],
+  "dauer": "2 Stunden",
+  "einheit": "pro Person",
+  "preis": "25"
+ },
+ {
+  "url": "/private-boot-hurghada.html",
+  "name": "Private Bootstour Hurghada 2027",
+  "interessen": [
+   "meer"
+  ],
+  "dauer": "8 Stunden",
+  "einheit": "pro Boot",
+  "preis": "340"
+ },
+ {
+  "url": "/private-speedboot-inselhopping-hurghada.html",
+  "name": "Privates Speedboot Hurghada",
+  "interessen": [
+   "meer"
+  ],
+  "dauer": "4 Stunden",
+  "einheit": "pro Boot",
+  "preis": "340"
+ },
+ {
+  "url": "/privater-schnorchelausflug-speedboot-orange-bay.html",
+  "name": "Privater Schnorchelausflug Orange Bay ab 25 € pro Person",
+  "interessen": [
+   "meer"
+  ],
+  "dauer": "",
+  "einheit": "pro Person",
+  "preis": "25"
+ },
+ {
+  "url": "/pyramidenausflug.html",
+  "name": "Pyramiden Tour ab Hurghada",
+  "interessen": [
+   "kultur"
+  ],
+  "dauer": "Ganzer Tag",
+  "einheit": "pro Person",
+  "preis": "90"
+ },
+ {
+  "url": "/quad-ausflug-hurghada24.html",
+  "name": "Quad Safari Hurghada ab 40 € pro Gruppe",
+  "interessen": [
+   "wueste"
+  ],
+  "dauer": "2 Stunden",
+  "einheit": "pro Gruppe",
+  "preis": "40"
+ },
+ {
+  "url": "/quad-ausflug-makadi-bay-vormittag-wueste.html",
+  "name": "Quad Makadi Bay am Vormittag ab 25 € – ohne Beduinendorf",
+  "interessen": [
+   "wueste"
+  ],
+  "dauer": "2 Std.",
+  "einheit": "pro Person",
+  "preis": "25"
+ },
+ {
+  "url": "/quad-ausflug.html",
+  "name": "Quad Ausflug Hurghada ab 30 € pro Person",
+  "interessen": [
+   "wueste"
+  ],
+  "dauer": "5 Stunden",
+  "einheit": "pro Person",
+  "preis": "30"
+ },
+ {
+  "url": "/sakkara-memphis-dahshur.html",
+  "name": "Sakkara, Memphis & Dahshur 2027",
+  "interessen": [
+   "kultur"
+  ],
+  "dauer": "16 Stunden",
+  "einheit": "pro Person",
+  "preis": "80"
+ },
+ {
+  "url": "/sakkara-serapeum.html",
+  "name": "Sakkara & Serapeum 2027",
+  "interessen": [
+   "kultur"
+  ],
+  "dauer": "18 Stunden",
+  "einheit": "pro Person",
+  "preis": "80"
+ },
+ {
+  "url": "/schnuppertauchen-hurghada.html",
+  "name": "Schnuppertauchen Hurghada 2027",
+  "interessen": [
+   "tauchen"
+  ],
+  "dauer": "8 Stunden",
+  "einheit": "pro Person",
+  "preis": "45"
+ },
+ {
+  "url": "/sharm-el-naga-hurghada.html",
+  "name": "Sharm El Naga Hurghada 2027",
+  "interessen": [
+   "meer"
+  ],
+  "dauer": "ca. 7 Std",
+  "einheit": "pro Person",
+  "preis": "35"
+ },
+ {
+  "url": "/speedboot-tour-hurghada.html",
+  "name": "Speedboot Hurghada",
+  "interessen": [
+   "meer"
+  ],
+  "dauer": "4 Stunden",
+  "einheit": "pro Person",
+  "preis": "25"
+ },
+ {
+  "url": "/submarine-magawish-hurghada.html",
+  "name": "Submarine Hurghada 2027",
+  "interessen": [
+   "meer"
+  ],
+  "dauer": "6,5 Stunden",
+  "einheit": "pro Person",
+  "preis": "30"
+ },
+ {
+  "url": "/um-dalfa-jeep-safari.html",
+  "name": "Jeep-Safari Hurghada 2027",
+  "interessen": [
+   "wueste"
+  ],
+  "dauer": "ca. 6 Std",
+  "einheit": "pro Person",
+  "preis": "40"
+ },
+ {
+  "url": "/utopia-island-hurghada.html",
+  "name": "Utopia Island Hurghada 2027",
+  "interessen": [
+   "meer"
+  ],
+  "dauer": "ca. 8 Std",
+  "einheit": "pro Person",
+  "preis": "60"
+ },
+ {
+  "url": "/waves-island-hurghada.html",
+  "name": "Waves Island Hurghada 2027",
+  "interessen": [
+   "meer"
+  ],
+  "dauer": "",
+  "einheit": "pro Person",
+  "preis": "40"
+ },
+ {
+  "url": "/white-island-hurghada.html",
+  "name": "White Island Hurghada",
+  "interessen": [
+   "meer"
+  ],
+  "dauer": "",
+  "einheit": "pro Person",
+  "preis": "25"
+ }
+]

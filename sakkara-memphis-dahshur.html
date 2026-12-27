@@ -567,6 +567,7 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "VideoObject", "name": "Sakkara: die erste Pyramide Ägyptens", "description": "Die Stufenpyramide des Djoser in Sakkara, rund 20 Kilometer südlich von Kairo.", "thumbnailUrl": "https://pyramidenreisen.eu/images/video/NApSsS19uqs.jpg", "uploadDate": "2026-12-19", "duration": "PT1M34S", "contentUrl": "https://www.youtube.com/watch?v=NApSsS19uqs", "embedUrl": "https://www.youtube-nocookie.com/embed/NApSsS19uqs", "publisher": {"@type": "Organization", "name": "Pyramiden Reisen EU", "url": "https://pyramidenreisen.eu/"}}
 </script><style>@media(max-width:640px){.whatsapp-button{display:none}}</style>
+<link rel="stylesheet" href="/assets/trip-map.css?v=20261227a">
 </head>
 
 <body>
@@ -733,6 +734,26 @@ function trAnfrage(f){
 </ol>
 
 </div>
+<!-- tr-map:start -->
+<div class="card tripmap" id="route">
+<h2>Route: Sakkara, Memphis und Dahshur</h2>
+<p>Die drei Stätten liegen südlich von Kairo nah beieinander. Die Karte zeigt die Reihenfolge des Tages. Die Linie führt am Ende zum Ausgangspunkt zurück.</p>
+<div class="tr-map" role="region" aria-label="Karte der Route" data-map="{&quot;stops&quot;:[{&quot;name&quot;:&quot;Abholung am Hotel in Hurghada&quot;,&quot;lat&quot;:27.22256,&quot;lon&quot;:33.83071},{&quot;name&quot;:&quot;Sakkara, Stufenpyramide&quot;,&quot;lat&quot;:29.8712,&quot;lon&quot;:31.21657,&quot;note&quot;:&quot;Djoser-Bezirk&quot;},{&quot;name&quot;:&quot;Memphis&quot;,&quot;lat&quot;:29.85446,&quot;lon&quot;:31.26152,&quot;note&quot;:&quot;Die alte Hauptstadt mit Freilichtmuseum&quot;},{&quot;name&quot;:&quot;Dahshur&quot;,&quot;lat&quot;:29.79904,&quot;lon&quot;:31.20641,&quot;note&quot;:&quot;Rote Pyramide und Knickpyramide&quot;}],&quot;line&quot;:[[27.22256,33.83071],[29.8712,31.21657],[29.85446,31.26152],[29.79904,31.20641],[27.22256,33.83071]]}">
+<div class="tr-map-fallback">
+<p>Die Karte lädt erst auf Klick, weil sie Kartenkacheln von OpenStreetMap abruft. Bis dahin, und ohne JavaScript, stehen alle Stationen als Liste unter der Karte.</p>
+<button type="button" class="tr-map-load">Karte laden</button>
+</div>
+</div>
+<ol class="tr-map-stops">
+<li><b>Abholung am Hotel in Hurghada</b></li>
+<li><b>Sakkara, Stufenpyramide</b> <span>Djoser-Bezirk</span></li>
+<li><b>Memphis</b> <span>Die alte Hauptstadt mit Freilichtmuseum</span></li>
+<li><b>Dahshur</b> <span>Rote Pyramide und Knickpyramide</span></li>
+</ol>
+<p class="tr-map-note">Schematische Route, keine exakte Boots- oder Fahrstrecke. Kartendaten: &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>-Mitwirkende.</p>
+</div>
+<!-- tr-map:end -->
+
 
 <div class="card">
 
@@ -914,5 +935,6 @@ document.addEventListener('click',function(e){var a=e.target.closest('.yt-facade
 </script>
 
 <script src="/buchung.js?v=20261224a" defer></script>
+<script src="/assets/trip-map.js?v=20261227a" defer></script>
 </body>
 </html>

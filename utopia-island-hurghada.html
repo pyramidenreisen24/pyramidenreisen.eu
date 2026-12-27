@@ -549,6 +549,7 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 </script>
 <script src="/assets/consent.js?v=20261227a" defer></script>
 <style>@media(max-width:640px){.whatsapp-button{display:none}}</style>
+<link rel="stylesheet" href="/assets/trip-map.css?v=20261227a">
 </head>
 
 <body>
@@ -714,6 +715,25 @@ function trAnfrage(f){
 </ol>
 
 </div>
+<!-- tr-map:start -->
+<div class="card tripmap" id="route">
+<h2>Route: Hotel, Küste und Utopia Island</h2>
+<p>Utopia Island liegt bei Soma Bay, südlich von Hurghada. Die Karte zeigt Abholung, Küstenverlauf und Insel. Die Linie führt am Ende zum Ausgangspunkt zurück.</p>
+<div class="tr-map" role="region" aria-label="Karte der Route" data-map="{&quot;stops&quot;:[{&quot;name&quot;:&quot;Hotelabholung in Hurghada&quot;,&quot;lat&quot;:27.22256,&quot;lon&quot;:33.83071,&quot;note&quot;:&quot;Auch ab Makadi, Sahl Hasheesh, Soma Bay und Safaga&quot;},{&quot;name&quot;:&quot;Soma Bay&quot;,&quot;lat&quot;:26.83537,&quot;lon&quot;:33.94206,&quot;note&quot;:&quot;Anfahrt an der Küste&quot;},{&quot;name&quot;:&quot;Utopia Island&quot;,&quot;lat&quot;:26.8179,&quot;lon&quot;:33.9788,&quot;note&quot;:&quot;Insel mit Riff&quot;}],&quot;line&quot;:[[27.22256,33.83071],[26.83537,33.94206],[26.8179,33.9788],[27.22256,33.83071]]}">
+<div class="tr-map-fallback">
+<p>Die Karte lädt erst auf Klick, weil sie Kartenkacheln von OpenStreetMap abruft. Bis dahin, und ohne JavaScript, stehen alle Stationen als Liste unter der Karte.</p>
+<button type="button" class="tr-map-load">Karte laden</button>
+</div>
+</div>
+<ol class="tr-map-stops">
+<li><b>Hotelabholung in Hurghada</b> <span>Auch ab Makadi, Sahl Hasheesh, Soma Bay und Safaga</span></li>
+<li><b>Soma Bay</b> <span>Anfahrt an der Küste</span></li>
+<li><b>Utopia Island</b> <span>Insel mit Riff</span></li>
+</ol>
+<p class="tr-map-note">Schematische Route, keine exakte Boots- oder Fahrstrecke. Kartendaten: &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>-Mitwirkende.</p>
+</div>
+<!-- tr-map:end -->
+
 
 <div class="card">
 
@@ -866,5 +886,6 @@ Für diese Tour haben wir kein eigenes Foto, das den Ort zeigt. Das Bild oben ze
 </footer>
 
 <script src="/buchung.js?v=20261224a" defer></script>
+<script src="/assets/trip-map.js?v=20261227a" defer></script>
 </body>
 </html>

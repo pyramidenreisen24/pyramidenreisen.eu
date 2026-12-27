@@ -605,6 +605,7 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 </script>
 <script src="/assets/consent.js?v=20261227a" defer></script>
 <style>@media(max-width:640px){.whatsapp-button{display:none}}</style>
+<link rel="stylesheet" href="/assets/trip-map.css?v=20261227a">
 </head>
 
 <body>
@@ -801,6 +802,25 @@ Wie der Tag auf der Sandbank abläuft, was dort nicht ist und was Sie mitbringen
 
 
 </div>
+<!-- tr-map:start -->
+<div class="card tripmap" id="route">
+<h2>Route: vom Hotel über die Marina zur Sandbank</h2>
+<p>Die Karte zeigt die vier Punkte, die auf jeder White-Island-Tour vorkommen: Abholung, Ablegen in der Marina, die Sandbank und zurück. Der Schnorchelstopp liegt auf dem Weg zwischen Marina und Sandbank.</p>
+<div class="tr-map" role="region" aria-label="Karte der Route" data-map="{&quot;stops&quot;:[{&quot;name&quot;:&quot;Hotelabholung in Hurghada&quot;,&quot;lat&quot;:27.22256,&quot;lon&quot;:33.83071,&quot;note&quot;:&quot;Abholung direkt am Hotel, auch in Makadi, Sahl Hasheesh, Soma Bay und El Gouna&quot;},{&quot;name&quot;:&quot;Ablegen in der Marina Hurghada&quot;,&quot;lat&quot;:27.22552,&quot;lon&quot;:33.84205,&quot;note&quot;:&quot;Hier beginnt die Bootsfahrt&quot;},{&quot;name&quot;:&quot;White Island: die Sandbank bei Abu Mingar&quot;,&quot;lat&quot;:27.21374,&quot;lon&quot;:33.87644,&quot;note&quot;:&quot;Natürliche Sandbank im offenen Meer, bei Hochwasser kleiner&quot;}],&quot;line&quot;:[[27.22256,33.83071],[27.22552,33.84205],[27.21374,33.87644],[27.22256,33.83071]]}">
+<div class="tr-map-fallback">
+<p>Die Karte lädt erst auf Klick, weil sie Kartenkacheln von OpenStreetMap abruft. Bis dahin, und ohne JavaScript, stehen alle Stationen als Liste unter der Karte.</p>
+<button type="button" class="tr-map-load">Karte laden</button>
+</div>
+</div>
+<ol class="tr-map-stops">
+<li><b>Hotelabholung in Hurghada</b> <span>Abholung direkt am Hotel, auch in Makadi, Sahl Hasheesh, Soma Bay und El Gouna</span></li>
+<li><b>Ablegen in der Marina Hurghada</b> <span>Hier beginnt die Bootsfahrt</span></li>
+<li><b>White Island: die Sandbank bei Abu Mingar</b> <span>Natürliche Sandbank im offenen Meer, bei Hochwasser kleiner</span></li>
+</ol>
+<p class="tr-map-note">Schematische Route, keine exakte Boots- oder Fahrstrecke. Kartendaten: &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>-Mitwirkende.</p>
+</div>
+<!-- tr-map:end -->
+
 
 <div class="card">
 
@@ -1094,5 +1114,6 @@ Erreichbar <b>rund um die Uhr</b> – auch am Wochenende; das Büro ist täglich
 </footer>
 
 <script src="/buchung.js?v=20261224a" defer></script>
+<script src="/assets/trip-map.js?v=20261227a" defer></script>
 </body>
 </html>

@@ -1,0 +1,1014 @@
+{
+ "places": {
+  "hurghada": {
+   "lat": 27.22256,
+   "lon": 33.83071,
+   "name": "Hurghada"
+  },
+  "marina": {
+   "lat": 27.22552,
+   "lon": 33.84205,
+   "name": "Marina Hurghada"
+  },
+  "newmarina": {
+   "lat": 27.22381,
+   "lon": 33.84047,
+   "name": "New Marina Hurghada"
+  },
+  "giftun": {
+   "lat": 27.22383,
+   "lon": 33.92694,
+   "name": "Giftun-Insel"
+  },
+  "orangebay": {
+   "lat": 27.2091,
+   "lon": 33.926,
+   "name": "Orange Bay"
+  },
+  "mahmya": {
+   "lat": 27.1827,
+   "lon": 33.9599,
+   "name": "Mahmya"
+  },
+  "whiteisland": {
+   "lat": 27.21374,
+   "lon": 33.87644,
+   "name": "White Island, Sandbank bei Abu Mingar"
+  },
+  "eden": {
+   "lat": 27.18112,
+   "lon": 33.95702,
+   "name": "Eden Island"
+  },
+  "paradise": {
+   "lat": 27.18099,
+   "lon": 33.95485,
+   "name": "Paradise Island"
+  },
+  "magawish": {
+   "lat": 27.15535,
+   "lon": 33.86767,
+   "name": "Magawish Island"
+  },
+  "sharmelnaga": {
+   "lat": 26.9033,
+   "lon": 33.9622,
+   "name": "Sharm el Naga"
+  },
+  "dolphin": {
+   "lat": 27.4079,
+   "lon": 33.8538,
+   "name": "Dolphin House, Shaab El Erg"
+  },
+  "utopia": {
+   "lat": 26.8179,
+   "lon": 33.9788,
+   "name": "Utopia Island"
+  },
+  "aquarium": {
+   "lat": 27.13399,
+   "lon": 33.82178,
+   "name": "Hurghada Grand Aquarium"
+  },
+  "miniegypt": {
+   "lat": 26.9874,
+   "lon": 33.8566,
+   "name": "Mini Egypt Park"
+  },
+  "abutig": {
+   "lat": 27.40846,
+   "lon": 33.67676,
+   "name": "Abu Tig Marina, El Gouna"
+  },
+  "elgouna": {
+   "lat": 27.39893,
+   "lon": 33.67416,
+   "name": "El Gouna"
+  },
+  "safaga": {
+   "lat": 26.76333,
+   "lon": 33.93838,
+   "name": "Safaga"
+  },
+  "marsaalam": {
+   "lat": 25.06999,
+   "lon": 34.89382,
+   "name": "Marsa Alam"
+  },
+  "abudabbab": {
+   "lat": 25.33379,
+   "lon": 34.7394,
+   "name": "Abu Dabbab"
+  },
+  "qena": {
+   "lat": 26.24083,
+   "lon": 32.90842,
+   "name": "Qena"
+  },
+  "luxor": {
+   "lat": 25.69953,
+   "lon": 32.63907,
+   "name": "Luxor-Tempel"
+  },
+  "karnak": {
+   "lat": 25.72043,
+   "lon": 32.65413,
+   "name": "Karnak"
+  },
+  "valley": {
+   "lat": 25.74049,
+   "lon": 32.60176,
+   "name": "Tal der Könige"
+  },
+  "hatshepsut": {
+   "lat": 25.73784,
+   "lon": 32.60767,
+   "name": "Hatschepsut-Tempel"
+  },
+  "memnon": {
+   "lat": 25.72049,
+   "lon": 32.61044,
+   "name": "Memnonkolosse"
+  },
+  "luxormuseum": {
+   "lat": 25.70766,
+   "lon": 32.64449,
+   "name": "Luxor-Museum"
+  },
+  "dendera": {
+   "lat": 26.14341,
+   "lon": 32.67077,
+   "name": "Tempel von Dendera"
+  },
+  "giza": {
+   "lat": 29.97916,
+   "lon": 31.13421,
+   "name": "Pyramiden von Gizeh"
+  },
+  "sphinx": {
+   "lat": 29.97439,
+   "lon": 31.13852,
+   "name": "Sphinx"
+  },
+  "gem": {
+   "lat": 29.99458,
+   "lon": 31.11907,
+   "name": "Grand Egyptian Museum"
+  },
+  "tahrir": {
+   "lat": 30.04797,
+   "lon": 31.23361,
+   "name": "Ägyptisches Museum"
+  },
+  "khalili": {
+   "lat": 30.04894,
+   "lon": 31.26134,
+   "name": "Khan el-Khalili"
+  },
+  "saqqara": {
+   "lat": 29.8712,
+   "lon": 31.21657,
+   "name": "Sakkara, Stufenpyramide"
+  },
+  "dahshur": {
+   "lat": 29.79904,
+   "lon": 31.20641,
+   "name": "Dahshur"
+  },
+  "memphis": {
+   "lat": 29.85446,
+   "lon": 31.26152,
+   "name": "Memphis"
+  },
+  "qaitbay": {
+   "lat": 31.21368,
+   "lon": 29.88541,
+   "name": "Qaitbay-Zitadelle"
+  },
+  "biblio": {
+   "lat": 31.20866,
+   "lon": 29.90893,
+   "name": "Bibliotheca Alexandrina"
+  },
+  "stanthony": {
+   "lat": 28.92383,
+   "lon": 32.35042,
+   "name": "Kloster St. Antonius"
+  },
+  "stpaul": {
+   "lat": 28.84743,
+   "lon": 32.55069,
+   "name": "Kloster St. Paulus"
+  },
+  "esna": {
+   "lat": 25.29367,
+   "lon": 32.5532,
+   "name": "Esna"
+  },
+  "edfu": {
+   "lat": 24.97837,
+   "lon": 32.8735,
+   "name": "Edfu"
+  },
+  "komombo": {
+   "lat": 24.45207,
+   "lon": 32.92841,
+   "name": "Kom Ombo"
+  },
+  "aswan": {
+   "lat": 24.09107,
+   "lon": 32.89731,
+   "name": "Assuan"
+  },
+  "somabay": {
+   "lat": 26.83537,
+   "lon": 33.94206,
+   "name": "Soma Bay"
+  }
+ },
+ "pages": {
+  "white-island-hurghada.html": {
+   "h2": "Route: vom Hotel über die Marina zur Sandbank",
+   "lead": "Die Karte zeigt die vier Punkte, die auf jeder White-Island-Tour vorkommen: Abholung, Ablegen in der Marina, die Sandbank und zurück. Der Schnorchelstopp liegt auf dem Weg zwischen Marina und Sandbank.",
+   "stops": [
+    {
+     "name": "Hotelabholung in Hurghada",
+     "p": "hurghada",
+     "note": "Abholung direkt am Hotel, auch in Makadi, Sahl Hasheesh, Soma Bay und El Gouna"
+    },
+    {
+     "name": "Ablegen in der Marina Hurghada",
+     "p": "marina",
+     "note": "Hier beginnt die Bootsfahrt"
+    },
+    {
+     "name": "White Island: die Sandbank bei Abu Mingar",
+     "p": "whiteisland",
+     "note": "Natürliche Sandbank im offenen Meer, bei Hochwasser kleiner"
+    }
+   ],
+   "line": [
+    "hurghada",
+    "marina",
+    "whiteisland",
+    "hurghada"
+   ]
+  },
+  "orange-bay-hurghada.html": {
+   "h2": "Route: Hotel, Marina und Orange Bay",
+   "lead": "Orange Bay liegt an der Westseite von Giftun Kebir. Die Karte zeigt Abholung, Ablegen und die Bucht.",
+   "stops": [
+    {
+     "name": "Hotelabholung in Hurghada",
+     "p": "hurghada"
+    },
+    {
+     "name": "Marina Hurghada",
+     "p": "marina",
+     "note": "Start der Bootstour"
+    },
+    {
+     "name": "Orange Bay auf Giftun",
+     "p": "orangebay",
+     "note": "Flache Bucht mit Strand, Liegen und Riff am Rand"
+    }
+   ],
+   "line": [
+    "hurghada",
+    "marina",
+    "orangebay",
+    "hurghada"
+   ]
+  },
+  "mahmya-insel-hurghada.html": {
+   "h2": "Route: Hotel, Marina und Mahmya",
+   "lead": "Mahmya liegt am Südende der Giftun-Inseln. Die Karte zeigt die drei Punkte der Tour.",
+   "stops": [
+    {
+     "name": "Hotelabholung in Hurghada",
+     "p": "hurghada"
+    },
+    {
+     "name": "Marina Hurghada",
+     "p": "marina",
+     "note": "Ablegen mit dem Gruppenboot oder Schnellboot"
+    },
+    {
+     "name": "Mahmya am Südende von Giftun",
+     "p": "mahmya",
+     "note": "Strandrestaurant und Riff direkt am Ufer"
+    }
+   ],
+   "line": [
+    "hurghada",
+    "marina",
+    "mahmya",
+    "hurghada"
+   ]
+  },
+  "giftun-speedboot.html": {
+   "h2": "Route: mit dem Speedboot nach Giftun",
+   "lead": "Giftun ist die größte Insel vor Hurghada und gehört zum Nationalpark. Die Karte zeigt Abholung, Marina und die Insel.",
+   "stops": [
+    {
+     "name": "Hotelabholung in Hurghada",
+     "p": "hurghada"
+    },
+    {
+     "name": "Marina Hurghada",
+     "p": "marina",
+     "note": "Start mit dem Speedboot"
+    },
+    {
+     "name": "Giftun-Insel",
+     "p": "giftun",
+     "note": "Nationalpark, Sandstrand und Riff"
+    }
+   ],
+   "line": [
+    "hurghada",
+    "marina",
+    "giftun",
+    "hurghada"
+   ]
+  },
+  "eden-island-hurghada.html": {
+   "h2": "Route: Giftun-Nationalpark und Eden Island",
+   "lead": "Die Fahrt geht durch den Nationalpark um Giftun herum zur Eden Island. Die Karte zeigt die Punkte der Tour.",
+   "stops": [
+    {
+     "name": "Hotelabholung in Hurghada",
+     "p": "hurghada"
+    },
+    {
+     "name": "Marina Hurghada",
+     "p": "marina",
+     "note": "Ablegen"
+    },
+    {
+     "name": "Giftun-Nationalpark",
+     "p": "giftun",
+     "note": "Riff- und Schnorchelgebiet"
+    },
+    {
+     "name": "Eden Island",
+     "p": "eden",
+     "note": "Strand mit Liegen und Buffet"
+    }
+   ],
+   "line": [
+    "hurghada",
+    "marina",
+    "giftun",
+    "eden",
+    "hurghada"
+   ]
+  },
+  "magawish-island-hurghada.html": {
+   "h2": "Route: Hotel, Marina und Magawish Island",
+   "lead": "Magawish liegt südlich der Marina, die Überfahrt ist kurz. Die Karte zeigt die Punkte der Tour.",
+   "stops": [
+    {
+     "name": "Hotelabholung in Hurghada",
+     "p": "hurghada"
+    },
+    {
+     "name": "Marina Hurghada",
+     "p": "marina",
+     "note": "Ablegen"
+    },
+    {
+     "name": "Magawish Island",
+     "p": "magawish",
+     "note": "Insel mit Strand und Riff davor"
+    }
+   ],
+   "line": [
+    "hurghada",
+    "marina",
+    "magawish",
+    "hurghada"
+   ]
+  },
+  "paradise-island-hurghada.html": {
+   "h2": "Route: Hotel, Marina und Paradise Island",
+   "lead": "Paradise Island liegt bei Giftun, südöstlich der Marina. Die Karte zeigt die Punkte der Tour.",
+   "stops": [
+    {
+     "name": "Hotelabholung in Hurghada",
+     "p": "hurghada"
+    },
+    {
+     "name": "Marina Hurghada",
+     "p": "marina",
+     "note": "Ablegen"
+    },
+    {
+     "name": "Paradise Island",
+     "p": "paradise",
+     "note": "Strandinsel bei Giftun"
+    }
+   ],
+   "line": [
+    "hurghada",
+    "marina",
+    "paradise",
+    "hurghada"
+   ]
+  },
+  "sharm-el-naga-hurghada.html": {
+   "h2": "Route: Hotel und Sharm el Naga",
+   "lead": "Sharm el Naga liegt rund 40 Kilometer südlich von Hurghada an der Küste. Die Karte zeigt Abholung und Bucht.",
+   "stops": [
+    {
+     "name": "Hotelabholung in Hurghada",
+     "p": "hurghada",
+     "note": "Auch ab Makadi, Sahl Hasheesh, Soma Bay und Safaga"
+    },
+    {
+     "name": "Sharm el Naga",
+     "p": "sharmelnaga",
+     "note": "Bucht mit Hausriff direkt am Strand"
+    }
+   ],
+   "line": [
+    "hurghada",
+    "sharmelnaga",
+    "hurghada"
+   ]
+  },
+  "delfin-tour.html": {
+   "h2": "Route: Hotel, Marina und Dolphin House",
+   "lead": "Dolphin House heißt das Riff Shaab El Erg, nördlich von Hurghada. Die Karte zeigt Abholung, Ablegen und das Riffgebiet.",
+   "stops": [
+    {
+     "name": "Hotelabholung in Hurghada",
+     "p": "hurghada"
+    },
+    {
+     "name": "Marina Hurghada",
+     "p": "marina",
+     "note": "Ablegen"
+    },
+    {
+     "name": "Dolphin House, Shaab El Erg",
+     "p": "dolphin",
+     "note": "Riffgebiet, in dem die Delfine regelmäßig anzutreffen sind"
+    }
+   ],
+   "line": [
+    "hurghada",
+    "marina",
+    "dolphin",
+    "hurghada"
+   ]
+  },
+  "delfin-speedboot-hurghada.html": {
+   "h2": "Route: mit dem Speedboot zum Dolphin House",
+   "lead": "Mit dem Speedboot geht es direkt zum Riffgebiet Shaab El Erg, ohne Sammelstopps unterwegs.",
+   "stops": [
+    {
+     "name": "Hotelabholung in Hurghada",
+     "p": "hurghada"
+    },
+    {
+     "name": "Marina Hurghada",
+     "p": "marina",
+     "note": "Ablegen mit dem Speedboot"
+    },
+    {
+     "name": "Dolphin House, Shaab El Erg",
+     "p": "dolphin",
+     "note": "Riffgebiet nördlich von Hurghada"
+    }
+   ],
+   "line": [
+    "hurghada",
+    "marina",
+    "dolphin",
+    "hurghada"
+   ]
+  },
+  "submarine-magawish-hurghada.html": {
+   "h2": "Route: New Marina, U-Boot-Strecke und Magawish",
+   "lead": "Die U-Boot-Tour startet an der New Marina und fährt über das Riff zur Magawish Island. Die Karte zeigt die Punkte.",
+   "stops": [
+    {
+     "name": "Hotelabholung in Hurghada",
+     "p": "hurghada"
+    },
+    {
+     "name": "New Marina Hurghada",
+     "p": "newmarina",
+     "note": "Einschiffen"
+    },
+    {
+     "name": "Rifffahrt mit dem U-Boot",
+     "p": "magawish",
+     "note": "Die Strecke führt über das Riff vor Magawish"
+    },
+    {
+     "name": "Magawish Island",
+     "p": "magawish",
+     "note": "Strandzeit und Buffet"
+    }
+   ],
+   "line": [
+    "hurghada",
+    "newmarina",
+    "magawish",
+    "hurghada"
+   ]
+  },
+  "hurghada-grand-aquarium.html": {
+   "h2": "Lage: Hotel und Hurghada Grand Aquarium",
+   "lead": "Das Aquarium liegt im Süden von Hurghada an der Straße nach Makadi. Die Karte zeigt Abholung und Ziel.",
+   "stops": [
+    {
+     "name": "Hotelabholung in Hurghada",
+     "p": "hurghada"
+    },
+    {
+     "name": "Hurghada Grand Aquarium",
+     "p": "aquarium",
+     "note": "Aquarium, Unterwassertunnel, Zoo und Wadi Al Hitan Museum"
+    }
+   ],
+   "line": [
+    "hurghada",
+    "aquarium",
+    "hurghada"
+   ]
+  },
+  "mini-egypt-park-hurghada.html": {
+   "h2": "Lage: Hotel und Mini Egypt Park",
+   "lead": "Der Mini Egypt Park liegt bei Makadi Bay, südlich von Hurghada. Die Karte zeigt Abholung und Ziel.",
+   "stops": [
+    {
+     "name": "Hotelabholung in Hurghada",
+     "p": "hurghada"
+    },
+    {
+     "name": "Mini Egypt Park",
+     "p": "miniegypt",
+     "note": "Ägyptens Sehenswürdigkeiten im Miniaturformat"
+    }
+   ],
+   "line": [
+    "hurghada",
+    "miniegypt",
+    "hurghada"
+   ]
+  },
+  "el-gouna-stadtfuehrung.html": {
+   "h2": "Route: Hotel, Abu Tig Marina und Downtown El Gouna",
+   "lead": "Die Stadtführung führt über die Abu Tig Marina in das Zentrum von El Gouna. Die Karte zeigt die Punkte.",
+   "stops": [
+    {
+     "name": "Hotelabholung in Hurghada",
+     "p": "hurghada"
+    },
+    {
+     "name": "Abu Tig Marina",
+     "p": "abutig",
+     "note": "Hafen mit Yachten und Promenade"
+    },
+    {
+     "name": "Downtown El Gouna",
+     "p": "elgouna",
+     "note": "Zentrum mit Läden, Plätzen und Lagunen"
+    }
+   ],
+   "line": [
+    "hurghada",
+    "abutig",
+    "elgouna",
+    "hurghada"
+   ]
+  },
+  "katamaran-el-gouna.html": {
+   "h2": "Route: Hotel, Abu Tig Marina und der Segeltörn",
+   "lead": "Der Katamaran legt in der Abu Tig Marina in El Gouna ab und fährt von dort hinaus. Die Karte zeigt Abholung und Hafen.",
+   "stops": [
+    {
+     "name": "Hotelabholung in Hurghada",
+     "p": "hurghada"
+    },
+    {
+     "name": "Abu Tig Marina, El Gouna",
+     "p": "abutig",
+     "note": "Einschiffen auf den Katamaran"
+    }
+   ],
+   "line": [
+    "hurghada",
+    "abutig",
+    "hurghada"
+   ]
+  },
+  "luxor-ausflug-tal-der-koenige-karnak.html": {
+   "h2": "Route: von Hurghada über Qena nach Luxor",
+   "lead": "Die Fahrt geht über Qena nach Luxor, zuerst zum Ostufer mit Karnak, dann ans Westufer. Die Karte zeigt die Stationen des Tages.",
+   "stops": [
+    {
+     "name": "Hotelabholung in Hurghada",
+     "p": "hurghada",
+     "note": "Abfahrt am frühen Morgen"
+    },
+    {
+     "name": "Karnak-Tempel, Ostufer",
+     "p": "karnak",
+     "note": "Säulenhalle, Obelisken, Heiliger See"
+    },
+    {
+     "name": "Tal der Könige, Westufer",
+     "p": "valley",
+     "note": "Gräber der Pharaonen"
+    },
+    {
+     "name": "Hatschepsut-Tempel",
+     "p": "hatshepsut",
+     "note": "Terrasentempel am Felshang"
+    },
+    {
+     "name": "Memnonkolosse",
+     "p": "memnon",
+     "note": "Die beiden Sitzfiguren an der Straße"
+    }
+   ],
+   "line": [
+    "hurghada",
+    "qena",
+    "karnak",
+    "valley",
+    "hatshepsut",
+    "memnon",
+    "hurghada"
+   ]
+  },
+  "luxor-zwei-tage.html": {
+   "h2": "Route: zwei Tage in Luxor",
+   "lead": "An zwei Tagen kommen Ost- und Westufer zusammen. Die Karte zeigt die Stationen beider Tage.",
+   "stops": [
+    {
+     "name": "Hotelabholung in Hurghada",
+     "p": "hurghada"
+    },
+    {
+     "name": "Karnak-Tempel",
+     "p": "karnak",
+     "note": "Tag 1, Ostufer"
+    },
+    {
+     "name": "Tal der Könige",
+     "p": "valley",
+     "note": "Tag 1 oder 2, Westufer"
+    },
+    {
+     "name": "Hatschepsut-Tempel",
+     "p": "hatshepsut",
+     "note": "Westufer"
+    },
+    {
+     "name": "Luxor-Museum",
+     "p": "luxormuseum",
+     "note": "Ostufer, am Kornisch"
+    }
+   ],
+   "line": [
+    "hurghada",
+    "qena",
+    "karnak",
+    "valley",
+    "hatshepsut",
+    "luxormuseum",
+    "hurghada"
+   ]
+  },
+  "ballonfahrt-luxor.html": {
+   "h2": "Route: Hurghada, Luxor-Westufer und zurück",
+   "lead": "Die Ballonfahrt startet am Westufer, wo die Felder und Tempel unter dem Korb liegen. Die Karte zeigt die Punkte.",
+   "stops": [
+    {
+     "name": "Abholung am Hotel in Hurghada",
+     "p": "hurghada",
+     "note": "Nachts, damit der Start vor Sonnenaufgang klappt"
+    },
+    {
+     "name": "Startplatz am Westufer von Luxor",
+     "p": "hatshepsut",
+     "note": "Fahrt über Felder, Tempel und den Nil"
+    },
+    {
+     "name": "Frühstück und Tempelbesuch",
+     "p": "valley",
+     "note": "Anschließend ans Westufer"
+    }
+   ],
+   "line": [
+    "hurghada",
+    "qena",
+    "hatshepsut",
+    "valley",
+    "hurghada"
+   ]
+  },
+  "kairo-zwei-tage.html": {
+   "h2": "Route: Hurghada, Gizeh, Kairo und zurück",
+   "lead": "An zwei Tagen kommen Pyramiden, Museum und Basar zusammen. Die Karte zeigt die Stationen.",
+   "stops": [
+    {
+     "name": "Hotelabholung in Hurghada",
+     "p": "hurghada"
+    },
+    {
+     "name": "Pyramiden von Gizeh und Sphinx",
+     "p": "giza",
+     "note": "Tag 1"
+    },
+    {
+     "name": "Ägyptisches Museum",
+     "p": "tahrir",
+     "note": "Tag 1 oder 2"
+    },
+    {
+     "name": "Khan el-Khalili",
+     "p": "khalili",
+     "note": "Abend im Basar"
+    },
+    {
+     "name": "Grand Egyptian Museum",
+     "p": "gem",
+     "note": "Tag 2"
+    }
+   ],
+   "line": [
+    "hurghada",
+    "giza",
+    "tahrir",
+    "khalili",
+    "gem",
+    "hurghada"
+   ]
+  },
+  "sakkara-memphis-dahshur.html": {
+   "h2": "Route: Sakkara, Memphis und Dahshur",
+   "lead": "Die drei Stätten liegen südlich von Kairo nah beieinander. Die Karte zeigt die Reihenfolge des Tages.",
+   "stops": [
+    {
+     "name": "Abholung am Hotel in Hurghada",
+     "p": "hurghada"
+    },
+    {
+     "name": "Sakkara, Stufenpyramide",
+     "p": "saqqara",
+     "note": "Djoser-Bezirk"
+    },
+    {
+     "name": "Memphis",
+     "p": "memphis",
+     "note": "Die alte Hauptstadt mit Freilichtmuseum"
+    },
+    {
+     "name": "Dahshur",
+     "p": "dahshur",
+     "note": "Rote Pyramide und Knickpyramide"
+    }
+   ],
+   "line": [
+    "hurghada",
+    "saqqara",
+    "memphis",
+    "dahshur",
+    "hurghada"
+   ]
+  },
+  "sakkara-serapeum.html": {
+   "h2": "Route: Hurghada und Sakkara",
+   "lead": "Die private Tagestour führt nach Sakkara, mit Stufenpyramide und Serapeum. Die Karte zeigt die Punkte.",
+   "stops": [
+    {
+     "name": "Abholung am Hotel in Hurghada",
+     "p": "hurghada"
+    },
+    {
+     "name": "Sakkara, Stufenpyramide und Bezirk",
+     "p": "saqqara",
+     "note": "Djoser-Anlage"
+    }
+   ],
+   "line": [
+    "hurghada",
+    "saqqara",
+    "hurghada"
+   ]
+  },
+  "dendera-tempel-hurghada.html": {
+   "h2": "Route: über Qena zum Tempel von Dendera",
+   "lead": "Dendera liegt nördlich von Luxor bei Qena. Die Karte zeigt Abholung, Zwischenstation und Tempel.",
+   "stops": [
+    {
+     "name": "Abholung am Hotel in Hurghada",
+     "p": "hurghada"
+    },
+    {
+     "name": "Qena",
+     "p": "qena",
+     "note": "Durchfahrt am Nil"
+    },
+    {
+     "name": "Tempel von Dendera",
+     "p": "dendera",
+     "note": "Die besterhaltene Tempelanlage Ägyptens"
+    }
+   ],
+   "line": [
+    "hurghada",
+    "qena",
+    "dendera",
+    "hurghada"
+   ]
+  },
+  "kloester-antonius-paulus-hurghada.html": {
+   "h2": "Route: die beiden Klöster in der Wüste",
+   "lead": "Die Klöster St. Antonius und St. Paulus liegen nah beieinander am Roten Meer, erreichbar über die Wüstenstraße. Die Karte zeigt die Reihenfolge.",
+   "stops": [
+    {
+     "name": "Abholung am Hotel in Hurghada",
+     "p": "hurghada"
+    },
+    {
+     "name": "Kloster St. Antonius",
+     "p": "stanthony",
+     "note": "Das älteste Kloster Ägyptens"
+    },
+    {
+     "name": "Kloster St. Paulus",
+     "p": "stpaul",
+     "note": "Rund 30 Kilometer südlich"
+    }
+   ],
+   "line": [
+    "hurghada",
+    "stanthony",
+    "stpaul",
+    "hurghada"
+   ]
+  },
+  "alexandria-ausflug-hurghada.html": {
+   "h2": "Route: Hurghada und Alexandria",
+   "lead": "Alexandria liegt am Mittelmeer, die Fahrt geht einmal quer durchs Land. Die Karte zeigt Abholung und die beiden Stationen.",
+   "stops": [
+    {
+     "name": "Abholung am Hotel in Hurghada",
+     "p": "hurghada"
+    },
+    {
+     "name": "Qaitbay-Zitadelle",
+     "p": "qaitbay",
+     "note": "Am Hafen, an der Stelle des antiken Leuchtturms"
+    },
+    {
+     "name": "Bibliotheca Alexandrina",
+     "p": "biblio",
+     "note": "Die neue Bibliothek am Kornisch"
+    }
+   ],
+   "line": [
+    "hurghada",
+    "qaitbay",
+    "biblio",
+    "hurghada"
+   ]
+  },
+  "nilkreuzfahrt-3-naechte.html": {
+   "h2": "Route: auf dem Nil von Assuan nach Luxor",
+   "lead": "Die Kreuzfahrt führt nilabwärts von Assuan nach Luxor, mit Halt in Kom Ombo und Edfu. Die Karte zeigt die Stationen.",
+   "stops": [
+    {
+     "name": "Assuan",
+     "p": "aswan",
+     "note": "Start der Kreuzfahrt"
+    },
+    {
+     "name": "Kom Ombo",
+     "p": "komombo",
+     "note": "Doppeltempel am Nil"
+    },
+    {
+     "name": "Edfu",
+     "p": "edfu",
+     "note": "Horus-Tempel"
+    },
+    {
+     "name": "Esna",
+     "p": "esna",
+     "note": "Schleuse und Tempel"
+    },
+    {
+     "name": "Luxor",
+     "p": "luxor",
+     "note": "Ende der Kreuzfahrt"
+    }
+   ],
+   "line": [
+    "aswan",
+    "komombo",
+    "edfu",
+    "esna",
+    "luxor"
+   ]
+  },
+  "kairo-kloester-zwei-tage.html": {
+   "h2": "Route: Kairo und die beiden Klöster",
+   "lead": "Tag 1 führt nach Kairo, Tag 2 zu den Klöstern am Roten Meer. Die Karte zeigt die Punkte beider Tage.",
+   "stops": [
+    {
+     "name": "Abholung am Hotel in Hurghada",
+     "p": "hurghada"
+    },
+    {
+     "name": "Pyramiden von Gizeh",
+     "p": "giza",
+     "note": "Tag 1"
+    },
+    {
+     "name": "Kloster St. Antonius",
+     "p": "stanthony",
+     "note": "Tag 2"
+    },
+    {
+     "name": "Kloster St. Paulus",
+     "p": "stpaul",
+     "note": "Tag 2"
+    }
+   ],
+   "line": [
+    "hurghada",
+    "giza",
+    "stanthony",
+    "stpaul",
+    "hurghada"
+   ]
+  },
+  "abu-dabbab-hurghada.html": {
+   "h2": "Route: an der Küste hinunter nach Abu Dabbab",
+   "lead": "Die Fahrt geht an der Küste über Safaga und Marsa Alam nach Abu Dabbab, wo die Schildkröten und der Dugong leben. Die Karte zeigt den Verlauf.",
+   "stops": [
+    {
+     "name": "Abholung am Hotel in Hurghada",
+     "p": "hurghada"
+    },
+    {
+     "name": "Safaga",
+     "p": "safaga",
+     "note": "Durchfahrt an der Küste"
+    },
+    {
+     "name": "Marsa Alam",
+     "p": "marsaalam",
+     "note": "Weiter nach Süden"
+    },
+    {
+     "name": "Abu Dabbab",
+     "p": "abudabbab",
+     "note": "Bucht mit Seegraswiesen, Schildkröten und Dugong"
+    }
+   ],
+   "line": [
+    "hurghada",
+    "safaga",
+    "marsaalam",
+    "abudabbab",
+    "hurghada"
+   ]
+  },
+  "utopia-island-hurghada.html": {
+   "h2": "Route: Hotel, Küste und Utopia Island",
+   "lead": "Utopia Island liegt bei Soma Bay, südlich von Hurghada. Die Karte zeigt Abholung, Küstenverlauf und Insel.",
+   "stops": [
+    {
+     "name": "Hotelabholung in Hurghada",
+     "p": "hurghada",
+     "note": "Auch ab Makadi, Sahl Hasheesh, Soma Bay und Safaga"
+    },
+    {
+     "name": "Soma Bay",
+     "p": "somabay",
+     "note": "Anfahrt an der Küste"
+    },
+    {
+     "name": "Utopia Island",
+     "p": "utopia",
+     "note": "Insel mit Riff"
+    }
+   ],
+   "line": [
+    "hurghada",
+    "somabay",
+    "utopia",
+    "hurghada"
+   ]
+  }
+ }
+}

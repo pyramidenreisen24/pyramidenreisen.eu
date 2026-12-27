@@ -574,6 +574,7 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 </script>
 <script src="/assets/consent.js?v=20261227a" defer></script>
 <style>@media(max-width:640px){.whatsapp-button{display:none}}</style>
+<link rel="stylesheet" href="/assets/trip-map.css?v=20261227a">
 </head>
 
 <body>
@@ -745,6 +746,25 @@ function trAnfrage(f){
 </ol>
 
 </div>
+<!-- tr-map:start -->
+<div class="card tripmap" id="route">
+<h2>Route: Hotel, Marina und Magawish Island</h2>
+<p>Magawish liegt südlich der Marina, die Überfahrt ist kurz. Die Karte zeigt die Punkte der Tour. Die Linie führt am Ende zum Ausgangspunkt zurück.</p>
+<div class="tr-map" role="region" aria-label="Karte der Route" data-map="{&quot;stops&quot;:[{&quot;name&quot;:&quot;Hotelabholung in Hurghada&quot;,&quot;lat&quot;:27.22256,&quot;lon&quot;:33.83071},{&quot;name&quot;:&quot;Marina Hurghada&quot;,&quot;lat&quot;:27.22552,&quot;lon&quot;:33.84205,&quot;note&quot;:&quot;Ablegen&quot;},{&quot;name&quot;:&quot;Magawish Island&quot;,&quot;lat&quot;:27.15535,&quot;lon&quot;:33.86767,&quot;note&quot;:&quot;Insel mit Strand und Riff davor&quot;}],&quot;line&quot;:[[27.22256,33.83071],[27.22552,33.84205],[27.15535,33.86767],[27.22256,33.83071]]}">
+<div class="tr-map-fallback">
+<p>Die Karte lädt erst auf Klick, weil sie Kartenkacheln von OpenStreetMap abruft. Bis dahin, und ohne JavaScript, stehen alle Stationen als Liste unter der Karte.</p>
+<button type="button" class="tr-map-load">Karte laden</button>
+</div>
+</div>
+<ol class="tr-map-stops">
+<li><b>Hotelabholung in Hurghada</b></li>
+<li><b>Marina Hurghada</b> <span>Ablegen</span></li>
+<li><b>Magawish Island</b> <span>Insel mit Strand und Riff davor</span></li>
+</ol>
+<p class="tr-map-note">Schematische Route, keine exakte Boots- oder Fahrstrecke. Kartendaten: &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>-Mitwirkende.</p>
+</div>
+<!-- tr-map:end -->
+
 
 <div class="card">
 
@@ -909,5 +929,6 @@ Preis ab <span>30 €</span> pro Person
 </footer>
 
 <script src="/buchung.js?v=20261224a" defer></script>
+<script src="/assets/trip-map.js?v=20261227a" defer></script>
 </body>
 </html>

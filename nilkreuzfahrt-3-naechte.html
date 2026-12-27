@@ -546,6 +546,7 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 </script>
 <script src="/assets/consent.js?v=20261227a" defer></script>
 <style>@media(max-width:640px){.whatsapp-button{display:none}}</style>
+<link rel="stylesheet" href="/assets/trip-map.css?v=20261227a">
 </head>
 
 <body>
@@ -799,6 +800,27 @@ Preis ab <span>531 €</span> pro Person
 <p class="value-line" style="margin:10px 0 12px;font-weight:600;color:#0b3a5a">Was Sie hier buchen, ist das, was Sie bekommen: Abholung inklusive, Betreuung auf Deutsch, bezahlt wird erst vor Ort nach der Tour. Was zusätzlich kostet, steht auf dieser Seite unter „Nicht inklusive“.</p>
 <ul><li>Offiziell lizenziert: Tourismuslizenz Nr. 2466 des ägyptischen Tourismusministeriums. Nachweis im <a href="/impressum.html">Impressum</a>.</li><li>Keine versteckten Kosten: was zusätzlich kostet, steht auf dieser Seite unter „Nicht inklusive“.</li><li>Stornierung: mehr als 48 Stunden vor der Abholung kostenlos, danach gestaffelt. Die Staffel steht unter <a href="/stornierung.html">Stornierung und Rücktritt</a>.</li></ul><div class="trust-badges" style="display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 2px"><span style="display:inline-flex;align-items:center;gap:6px;background:#eef7f1;border:1px solid #cfe6d8;border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600;color:#0b3a5a">&#10003; <a href="/impressum.html" style="color:#0b3a5a;text-decoration:none">Offiziell lizenziert</a></span><span style="display:inline-flex;align-items:center;gap:6px;background:#eef7f1;border:1px solid #cfe6d8;border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600;color:#0b3a5a">&#10003; Zahlung erst vor Ort</span><span style="display:inline-flex;align-items:center;gap:6px;background:#eef7f1;border:1px solid #cfe6d8;border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600;color:#0b3a5a">&#10003; Abholung am Hotel inklusive</span><span style="display:inline-flex;align-items:center;gap:6px;background:#eef7f1;border:1px solid #cfe6d8;border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600;color:#0b3a5a">&#10003; Deutschsprachige Betreuung</span><span style="display:inline-flex;align-items:center;gap:6px;background:#eef7f1;border:1px solid #cfe6d8;border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600;color:#0b3a5a">&#10003; Keine versteckten Kosten</span></div>
 </div>
+
+<!-- tr-map:start -->
+<div class="card tripmap" id="route">
+<h2>Route: auf dem Nil von Assuan nach Luxor</h2>
+<p>Die Kreuzfahrt führt nilabwärts von Assuan nach Luxor, mit Halt in Kom Ombo und Edfu. Die Karte zeigt die Stationen.</p>
+<div class="tr-map" role="region" aria-label="Karte der Route" data-map="{&quot;stops&quot;:[{&quot;name&quot;:&quot;Assuan&quot;,&quot;lat&quot;:24.09107,&quot;lon&quot;:32.89731,&quot;note&quot;:&quot;Start der Kreuzfahrt&quot;},{&quot;name&quot;:&quot;Kom Ombo&quot;,&quot;lat&quot;:24.45207,&quot;lon&quot;:32.92841,&quot;note&quot;:&quot;Doppeltempel am Nil&quot;},{&quot;name&quot;:&quot;Edfu&quot;,&quot;lat&quot;:24.97837,&quot;lon&quot;:32.8735,&quot;note&quot;:&quot;Horus-Tempel&quot;},{&quot;name&quot;:&quot;Esna&quot;,&quot;lat&quot;:25.29367,&quot;lon&quot;:32.5532,&quot;note&quot;:&quot;Schleuse und Tempel&quot;},{&quot;name&quot;:&quot;Luxor&quot;,&quot;lat&quot;:25.69953,&quot;lon&quot;:32.63907,&quot;note&quot;:&quot;Ende der Kreuzfahrt&quot;}],&quot;line&quot;:[[24.09107,32.89731],[24.45207,32.92841],[24.97837,32.8735],[25.29367,32.5532],[25.69953,32.63907]]}">
+<div class="tr-map-fallback">
+<p>Die Karte lädt erst auf Klick, weil sie Kartenkacheln von OpenStreetMap abruft. Bis dahin, und ohne JavaScript, stehen alle Stationen als Liste unter der Karte.</p>
+<button type="button" class="tr-map-load">Karte laden</button>
+</div>
+</div>
+<ol class="tr-map-stops">
+<li><b>Assuan</b> <span>Start der Kreuzfahrt</span></li>
+<li><b>Kom Ombo</b> <span>Doppeltempel am Nil</span></li>
+<li><b>Edfu</b> <span>Horus-Tempel</span></li>
+<li><b>Esna</b> <span>Schleuse und Tempel</span></li>
+<li><b>Luxor</b> <span>Ende der Kreuzfahrt</span></li>
+</ol>
+<p class="tr-map-note">Schematische Route, keine exakte Boots- oder Fahrstrecke. Kartendaten: &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>-Mitwirkende.</p>
+</div>
+<!-- tr-map:end -->
 <div class="card faq">
 
 <div class="card">
@@ -887,5 +909,6 @@ Preis ab <span>531 €</span> pro Person
 </footer>
 
 <script src="/buchung.js?v=20261224a" defer></script>
+<script src="/assets/trip-map.js?v=20261227a" defer></script>
 </body>
 </html>
