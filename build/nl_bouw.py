@@ -70,6 +70,12 @@ def build(cfg_path):
         new = "\n" + "\n".join(f'<a class="xsell-card" href="{h}">{b}</a>' for h, b in keep)
         page = page[:m.start(2)] + new + page[m.end(2):]
         print(f"  kaarten: {len(blocks)} -> {len(keep)}")
+        if not keep:
+            start = page.find('<div class="xsell">')
+            end = page.find('<!-- xsell:end -->')
+            if start > 0 and end > start:
+                page = page[:start] + page[end + len('<!-- xsell:end -->'):]
+                print("  leere Empfehlungs-Sektion entfernt")
     keep_href = {"/impressum.html"}
     un = set()
     ms = re.search(r'<main[^>]*>(.*)</main>', page, re.S)
