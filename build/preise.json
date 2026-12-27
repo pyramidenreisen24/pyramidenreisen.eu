@@ -1,558 +1,564 @@
 {
- "hinweis": "Entwurf. Einzige Preisquelle: deutscher Preis je Tour, Einheit und Ausnahmen. RO = deutscher Preis minus 5 Prozent, kaufmaennisch gerundet, ausser ro_regel=gleich. Quad Makadi bleibt 25 EUR in allen Sprachen.",
- "touren": {
-  "2-stunden-quadtour": {
-   "name": "Wüstensafaris Hurghada: 2 Stunden Quad Tour",
-   "preis": 25.0,
-   "einheit": "person"
-  },
-  "abu-dabbab-ab-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: Abu Dabbab – Schildkröten und Dugong",
-   "preis": 35.0,
-   "einheit": "person"
-  },
-  "abu-dabbab-hurghada": {
-   "name": "Abu Dabbab ab Hurghada – Schildkröten, Dugong und eine Bucht voller Seegras",
-   "preis": 85.0,
-   "einheit": "person"
-  },
-  "agypten-highlights-von-hurghada": {
-   "name": "Kairo und Nil ab Hurghada: Ägypten Highlights – Kairo, Assuan und Luxor in drei Tagen",
-   "preis": 365.0,
-   "einheit": "person"
-  },
-  "amwaj-island-hurghada": {
-   "name": "Amwaj Island Hurghada – Bootstour mit Schnorcheln und Mittagessen",
-   "preis": 30.0,
-   "einheit": "person"
-  },
-  "assuan-abu-simbel-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: Assuan und Abu Simbel – zwei Tage",
-   "preis": 400.0,
-   "einheit": "person"
-  },
-  "assuan-abu-simbel-zwei-tage-privat-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: Assuan und Abu Simbel in zwei Tagen, privat",
-   "preis": 528.0,
-   "einheit": "person"
-  },
-  "assuan-tagesausflug-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: Assuan Tagesausflug – Philae und der Hohe Damm",
-   "preis": 155.0,
-   "einheit": "person"
-  },
-  "assuan-und-abu-simbel-von-hurghada": {
-   "name": "Kairo und Nil ab Hurghada: Assuan und Abu Simbel – zwei Tage mit Zug und Hotel",
-   "preis": 270.0,
-   "einheit": "person"
-  },
-  "ballonfahrt-luxor": {
-   "name": "Ballonfahrt über Luxor – Sonnenaufgang über dem Tal der Könige",
-   "preis": 210.0,
-   "einheit": "person"
-  },
-  "delfin-speedboot-hurghada": {
-   "name": "Inselausflüge ab Hurghada: Delfin Speedboot – Naturerlebnis 2027",
-   "preis": 25.0,
-   "einheit": "person"
-  },
-  "delfin-tour": {
-   "name": "Inselausflüge ab Hurghada: Delfin Tour 2027",
-   "preis": 30.0,
-   "einheit": "person"
-  },
-  "dendera-abydos-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: Dendera und Abydos – zwei Tempel an einem Tag",
-   "preis": 83.0,
-   "einheit": "person"
-  },
-  "dendera-tempel-hurghada": {
-   "name": "Dendera Tempel ab Hurghada – der Hathor-Tempel am Nil",
-   "preis": 70.0,
-   "einheit": "person"
-  },
-  "dolphin-house-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: Dolphin House – schnorcheln am Delfinriff",
-   "preis": 63.0,
-   "einheit": "person"
-  },
-  "drei-tage-assuan-abu-simbel-edfu-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: Drei Tage – Assuan, Abu Simbel, Kom Ombo und Edfu",
-   "preis": 400.0,
-   "einheit": "person"
-  },
-  "drei-tage-assuan-luxor-dendera-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: Drei Tage – Assuan, Abu Simbel, Luxor, Dendera und Abydos",
-   "preis": 750.0,
-   "einheit": "person"
-  },
-  "drei-tage-kairo-assuan-abu-simbel-luxor-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: Drei Tage – Kairo, Assuan, Abu Simbel und Luxor",
-   "preis": 850.0,
-   "einheit": "person"
-  },
-  "drei-tage-luxor-assuan-abu-simbel-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: Drei Tage – Luxor, Assuan und Abu Simbel",
-   "preis": 750.0,
-   "einheit": "person"
-  },
-  "eden-island-hurghada": {
-   "name": "Eden Island Hurghada – ruhiger Schnorchelausflug zur Giftun Insel",
-   "preis": 70.0,
-   "einheit": "person"
-  },
-  "edfu-kom-ombo-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: Edfu und Kom Ombo – die Tempel am Nil",
-   "preis": 130.0,
-   "einheit": "person"
-  },
-  "el-gouna-stadtfuehrung": {
-   "name": "El Gouna Stadtführung – die Lagunenstadt bei Hurghada",
-   "preis": 18.0,
-   "einheit": "person"
-  },
-  "el-quseir-stadtrundfahrt-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: El Quseir – Stadtrundfahrt im alten Fischerort",
-   "preis": 22.0,
-   "einheit": "person"
-  },
-  "fishing-hurghada": {
-   "name": "Angeln in Hurghada – privater Angelausflug auf dem Roten Meer",
-   "preis": 340.0,
-   "einheit": "boot"
-  },
-  "geisterstadt-umm-al-huwaytat": {
-   "name": "Umm Al Huwaytat – eine verlassene Stadt in der Wüste",
-   "preis": 40.0,
-   "einheit": "person"
-  },
-  "giftun-speedboot": {
-   "name": "Inselausflüge ab Hurghada: Giftun Speedboot Tour 2027",
-   "preis": 40.0,
-   "einheit": "person"
-  },
-  "glasbodenboot-hurghada": {
-   "name": "Glasbodenboot Hurghada – das Riff, ohne nass zu werden",
-   "preis": 20.0,
-   "einheit": "person"
-  },
-  "halb-u-boot-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: Halb-U-Boot – das Riff ohne nass zu werden",
-   "preis": 50.0,
-   "einheit": "person"
-  },
-  "hamata-inseln-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: Hamata-Inseln – drei Riffe an einem Tag",
-   "preis": 70.0,
-   "einheit": "person"
-  },
-  "hula-hula-island-hurghada": {
-   "name": "Hula Hula Island Hurghada – Bootstour mit Schnorcheln und Strandzeit",
-   "preis": 25.0,
-   "einheit": "person"
-  },
-  "hurghada-grand-aquarium": {
-   "name": "Hurghada Grand Aquarium – Haie, Korallen und Wadi Al Hitan",
-   "preis": 40.0,
-   "einheit": "person"
-  },
-  "jeep-safari-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: Jeep-Safari – sieben Stunden Wüste",
-   "preis": 52.0,
-   "einheit": "person"
-  },
-  "kairo-alexandria-zwei-tage": {
-   "name": "Kairo und Alexandria – zwei Tage von den Pyramiden ans Mittelmeer",
-   "preis": 150.0,
-   "einheit": "person"
-  },
-  "kairo-assuan-abu-simbel-zwei-tage-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: Kairo, Assuan und Abu Simbel in zwei Tagen",
-   "preis": 490.0,
-   "einheit": "person"
-  },
-  "kairo-drei-tage-marsa-alam": {
-   "name": "Kairo in drei Tagen ab Marsa Alam: Gizeh, die Altstadt, Sakkara und Dahschur",
-   "preis": 600.0,
-   "einheit": "person"
-  },
-  "kairo-kloester-zwei-tage": {
-   "name": "Kairo und die Klöster – zwei Tage, zwei Gesichter Ägyptens",
-   "preis": 145.0,
-   "einheit": "person"
-  },
-  "kairo-tagesausflug-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: Kairo Tagesausflug – Pyramiden und Museum mit dem Flug",
-   "preis": 300.0,
-   "einheit": "person"
-  },
-  "kairo-zwei-tage": {
-   "name": "Kairo in zwei Tagen – Pyramiden, Grand Egyptian Museum und Basar",
-   "preis": 155.0,
-   "einheit": "person"
-  },
-  "kamelritt-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: Kamelritt – eine Stunde bis zum Strand",
-   "preis": 45.0,
-   "einheit": "person"
-  },
-  "katamaran-el-gouna": {
-   "name": "Katamaran El Gouna – Segeln, schnorcheln, essen an Bord",
-   "preis": 70.0,
-   "einheit": "person"
-  },
-  "kloester-antonius-paulus-hurghada": {
-   "name": "Klöster St. Antonius und St. Paulus – der älteste Klosterort Ägyptens",
-   "preis": 50.0,
-   "einheit": "person"
-  },
-  "luxor-assuan-abu-simbel-zwei-tage-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: Luxor, Assuan und Abu Simbel in zwei Tagen",
-   "preis": 550.0,
-   "einheit": "person"
-  },
-  "luxor-ausflug-tal-der-koenige-karnak": {
-   "name": "Kultur-Ausflüge ab Hurghada: Luxor Ausflug – Tal der Könige & Karnak Tempel",
-   "preis": 80.0,
-   "einheit": "person"
-  },
-  "luxor-kairo-zwei-tage-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: Luxor und Kairo in zwei Tagen",
-   "preis": 600.0,
-   "einheit": "person"
-  },
-  "luxor-tagesausflug-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: Luxor Tagesausflug – Karnak und das Tal der Könige",
-   "preis": 140.0,
-   "einheit": "person"
-  },
-  "luxor-und-kairo-zwei-tage-mit-flug": {
-   "name": "Kairo und Nil ab Hurghada: Luxor und Kairo in zwei Tagen mit Flug",
-   "preis": 293.0,
-   "einheit": "person"
-  },
-  "luxor-westufer-zwei-tage-marsa-alam": {
-   "name": "Luxor in zwei Tagen ab Marsa Alam: Westufer, Gräber der Königinnen und das Museum",
-   "preis": 200.0,
-   "einheit": "person"
-  },
-  "luxor-zwei-tage-heissluftballon-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: Luxor in zwei Tagen mit Heißluftballonfahrt",
-   "preis": 250.0,
-   "einheit": "person"
-  },
-  "luxor-zwei-tage": {
-   "name": "Luxor in zwei Tagen – die Tempelstadt ohne Zeitdruck",
-   "preis": 135.0,
-   "einheit": "person"
-  },
-  "magawish-island-hurghada": {
-   "name": "Magawish Island Hurghada – Schnorchelausflug mit Buffet an Bord",
-   "preis": 30.0,
-   "einheit": "person"
-  },
-  "mahmya-insel-hurghada": {
-   "name": "Inselausflüge ab Hurghada: Mahmya Insel",
-   "preis": 80.0,
-   "einheit": "person"
-  },
-  "mini-egypt-park-hurghada": {
-   "name": "Mini Egypt Park Hurghada – Ägypten im Miniaturformat",
-   "preis": 40.0,
-   "einheit": "person"
-  },
-  "nefertari-seascope-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: Nefertari Seascope – Abend auf dem Wasser",
-   "preis": 95.0,
-   "einheit": "person"
-  },
-  "nilkreuzfahrt-2-tage-mit-abu-simbel-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: Nilkreuzfahrt – zwei Tage mit Abu Simbel",
-   "preis": 400.0,
-   "einheit": "person",
-   "ro_regel": "gleich"
-  },
-  "nilkreuzfahrt-3-naechte-marsa-alam": {
-   "name": "Nilkreuzfahrt ab Marsa Alam: vier Tage und drei Nächte von Assuan nach Luxor",
-   "preis": 750.0,
-   "einheit": "person",
-   "ro_regel": "gleich"
-  },
-  "nilkreuzfahrt-3-naechte": {
-   "name": "Nilkreuzfahrt von Assuan nach Luxor – drei Nächte auf dem Nil",
-   "preis": 531.0,
-   "einheit": "person",
-   "ro_regel": "gleich"
-  },
-  "nilkreuzfahrt-5-tage": {
-   "name": "Nilkreuzfahrt von Luxor nach Assuan – vier Nächte, mehr Zeit am Ufer",
-   "preis": 616.0,
-   "einheit": "person",
-   "ro_regel": "gleich"
-  },
-  "nilkreuzfahrt-vier-naechte-marsa-alam": {
-   "name": "Nilkreuzfahrt ab Marsa Alam: fünf Tage und vier Nächte von Luxor nach Assuan",
-   "preis": 1100.0,
-   "einheit": "person",
-   "ro_regel": "gleich"
-  },
-  "nilkreuzfahrten-hurghada": {
-   "name": "Nilkreuzfahrten zwischen Luxor und Assuan",
-   "preis": 531.0,
-   "einheit": "person",
-   "ro_regel": "gleich"
-  },
-  "orange-bay-hurghada": {
-   "name": "Inselausflüge ab Hurghada: Orange Bay Ausflug 2027",
-   "preis": 25.0,
-   "einheit": "person"
-  },
-  "ozirea-island-hurghada": {
-   "name": "Ozirea Island Hurghada – Inseltag mit Pool und Schnorcheln",
-   "preis": 40.0,
-   "einheit": "person"
-  },
-  "padi-advanced-hurghada": {
-   "name": "PADI Advanced Open Water – der nächste Schritt nach dem Open Water",
-   "preis": 280.0,
-   "einheit": "person"
-  },
-  "padi-open-water-hurghada": {
-   "name": "PADI Open Water Diver in Hurghada – der Tauchschein in drei Tagen",
-   "preis": 300.0,
-   "einheit": "person"
-  },
-  "paket-drei-inseln-pass": {
-   "name": "Pakete Hurghada: Drei-Inseln-Pass – Orange Bay, Paradise Island und Utopia Island",
-   "preis": 110.0,
-   "einheit": "person"
-  },
-  "paket-familie": {
-   "name": "Pakete Hurghada: Familien-Paket – Riff und Ägypten für Kinder",
-   "preis": 80.0,
-   "einheit": "person"
-  },
-  "paket-inseltag-wuestenabend": {
-   "name": "Pakete Hurghada: Inseltag und Wüstenabend – Orange Bay und Quad-Safari",
-   "preis": 45.0,
-   "einheit": "person"
-  },
-  "paket-luxor-kairo": {
-   "name": "Pakete Hurghada: Luxor und Kairo – zwei Tage in Ägyptens großer Geschichte",
-   "preis": 160.0,
-   "einheit": "person"
-  },
-  "paket-tauchen-schnorcheln": {
-   "name": "Tauchen und Schnorcheln: Schnuppertauchen und Paradise Island",
-   "preis": 80.0,
-   "einheit": "person"
-  },
-  "paradise-island-hurghada": {
-   "name": "Paradise Island Hurghada – Sandbank, Riff und ein Tag auf dem Boot",
-   "preis": 45.0,
-   "einheit": "person"
-  },
-  "parasailing-hurghada": {
-   "name": "Parasailing Hurghada – mit dem Fallschirm über das Rote Meer",
-   "preis": 25.0,
-   "einheit": "person"
-  },
-  "pferde-reiten-hurghada": {
-   "name": "Pferde reiten in Hurghada – am Strand und in der Wüste",
-   "preis": 25.0,
-   "einheit": "person"
-  },
-  "private-boot-hurghada": {
-   "name": "Private Bootstour Hurghada – ein ganzer Tag auf dem eigenen Boot",
-   "preis": 340.0,
-   "einheit": "boot"
-  },
-  "private-speedboot-4-stunden-hurghada": {
-   "name": "Inselausflüge ab Hurghada: Privates Speedboot – vier Stunden mit eigenem Boot",
-   "preis": 180.0,
-   "einheit": "boot"
-  },
-  "private-speedboot-inselhopping-hurghada": {
-   "name": "Inselausflüge ab Hurghada: Privates Speedboot – Inselhopping mit dem eigenen Boot",
-   "preis": 340.0,
-   "einheit": "boot"
-  },
-  "pyramidenausflug": {
-   "name": "Hurghada Pyramiden: Tagesausflug nach Gizeh und ins Grand Egyptian Museum",
-   "preis": 95.0,
-   "einheit": "person",
-   "ro_regel": "gleich",
-   "hinweis": "Kairo/Gizeh: 95 EUR in allen Sprachen, der RO-Abschlag ist aufgehoben (Entscheidung des Nutzers, 27.12.2026)"
-  },
-  "quad-ausflug-hurghada24": {
-   "name": "Wüstensafaris Hurghada: Quad Safari 2027",
-   "preis": 40.0,
-   "einheit": "gruppe"
-  },
-  "quad-ausflug-makadi-bay-vormittag-wueste": {
-   "name": "Wüstensafaris Hurghada: Quad Makadi Bay – Quad Safari am Vormittag",
-   "preis": 25.0,
-   "einheit": "person"
-  },
-  "quad-makadi-nachmittag": {
-   "name": "Wüstensafaris Hurghada: Quad Makadi Nachmittag – die Tour nach Mittag",
-   "preis": 25.0,
-   "einheit": "person"
-  },
-  "quad-makadi-privat": {
-   "name": "Wüstensafaris Hurghada: Quad Makadi Bay privat – die Tour nur für Ihre Gruppe",
-   "preis": 30.0,
-   "einheit": "person"
-  },
-  "quad-makadi-sonnenuntergang": {
-   "name": "Quad Makadi Sonnenuntergang – die Tour, die mit der Sonne endet",
-   "preis": 25.0,
-   "einheit": "person"
-  },
-  "quad-safari-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: Quad-Safari – drei Stunden durch die Wüste",
-   "preis": 22.0,
-   "einheit": "person"
-  },
-  "safaga-hafen-luxor-tagesausflug": {
-   "name": "Ausflüge ab Safaga: Luxor ab Safaga Hafen – Landausflug für Kreuzfahrtgäste",
-   "preis": 81.0,
-   "einheit": "person"
-  },
-  "safaga-hafen-luxor-zwei-tage": {
-   "name": "Ausflüge ab Safaga: Luxor in zwei Tagen ab Safaga Hafen",
-   "preis": 135.0,
-   "einheit": "person"
-  },
-  "safaga-hafen-reiten-strand": {
-   "name": "Ausflüge ab Safaga: Reiten am Strand ab Safaga Hafen",
-   "preis": 25.0,
-   "einheit": "person"
-  },
-  "safaga-hafen-schnorcheln-orange-bay": {
-   "name": "Ausflüge ab Safaga: Schnorcheln ab Safaga Hafen – privates Speedboot",
-   "preis": 25.0,
-   "einheit": "person"
-  },
-  "sakkara-memphis-dahshur": {
-   "name": "Sakkara, Memphis und Dahshur – die Pyramiden vor Gizeh",
-   "preis": 80.0,
-   "einheit": "person"
-  },
-  "sakkara-serapeum": {
-   "name": "Sakkara und das Serapeum – die Stufenpyramide und die Gruft der Stiere",
-   "preis": 80.0,
-   "einheit": "person"
-  },
-  "sataya-delfinriff-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: Sataya-Delfinriff – mit Delfinen schnorcheln",
-   "preis": 74.0,
-   "einheit": "person"
-  },
-  "sataya-nachttauchfahrt-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: Sataya als Nachttauchfahrt – zwei Tage, vier Tauchgänge",
-   "preis": 264.0,
-   "einheit": "person"
-  },
-  "sataya-uebernachtung-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: Zwei Tage am Sataya-Riff – schnorcheln und eine Nacht an Bord",
-   "preis": 250.0,
-   "einheit": "person"
-  },
-  "schnuppertauchen-hurghada": {
-   "name": "Schnuppertauchen in Hurghada – der erste Tauchgang am Riff",
-   "preis": 45.0,
-   "einheit": "person"
-  },
-  "sharm-el-luli-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: Sharm El Luli – Strandtag in der Lagune",
-   "preis": 35.0,
-   "einheit": "person"
-  },
-  "sharm-el-luli-wadi-el-qulaan-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: Sharm El Luli und Wadi El Qulaan – die Bucht an einem Tag",
-   "preis": 75.0,
-   "einheit": "person"
-  },
-  "sharm-el-naga-hurghada": {
-   "name": "Sharm El Naga – Schnorcheln am Hausriff, ohne Boot",
-   "preis": 35.0,
-   "einheit": "person"
-  },
-  "speedboot-tour-hurghada": {
-   "name": "Speedboot Hurghada: private Tour, Route und Preise",
-   "preis": 180.0,
-   "einheit": "boot"
-  },
-  "submarine-magawish-hurghada": {
-   "name": "Submarine Hurghada – U-Boot-Fahrt und Magawish Island",
-   "preis": 30.0,
-   "einheit": "person"
-  },
-  "sunset-quad-safari-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: Sonnenuntergang mit dem Quad",
-   "preis": 51.0,
-   "einheit": "person"
-  },
-  "tauchen-marsa-alam-tagesausflug": {
-   "name": "Tauchen ab Marsa Alam – zwei Tauchgänge an einem Tag",
-   "preis": 80.0,
-   "einheit": "person"
-  },
-  "tauchen-padi-hurghada": {
-   "name": "Tauchen und PADI-Kurse in Hurghada",
-   "preis": 45.0,
-   "einheit": "person"
-  },
-  "um-dalfa-jeep-safari": {
-   "name": "Jeep-Safari nach Om Dalfa – Wüste, Kamele und Abendessen",
-   "preis": 40.0,
-   "einheit": "person"
-  },
-  "utopia-island-hurghada": {
-   "name": "Utopia Island – zwei Riffe und ein Strandtag auf dem Boot",
-   "preis": 60.0,
-   "einheit": "person"
-  },
-  "vier-tage-luxor-dendera-abydos-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: Vier Tage Luxor – Karnak, das Westufer, Dendera und Abydos",
-   "preis": 500.0,
-   "einheit": "person"
-  },
-  "wadi-el-gemal-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: Wadi El Gemal – Mangroven, Riff und Wüste",
-   "preis": 128.0,
-   "einheit": "person"
-  },
-  "wadi-el-gemal-privat-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: Wadi El Gemal privat – der Tag für Sie allein",
-   "preis": 100.0,
-   "einheit": "person"
-  },
-  "waves-island-hurghada": {
-   "name": "Waves Island Hurghada – Bootstour mit Schnorcheln und Buffet-Mittagessen",
-   "preis": 40.0,
-   "einheit": "person"
-  },
-  "white-island-hurghada": {
-   "name": "White Island Hurghada – Ausflug zur weißen Sandbank im Roten Meer",
-   "preis": 25.0,
-   "einheit": "person"
-  },
-  "wuestensafaris-hurghada": {
-   "name": "Wüstensafaris ab Hurghada",
-   "preis": 40.0,
-   "einheit": "person"
-  },
-  "zwei-tage-kairo-marsa-alam-mit-flug": {
-   "name": "Ausflüge ab Marsa Alam: Kairo in zwei Tagen mit dem Flug",
-   "preis": 700.0,
-   "einheit": "person"
-  },
-  "zwei-tage-luxor-marsa-alam": {
-   "name": "Ausflüge ab Marsa Alam: Luxor in zwei Tagen – Karnak, Tal der Könige und Hatschepsut",
-   "preis": 230.0,
-   "einheit": "person"
+  "hinweis": "Entwurf. Einzige Preisquelle: deutscher Preis je Tour, Einheit und Ausnahmen. RO = deutscher Preis minus 5 Prozent, kaufmaennisch gerundet, ausser ro_regel=gleich. Quad Makadi bleibt 25 EUR in allen Sprachen.",
+  "touren": {
+    "2-stunden-quadtour": {
+      "name": "Wüstensafaris Hurghada: 2 Stunden Quad Tour",
+      "preis": 25.0,
+      "einheit": "person"
+    },
+    "abu-dabbab-ab-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: Abu Dabbab – Schildkröten und Dugong",
+      "preis": 35.0,
+      "einheit": "person"
+    },
+    "abu-dabbab-hurghada": {
+      "name": "Abu Dabbab ab Hurghada – Schildkröten, Dugong und eine Bucht voller Seegras",
+      "preis": 85.0,
+      "einheit": "person"
+    },
+    "agypten-highlights-von-hurghada": {
+      "name": "Kairo und Nil ab Hurghada: Ägypten Highlights – Kairo, Assuan und Luxor in drei Tagen",
+      "preis": 365.0,
+      "einheit": "person"
+    },
+    "amwaj-island-hurghada": {
+      "name": "Amwaj Island Hurghada – Bootstour mit Schnorcheln und Mittagessen",
+      "preis": 30.0,
+      "einheit": "person"
+    },
+    "assuan-abu-simbel-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: Assuan und Abu Simbel – zwei Tage",
+      "preis": 400.0,
+      "einheit": "person"
+    },
+    "assuan-abu-simbel-zwei-tage-privat-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: Assuan und Abu Simbel in zwei Tagen, privat",
+      "preis": 528.0,
+      "einheit": "person"
+    },
+    "assuan-tagesausflug-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: Assuan Tagesausflug – Philae und der Hohe Damm",
+      "preis": 155.0,
+      "einheit": "person"
+    },
+    "assuan-und-abu-simbel-von-hurghada": {
+      "name": "Kairo und Nil ab Hurghada: Assuan und Abu Simbel – zwei Tage mit Zug und Hotel",
+      "preis": 270.0,
+      "einheit": "person"
+    },
+    "ballonfahrt-luxor": {
+      "name": "Ballonfahrt über Luxor – Sonnenaufgang über dem Tal der Könige",
+      "preis": 210.0,
+      "einheit": "person"
+    },
+    "delfin-speedboot-hurghada": {
+      "name": "Inselausflüge ab Hurghada: Delfin Speedboot – Naturerlebnis 2027",
+      "preis": 25.0,
+      "einheit": "person"
+    },
+    "delfin-tour": {
+      "name": "Inselausflüge ab Hurghada: Delfin Tour 2027",
+      "preis": 30.0,
+      "einheit": "person"
+    },
+    "dendera-abydos-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: Dendera und Abydos – zwei Tempel an einem Tag",
+      "preis": 83.0,
+      "einheit": "person"
+    },
+    "dendera-tempel-hurghada": {
+      "name": "Dendera Tempel ab Hurghada – der Hathor-Tempel am Nil",
+      "preis": 70.0,
+      "einheit": "person"
+    },
+    "dolphin-house-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: Dolphin House – schnorcheln am Delfinriff",
+      "preis": 63.0,
+      "einheit": "person"
+    },
+    "drei-tage-assuan-abu-simbel-edfu-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: Drei Tage – Assuan, Abu Simbel, Kom Ombo und Edfu",
+      "preis": 400.0,
+      "einheit": "person"
+    },
+    "drei-tage-assuan-luxor-dendera-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: Drei Tage – Assuan, Abu Simbel, Luxor, Dendera und Abydos",
+      "preis": 750.0,
+      "einheit": "person"
+    },
+    "drei-tage-kairo-assuan-abu-simbel-luxor-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: Drei Tage – Kairo, Assuan, Abu Simbel und Luxor",
+      "preis": 850.0,
+      "einheit": "person"
+    },
+    "drei-tage-luxor-assuan-abu-simbel-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: Drei Tage – Luxor, Assuan und Abu Simbel",
+      "preis": 750.0,
+      "einheit": "person"
+    },
+    "eden-island-hurghada": {
+      "name": "Eden Island Hurghada – ruhiger Schnorchelausflug zur Giftun Insel",
+      "preis": 70.0,
+      "einheit": "person"
+    },
+    "edfu-kom-ombo-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: Edfu und Kom Ombo – die Tempel am Nil",
+      "preis": 130.0,
+      "einheit": "person"
+    },
+    "el-gouna-stadtfuehrung": {
+      "name": "El Gouna Stadtführung – die Lagunenstadt bei Hurghada",
+      "preis": 18.0,
+      "einheit": "person"
+    },
+    "el-quseir-stadtrundfahrt-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: El Quseir – Stadtrundfahrt im alten Fischerort",
+      "preis": 22.0,
+      "einheit": "person"
+    },
+    "fishing-hurghada": {
+      "name": "Angeln in Hurghada – privater Angelausflug auf dem Roten Meer",
+      "preis": 340.0,
+      "einheit": "boot"
+    },
+    "geisterstadt-umm-al-huwaytat": {
+      "name": "Umm Al Huwaytat – eine verlassene Stadt in der Wüste",
+      "preis": 40.0,
+      "einheit": "person"
+    },
+    "giftun-speedboot": {
+      "name": "Inselausflüge ab Hurghada: Giftun Speedboot Tour 2027",
+      "preis": 40.0,
+      "einheit": "person"
+    },
+    "glasbodenboot-hurghada": {
+      "name": "Glasbodenboot Hurghada – das Riff, ohne nass zu werden",
+      "preis": 20.0,
+      "einheit": "person"
+    },
+    "halb-u-boot-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: Halb-U-Boot – das Riff ohne nass zu werden",
+      "preis": 50.0,
+      "einheit": "person"
+    },
+    "hamata-inseln-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: Hamata-Inseln – drei Riffe an einem Tag",
+      "preis": 70.0,
+      "einheit": "person"
+    },
+    "hula-hula-island-hurghada": {
+      "name": "Hula Hula Island Hurghada – Bootstour mit Schnorcheln und Strandzeit",
+      "preis": 25.0,
+      "einheit": "person"
+    },
+    "hurghada-grand-aquarium": {
+      "name": "Hurghada Grand Aquarium – Haie, Korallen und Wadi Al Hitan",
+      "preis": 40.0,
+      "einheit": "person"
+    },
+    "jeep-safari-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: Jeep-Safari – sieben Stunden Wüste",
+      "preis": 52.0,
+      "einheit": "person"
+    },
+    "kairo-alexandria-zwei-tage": {
+      "name": "Kairo und Alexandria – zwei Tage von den Pyramiden ans Mittelmeer",
+      "preis": 150.0,
+      "einheit": "person"
+    },
+    "kairo-assuan-abu-simbel-zwei-tage-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: Kairo, Assuan und Abu Simbel in zwei Tagen",
+      "preis": 490.0,
+      "einheit": "person"
+    },
+    "kairo-drei-tage-marsa-alam": {
+      "name": "Kairo in drei Tagen ab Marsa Alam: Gizeh, die Altstadt, Sakkara und Dahschur",
+      "preis": 600.0,
+      "einheit": "person"
+    },
+    "kairo-kloester-zwei-tage": {
+      "name": "Kairo und die Klöster – zwei Tage, zwei Gesichter Ägyptens",
+      "preis": 145.0,
+      "einheit": "person"
+    },
+    "kairo-tagesausflug-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: Kairo Tagesausflug – Pyramiden und Museum mit dem Flug",
+      "preis": 300.0,
+      "einheit": "person"
+    },
+    "kairo-zwei-tage": {
+      "name": "Kairo in zwei Tagen – Pyramiden, Grand Egyptian Museum und Basar",
+      "preis": 155.0,
+      "einheit": "person"
+    },
+    "kamelritt-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: Kamelritt – eine Stunde bis zum Strand",
+      "preis": 45.0,
+      "einheit": "person"
+    },
+    "katamaran-el-gouna": {
+      "name": "Katamaran El Gouna – Segeln, schnorcheln, essen an Bord",
+      "preis": 70.0,
+      "einheit": "person"
+    },
+    "kloester-antonius-paulus-hurghada": {
+      "name": "Klöster St. Antonius und St. Paulus – der älteste Klosterort Ägyptens",
+      "preis": 50.0,
+      "einheit": "person"
+    },
+    "luxor-assuan-abu-simbel-zwei-tage-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: Luxor, Assuan und Abu Simbel in zwei Tagen",
+      "preis": 550.0,
+      "einheit": "person"
+    },
+    "luxor-ausflug-tal-der-koenige-karnak": {
+      "name": "Kultur-Ausflüge ab Hurghada: Luxor Ausflug – Tal der Könige & Karnak Tempel",
+      "preis": 80.0,
+      "einheit": "person"
+    },
+    "luxor-kairo-zwei-tage-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: Luxor und Kairo in zwei Tagen",
+      "preis": 600.0,
+      "einheit": "person"
+    },
+    "luxor-tagesausflug-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: Luxor Tagesausflug – Karnak und das Tal der Könige",
+      "preis": 140.0,
+      "einheit": "person"
+    },
+    "luxor-und-kairo-zwei-tage-mit-flug": {
+      "name": "Kairo und Nil ab Hurghada: Luxor und Kairo in zwei Tagen mit Flug",
+      "preis": 293.0,
+      "einheit": "person"
+    },
+    "luxor-westufer-zwei-tage-marsa-alam": {
+      "name": "Luxor in zwei Tagen ab Marsa Alam: Westufer, Gräber der Königinnen und das Museum",
+      "preis": 200.0,
+      "einheit": "person"
+    },
+    "luxor-zwei-tage-heissluftballon-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: Luxor in zwei Tagen mit Heißluftballonfahrt",
+      "preis": 250.0,
+      "einheit": "person"
+    },
+    "luxor-zwei-tage": {
+      "name": "Luxor in zwei Tagen – die Tempelstadt ohne Zeitdruck",
+      "preis": 135.0,
+      "einheit": "person"
+    },
+    "magawish-island-hurghada": {
+      "name": "Magawish Island Hurghada – Schnorchelausflug mit Buffet an Bord",
+      "preis": 30.0,
+      "einheit": "person"
+    },
+    "mahmya-insel-hurghada": {
+      "name": "Inselausflüge ab Hurghada: Mahmya Insel",
+      "preis": 80.0,
+      "einheit": "person"
+    },
+    "mini-egypt-park-hurghada": {
+      "name": "Mini Egypt Park Hurghada – Ägypten im Miniaturformat",
+      "preis": 40.0,
+      "einheit": "person"
+    },
+    "nefertari-seascope-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: Nefertari Seascope – Abend auf dem Wasser",
+      "preis": 95.0,
+      "einheit": "person"
+    },
+    "nilkreuzfahrt-2-tage-mit-abu-simbel-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: Nilkreuzfahrt – zwei Tage mit Abu Simbel",
+      "preis": 400.0,
+      "einheit": "person",
+      "ro_regel": "gleich"
+    },
+    "nilkreuzfahrt-3-naechte-marsa-alam": {
+      "name": "Nilkreuzfahrt ab Marsa Alam: vier Tage und drei Nächte von Assuan nach Luxor",
+      "preis": 750.0,
+      "einheit": "person",
+      "ro_regel": "gleich"
+    },
+    "nilkreuzfahrt-3-naechte": {
+      "name": "Nilkreuzfahrt von Assuan nach Luxor – drei Nächte auf dem Nil",
+      "preis": 531.0,
+      "einheit": "person",
+      "ro_regel": "gleich"
+    },
+    "nilkreuzfahrt-5-tage": {
+      "name": "Nilkreuzfahrt von Luxor nach Assuan – vier Nächte, mehr Zeit am Ufer",
+      "preis": 616.0,
+      "einheit": "person",
+      "ro_regel": "gleich"
+    },
+    "nilkreuzfahrt-vier-naechte-marsa-alam": {
+      "name": "Nilkreuzfahrt ab Marsa Alam: fünf Tage und vier Nächte von Luxor nach Assuan",
+      "preis": 1100.0,
+      "einheit": "person",
+      "ro_regel": "gleich"
+    },
+    "nilkreuzfahrten-hurghada": {
+      "name": "Nilkreuzfahrten zwischen Luxor und Assuan",
+      "preis": 531.0,
+      "einheit": "person",
+      "ro_regel": "gleich"
+    },
+    "orange-bay-hurghada": {
+      "name": "Inselausflüge ab Hurghada: Orange Bay Ausflug 2027",
+      "preis": 25.0,
+      "einheit": "person"
+    },
+    "ozirea-island-hurghada": {
+      "name": "Ozirea Island Hurghada – Inseltag mit Pool und Schnorcheln",
+      "preis": 40.0,
+      "einheit": "person"
+    },
+    "padi-advanced-hurghada": {
+      "name": "PADI Advanced Open Water – der nächste Schritt nach dem Open Water",
+      "preis": 280.0,
+      "einheit": "person"
+    },
+    "padi-open-water-hurghada": {
+      "name": "PADI Open Water Diver in Hurghada – der Tauchschein in drei Tagen",
+      "preis": 300.0,
+      "einheit": "person"
+    },
+    "paket-drei-inseln-pass": {
+      "name": "Pakete Hurghada: Drei-Inseln-Pass – Orange Bay, Paradise Island und Utopia Island",
+      "preis": 110.0,
+      "einheit": "person"
+    },
+    "paket-familie": {
+      "name": "Pakete Hurghada: Familien-Paket – Riff und Ägypten für Kinder",
+      "preis": 80.0,
+      "einheit": "person"
+    },
+    "paket-inseltag-wuestenabend": {
+      "name": "Pakete Hurghada: Inseltag und Wüstenabend – Orange Bay und Quad-Safari",
+      "preis": 45.0,
+      "einheit": "person"
+    },
+    "paket-luxor-kairo": {
+      "name": "Pakete Hurghada: Luxor und Kairo – zwei Tage in Ägyptens großer Geschichte",
+      "preis": 160.0,
+      "einheit": "person"
+    },
+    "paket-tauchen-schnorcheln": {
+      "name": "Tauchen und Schnorcheln: Schnuppertauchen und Paradise Island",
+      "preis": 80.0,
+      "einheit": "person"
+    },
+    "paradise-island-hurghada": {
+      "name": "Paradise Island Hurghada – Sandbank, Riff und ein Tag auf dem Boot",
+      "preis": 45.0,
+      "einheit": "person"
+    },
+    "parasailing-hurghada": {
+      "name": "Parasailing Hurghada – mit dem Fallschirm über das Rote Meer",
+      "preis": 25.0,
+      "einheit": "person"
+    },
+    "pferde-reiten-hurghada": {
+      "name": "Pferde reiten in Hurghada – am Strand und in der Wüste",
+      "preis": 25.0,
+      "einheit": "person"
+    },
+    "private-boot-hurghada": {
+      "name": "Private Bootstour Hurghada – ein ganzer Tag auf dem eigenen Boot",
+      "preis": 340.0,
+      "einheit": "boot"
+    },
+    "private-speedboot-4-stunden-hurghada": {
+      "name": "Inselausflüge ab Hurghada: Privates Speedboot – vier Stunden mit eigenem Boot",
+      "preis": 180.0,
+      "einheit": "boot"
+    },
+    "private-speedboot-inselhopping-hurghada": {
+      "name": "Inselausflüge ab Hurghada: Privates Speedboot – Inselhopping mit dem eigenen Boot",
+      "preis": 340.0,
+      "einheit": "boot"
+    },
+    "pyramidenausflug": {
+      "name": "Hurghada Pyramiden: Tagesausflug nach Gizeh und ins Grand Egyptian Museum",
+      "preis": 95.0,
+      "einheit": "person",
+      "ro_regel": "gleich",
+      "hinweis": "Kairo/Gizeh: 95 EUR in allen Sprachen, der RO-Abschlag ist aufgehoben (Entscheidung des Nutzers, 27.12.2026)"
+    },
+    "quad-ausflug-hurghada24": {
+      "name": "Wüstensafaris Hurghada: Quad Safari 2027",
+      "preis": 40.0,
+      "einheit": "gruppe"
+    },
+    "quad-ausflug-makadi-bay-vormittag-wueste": {
+      "name": "Wüstensafaris Hurghada: Quad Makadi Bay – Quad Safari am Vormittag",
+      "preis": 25.0,
+      "einheit": "person"
+    },
+    "quad-makadi-nachmittag": {
+      "name": "Wüstensafaris Hurghada: Quad Makadi Nachmittag – die Tour nach Mittag",
+      "preis": 25.0,
+      "einheit": "person"
+    },
+    "quad-makadi-privat": {
+      "name": "Wüstensafaris Hurghada: Quad Makadi Bay privat – die Tour nur für Ihre Gruppe",
+      "preis": 30.0,
+      "einheit": "person"
+    },
+    "quad-makadi-sonnenuntergang": {
+      "name": "Quad Makadi Sonnenuntergang – die Tour, die mit der Sonne endet",
+      "preis": 25.0,
+      "einheit": "person"
+    },
+    "quad-safari-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: Quad-Safari – drei Stunden durch die Wüste",
+      "preis": 22.0,
+      "einheit": "person"
+    },
+    "safaga-hafen-luxor-tagesausflug": {
+      "name": "Ausflüge ab Safaga: Luxor ab Safaga Hafen – Landausflug für Kreuzfahrtgäste",
+      "preis": 81.0,
+      "einheit": "person"
+    },
+    "safaga-hafen-luxor-zwei-tage": {
+      "name": "Ausflüge ab Safaga: Luxor in zwei Tagen ab Safaga Hafen",
+      "preis": 135.0,
+      "einheit": "person"
+    },
+    "safaga-hafen-reiten-strand": {
+      "name": "Ausflüge ab Safaga: Reiten am Strand ab Safaga Hafen",
+      "preis": 25.0,
+      "einheit": "person"
+    },
+    "safaga-hafen-schnorcheln-orange-bay": {
+      "name": "Ausflüge ab Safaga: Schnorcheln ab Safaga Hafen – privates Speedboot",
+      "preis": 25.0,
+      "einheit": "person"
+    },
+    "sakkara-memphis-dahshur": {
+      "name": "Sakkara, Memphis und Dahshur – die Pyramiden vor Gizeh",
+      "preis": 80.0,
+      "einheit": "person"
+    },
+    "sakkara-serapeum": {
+      "name": "Sakkara und das Serapeum – die Stufenpyramide und die Gruft der Stiere",
+      "preis": 80.0,
+      "einheit": "person"
+    },
+    "sataya-delfinriff-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: Sataya-Delfinriff – mit Delfinen schnorcheln",
+      "preis": 74.0,
+      "einheit": "person"
+    },
+    "sataya-nachttauchfahrt-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: Sataya als Nachttauchfahrt – zwei Tage, vier Tauchgänge",
+      "preis": 264.0,
+      "einheit": "person"
+    },
+    "sataya-uebernachtung-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: Zwei Tage am Sataya-Riff – schnorcheln und eine Nacht an Bord",
+      "preis": 250.0,
+      "einheit": "person"
+    },
+    "schnuppertauchen-hurghada": {
+      "name": "Schnuppertauchen in Hurghada – der erste Tauchgang am Riff",
+      "preis": 45.0,
+      "einheit": "person"
+    },
+    "sharm-el-luli-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: Sharm El Luli – Strandtag in der Lagune",
+      "preis": 35.0,
+      "einheit": "person"
+    },
+    "sharm-el-luli-wadi-el-qulaan-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: Sharm El Luli und Wadi El Qulaan – die Bucht an einem Tag",
+      "preis": 75.0,
+      "einheit": "person"
+    },
+    "sharm-el-naga-hurghada": {
+      "name": "Sharm El Naga – Schnorcheln am Hausriff, ohne Boot",
+      "preis": 35.0,
+      "einheit": "person"
+    },
+    "speedboot-tour-hurghada": {
+      "name": "Speedboot Hurghada: private Tour, Route und Preise",
+      "preis": 180.0,
+      "einheit": "boot",
+      "seiten": {
+        "en/speedboat-tour-hurghada.html": [
+          180,
+          340
+        ]
+      }
+    },
+    "submarine-magawish-hurghada": {
+      "name": "Submarine Hurghada – U-Boot-Fahrt und Magawish Island",
+      "preis": 30.0,
+      "einheit": "person"
+    },
+    "sunset-quad-safari-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: Sonnenuntergang mit dem Quad",
+      "preis": 51.0,
+      "einheit": "person"
+    },
+    "tauchen-marsa-alam-tagesausflug": {
+      "name": "Tauchen ab Marsa Alam – zwei Tauchgänge an einem Tag",
+      "preis": 80.0,
+      "einheit": "person"
+    },
+    "tauchen-padi-hurghada": {
+      "name": "Tauchen und PADI-Kurse in Hurghada",
+      "preis": 45.0,
+      "einheit": "person"
+    },
+    "um-dalfa-jeep-safari": {
+      "name": "Jeep-Safari nach Om Dalfa – Wüste, Kamele und Abendessen",
+      "preis": 40.0,
+      "einheit": "person"
+    },
+    "utopia-island-hurghada": {
+      "name": "Utopia Island – zwei Riffe und ein Strandtag auf dem Boot",
+      "preis": 60.0,
+      "einheit": "person"
+    },
+    "vier-tage-luxor-dendera-abydos-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: Vier Tage Luxor – Karnak, das Westufer, Dendera und Abydos",
+      "preis": 500.0,
+      "einheit": "person"
+    },
+    "wadi-el-gemal-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: Wadi El Gemal – Mangroven, Riff und Wüste",
+      "preis": 128.0,
+      "einheit": "person"
+    },
+    "wadi-el-gemal-privat-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: Wadi El Gemal privat – der Tag für Sie allein",
+      "preis": 100.0,
+      "einheit": "person"
+    },
+    "waves-island-hurghada": {
+      "name": "Waves Island Hurghada – Bootstour mit Schnorcheln und Buffet-Mittagessen",
+      "preis": 40.0,
+      "einheit": "person"
+    },
+    "white-island-hurghada": {
+      "name": "White Island Hurghada – Ausflug zur weißen Sandbank im Roten Meer",
+      "preis": 25.0,
+      "einheit": "person"
+    },
+    "wuestensafaris-hurghada": {
+      "name": "Wüstensafaris ab Hurghada",
+      "preis": 40.0,
+      "einheit": "person"
+    },
+    "zwei-tage-kairo-marsa-alam-mit-flug": {
+      "name": "Ausflüge ab Marsa Alam: Kairo in zwei Tagen mit dem Flug",
+      "preis": 700.0,
+      "einheit": "person"
+    },
+    "zwei-tage-luxor-marsa-alam": {
+      "name": "Ausflüge ab Marsa Alam: Luxor in zwei Tagen – Karnak, Tal der Könige und Hatschepsut",
+      "preis": 230.0,
+      "einheit": "person"
+    }
   }
- }
 }

@@ -156,6 +156,11 @@ def main():
         if not slug or slug not in src:
             continue
         base = float(src[slug]["preis"])
+        # Ein Produkt kann zwei Preise haben (z.B. privates Speedboot: vier Stunden
+        # 180 pro Boot, Ganztag 340 pro Boot). Fuer solche Seiten stehen die
+        # zulaessigen Einstiegspreise in der Quelle unter "seiten".
+        ov = (src[slug].get("seiten") or {}).get(rel)
+        erlaubt = [float(x) for x in ov] if ov else None
         lang = lang_of(rel)
         if lang == "ro" and src[slug].get("ro_regel") != "gleich":
             exp = float(int(base * 0.95 + 0.5))
@@ -189,6 +194,12 @@ def main():
                         findings.append((rel, kind, v, exp, base, lang, "unter Quellpreis"))
                 continue
             low = min(vals)
+            if erlaubt and any(abs(low - e) <= 0.01 for e in erlaubt):
+                grenze = min(erlaubt)
+                for v in vals:
+                    if v < grenze - 0.01:
+                        findings.append((rel, kind, v, grenze, base, lang, "unter Quellpreis"))
+                continue
             if abs(low - exp) > 0.01:
                 findings.append((rel, kind, low, exp, base, lang, "Einstiegspreis"))
             for v in vals:
