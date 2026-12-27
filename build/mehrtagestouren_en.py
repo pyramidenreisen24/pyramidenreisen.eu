@@ -7,7 +7,7 @@ texts from mehrtagestouren_data_en.py."""
 import re, json, sys, os, html
 from urllib.parse import quote
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from mehrtagestouren_data import ROUTES, price_for
+from mehrtagestouren_data import ROUTES, price_for, active_routes, HIDDEN
 from mehrtagestouren_data_en import EN, HUB
 try:
     from mehrtagestouren_data_ro import RO as RO_TXT
@@ -110,6 +110,8 @@ def render(rid):
     xs = []
     for x in r["xsell"]:
         o = next((y for y in ROUTES if y["id"] == x), None)
+        if x in HIDDEN:
+            continue
         if not o or o["id"] not in EN:
             continue
         xs.append(f'<a class="xsell-card" href="/en/{EN[o["id"]]["slug"]}.html">' + PIC.format(i=o["img"], a=html.escape(EN[o["id"]]["hero_alt"])) +
@@ -185,7 +187,7 @@ def render(rid):
 
 def hub():
     rows = []
-    for r in sorted(ROUTES, key=lambda x: x["ndays"]):
+    for r in sorted(active_routes(), key=lambda x: x["ndays"]):
         e = EN[r["id"]]
         rows.append(f'<a class="xsell-card" href="/en/{e["slug"]}.html">' + PIC.format(i=r["img"], a=html.escape(e["hero_alt"])) +
                     f'<div class="xsell-b"><h3>{html.escape(e["h1"])}</h3><p class="xsell-price">from {eur(price_for(r["id"]))} € per person · {r["ndays"]} days</p></div></a>')
@@ -241,13 +243,18 @@ def hub():
 {CARD_TRANSFER}
 """
     ld = {"@context": "https://schema.org", "@type": "ItemList", "name": HUB["h1"],
-          "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"https://pyramidenreisen.eu/en/{EN[r['id']]['slug']}.html", "name": EN[r["id"]]["h1"]} for i, r in enumerate(sorted(ROUTES, key=lambda x: x["ndays"]))]}
+          "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"https://pyramidenreisen.eu/en/{EN[r['id']]['slug']}.html", "name": EN[r["id"]]["h1"]} for i, r in enumerate(sorted(active_routes(), key=lambda x: x["ndays"]))]}
     lds = '<script type="application/ld+json">\n' + json.dumps(ld, ensure_ascii=False, indent=1) + "\n</script>"
-    return HUB["slug"], head + "\n<body>\n" + chrome + main + FOOTER.replace("</body>", lds + "\n</body>", 1)
+    return HUB["slug"], fix_count(head + "\n<body>\n" + chrome + main + FOOTER.replace("</body>", lds + "\n</body>", 1), len(active_routes()))
+
+def fix_count(page, n):
+    w = {13: "thirteen", 14: "fourteen"}[n]
+    page = page.replace("Fourteen", w.capitalize()).replace("fourteen", w)
+    return page.replace("14 routes", f"{n} routes")
 
 if __name__ == "__main__":
     out = []
-    for r in ROUTES:
+    for r in active_routes():
         slug, page = render(r["id"])
         open("en/" + slug + ".html", "w", encoding="utf-8").write(page)
         out.append("en/" + slug + ".html")

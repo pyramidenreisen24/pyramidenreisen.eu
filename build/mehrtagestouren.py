@@ -6,7 +6,7 @@ Inhalte aus build/mehrtagestouren_data.py, Preise = niedrigster Vergleichspreis
 von Memnon und Helios. Keine Texte oder Fotos der Wettbewerber."""
 import re, json, sys, os, html
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from mehrtagestouren_data import ROUTES, price_for
+from mehrtagestouren_data import ROUTES, price_for, active_routes, HIDDEN
 try:
     from mehrtagestouren_data_en import EN as EN_TXT, HUB as EN_HUB
     EN_SLUGS = {k: v["slug"] for k, v in EN_TXT.items()}
@@ -87,6 +87,8 @@ def route_by_id(rid):
 def xsell_html(r):
     out = ['<div class="card"><h2>Weitere mehrtägige Routen</h2><div class="xsell-grid">']
     for x in r["xsell"]:
+        if x in HIDDEN:
+            continue
         if x.endswith(".html"):
             t, p = EXTRA[x]
             out.append(f'<a class="xsell-card" href="/{x}"><div class="xsell-b"><h3>{t}</h3><p class="xsell-price">{p}</p></div></a>')
@@ -253,7 +255,7 @@ def render(r):
 
 def hub():
     rows = []
-    for r in sorted(ROUTES, key=lambda x: x["ndays"]):
+    for r in sorted(active_routes(), key=lambda x: x["ndays"]):
         rows.append(f'<a class="xsell-card" href="/{SLUGS[r["id"]]}.html">' + PIC.format(i=r["img"], a=html.escape(r["hero_alt"])) + f'<div class="xsell-b"><h3>{html.escape(r["h1"])}</h3><p class="xsell-price">ab {eur(price_for(r["id"]))} € pro Person · {r["ndays"]} Tage</p></div></a>')
     facts = '<div class="fact"><b>14 Routen</b>3 bis 16 Tage</div><div class="fact"><b>ab 390 €</b>pro Person</div><div class="fact"><b>Privat</b>eigene Gruppe</div><div class="fact"><b>Keine Anzahlung</b>Zahlung vor Ort</div>'
     slug = "mehrtagestouren-hurghada"
@@ -330,13 +332,18 @@ def hub():
 {CARD_ANFAHRT}
 """
     ld = {"@context": "https://schema.org", "@type": "ItemList", "name": title,
-          "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"https://pyramidenreisen.eu/{SLUGS[r['id']]}.html", "name": r["h1"]} for i, r in enumerate(sorted(ROUTES, key=lambda x: x["ndays"]))]}
+          "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"https://pyramidenreisen.eu/{SLUGS[r['id']]}.html", "name": r["h1"]} for i, r in enumerate(sorted(active_routes(), key=lambda x: x["ndays"]))]}
     lds = '<script type="application/ld+json">\n' + json.dumps(ld, ensure_ascii=False, indent=1) + "\n</script>"
-    return slug, head + "\n<body>\n" + chrome + main + FOOTER.replace("</body>", lds + "\n</body>", 1)
+    return slug, fix_count(head + "\n<body>\n" + chrome + main + FOOTER.replace("</body>", lds + "\n</body>", 1), len(active_routes()))
+
+def fix_count(page, n):
+    w = {13: "dreizehn", 14: "vierzehn"}[n]
+    page = page.replace("Vierzehn", w.capitalize()).replace("vierzehn", w)
+    return page.replace("14 Routen", f"{n} Routen").replace("14 Reisen", f"{n} Reisen")
 
 if __name__ == "__main__":
     written = []
-    for r in ROUTES:
+    for r in active_routes():
         slug, page = render(r)
         open(slug + ".html", "w", encoding="utf-8").write(page)
         written.append(slug + ".html")

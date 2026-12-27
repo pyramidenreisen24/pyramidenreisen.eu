@@ -28,9 +28,16 @@ PRICES = {
  "r14-nil": 3180, "r16-rotes-meer": 2882, "r16-kultur": 2690, "r3-wueste": 390,
 }
 # Rumaenisch 5 Prozent unter dem deutschen Preis, auf ganze Euro gerundet.
+def active_routes():
+    return [r for r in ROUTES if r["id"] not in HIDDEN]
+
+
 def price_for(route_id, lang="de"):
     p = PRICES[route_id]
     return int(round(p * 0.95)) if lang == "ro" else p
+
+# Routen, die vorerst nicht veroeffentlicht werden (Partner noch nicht bestaetigt).
+HIDDEN = {"r16-kultur"}
 
 ROUTES = []
 
