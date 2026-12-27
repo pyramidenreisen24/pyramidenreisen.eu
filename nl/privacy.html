@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy</title>
+<meta name="description" content="Privacy bij Pyramiden Reisen EU: Google Analytics alleen met toestemming, geen advertentiecookies, boekingsformulier via Google Apps Script, rechten volgens de AVG.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<link rel="alternate" hreflang="nl" href="https://pyramidenreisen.eu/nl/privacy.html">
+<link rel="alternate" hreflang="ro" href="https://pyramidenreisen.eu/ro/confidentialitate.html">
+<link rel="alternate" hreflang="de" href="https://pyramidenreisen.eu/datenschutz.html">
+<link rel="alternate" hreflang="en" href="https://pyramidenreisen.eu/en/privacy.html">
+<link rel="alternate" hreflang="x-default" href="https://pyramidenreisen.eu/datenschutz.html">
+<meta property="og:title" content="Privacy">
+<meta property="og:description" content="Privacy bij Pyramiden Reisen EU: Google Analytics alleen met toestemming, geen advertentiecookies, boekingsformulier via Google Apps Script, rechten volgens de AVG.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pyramiden Reisen EU">
+<meta property="og:url" content="https://pyramidenreisen.eu/nl/privacy.html">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:image" content="https://pyramidenreisen.eu/images/brand/og-card.png">
+<meta property="og:image:width" content="480">
+<meta property="og:image:height" content="211">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Pyramiden Reisen EU">
+<meta name="twitter:image" content="https://pyramidenreisen.eu/images/brand/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://pyramidenreisen.eu/nl/privacy.html">
+<style>
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f4fbff;
+ color:#222;
+ line-height:1.7;
+}
+
+.topbar{
+ background:#ffb703;
+ text-align:center;
+ padding:12px;
+ font-weight:bold;
+}
+
+.container{
+ max-width:900px;
+ margin:auto;
+ padding:20px;
+}
+
+h1{
+ text-align:center;
+ color:#023e8a;
+ font-size:32px;
+ line-height:1.3;
+}
+
+h2{
+ color:#0077b6;
+ margin-top:0;
+}
+
+h3{
+ color:#023e8a;
+ margin-bottom:4px;
+}
+
+.card{
+ background:#fff;
+ padding:20px;
+ margin-top:18px;
+ border-radius:12px;
+ box-shadow:0 3px 10px rgba(0,0,0,0.08);
+}
+
+a{
+ color:#0077b6;
+ text-decoration:none;
+}
+
+a:hover{
+ text-decoration:underline;
+}
+
+.button{
+ display:inline-block;
+ margin-top:15px;
+ padding:12px 18px;
+ background:#ffb703;
+ color:#000;
+ font-weight:bold;
+ border-radius:8px;
+}
+
+.button:hover{
+ background:#faa307;
+ text-decoration:none;
+}
+
+ul{
+ padding-left:18px;
+}
+
+ul.clean{
+ list-style:none;
+ padding-left:0;
+}
+
+li{
+ margin-bottom:6px;
+}
+
+/* HERO */
+
+.hero img{
+ width:100%;
+ height:340px;
+ object-fit:cover;
+ object-position:center 50%;
+ display:block;
+ border-radius:12px;
+}
+
+.facts{
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:10px;
+ margin-top:16px;
+ text-align:center;
+}
+
+.fact{
+ background:#e8f4fb;
+ border-radius:10px;
+ padding:10px 8px;
+ font-size:14px;
+ line-height:1.35;
+}
+
+.fact b{
+ display:block;
+ color:#023e8a;
+ font-size:16px;
+}
+
+.cta-box{
+ text-align:center;
+ margin-top:16px;
+}
+
+.cta-wa{
+ display:inline-block;
+ background:#25D366;
+ color:#fff;
+ font-weight:bold;
+ padding:15px 26px;
+ border-radius:10px;
+ font-size:17px;
+}
+
+.cta-wa:hover{
+ background:#1ebe5a;
+ text-decoration:none;
+}
+
+.cta-mail{
+ display:inline-block;
+ margin-top:10px;
+ color:#0077b6;
+ font-size:15px;
+}
+
+/* PREIS */
+
+.price-box{
+ text-align:center;
+ background:#e8f9f1;
+ color:#0a7f5a;
+ border-radius:10px;
+ padding:16px;
+ font-weight:bold;
+ font-size:18px;
+}
+
+.price-box span{
+ font-size:26px;
+ color:#023e8a;
+}
+
+/* GALERIE */
+
+.gallery{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:12px;
+ margin-top:16px;
+}
+
+.gallery figure{
+ margin:0;
+}
+
+.gallery img{
+ width:100%;
+ aspect-ratio:4/3;
+ object-fit:cover;
+ height:auto;
+ display:block;
+ border-radius:10px;
+}
+
+.gallery figcaption{
+ font-size:13px;
+ color:#555;
+ padding-top:6px;
+}
+
+/* FAQ */
+
+.faq p{
+ margin:0 0 16px;
+}
+
+/* WHATSAPP BUTTON */
+
+.whatsapp-button{
+ position:fixed;
+ right:20px;
+ bottom:25px;
+ width:62px;
+ height:62px;
+ background:#25D366;
+ border-radius:50%;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ z-index:9999;
+ box-shadow:0 4px 15px rgba(0,0,0,0.3);
+ transition:transform 0.3s ease;
+ animation:whatsappFloat 2.2s infinite ease-in-out;
+}
+
+.whatsapp-button:hover{
+ transform:scale(1.12);
+ text-decoration:none;
+}
+
+.whatsapp-button svg{
+ width:34px;
+ height:34px;
+ fill:#fff;
+}
+
+@keyframes whatsappFloat{
+ 0%,100%{transform:translateY(0);}
+ 50%{transform:translateY(-7px);}
+}
+
+.whatsapp-button::after{
+ content:"";
+ position:absolute;
+ width:100%;
+ height:100%;
+ border-radius:50%;
+ border:3px solid #25D366;
+ animation:whatsappPulse 2s infinite;
+ box-sizing:border-box;
+}
+
+@keyframes whatsappPulse{
+ 0%{transform:scale(1);opacity:.7;}
+ 70%{transform:scale(1.35);opacity:0;}
+ 100%{transform:scale(1.35);opacity:0;}
+}
+
+/* FOOTER */
+
+footer{
+ text-align:center;
+ padding:25px 15px;
+ background:#023e8a;
+ color:white;
+ margin-top:20px;
+ font-size:14px;
+}
+
+footer.links{
+ margin-top:10px;
+ font-size:12px;
+ opacity:.75;
+}
+
+footer a{
+ color:white;
+}
+
+/* Mobile */
+@media(max-width:600px){
+
+.container{
+ padding:15px;
+ }
+
+ h1{
+ font-size:25px;
+ }
+
+.facts{
+ grid-template-columns:repeat(2,1fr);
+ }
+
+.hero img{
+ height:240px;
+ }
+
+.gallery{
+ grid-template-columns:1fr;
+ }
+
+.whatsapp-button{
+ width:58px;
+ height:58px;
+ right:15px;
+ bottom:20px;
+ }
+
+.whatsapp-button svg{
+ width:31px;
+ height:31px;
+ }
+}
+.hero picture,.gallery picture{display:block}/* plain list and note, as used on the site's list pages */
+ul.plain{list-style:none;padding:0;margin:0 0 14px}
+ul.plain li{padding:7px 0;border-bottom:1px solid #e3ecf5}
+ul.plain li:last-child{border-bottom:0}
+.note{font-size:.9rem;color:#5a7a8c;margin-top:18px}
+.breadcrumbs{font-size:13px;color:#5a7a8c;padding:14px 0 0}
+.breadcrumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.breadcrumbs li+li::before{content:"\203A";margin-right:6px;color:#9db4c2}
+</style>
+<link rel="stylesheet" href="/brand.css?v=20261227-trust5">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://pyramidenreisen.eu/#organization",
+   "telephone": "201281758065",
+   "sameAs": [
+    "https://www.youtube.com/@Hurghada.Marsa.Alam.Touren",
+    "https://www.facebook.com/Hurghada.Marsa.Alam.Touren",
+    "https://www.instagram.com/hurghada_marsa_alam_touren"
+   ],
+   "name": "Pyramiden Reisen EU",
+   "alternateName": "Pyramiden Reisen EU",
+   "url": "https://pyramidenreisen.eu/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://pyramidenreisen.eu/images/brand/og-card.png"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Sheraton Street",
+    "addressLocality": "Hurghada",
+    "addressRegion": "Red Sea Governorate",
+    "postalCode": "84511",
+    "addressCountry": "EG"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://pyramidenreisen.eu/#website",
+   "url": "https://pyramidenreisen.eu/",
+   "name": "Pyramiden Reisen EU",
+   "inLanguage": "de",
+   "publisher": {
+    "@id": "https://pyramidenreisen.eu/#organization"
+   }
+  }
+ ]
+}
+</script><link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/icons/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/icons/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/icons/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#023e8a">
+
+<style>@media(max-width:700px){table{display:block;width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}}</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://pyramidenreisen.eu/en/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Privacy",
+   "item": "https://pyramidenreisen.eu/en/privacy.html"
+  }
+ ]
+}
+</script>
+<!-- Google Analytics 4 (G-KTVJSBFE71), consent mode v2: no analytics storage until the visitor accepts -->
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',functionality_storage:'granted',security_storage:'granted',wait_for_update:500});
+(function(){function trLoadGA(){if(window.__trGaLoaded)return;window.__trGaLoaded=1;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-KTVJSBFE71';document.head.appendChild(s);gtag('js',new Date());gtag('config','G-KTVJSBFE71');}
+window.trLoadAnalytics=trLoadGA;
+window.addEventListener('tr-consent-granted',trLoadGA);
+var granted=false;try{granted=localStorage.getItem('tr_consent_v1')==='granted';}catch(e){}
+if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}})();
+</script>
+<script src="/assets/consent.js?v=20261227a" defer></script>
+<style>.tr-brandbar .tr-brandbar-badge{height:74px;width:auto;margin:-7px 0}@media (max-width:640px){.tr-brandbar .tr-brandbar-badge{height:48px;margin:-4px 0}}</style></head>
+<body>
+<div class="tr-brandbar"><a class="tr-brandbar-in" href="/nl/"><img class="tr-brandbar-logo" src="/images/brand/tuennes-reisen-lockup.svg" alt="Tünnes Reisen by Pyramiden Reisen EU" width="414" height="120" loading="eager"><span class="tr-brandbar-text"><span class="tr-brandbar-tag">Persoonlijk. Transparant. Zonder vooruitbetaling. Ophalen bij het hotel inbegrepen.</span></span></a></div>
+
+<nav class="tr-nav"><input type="checkbox" id="tr-navtoggle" class="tr-navtoggle"><label for="tr-navtoggle" class="tr-navburger">Menu</label><div class="tr-nav-in"><a href="/nl/alle-excursies.html">Excursies</a><a href="/nl/">Home</a><a href="/nl/hg-reisen.html">HG-Reisen</a><a href="/nl/hg-reisen-vakanties.html">Vakanties</a><a href="/nl/hg-reisen-verblijf.html">Verblijf</a><a href="/nl/hg-reisen-cruise.html">Cruise</a><a href="/nl/hg-reisen-meer.html">Meer</a><a href="/nl/hg-reisen-aanbod.html">Aanbod</a><a href="/nl/hg-reisen-contact.html">Contact</a></div></nav>
+<style>@media(max-width:640px){.whatsapp-button{display:none}}</style>
+<style>@media(max-width:600px){
+ .whatsapp-button{right:12px;bottom:12px;width:50px;height:50px;box-shadow:0 3px 10px rgba(0,0,0,0.25)}
+ .whatsapp-button svg{width:26px;height:26px}
+ body{padding-bottom:78px}
+}
+</style>
+
+<main class="container">
+
+<nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/nl/">Home</a></li><li aria-current="page">Privacy</li></ol></nav>
+
+<h1>Privacy</h1>
+<p>Deze website is bewust eenvoudig: geen advertenties, geen profielen, niets dat voor advertenties wordt doorgegeven. We gebruiken Google Analytics om het bereik te meten, maar alleen als u dat in de banner accepteert. Hieronder staat precies welke gegevens ontstaan en wat ermee gebeurt.</p>
+
+<div class="facts">
+<div class="fact"><b>1</b>analysedienst, alleen met uw toestemming</div>
+<div class="fact"><b>0</b>cookies zonder uw toestemming</div>
+<div class="fact"><b>WhatsApp</b>alleen als u ons schrijft</div>
+</div>
+
+<div class="card">
+<h2>Wie verantwoordelijk is</h2>
+<p>Pyramiden Reisen EU, Sheraton Street, Hurghada, gouvernement Rode Zee 84511, Egypte. Telefoon, WhatsApp en e-mail staan in <a href="/impressum.html">de juridische informatie</a>.</p>
+</div>
+
+<div class="card">
+<h2>Wat deze website niet doet</h2>
+<p>We gebruiken geen advertentienetwerken, geen inbeddingen van sociale media en geen remarketing- of advertentiecookies. Er zijn geen gebruikersaccounts, geen nieuwsbrief en geen profielen over u. Uw gegevens worden niet doorgegeven of verkocht voor advertenties. De enige analysedienst is Google Analytics. Het script laadt pas als u het in de banner accepteert: tot u beslist, gaat er geen verzoek naar Google.</p>
+</div>
+
+<div class="card">
+<h2>Wat er laadt bij het openen van een pagina</h2>
+<p>Kort, zonder jargon: de pagina zelf komt van GitHub Pages. Er laadt één extern script, dat van Google Analytics, en pas nadat u het in de banner hebt geaccepteerd. Tot u kiest, gaat er geen verzoek naar Google en wordt er geen cookie gezet. Afbeeldingen en lettertypen komen van deze website, en de lettertypen zijn de exemplaren die al op uw apparaat staan.</p>
+<p>Wat niet laadt: kaarten, ingesloten video's, lettertypen van Google, inbeddingen van sociale media, advertentienetwerken of formulieren. Er is geen vrij tekstveld voor contact; het boekingsformulier op de excursiepagina's staat hieronder beschreven en verstuurt uw gegevens pas als u het verzendt. Uw keuze in de banner bewaren we lokaal in uw browser, niet in een cookie.</p>
+</div>
+
+<div class="card">
+<h2>Google Analytics</h2>
+<p>Voor het meten van bereik gebruiken we Google Analytics 4, een dienst van Google Ireland Ltd., Gordon House, Barrow Street, Dublin 4, Ierland. Zonder uw toestemming laadt het script niet: er gaat geen verzoek naar Google, er worden geen meetgegevens verstuurd en er wordt geen cookie gezet. Pas wanneer u in de banner op „Accepteren” klikt, laadt de pagina het script, en Google Analytics zet dan zijn cookies (_ga en _ga_…) en kan een sessie herkennen.</p>
+<p>Wat er wordt gemeten: welke pagina's worden geopend, hoe lang, welk kanaal u heeft gebracht, plus land, apparaat, browser en taal. Dat wordt alleen gebruikt om onze pagina's te verbeteren. Er zijn geen advertentiefuncties, geen remarketing en geen deling met advertentienetwerken. Google Analytics 4 bewaart geen volledige IP-adressen.</p>
+<p>De rechtsgrond is uw toestemming volgens art. 6 lid 1 sub a AVG. U kunt die op elk moment intrekken: <a href="#" onclick="window.trConsentReset();return false;">wijzig de cookie-instellingen</a> en kies dan „Weigeren”. Dat wist de _ga-cookies die de site eerder zette, zodra de pagina opnieuw laadt; u kunt de gegevens van deze site ook op elk moment in uw browser wissen. Ons Analytics-account gebruikt de standaardinstellingen voor bewaring: gebruiksgegevens worden na 2 maanden verwijderd, gebeurtenisgegevens na 14 maanden.</p>
+<p>Google verwerkt gegevens ook in de Verenigde Staten. Die doorgifte berust op de standaardcontractbepalingen van de EU-Commissie en, waar Google gecertificeerd is, op het EU-VS-kader voor gegevensbescherming. Meer in het privacybeleid van Google: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a>.</p>
+</div>
+
+<div class="card">
+<h2>Hosting</h2>
+<p>De site wordt geleverd via GitHub Pages, een dienst van GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, VS. Bij het openen van een pagina verwerkt GitHub de verbindingsgegevens die nodig zijn om de pagina te leveren, zoals uw IP-adres, en om aanvallen te blokkeren. Wij zien die logbestanden niet en combineren ze met niets. GitHub verwerkt gegevens ook in de Verenigde Staten; die doorgifte berust op de standaardcontractbepalingen van de EU-Commissie.</p>
+</div>
+
+<div class="card">
+<h2>Prijscalculator op de excursiepagina's</h2>
+<p>De prijscalculator werkt in uw browser. Wat u invult (datum, aantal volwassenen en kinderen, hotel, gekozen boot) wordt niet naar ons of iemand anders gestuurd en niet opgeslagen; het is weg als u de pagina sluit. Hij gebruikt geen cookies en geen identificatie.</p>
+<p>Voor de aanvraag vragen we ook uw naam, uw telefoonnummer en uw e-mailadres, zodat we kunnen antwoorden. Die gegevens blijven in uw browser tot u de aanvraag verstuurt. Pas als u de aanvraag verstuurt, bereikt die ons: het boekingsformulier op de excursiepagina's stuurt de gegevens naar een Google Apps Script in ons eigen Google-account, zoals in de volgende sectie beschreven. Tot u het verstuurt, blijft alles in uw browser.</p>
+</div>
+
+<div class="card">
+<h2>Boekingsaanvraag via het formulier</h2>
+<p>Als u het formulier op een excursiepagina verstuurt, gaan uw gegevens - de excursie, de datum, het aantal volwassenen en kinderen, het hotel, de naam, het telefoonnummer, het e-mailadres, de prijs die op de pagina staat en het adres van de pagina waar de aanvraag vandaan komt - naar een Google Apps Script in ons eigen Google-account en worden daar in een spreadsheet opgeslagen. Wij blijven verwerkingsverantwoordelijke voor die gegevens; Google levert de infrastructuur (Google Ireland Ltd., Gordon House, Barrow Street, Dublin 4, Ierland). De doorgifte is versleuteld.</p>
+<p>We gebruiken deze gegevens alleen om uw aanvraag te beantwoorden en, als er een boeking uit komt, om die uit te voeren. De rechtsgrond is art. 6 lid 1 sub b AVG (uitvoering en voorbereiding van een overeenkomst); voor bewaring gelden daarnaast de wettelijke bewaartermijnen volgens art. 6 lid 1 sub c AVG. Bij elke aanvraag ontvangen we ook een e-mail in onze mailbox. Aanvragen die geen boeking worden, worden na afhandeling verwijderd, uiterlijk na twaalf maanden. We geven de gegevens niet door aan derden en gebruiken ze niet voor advertenties.</p>
+<p>De aanvraag wordt automatisch verstuurd wanneer u hem verstuurt. Als de doorgifte mislukt, meldt de pagina dat en biedt aan de aanvraag per e-mail of via WhatsApp te sturen.</p>
+</div>
+
+<div class="card">
+<h2>Contact via WhatsApp</h2>
+<p>De groene knop op elke pagina opent WhatsApp. Als u die gebruikt, loopt het gesprek via WhatsApp Ireland Ltd., 4 Grand Canal Square, Dublin 2, Ierland, en gelden de voorwaarden en privacy-informatie van WhatsApp. Wij zien alleen wat u ons daar schrijft, en gebruiken uw naam, nummer en bericht uitsluitend om uw vraag en uw boeking af te handelen.</p>
+</div>
+
+<div class="card">
+<h2>Contact per e-mail en telefoon</h2>
+<p>Een e-mail bereikt ons via Gmail (Google Ireland Ltd., Gordon House, Barrow Street, Dublin 4, Ierland) en wordt daar opgeslagen. Bij een telefoongesprek zien we uw nummer. In beide gevallen gebruiken we de gegevens alleen voor uw vraag.</p>
+</div>
+
+<div class="card">
+<h2>Video's</h2>
+<p>Sommige pagina's linken naar video's. Die laden niet automatisch: pas als u op de link klikt, opent u YouTube, een dienst van Google Ireland Ltd., en pas dan worden er gegevens naar YouTube gestuurd. Daarvoor gebeurt er niets.</p>
+</div>
+
+<div class="card">
+<h2>Gastreviews</h2>
+<p>De reviews op deze site zijn citaten die gasten ons na hun excursie stuurden. We publiceren de tekst en de naam zoals ze zijn gestuurd. Als u een review van u wilt laten verwijderen, stuur ons een kort bericht en hij verdwijnt.</p>
+</div>
+
+<div class="card">
+<h2>Hoe lang we gegevens bewaren</h2>
+<p>Aanvragen die geen boeking worden, worden na afhandeling verwijderd, uiterlijk na twaalf maanden. Wordt een aanvraag een boeking, dan bewaren we de gegevens zo lang de excursie en eventuele wettelijke bewaartermijnen dat vereisen, en verwijderen ze daarna.</p>
+</div>
+
+<div class="card">
+<h2>Betalingsgegevens</h2>
+<p>U betaalt op de dag van de excursie, contant, in euro of in Egyptische pond, na de excursie. Via deze website worden geen betalingsgegevens verzameld, opgeslagen of doorgegeven.</p>
+</div>
+
+<div class="card">
+<h2>Uw rechten</h2>
+<p>U kunt op elk moment vragen welke gegevens wij over u hebben en om correctie, verwijdering of beperking vragen. U kunt bezwaar maken tegen de verwerking en om overdracht van uw gegevens vragen. Een kort bericht is genoeg; de contactgegevens staan in <a href="/impressum.html">de juridische informatie</a>.</p>
+<p>U kunt ook een klacht indienen bij een toezichthouder: in Duitsland de autoriteit van uw deelstaat, in Oostenrijk de Oostenrijkse autoriteit voor gegevensbescherming, in Zwitserland de federale commissaris voor gegevensbescherming en informatie.</p>
+</div>
+
+<p class="note">Laatst bijgewerkt: december 2026.</p>
+
+</main>
+
+<footer class="tr-footer">
+<p>Sheraton Street, Hurghada&nbsp;· Toeristenlicentie nr. 2466</p>
+<p class="tr-flinks"><span class="legal-note">De juridische teksten zijn in het Duits, het Engels, het Roemeens, het Pools, het Hongaars, het Zweeds en het Nederlands.</span></span><br><a href="/impressum.html">Juridische informatie (Impressum)</a> <a href="/nl/voorwaarden.html">Voorwaarden</a> <a href="/nl/annulering.html">Annulering</a> <a href="/nl/privacy.html">Privacy</a> <span class="tr-langs"><a href="/datenschutz.html" hreflang="de" lang="de">Deutsch</a> <a href="/en/privacy.html" hreflang="en" lang="en">English</a> <a href="/fr/" hreflang="fr" lang="fr">Français</a> <a href="/ro/confidentialitate.html" hreflang="ro" lang="ro">Română</a> <a href="/hu/" hreflang="hu" lang="hu">Magyar</a> <a href="/nl/privacy.html" hreflang="nl" lang="nl">Nederlands</a> <a href="/sv/" hreflang="sv" lang="sv">Svenska</a> <a href="/pl/" hreflang="pl" lang="pl">Polski</a></span> <span class="tr-footer-social"><a class="tr-social tr-social-youtube" href="https://www.youtube.com/@Hurghada.Marsa.Alam.Touren" target="_blank" rel="noopener me" aria-label="YouTube"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="5" width="20" height="14" rx="4" fill="#f22d39"/><path d="m10 8.5 6 3.5-6 3.5z" fill="#fff"/></svg></a><a class="tr-social tr-social-facebook" href="https://www.facebook.com/Hurghada.Marsa.Alam.Touren" target="_blank" rel="noopener me" aria-label="Facebook"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.42c0-3.03 1.79-4.7 4.53-4.7 1.31 0 2.69.24 2.69.24v2.97h-1.52c-1.49 0-1.95.93-1.95 1.88v2.26h3.32l-.53 3.49h-2.79V24C19.61 23.1 24 18.1 24 12.07Z"/></svg></a><a class="tr-social tr-social-instagram" href="https://www.instagram.com/hurghada_marsa_alam_touren" target="_blank" rel="noopener me" aria-label="Instagram"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".9" fill="currentColor" stroke="none"/></svg></a></span> <a href="https://www.auswaertiges-amt.de" target="_blank" rel="noopener noreferrer">Reisadvies van het Duitse ministerie van Buitenlandse Zaken</a> <a href="https://visa2egypt.gov.eg/eVisa/Home" target="_blank" rel="noopener noreferrer">Visa</a></p>
+</footer>
+</body>
+</html>
