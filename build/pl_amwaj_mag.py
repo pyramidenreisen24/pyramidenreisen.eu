@@ -1,5 +1,15 @@
 #!/usr/bin/env python3
-import json, re, os
+import json, re, os, glob
+
+def standard():
+    """deutscher Pfad -> polnischer Pfad, aus den hreflang-Angaben aller polnischen Seiten."""
+    m = {}
+    for f in glob.glob('pl/*.html') + glob.glob('pl/*/*.html'):
+        t = open(f, encoding='utf-8').read()
+        d = re.search(r'<link rel="alternate" hreflang="de" href="https://pyramidenreisen\.eu/([^"]+)"', t)
+        if d:
+            m['/' + d.group(1)] = '/' + f
+    return m
 
 def fehlend(src, common):
     s = open(src, encoding='utf-8').read()
@@ -30,7 +40,7 @@ def write(name, src, out, url, title, desc, price, trip_name, trip_desc, trip_ty
            "crumbs": [["Strona główna", "https://pyramidenreisen.eu/pl/"],
                       [crumb2, "https://pyramidenreisen.eu/pl/wszystkie-wycieczki.html"],
                       [crumb3, url]],
-           "links": links, "attrs": {}, "map": dict(zip(f, TR))}
+           "links": {**standard(), **links}, "attrs": {}, "map": dict(zip(f, TR))}
     p = 'build/pl-cfg/%s.json' % name
     json.dump(cfg, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(name, "cfg ok, fehlend", len(f))
