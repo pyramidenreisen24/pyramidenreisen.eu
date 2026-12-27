@@ -380,7 +380,9 @@
   "pyramidenausflug": {
    "name": "Hurghada Pyramiden: Tagesausflug nach Gizeh und ins Grand Egyptian Museum",
    "preis": 95.0,
-   "einheit": "person"
+   "einheit": "person",
+   "ro_regel": "gleich",
+   "hinweis": "Kairo/Gizeh: 95 EUR in allen Sprachen, der RO-Abschlag ist aufgehoben (Entscheidung des Nutzers, 27.12.2026)"
   },
   "quad-ausflug-hurghada24": {
    "name": "Wüstensafaris Hurghada: Quad Safari 2027",
