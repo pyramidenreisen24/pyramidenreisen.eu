@@ -79,9 +79,10 @@ def build(cfg_path):
     body = re.sub(r'<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>', strip, ms.group(1), flags=re.S)
     page = page[:ms.start(1)] + body + page[ms.end(1):]
     print("  ontlinkt:", sorted(un))
-    for pat, rep in [(r'([a-zà-ÿA-Z0-9])<a href=', r'\1 <a href='), (r'</a>([a-zà-ÿA-Z0-9])', r'</a> \1'),
-                     (r'([a-zà-ÿA-Z0-9])<b>', r'\1 <b>'), (r'</b>([a-zà-ÿA-Z0-9])', r'</b> \1'),
-                     (r'([a-zà-ÿA-Z0-9])<strong>', r'\1 <strong>'), (r'</strong>([a-zà-ÿA-Z0-9])', r'</strong> \1')]:
+    for pat, rep in [(r'([^>\s])<a href=', r'\1 <a href='), (r'</a>([A-Za-zÀ-ÿ0-9])', r'</a> \1'),
+                     (r'([^>\s])<b>', r'\1 <b>'), (r'</b>([A-Za-zÀ-ÿ0-9])', r'</b> \1'),
+                     (r'([^>\s])<strong>', r'\1 <strong>'), (r'</strong>([A-Za-zÀ-ÿ0-9])', r'</strong> \1'),
+                     (r'([^>\s])<em>', r'\1 <em>'), (r'</em>([A-Za-zÀ-ÿ0-9])', r'</em> \1')]:
         page = re.sub(pat, rep, page)
     open(cfg['out'], 'w', encoding='utf-8').write(page)
     # controles
