@@ -121,6 +121,11 @@ pre = s1(r'<meta property="og:description" content="[^"]*">', f'<meta property="
 pre = s1(r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{URL}">', pre)
 pre = re.sub(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">\s*', '', pre)
 pre = pre.replace('</head>', f'<link rel="alternate" hreflang="de" href="{DE}">\n<link rel="alternate" hreflang="en" href="{EN}">\n<link rel="alternate" hreflang="nl" href="{URL}">\n<link rel="alternate" hreflang="x-default" href="{DE}">\n</head>')
+# Karten wie auf der deutschen und englischen Planungsseite: die Spender-Regel
+# .card:not(.hero) macht aus jeder Karte eine nackte Trennlinie mit 44px Luft.
+SEL = '.container > .card:not(.hero), .wrap > .card:not(.hero)'
+pre = pre.replace('</head>', '<style>' + SEL + '{background:#fff;box-shadow:0 3px 10px rgba(0,0,0,0.08);'
+                   'border-radius:12px;border-top:0;padding:20px;margin-top:18px}</style>\n</head>')
 pre = re.sub(r'<nav class="tr-langbar".*?</nav>\n?', '', pre, flags=re.S)
 bar = ('<nav class="tr-langbar" aria-label="Taal"><div class="tr-langbar-in">'
        f'<a href="/hurghada-ausfluege.html" hreflang="de" lang="de">DE</a>'
