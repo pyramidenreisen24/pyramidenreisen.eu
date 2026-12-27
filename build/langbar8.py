@@ -13,7 +13,7 @@ trocken = '--apply' not in sys.argv
 NUR = [x for x in sys.argv[1:] if not x.startswith('--')]
 stat = {}
 for f in sorted(glob.glob('**/*.html', recursive=True)):
-    if f.startswith('_internal'):
+    if f.startswith('_internal') or f.startswith('ar/') or f.startswith('egypt-2027/'):
         continue
     s = open(f, encoding='utf-8', errors='replace').read()
     m = re.search(r'<html[^>]*lang="([a-zA-Z-]+)"', s)
