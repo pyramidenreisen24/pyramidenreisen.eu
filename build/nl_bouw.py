@@ -41,31 +41,50 @@ def build(cfg_path):
     pre = sub1(r'<meta property="og:image" content="[^"]*">', f'<meta property="og:image" content="{img}">', pre)
     pre = sub1(r'<meta property="og:image:alt" content="[^"]*">', f'<meta property="og:image:alt" content="{cfg["og_alt"]}">', pre)
     pre = sub1(r'<meta name="twitter:image" content="[^"]*">', f'<meta name="twitter:image" content="{img}">', pre)
-    alts = f'<link rel="alternate" hreflang="de" href="{cfg["de_url"]}">\n<link rel="alternate" hreflang="nl" href="{url}">\n<link rel="alternate" hreflang="x-default" href="{cfg["de_url"]}">\n'
+    _lang = cfg.get("lang", "nl")
+    _hs = [(l, h) for l, h in re.findall(r'<link rel="alternate" hreflang="([a-z-]+)" href="([^"]+)">', de) if l != "x-default"]
+    _block = []; _seen = set()
+    for _l, _h in _hs:
+        if _l == _lang: _h = url
+        _block.append((_l, _h)); _seen.add(_l)
+    if _lang not in _seen: _block.append((_lang, url))
+    _block.append(("x-default", cfg["de_url"]))
+    alts = "\n".join('<link rel="alternate" hreflang="%s" href="%s">' % (l, h) for l, h in _block) + "\n"
     pre = sub1(r'(?:<link rel="alternate" hreflang="[^"]*" href="[^"]*">\s*)+', alts, pre)
     crumb = json.dumps({"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": i+1, "name": n, "item": u} for i, (n, u) in enumerate(cfg['crumbs'])]}]}, ensure_ascii=False)
-    pre = sub1(r'<script type="application/ld\+json">\s*\{"@context":"https://schema.org","@graph":\[\{"@type":"BreadcrumbList".*?</script>', f'<script type="application/ld+json">{crumb}</script>', pre)
+    def _replace_graph(s):
+        out = []; done = False
+        for m in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', s, re.S):
+            if '"@graph"' in m.group(1) and not done:
+                out.append((m.start(), m.end())); done = True
+        if not done:
+            print("  !! kein @graph-Block gefunden")
+            return s
+        a, b = out[0]
+        return s[:a] + f'<script type="application/ld+json">{crumb}</script>' + s[b:]
+    pre = _replace_graph(pre)
     trip = {"@context": "https://schema.org", "@type": "TouristTrip", "name": cfg['trip_name'],
-            "description": cfg['trip_desc'], "url": url, "inLanguage": "nl",
+            "description": cfg['trip_desc'], "url": url, "inLanguage": cfg.get("lang", "nl"),
             "touristType": cfg['trip_type'],
             "provider": {"@type": "Organization", "name": "Pyramiden Reisen EU", "url": "https://pyramidenreisen.eu/", "telephone": "+201281758065"},
             "offers": {"@type": "Offer", "price": cfg['price'], "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": url, "priceValidUntil": "2027-12-31"},
             "image": img}
     pre = pre.replace("</head>", f'<script type="application/ld+json">{json.dumps(trip, ensure_ascii=False)}</script>\n</head>')
     page = pre + main + suf
-    page = page.replace('<html lang="de">', '<html lang="nl">')
+    lang = cfg.get("lang", "nl")
+    page = page.replace('<html lang="de">', f'<html lang="{lang}">')
     for a, b in cfg.get('attrs', {}).items():
         page = page.replace(f'"{a}"', f'"{b}"')
     for a, b in cfg.get('links', {}).items():
         page = page.replace(f'href="{a}"', f'href="{b}"')
-    page = page.replace('href="/"', 'href="/nl/"')
+    page = page.replace('href="/"', f'href="/{lang}/"')
     page = page.replace('wa.me/201026134719', 'wa.me/201281758065')
     # xsell-grid: alleen kaarten met een Nederlands doel
     m = re.search(r'(<div class="xsell-grid">)(.*?)(\n</div>)', page, re.S)
     if m:
         blocks = re.findall(r'<a class="xsell-card" href="([^"]+)">(.*?)</a>', m.group(2), re.S)
-        keep = [b for b in blocks if b[0].startswith('/nl/')]
+        keep = [b for b in blocks if b[0].startswith('/%s/' % cfg.get('lang','nl'))]
         dropped = len(blocks) - len(keep)
         new = "\n" + "\n".join(f'<a class="xsell-card" href="{h}">{b}</a>' for h, b in keep)
         page = page[:m.start(2)] + new + page[m.end(2):]
@@ -81,7 +100,7 @@ def build(cfg_path):
     ms = re.search(r'<main[^>]*>(.*)</main>', page, re.S)
     def strip(mm):
         href, inner = mm.group(1), mm.group(2)
-        if href in keep_href or href.startswith("/nl/") or href.startswith("#") or href.startswith("http"):
+        if href in keep_href or href.startswith(f"/{cfg.get('lang','nl')}/") or href.startswith("#") or href.startswith("http"):
             return mm.group(0)
         un.add(href); return inner
     body = re.sub(r'<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>', strip, ms.group(1), flags=re.S)
