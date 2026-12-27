@@ -19,6 +19,19 @@ EXCL_BASIS = [
  "Reiseversicherung",
 ]
 
+# Einzige Preisquelle für alle Sprachen. Aendert sich hier etwas,
+# aendert es sich in allen Sprachfassungen gleichzeitig.
+PRICES = {
+ "r7-nil": 1303, "r7-wueste": 1150, "r8-nil": 1431, "r9-hurghada": 1572,
+ "r9-luxor": 1900, "r10-wueste-nil": 2100, "r10-strand": 2200,
+ "r11-nil": 2520, "r11-wueste": 2520, "r12-wueste-nil-alex": 2400,
+ "r14-nil": 3180, "r16-rotes-meer": 2882, "r16-kultur": 2690, "r3-wueste": 390,
+}
+# Rumaenisch 5 Prozent unter dem deutschen Preis, auf ganze Euro gerundet.
+def price_for(route_id, lang="de"):
+    p = PRICES[route_id]
+    return int(round(p * 0.95)) if lang == "ro" else p
+
 ROUTES = []
 
 # ---------------------------------------------------------------- 1) 7 Tage Nil

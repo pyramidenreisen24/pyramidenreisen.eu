@@ -6,7 +6,17 @@ Inhalte aus build/mehrtagestouren_data.py, Preise = niedrigster Vergleichspreis
 von Memnon und Helios. Keine Texte oder Fotos der Wettbewerber."""
 import re, json, sys, os, html
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from mehrtagestouren_data import ROUTES
+from mehrtagestouren_data import ROUTES, price_for
+try:
+    from mehrtagestouren_data_en import EN as EN_TXT, HUB as EN_HUB
+    EN_SLUGS = {k: v["slug"] for k, v in EN_TXT.items()}
+except Exception:
+    EN_SLUGS = {}
+try:
+    from mehrtagestouren_data_ro import RO as RO_TXT
+    RO_SLUGS = {k: v["slug"] for k, v in RO_TXT.items()}
+except Exception:
+    RO_SLUGS = {}
 
 SLUGS = {
  "r7-nil": "7-tage-aegypten-kairo-nilkreuzfahrt",
@@ -83,7 +93,7 @@ def xsell_html(r):
         else:
             o = route_by_id(x)
             if not o: continue
-            out.append(f'<a class="xsell-card" href="/{SLUGS[x]}.html">' + PIC.format(i=o["img"], a=html.escape(o["hero_alt"])) + f'<div class="xsell-b"><h3>{o["h1"]}</h3><p class="xsell-price">ab {eur(o["price"])} € pro Person · {o["ndays"]} Tage</p></div></a>')
+            out.append(f'<a class="xsell-card" href="/{SLUGS[x]}.html">' + PIC.format(i=o["img"], a=html.escape(o["hero_alt"])) + f'<div class="xsell-b"><h3>{o["h1"]}</h3><p class="xsell-price">ab {eur(price_for(o["id"]))} € pro Person · {o["ndays"]} Tage</p></div></a>')
     out.append(f'<a class="xsell-card" href="/mehrtagestouren-hurghada.html"><div class="xsell-b"><h3>Alle mehrtägigen Routen ab Hurghada</h3><p class="xsell-price">vierzehn Routen von 3 bis 16 Tagen</p></div></a>')
     out.append("</div></div>")
     return "\n".join(out)
@@ -94,8 +104,13 @@ def render(r):
     title = r["mt"]
     desc = r["desc"]
     hero = f"/images/{r['img']}"
-    price = r["price"]
+    price = price_for(r["id"])
+    title = r["mt"].replace(f"{r['price']} €", f"{eur(price)} €")
+    desc = r["desc"].replace(f"{r['price']} €", f"{eur(price)} €")
 
+    en_link = f'<link rel="alternate" hreflang="en" href="https://pyramidenreisen.eu/en/{EN_SLUGS[r["id"]]}.html">\n' if r["id"] in EN_SLUGS else ""
+    ro_link = f'<link rel="alternate" hreflang="ro" href="https://pyramidenreisen.eu/ro/{RO_SLUGS[r["id"]]}.html">\n' if r["id"] in RO_SLUGS else ""
+    en_link = en_link + ro_link
     head = f"""<!DOCTYPE html>
 <html lang="de">
 <head>
@@ -105,7 +120,7 @@ def render(r):
 <meta name="description" content="{html.escape(desc)}">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <link rel="alternate" hreflang="de" href="{url}">
-<link rel="alternate" hreflang="x-default" href="{url}">
+{en_link}<link rel="alternate" hreflang="x-default" href="{url}">
 <link rel="canonical" href="{url}">
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(desc)}">
@@ -125,8 +140,11 @@ def render(r):
 {STYLES}
 </head>"""
 
+    en_bar = f'<a href="/en/{EN_SLUGS[r["id"]]}.html" hreflang="en" lang="en">EN</a>' if r["id"] in EN_SLUGS else ""
+    if r["id"] in RO_SLUGS:
+        en_bar += f'<a href="/ro/{RO_SLUGS[r["id"]]}.html" hreflang="ro" lang="ro">RO</a>' 
     langbar = ('<nav class="tr-langbar" aria-label="Sprache"><div class="tr-langbar-in">'
-               f'<a href="/{slug}.html" hreflang="de" lang="de" aria-current="true">DE</a>'
+               f'<a href="/{slug}.html" hreflang="de" lang="de" aria-current="true">DE</a>{en_bar}'
                '</div></nav>')
     chrome = re.sub(r'<nav class="tr-langbar".*?</nav>', langbar, CHROME_TOP, flags=re.S)
 
@@ -157,7 +175,7 @@ def render(r):
 <div class="facts">{facts}</div>
 <p class="price-note"><b>Kinder:</b> Preis auf Anfrage, er hängt vom Alter und von den Flügen ab.<br><b>Familie und Gruppe:</b> Sonderpreis, sagen Sie uns bei der Anfrage die Personenzahl.</p>
 <p class="price-link"><a href="#buchung">Preis berechnen</a></p>
-<div class="cta-box"><p class="tr-trust-lead">Seit Februar 2010 für Gäste am Roten Meer</p>
+<div class="cta-box"><p class="tr-trust-lead">Deutschsprachige Betreuung, Zahlung vor Ort, keine Anzahlung.</p>
 <a class="cta-wa" href="{wa(r["h1"])}" target="_blank" rel="noopener noreferrer"><img class="btn-wa-ico" src="/icons/whatsapp-btn.svg" alt="" width="18" height="18">Unverbindlich anfragen</a>
 </div>
 </div>
@@ -236,12 +254,15 @@ def render(r):
 def hub():
     rows = []
     for r in sorted(ROUTES, key=lambda x: x["ndays"]):
-        rows.append(f'<a class="xsell-card" href="/{SLUGS[r["id"]]}.html">' + PIC.format(i=r["img"], a=html.escape(r["hero_alt"])) + f'<div class="xsell-b"><h3>{html.escape(r["h1"])}</h3><p class="xsell-price">ab {eur(r["price"])} € pro Person · {r["ndays"]} Tage</p></div></a>')
+        rows.append(f'<a class="xsell-card" href="/{SLUGS[r["id"]]}.html">' + PIC.format(i=r["img"], a=html.escape(r["hero_alt"])) + f'<div class="xsell-b"><h3>{html.escape(r["h1"])}</h3><p class="xsell-price">ab {eur(price_for(r["id"]))} € pro Person · {r["ndays"]} Tage</p></div></a>')
     facts = '<div class="fact"><b>14 Routen</b>3 bis 16 Tage</div><div class="fact"><b>ab 390 €</b>pro Person</div><div class="fact"><b>Privat</b>eigene Gruppe</div><div class="fact"><b>Keine Anzahlung</b>Zahlung vor Ort</div>'
     slug = "mehrtagestouren-hurghada"
     url = f"https://pyramidenreisen.eu/{slug}.html"
     title = "Mehrtägige Touren ab Hurghada 2027: 14 Routen von 3 bis 16 Tagen"
     desc = "Vierzehn mehrtägige Routen ab Hurghada: Kairo, Nilkreuzfahrt, Weiße Wüste, Alexandria und Mittelägypten, von 3 bis 16 Tagen, ab 390 € pro Person."
+    en_link = f'<link rel="alternate" hreflang="en" href="https://pyramidenreisen.eu/en/{EN_SLUGS[r["id"]]}.html">\n' if r["id"] in EN_SLUGS else ""
+    ro_link = f'<link rel="alternate" hreflang="ro" href="https://pyramidenreisen.eu/ro/{RO_SLUGS[r["id"]]}.html">\n' if r["id"] in RO_SLUGS else ""
+    en_link = en_link + ro_link
     head = f"""<!DOCTYPE html>
 <html lang="de">
 <head>
@@ -251,7 +272,7 @@ def hub():
 <meta name="description" content="{desc}">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <link rel="alternate" hreflang="de" href="{url}">
-<link rel="alternate" hreflang="x-default" href="{url}">
+{en_link}<link rel="alternate" hreflang="x-default" href="{url}">
 <link rel="canonical" href="{url}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
@@ -270,7 +291,9 @@ def hub():
 {STYLES}
 </head>"""
     langbar = ('<nav class="tr-langbar" aria-label="Sprache"><div class="tr-langbar-in">'
-               f'<a href="/{slug}.html" hreflang="de" lang="de" aria-current="true">DE</a></div></nav>')
+               f'<a href="/{slug}.html" hreflang="de" lang="de" aria-current="true">DE</a>'
+               '<a href="/en/multi-day-tours-hurghada.html" hreflang="en" lang="en">EN</a>'
+               '<a href="/ro/excursii-mai-multe-zile-hurghada.html" hreflang="ro" lang="ro">RO</a></div></nav>')
     chrome = re.sub(r'<nav class="tr-langbar".*?</nav>', langbar, CHROME_TOP, flags=re.S)
     main = f"""<main class="tour container">
 <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Startseite</a></li><li><a href="/touren-hurghada.html">Touren ab Hurghada</a></li><li aria-current="page">Mehrtägige Routen</li></ol></nav>
@@ -279,7 +302,7 @@ def hub():
 <p class="price-note"><b>Abholung:</b> am Hotel in Hurghada, El Gouna, Makadi Bay, Sahl Hasheesh, Soma Bay und Safaga, im Preis enthalten.</p>
 <div class="facts">{facts}</div>
 <p class="price-note">Alle Routen sind privat, also nur mit Ihrer Gruppe und eigenem Fahrzeug. Bezahlt wird erst vor Ort.</p>
-<div class="cta-box"><p class="tr-trust-lead">Seit Februar 2010 für Gäste am Roten Meer</p><a class="cta-wa" href="{wa("mehrtägige Touren ab Hurghada")}" target="_blank" rel="noopener noreferrer"><img class="btn-wa-ico" src="/icons/whatsapp-btn.svg" alt="" width="18" height="18">Unverbindlich anfragen</a></div>
+<div class="cta-box"><p class="tr-trust-lead">Deutschsprachige Betreuung, Zahlung vor Ort, keine Anzahlung.</p><a class="cta-wa" href="{wa("mehrtägige Touren ab Hurghada")}" target="_blank" rel="noopener noreferrer"><img class="btn-wa-ico" src="/icons/whatsapp-btn.svg" alt="" width="18" height="18">Unverbindlich anfragen</a></div>
 </div>
 <div class="card">
 <h2>Welche Route passt zu wie vielen Tagen?</h2>
