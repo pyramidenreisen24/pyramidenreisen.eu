@@ -203,12 +203,15 @@ def preis_daten(h):
     return preis, einheit, kind
 
 
-AB = {'de':'ab','en':'from','fr':'à partir de','nl':'vanaf','pl':'od','ro':'de la','sv':'från','hu':'már'}
+AB = {'de':'ab','en':'from','fr':'à partir de','nl':'vanaf','pl':'od','ro':'de la','sv':'från'}
 
 
 def baue(h, lang='de'):
     lb = dict(L[lang])
     lb['ab'] = AB.get(lang, 'ab')
+    # Ungarisch haengt das Suffix an den Preis: 25 €-tól személyenként
+    lb['ab_span'] = '' if lang == 'hu' else '<span class="br-ab">%s</span>' % lb['ab']
+    lb['ab_suffix'] = '-tól' if lang == 'hu' else ''
     preis, einheit, kind = preis_daten(h)
     if preis is None:
         return None
@@ -226,7 +229,7 @@ def baue(h, lang='de'):
     block = MARK + """
 <div class="card booking-request" id="buchungsanfrage">
 <h2>%(h2)s</h2>
-<p class="br-preis"><span class="br-ab">%(ab)s</span><strong>%(preis)s</strong><span class="br-einheit">%(einheit)s</span></p>
+<p class="br-preis">%(ab_span)s<strong>%(preis)s%(ab_suffix)s</strong><span class="br-einheit">%(einheit)s</span></p>
 %(kind)s<ul class="br-vertrauen">
 %(trust)s
 </ul>
