@@ -10,6 +10,10 @@ def build(cfg_path):
     parts = re.split(r'(<[^>]+>)', dm)
     tr = cfg.get('segments')
     tmap = cfg.get('map')
+    if cfg.get('common'):
+        base = json.load(open(cfg['common'], encoding='utf-8'))
+        if tmap is not None: base.update(tmap)
+        tmap = base
     out = []; idx = 0; missing = []
     for p in parts:
         if p.startswith('<') or not p.strip():
