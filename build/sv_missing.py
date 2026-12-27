@@ -3,7 +3,7 @@
 schwedischen Liste noch fehlen."""
 import json,re,sys
 de=open(sys.argv[1],encoding='utf-8').read()
-common=json.load(open('build/sv-common.json',encoding='utf-8'))
+common=json.load(open('build/'+sys.argv[3]+'-common.json',encoding='utf-8'))
 cfg=json.load(open(sys.argv[2],encoding='utf-8')) if len(sys.argv)>2 else {}
 tmap=dict(common); tmap.update(cfg.get('map') or {})
 dm=re.search(r'<main[^>]*>(.*)</main>',de,re.S).group(1)
