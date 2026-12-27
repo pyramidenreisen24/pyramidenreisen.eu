@@ -29,7 +29,7 @@
       name: 'Name', phone: 'Telefon oder WhatsApp', mail: 'E-Mail', send: 'Anfrage senden',
       groupYes: 'Gruppe ab 6 Personen: ja', confirm: 'Bitte bestätigen Sie mir Abholzeit, Preis und eventuelle Rabatte für mein Datum.',
       chat: 'Preis und eventuelle Rabatte für Ihr Datum bestätigen wir im Chat – je nach Tag und Verfügbarkeit.',
-      okTitleSent: 'Ihre Anfrage ist eingegangen', okSent: 'Ihre Anfrage ist bei uns eingegangen. Wir antworten per E-Mail oder WhatsApp.', zusage: 'Wir bestätigen per WhatsApp innerhalb von 2 Stunden, täglich von 6 bis 22 Uhr.', zusageNacht: 'Wir bestätigen per WhatsApp bis 8 Uhr morgens.', okNotSent: 'Die Anfrage wurde nicht automatisch gesendet. Bitte senden Sie sie mit einem der beiden Wege ab.',
+      okTitleSent: 'Ihre Anfrage ist eingegangen', okSent: 'Ihre Anfrage ist bei uns eingegangen. Wir antworten per E-Mail oder WhatsApp.', zusage: 'Wir bestätigen per WhatsApp innerhalb von {h} Stunden, täglich von {v} bis {b} Uhr.', zusageNacht: 'Wir bestätigen per WhatsApp bis {n} Uhr morgens.', okNotSent: 'Die Anfrage wurde nicht automatisch gesendet. Bitte senden Sie sie mit einem der beiden Wege ab.',
       okTitle: 'Ihre Anfrage ist vorbereitet', ref: 'Ihre Anfragenummer',
       okNote: 'Das ist eine Anfrage, keine Buchung. Wir bestätigen Ihnen Abholzeit und Preis.',
       okHelp: 'Bitte senden Sie die Anfrage mit einem der beiden Wege ab. Unsere Antwort kommt per E-Mail oder WhatsApp.',
@@ -48,7 +48,7 @@
       name: 'Name', phone: 'Phone or WhatsApp', mail: 'Email', send: 'Send request',
       groupYes: 'Group of 6 or more: yes', confirm: 'Please confirm the pickup time, the price and any discount for my date.',
       chat: 'We confirm the price and any discount for your date in the chat – it depends on the day and on availability.',
-      okTitleSent: 'Your request has arrived', okSent: 'Your request has reached us. We reply by email or WhatsApp.', zusage: 'We confirm by WhatsApp within 2 hours, daily from 6 am to 10 pm.', zusageNacht: 'We confirm by WhatsApp by 8 am.', okNotSent: 'The request was not sent automatically. Please send it one of these two ways.',
+      okTitleSent: 'Your request has arrived', okSent: 'Your request has reached us. We reply by email or WhatsApp.', zusage: 'We confirm by WhatsApp within {h} hours, daily from {v} am to {b} pm.', zusageNacht: 'We confirm by WhatsApp by {n} am.', okNotSent: 'The request was not sent automatically. Please send it one of these two ways.',
       okTitle: 'Your request is ready', ref: 'Your request number',
       okNote: 'This is a request, not a booking. We confirm the pickup time and the price.',
       okHelp: 'Please send the request one of these two ways. We reply by email or WhatsApp.',
@@ -67,7 +67,7 @@
       name: 'Nume', phone: 'Telefon sau WhatsApp', mail: 'E-mail', send: 'Trimiteți cererea',
       groupYes: 'Grup de la 6 persoane: da', confirm: 'Vă rog să-mi confirmați ora de preluare, prețul și eventualele reduceri pentru data mea.',
       chat: 'Prețul și eventualele reduceri pentru data dumneavoastră le confirmăm în chat – în funcție de zi și de disponibilitate.',
-      okTitleSent: 'Cererea dumneavoastră a ajuns', okSent: 'Cererea dumneavoastră a ajuns la noi. Vă răspundem prin e-mail sau WhatsApp.', zusage: 'Confirmăm pe WhatsApp în termen de 2 ore, zilnic între 6 și 22.', zusageNacht: 'Confirmăm pe WhatsApp până la ora 8 dimineața.', okNotSent: 'Cererea nu a fost trimisă automat. Vă rugăm să o trimiteți pe una dintre cele două căi.',
+      okTitleSent: 'Cererea dumneavoastră a ajuns', okSent: 'Cererea dumneavoastră a ajuns la noi. Vă răspundem prin e-mail sau WhatsApp.', zusage: 'Confirmăm pe WhatsApp în termen de {h} ore, zilnic între {v} și {b}.', zusageNacht: 'Confirmăm pe WhatsApp până la ora {n} dimineața.', okNotSent: 'Cererea nu a fost trimisă automat. Vă rugăm să o trimiteți pe una dintre cele două căi.',
       okTitle: 'Cererea dumneavoastră este pregătită', ref: 'Numărul cererii',
       okNote: 'Este o cerere, nu o rezervare. Vă confirmăm ora de preluare și prețul.',
       okHelp: 'Vă rugăm să trimiteți cererea pe una dintre cele două căi. Răspunsul nostru vine prin e-mail sau WhatsApp.',
@@ -86,7 +86,7 @@
       name: 'Nom', phone: 'Téléphone ou WhatsApp', mail: 'E-mail', send: 'Envoyer la demande',
       groupYes: 'Groupe de 6 personnes ou plus : oui', confirm: 'Merci de me confirmer l\u2019heure de prise en charge, le prix et les réductions éventuelles pour ma date.',
       chat: 'Nous confirmons le prix et les réductions éventuelles pour votre date dans la conversation – selon le jour et les disponibilités.',
-      okTitleSent: 'Votre demande est arrivée', okSent: 'Votre demande nous est parvenue. Nous répondons par e-mail ou WhatsApp.', zusage: 'Nous confirmons par WhatsApp dans les 2 heures, tous les jours de 6 h à 22 h.', zusageNacht: 'Nous confirmons par WhatsApp avant 8 h du matin.', okNotSent: 'La demande n\u2019a pas été envoyée automatiquement. Merci de l\u2019envoyer par l\u2019un de ces deux moyens.',
+      okTitleSent: 'Votre demande est arrivée', okSent: 'Votre demande nous est parvenue. Nous répondons par e-mail ou WhatsApp.', zusage: 'Nous confirmons par WhatsApp dans les {h} heures, tous les jours de {v} h à {b} h.', zusageNacht: 'Nous confirmons par WhatsApp avant {n} h du matin.', okNotSent: 'La demande n\u2019a pas été envoyée automatiquement. Merci de l\u2019envoyer par l\u2019un de ces deux moyens.',
       okTitle: 'Votre demande est prête', ref: 'Votre numéro de demande',
       okNote: 'Il s\u2019agit d\u2019une demande, pas d\u2019une réservation. Nous vous confirmons l\u2019heure de prise en charge et le prix.',
       okHelp: 'Merci d\u2019envoyer la demande par l\u2019un de ces deux moyens. Notre réponse arrive par e-mail ou WhatsApp.',
@@ -105,7 +105,7 @@
       name: 'Név', phone: 'Telefon vagy WhatsApp', mail: 'E-mail', send: 'Kérés elküldése',
       groupYes: '6 fős vagy nagyobb csoport: igen', confirm: 'Kérem, erősítse meg a felvétel idejét, az árat és az esetleges kedvezményt a dátumomra.',
       chat: 'Az árat és az esetleges kedvezményt a dátumára a chatben erősítjük meg – a nap és a szabad helyek függvényében.',
-      okTitleSent: 'Kérése megérkezett', okSent: 'Kérése megérkezett hozzánk. E-mailben vagy WhatsAppon válaszolunk.', zusage: 'WhatsAppon 2 órán belül visszaigazoljuk, naponta 6 és 22 óra között.', zusageNacht: 'WhatsAppon reggel 8 óráig visszaigazoljuk.', okNotSent: 'A kérés nem ment el automatikusan. Kérjük, küldje el a két mód valamelyikén.',
+      okTitleSent: 'Kérése megérkezett', okSent: 'Kérése megérkezett hozzánk. E-mailben vagy WhatsAppon válaszolunk.', zusage: 'WhatsAppon {h} órán belül visszaigazoljuk, naponta {v} és {b} óra között.', zusageNacht: 'WhatsAppon reggel {n} óráig visszaigazoljuk.', okNotSent: 'A kérés nem ment el automatikusan. Kérjük, küldje el a két mód valamelyikén.',
       okTitle: 'A kérése elkészült', ref: 'Kérésazonosítója',
       okNote: 'Ez egy kérés, nem foglalás. A felvétel idejét és az árat visszaigazoljuk.',
       okHelp: 'Kérjük, küldje el a kérést a két mód valamelyikén. Válaszunk e-mailben vagy WhatsAppon érkezik.',
@@ -124,7 +124,7 @@
       name: 'Namn', phone: 'Telefon eller WhatsApp', mail: 'E-post', send: 'Skicka förfrågan',
       groupYes: 'Grupp från 6 personer: ja', confirm: 'Bekräfta gärna upphämtningstid, pris och eventuell rabatt för mitt datum.',
       chat: 'Priset och eventuell rabatt för ert datum bekräftar vi i chatten – beroende på dag och tillgänglighet.',
-      okTitleSent: 'Er förfrågan har kommit in', okSent: 'Er förfrågan har kommit in till oss. Vi svarar via e-post eller WhatsApp.', zusage: 'Vi bekräftar via WhatsApp inom 2 timmar, dagligen 6–22.', zusageNacht: 'Vi bekräftar via WhatsApp före klockan 8 på morgonen.', okNotSent: 'Förfrågan skickades inte automatiskt. Skicka den på något av de två sätten.',
+      okTitleSent: 'Er förfrågan har kommit in', okSent: 'Er förfrågan har kommit in till oss. Vi svarar via e-post eller WhatsApp.', zusage: 'Vi bekräftar via WhatsApp inom {h} timmar, dagligen {v}–{b}.', zusageNacht: 'Vi bekräftar via WhatsApp före klockan {n} på morgonen.', okNotSent: 'Förfrågan skickades inte automatiskt. Skicka den på något av de två sätten.',
       okTitle: 'Er förfrågan är klar', ref: 'Ert förfråganummer',
       okNote: 'Det är en förfrågan, inte en bokning. Vi bekräftar upphämtningstid och pris.',
       okHelp: 'Skicka förfrågan på något av de två sätten. Vårt svar kommer via e-post eller WhatsApp.',
@@ -143,7 +143,7 @@
       name: 'Naam', phone: 'Telefoon of WhatsApp', mail: 'E-mail', send: 'Aanvraag versturen',
       groupYes: 'Groep vanaf 6 personen: ja', confirm: 'Bevestig graag de ophaaltijd, de prijs en eventuele korting voor mijn datum.',
       chat: 'De prijs en eventuele korting voor uw datum bevestigen we in de chat – afhankelijk van de dag en de beschikbaarheid.',
-      okTitleSent: 'Uw aanvraag is ontvangen', okSent: 'Uw aanvraag is bij ons ontvangen. We antwoorden per e-mail of WhatsApp.', zusage: 'Wij bevestigen via WhatsApp binnen 2 uur, dagelijks van 6 tot 22 uur.', zusageNacht: 'Wij bevestigen via WhatsApp voor 8 uur ’s ochtends.', okNotSent: 'De aanvraag is niet automatisch verstuurd. Verstuur hem via een van deze twee wegen.',
+      okTitleSent: 'Uw aanvraag is ontvangen', okSent: 'Uw aanvraag is bij ons ontvangen. We antwoorden per e-mail of WhatsApp.', zusage: 'Wij bevestigen via WhatsApp binnen {h} uur, dagelijks van {v} tot {b} uur.', zusageNacht: 'Wij bevestigen via WhatsApp voor {n} uur ’s ochtends.', okNotSent: 'De aanvraag is niet automatisch verstuurd. Verstuur hem via een van deze twee wegen.',
       okTitle: 'Uw aanvraag is klaar', ref: 'Uw aanvraagnummer',
       okNote: 'Dit is een aanvraag, geen boeking. We bevestigen de ophaaltijd en de prijs.',
       okHelp: 'Verstuur de aanvraag via een van deze twee wegen. Ons antwoord komt per e-mail of WhatsApp.',
@@ -162,7 +162,7 @@
       name: 'Imię i nazwisko', phone: 'Telefon lub WhatsApp', mail: 'E-mail', send: 'Wyślij zapytanie',
       groupYes: 'Grupa od 6 osób: tak', confirm: 'Proszę o potwierdzenie godziny odbioru, ceny i ewentualnych rabatów na moją datę.',
       chat: 'Cenę i ewentualne rabaty dla Państwa daty potwierdzamy na czacie – w zależności od dnia i dostępności.',
-      okTitleSent: 'Państwa zapytanie dotarło', okSent: 'Państwa zapytanie dotarło do nas. Odpowiadamy e-mailem lub przez WhatsApp.', zusage: 'Potwierdzamy na WhatsAppie w ciągu 2 godzin, codziennie od 6 do 22.', zusageNacht: 'Potwierdzamy na WhatsAppie do godziny 8 rano.', okNotSent: 'Zapytanie nie zostało wysłane automatycznie. Prosimy wysłać je jedną z tych dwóch dróg.',
+      okTitleSent: 'Państwa zapytanie dotarło', okSent: 'Państwa zapytanie dotarło do nas. Odpowiadamy e-mailem lub przez WhatsApp.', zusage: 'Potwierdzamy na WhatsAppie w ciągu {h} godzin, codziennie od {v} do {b}.', zusageNacht: 'Potwierdzamy na WhatsAppie do godziny {n} rano.', okNotSent: 'Zapytanie nie zostało wysłane automatycznie. Prosimy wysłać je jedną z tych dwóch dróg.',
       okTitle: 'Państwa zapytanie jest gotowe', ref: 'Numer zapytania',
       okNote: 'To zapytanie, nie rezerwacja. Potwierdzamy godzinę odbioru i cenę.',
       okHelp: 'Prosimy wysłać zapytanie jedną z tych dwóch dróg. Odpowiedź przychodzi e-mailem lub przez WhatsApp.',
@@ -187,6 +187,16 @@
     if (text != null) e.textContent = text;
     return e;
   }
+  // Eine Stelle fuer die Betriebszusage. Aendert er die Frist, wird nur hier geaendert.
+  var ZUSAGE = { stunden: 2, offen_von: 6, offen_bis: 22, nachts_bis: 8 };
+  function zusageText(vorlage) {
+    return String(vorlage || '')
+      .replace(/\{h\}/g, ZUSAGE.stunden)
+      .replace(/\{v\}/g, ZUSAGE.offen_von)
+      .replace(/\{b\}/g, ZUSAGE.offen_bis)
+      .replace(/\{n\}/g, ZUSAGE.nachts_bis);
+  }
+
   function ref() {
     var d = new Date(), p = function (n) { return (n < 10 ? '0' : '') + n; };
     var ort = /marsa-alam|abu-dabbab|sataya|hamata|wadi-el-gemal|port-ghalib|el-quseir/.test(location.pathname) ? 'MSA' : 'HRG';
@@ -351,7 +361,7 @@
       box.setAttribute('role', 'status');
       box.style.cssText = 'border:1px solid #bfd8e8;background:#f4fbff;border-radius:10px;padding:16px 18px;margin:10px 0 0';
       box.appendChild(el('p', null, L.okTitle && gesendet === false ? L.okTitle : (gesendet ? L.okTitleSent : L.okTitle))).style.cssText = 'font-weight:700;margin:0 0 6px;font-size:17px';
-      var zus = el('p', null, offenJetzt() ? L.zusage : L.zusageNacht);
+      var zus = el('p', null, zusageText(offenJetzt() ? L.zusage : L.zusageNacht));
       zus.style.cssText = 'margin:0 0 10px;font-weight:600';
       box.appendChild(zus);
       var r = el('p', null, L.ref + ': ' + d.ref);
