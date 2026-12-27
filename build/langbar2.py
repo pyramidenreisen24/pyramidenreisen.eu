@@ -54,7 +54,8 @@ def baue(f):
         head_end = s.find('</head>')
         st = s.find('<style')
         if 0 < st < head_end:
-            s = s[:st + 6] + CSS + s[st + 6:]
+            gt = s.find('>', st) + 1
+            s = s[:gt] + CSS + s[gt:]
         else:
             s = s[:head_end] + '<style>' + CSS + '</style>\n' + s[head_end:]
         j = s.find('</nav>')
