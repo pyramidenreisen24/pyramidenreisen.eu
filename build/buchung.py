@@ -203,8 +203,12 @@ def preis_daten(h):
     return preis, einheit, kind
 
 
+AB = {'de':'ab','en':'from','fr':'à partir de','nl':'vanaf','pl':'od','ro':'de la','sv':'från','hu':'már'}
+
+
 def baue(h, lang='de'):
-    lb = L[lang]
+    lb = dict(L[lang])
+    lb['ab'] = AB.get(lang, 'ab')
     preis, einheit, kind = preis_daten(h)
     if preis is None:
         return None
@@ -222,7 +226,7 @@ def baue(h, lang='de'):
     block = MARK + """
 <div class="card booking-request" id="buchungsanfrage">
 <h2>%(h2)s</h2>
-<p class="br-preis"><span class="br-ab">ab</span><strong>%(preis)s</strong><span class="br-einheit">%(einheit)s</span></p>
+<p class="br-preis"><span class="br-ab">%(ab)s</span><strong>%(preis)s</strong><span class="br-einheit">%(einheit)s</span></p>
 %(kind)s<ul class="br-vertrauen">
 %(trust)s
 </ul>
