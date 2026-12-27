@@ -45,7 +45,8 @@ for f in figuren:
 out = []
 out.append('<main class="container">')
 out.append('<nav class="breadcrumb" aria-label="Brotkrumen"><a href="/">Startseite</a> › <span>Hurghada Ausflüge</span></nav>')
-out.append('<h1>Ausflüge ab Hurghada – alle Touren mit Abholung in Hurghada, El Gouna, Makadi Bay, Sahl Hasheesh, Soma Bay und Safaga</h1>')
+out.append('<h1>Welcher Ausflug ab Hurghada passt zu mir?</h1>')
+out.append('<p style="font-size:1.05rem;margin:0 0 10px">Abholung in Hurghada, El Gouna, Makadi Bay, Sahl Hasheesh, Soma Bay und Safaga. Diese Seite hilft bei der Entscheidung – die vollständige Liste mit Preis und Dauer steht auf <a href="/touren-hurghada.html">allen Touren ab Hurghada</a>.</p>')
 out.append('''<div class="card">
 <p>Hurghada ist unser Ausgangspunkt: Von hier fahren wir die Inseln im Roten Meer an, die Wüste hinter der Stadt, und die langen Tagestouren nach Kairo und Luxor. Abgeholt wird am Hotel, und zwar nicht nur in Hurghada selbst, sondern auch in El Gouna, Makadi Bay, Sahl Hasheesh, Soma Bay und Safaga. Bezahlt wird erst vor Ort, nach der Tour.</p>
 <p>Diese Seite ist der Überblick: alle Touren, nach Thema gruppiert, mit Preis und einem Satz dazu, was Sie erwartet. Was auf einer Tour genau enthalten ist, steht auf der jeweiligen Tourseite – dort steht auch, was nicht im Preis steckt.</p>
@@ -60,16 +61,33 @@ for key, name, hub in GRUPPEN:
 out.append('<li><a href="#abholung">Abholung am Hotel</a></li><li><a href="#planung">Planungshilfe</a></li><li><a href="#tipps">Tipps</a></li><li><a href="#fragen">Häufige Fragen</a></li></ul></nav>')
 
 # Tourenlisten
+TEXTE = {
+ 'inseln': ('Inseln und Bootstouren',
+   'Die meisten Touren führen zu den Inseln und Sandbänken vor der Küste. Die meisten sind Gruppentouren mit Mittagessen an Bord, einige auch als privates Boot. Wer nur einen halben Tag möchte, nimmt das Glasbodenboot oder die zweistündige Fahrt zur Sandbank.',
+   'bootstouren-inseln-hurghada.html', 'Alle Bootstouren und Inseln ab Hurghada'),
+ 'kultur': ('Kairo, Luxor und Kultur',
+   'Nach Luxor sind es rund vier Stunden Fahrt pro Strecke, in die Hauptstadt mehr. Dafür stehen dort die großen Grab- und Tempelanlagen auf dem Programm. Es gibt Tagesfahrten und Varianten mit Flug; wer zwei Tage Zeit hat, kombiniert beide Ziele.',
+   'kultur-geschichte-hurghada.html', 'Alle Kultur- und Geschichtstouren'),
+ 'wueste': ('Wüste, Quad und Reiten',
+   'In die Wüste hinter Hurghada geht es mit Quad, Buggy, Jeep oder zu Pferd. Zwei Stunden Quad beginnen bei 25 € pro Person, die längeren Safari-Touren mit Beduinendorf und Abendessen kosten mehr. Kinder fahren als Beifahrer mit, bis vier Jahre frei.',
+   'wuestensafaris-hurghada.html', 'Alle Wüstensafaris ab Hurghada'),
+ 'tauchen': ('Tauchen und Schnorcheln',
+   'Für Taucher gibt es Schnuppertauchen und PADI-Kurse, für Schnorchler geführte Ausflüge zum Riff. Wer gar nicht ins Wasser will, sieht das Riff vom Glasbodenboot oder vom U-Boot aus.',
+   'schnuppertauchen-hurghada.html', 'Tauchen und Schnorcheln ab Hurghada'),
+ 'privat': ('Privat buchbare Touren',
+   'Einige Touren buchst du als ganze Gruppe: das private Speedboot, die private Mahmya-Tour, die Quad-Tour in Makadi Bay und die Stadtführung durch El Gouna. Bei diesen Touren zahlst du pro Boot oder pro Fahrzeug, nicht pro Person.',
+   'private-ausfluege-aegypten.html', 'Alle privaten Ausflüge'),
+ 'pakete': ('Pakete aus mehreren Touren',
+   'Fünf Pakete verbinden mehrere Erlebnisse in einem Angebot. Sie sind für Gäste gedacht, die in einer Woche mehrere Dinge sehen wollen, ohne jeden Tag einzeln zu buchen.',
+   'touren-hurghada.html', 'Alle Touren mit Preis und Dauer'),
+}
 for key, name, hub in GRUPPEN:
     ds = gruppe(key)
     if not ds: continue
-    out.append(f'<section class="card" id="{key}"><h2>{name}: {len(ds)} Touren</h2>')
-    if hub and hub != 'pakete-hurghada.html':
-        out.append(f'<p>Alle Touren dieser Gruppe auch als Liste: <a href="/{hub}">{name}</a>.</p>')
-    for d in sorted(ds, key=lambda x: titel(x['titel'])):
-        p = preis(d)
-        out.append(f'<h4 style="margin:18px 0 4px"><a href="/{d["slug"]}">{html.escape(titel(d["titel"]))}</a></h4>')
-        out.append(f'<p style="margin:0">{html.escape(d.get("desc") or "")}' + (f' Ab {p} pro Person.' if p else '') + '</p>')
+    t, text, ziel, linktext = TEXTE[key]
+    out.append(f'<section class="card" id="{key}"><h2>{t}</h2>')
+    out.append(f'<p>{text}</p>')
+    out.append(f'<p>{len(ds)} Touren in dieser Gruppe. <a href="/{ziel}">{linktext}</a></p>')
     out.append('</section>')
 
 # Abholung
@@ -164,8 +182,8 @@ out.append('</main>')
 pre = donor[:donor.find('<main')]
 suf = donor[donor.find('</main>') + len('</main>'):]
 url = 'https://pyramidenreisen.eu/hurghada-ausfluege.html'
-title = 'Ausflüge ab Hurghada 2027: 65 Touren mit Preis und Abholung'
-desc = 'Alle Ausflüge ab Hurghada mit Preis: Inseln, Wüste, Tauchen, Kairo und Luxor. Abholung am Hotel in Hurghada, El Gouna, Makadi Bay, Sahl Hasheesh, Soma Bay und Safaga.'
+title = 'Welcher Ausflug ab Hurghada passt zu mir? Entscheidungshilfe 2027'
+desc = 'Welcher Ausflug ab Hurghada passt zu Ihnen? Abholgebiete, Kosten, Privat oder Gruppe, Luxor oder Kairo, Tipps und häufige Fragen, dazu der Weg zur passenden Tour.'
 def sub1(pat, rep, s):
     new, n = re.subn(pat, rep, s, count=1, flags=re.S)
     return new
