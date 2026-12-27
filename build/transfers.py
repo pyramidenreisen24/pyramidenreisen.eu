@@ -153,7 +153,7 @@ def baue_uebersicht():
     main = '''<main class="container">
 <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Startseite</a></li><li aria-current="page">Flughafentransfer</li></ol></nav>
 <h1>Flughafentransfer ab Hurghada: elf Ziele, ein Festpreis pro Fahrzeug</h1>
-<p>Vom Flughafen Hurghada (HRG) zu Ihrem Hotel, jede Ankunftszeit, auch nachts. Der Preis gilt pro Fahrzeug und einfache Fahrt, nicht pro Person. Kindersitz kostenlos, der Fahrer wartet am Ausgang mit Ihrem Namensschild, bezahlt wird vor Ort.</p>
+<p>Vom Flughafen Hurghada (HRG) zu Ihrem Hotel, jede Ankunftszeit, auch nachts. Der Preis gilt pro Fahrzeug und für eine Fahrt, nicht pro Person: für die Hinfahrt und genauso für die Rückfahrt zum Flughafen. Hin- und Rückfahrt sind zwei Fahrten. Kindersitz kostenlos, der Fahrer wartet am Ausgang mit Ihrem Namensschild, bezahlt wird vor Ort.</p>
 
 <div class="card"><div class="facts">
 <div class="fact"><b>ab %(ab)d &euro;</b>pro Fahrzeug</div>

@@ -575,7 +575,7 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 }
 </style>
 
-<main class="container">
+<main class="tour container">
 <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/ro/">Pagina principală</a></li><li aria-current="page">Călărie în Hurghada – pe plajă sau în deșert</li></ol></nav>
 
 <h1>Călărie în Hurghada – pe plajă sau în deșert</h1>
@@ -588,7 +588,6 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 
 <div class="facts">
 
-<div class="fact"><b>de la 24 €</b>de persoană</div>
 <div class="fact"><b>2 h</b>timp de călărie</div>
 <div class="fact"><b>Transfer</b>incluse</div>
 <div class="fact"><b>Fără avans</b>Plata la fața locului</div>
@@ -604,29 +603,88 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 </div>
 
 </div>
-<div class="card booking-request">
+<!-- buchung:v3 -->
+<div class="card booking-request" id="buchungsanfrage">
 <h2>Cerere de rezervare</h2>
-<p>Data, numărul de persoane și hotelul sunt suficiente, plus numele, telefonul și adresa de e-mail, ca să vă putem răspunde. Vedeți prețul din această pagină înainte de trimitere; îl confirmăm împreună cu ora de preluare. Nimic nu se rezervă automat și plata se face la fața locului.</p>
-<p class="payment-note" style="margin:10px 0 0;font-size:14px;color:#0b3a5a">Plata la fața locului, în numerar, euro sau lire egiptene. Fără avans.</p><p class="cancel-note" style="margin:6px 0 0;font-size:14px;color:#0b3a5a">Anulare gratuită cu mai mult de 48 de ore înainte de excursie.</p>
-<form class="tr-form" id="buchung" style="scroll-margin-top:80px" data-preis="24" data-einheit="person" data-tour="Călărie în Hurghada – pe plajă sau în deșert">
-<label>Data<input type="date" name="datum" required><span class="date-hint">ZZ.LL.AAAA</span></label>
+<p class="br-preis"><span class="br-ab">ab</span><strong>24 €</strong><span class="br-einheit">pe persoană</span></p>
+<ul class="br-vertrauen">
+<li>Plata la fața locului, fără avans</li>
+<li>Anulare gratuită până la 48 de ore înainte</li>
+<li>Limba confirmată la rezervare</li>
+</ul>
+<form class="tr-form" id="buchung" style="scroll-margin-top:96px" data-preis="24" data-einheit="person" data-tour="Călărie în Hurghada 2027">
+<label>Data<input type="date" name="datum" required></label>
+<div class="br-zwei">
 <label>Adulți<input type="number" name="erwachsene" min="1" max="20" value="2" required></label>
 <label>Copii<input type="number" name="kinder" min="0" max="10" value="0"></label>
-<label>Hotel<input type="text" name="hotel" placeholder="Hotelul dumneavoastră din Hurghada sau Marsa Alam" required></label>
-<label class="gruppe-zeile"><input type="checkbox" name="gruppe"> Grup de la 6 persoane</label>
+</div>
+<label class="kinderalter-feld" hidden>Vârsta copiilor<input type="text" name="kinderalter" placeholder="de ex. 4 și 7" inputmode="numeric"></label>
+<label>Locul de preluare<select name="abholort" required><option value="">Alegeți</option>
+<option value="Hurghada">Hurghada</option>
+<option value="El Gouna">El Gouna</option>
+<option value="Makadi Bay">Makadi Bay</option>
+<option value="Sahl Hasheesh">Sahl Hasheesh</option>
+<option value="Soma Bay">Soma Bay</option>
+<option value="Safaga">Safaga</option>
+<option value="El Quseir">El Quseir</option>
+<option value="Marsa Alam">Marsa Alam</option>
+<option value="Port Ghalib">Port Ghalib</option>
+<option value="Luxor">Luxor</option>
+<option value="Kairo">Kairo</option>
+<option value="Anderer Ort">Anderer Ort</option>
+</select></label>
+<label>Hotel<input type="text" name="hotel" placeholder="Numele hotelului" required></label>
+<div class="br-zwei">
+<label>Nume<input type="text" name="name" autocomplete="name" required></label>
+<label>Telefon<input type="tel" name="telefon" autocomplete="tel" required></label>
+</div>
+<label>E-mail<input type="email" name="email" autocomplete="email" required></label>
+<label>Mesaj (opțional)<textarea name="nachricht" rows="2"></textarea></label>
 <p class="preis-live" aria-live="polite"></p>
-<button type="submit">Trimite cererea prin WhatsApp</button>
+<button type="submit">Trimiteți cererea</button>
+<p class="br-datenschutz">Folosim datele dumneavoastră doar pentru această cerere. <a href="/datenschutz.html">Confidențialitate</a></p>
 </form>
 </div>
 <style>
-.booking-request form.tr-form{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:8px}
-.booking-request label{display:flex;flex-direction:column;font-size:14px;color:#33566f;gap:4px}
-.booking-request input{padding:9px 10px;border:1px solid #cddced;border-radius:8px;font:inherit;background:#fff;color:#12324f}
-.booking-request button{grid-column:1/-1;margin-top:4px;padding:13px 18px;border:0;border-radius:10px;background:#25D366;color:#fff;font-weight:bold;font-size:16px;cursor:pointer}
+.booking-request{padding:18px 20px}
+.booking-request h2{font-size:1.12rem;margin:0 0 4px}
+.br-preis{margin:0;display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+.br-preis strong{font-size:1.85rem;line-height:1.05;color:#0b3a5a;font-weight:700}
+.br-ab{font-size:.85rem;color:#33566f}
+.br-einheit{font-size:.95rem;color:#33566f}
+.br-kind{margin:2px 0 0;font-size:.9rem;color:#33566f}
+.br-vertrauen{list-style:none;margin:10px 0 12px;padding:0;display:grid;gap:4px;font-size:.86rem;line-height:1.35;color:#33566f}
+.br-vertrauen li{padding-left:19px;position:relative}
+.br-vertrauen li::before{content:"\2713";position:absolute;left:0;top:0;color:#1a7f4b;font-weight:700}
+.booking-request form.tr-form{display:grid;grid-template-columns:1fr;gap:9px;margin-top:4px}
+.booking-request .br-zwei{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.booking-request label{display:flex;flex-direction:column;font-size:13px;color:#33566f;gap:3px}
+.booking-request input,.booking-request select,.booking-request textarea{padding:9px 10px;border:1px solid #cddced;border-radius:8px;font:inherit;font-size:15px;background:#fff;color:#12324f;width:100%;box-sizing:border-box}
+.booking-request textarea{resize:vertical;min-height:56px}
+.booking-request .date-hint{display:none}
+.booking-request label[hidden]{display:none}
+.booking-request .preis-live{margin:2px 0 0;font-weight:600;font-size:14px;color:#0b3a5a}
+.booking-request button{margin-top:2px;padding:13px 18px;border:0;border-radius:10px;background:#25D366;color:#fff;font-weight:bold;font-size:16px;cursor:pointer}
 .booking-request button:hover{background:#1ebe5a}
-@media(max-width:600px){.booking-request form.tr-form{grid-template-columns:1fr}}
-</style>
-<script>
+.booking-request .br-datenschutz{margin:0;font-size:12px;line-height:1.4;color:#5a7288}
+@media(min-width:1001px){
+  main.tour{max-width:1180px;display:grid;grid-template-columns:minmax(0,1fr) 366px;column-gap:34px;align-items:start}
+  main.tour::before{content:"";grid-column:1/-1;grid-row:1;height:0}
+  main.tour>nav{grid-column:1/-1;grid-row:1}
+  main.tour>h1{grid-column:1/-1;grid-row:2}
+  main.tour>.card.hero{grid-column:1;grid-row:3}
+  main.tour>*{grid-column:1;min-width:0}
+  main.tour>.booking-request{grid-column:2;grid-row:3/span 200;position:sticky;top:84px;align-self:start;box-sizing:border-box;max-height:calc(100vh - 120px);overflow:auto}
+}
+@media(max-width:1000px){
+  main.tour{display:flex;flex-direction:column}
+  main.tour>*{order:5}
+  main.tour>nav{order:1}
+  main.tour>h1{order:2}
+  main.tour>.card.hero{order:3}
+  main.tour>.booking-request{order:4;position:static;max-height:none}
+}
+</style><script>
 function trAnfrage(f){
  var t=document.title.split('|')[0].trim();
  var d=f.datum.value, e=f.erwachsene.value, k=f.kinder.value, ho=f.hotel.value;

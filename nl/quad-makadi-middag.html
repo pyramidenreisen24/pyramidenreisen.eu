@@ -469,7 +469,7 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <nav class="tr-nav"><input type="checkbox" id="tr-navtoggle" class="tr-navtoggle"><label for="tr-navtoggle" class="tr-navburger">Menu</label><div class="tr-nav-in"><a href="/nl/alle-excursies.html">Excursies</a><a href="/nl/">Home</a><a href="/nl/hg-reisen.html">HG-Reisen</a><a href="/nl/hg-reisen-vakanties.html">Vakanties</a><a href="/nl/hg-reisen-verblijf.html">Verblijf</a><a href="/nl/hg-reisen-cruise.html">Cruise</a><a href="/nl/hg-reisen-meer.html">Meer</a><a href="/nl/hg-reisen-aanbod.html">Aanbod</a><a href="/nl/hg-reisen-contact.html">Contact</a></div></nav>
 
 
-<main class="container">
+<main class="tour container">
 <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/nl/woestijntocht-hurghada-quad-buggy-jeep.html">Woestijnsafari's</a></li><li><a href="/nl/quad-makadi-bay-ochtend.html">Quad Makadi Bay</a></li><li aria-current="page">Quad Makadi middag</li></ol></nav>
 <h1>Woestijnsafari Hurghada: Quad Makadi middag – de tocht na de lunch</h1>
 <div class="card hero">
@@ -504,22 +504,88 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <h2>Veelgestelde vragen</h2>
 <details><summary>Wat kost de quadtocht in Makadi in de middag?</summary><p>25 € per persoon, met hoteltransfer, uitleg en uitrusting. Betaald wordt bij het ophalen.</p></details><details><summary>Hoe lang duurt de middagtocht?</summary><p>Ongeveer twee uur rijden, met transfer ongeveer een halve dag.</p></details><details><summary>Wanneer begint de middagtocht?</summary><p>Een vaste tijd noemen we niet, want die hangt af van het hotel en de route. De ophaaltijd krijgt u bij de boeking.</p></details><details><summary>Wat is het verschil met de zonsondergangstocht?</summary><p>De middagtocht eindigt voor zonsondergang. De zonsondergangstocht is zo gepland dat hij eindigt in het uur waarin de zon ondergaat.</p></details><details><summary>Heb ik een rijbewijs nodig?</summary><p>Nee, uitleg en proefrit zijn voor de tocht.</p></details><details><summary>Kunnen kinderen mee?</summary><p>Ja, als passagier. Tot vier jaar gratis, vanaf vijf jaar de halve prijs.</p></details>
 </div>
-<div class="card booking-request">
+<!-- buchung:v3 -->
+<div class="card booking-request" id="buchungsanfrage">
 <h2>Boekingsaanvraag</h2>
-<p>Datum, aantal personen en hotel zijn genoeg, plus naam, telefoon en e-mail zodat we kunnen antwoorden. Voor het versturen ziet u de prijs die op deze pagina staat; die bevestigen wij samen met de ophaaltijd. Er wordt niets automatisch geboekt, en betaald wordt pas ter plaatse.</p>
-<p class="payment-note" style="margin:10px 0 0;font-size:14px;color:#0b3a5a">Betaling ter plaatse in contanten, euro of Egyptische pond. Geen vooruitbetaling.</p><p class="cancel-note" style="margin:6px 0 0;font-size:14px;color:#0b3a5a">Gratis annuleren tot 48 uur voor de excursie.</p>
-<p class="price-link"><a href="#buchung">Prijs berekenen</a></p>
-<div class="card"><h3 style="margin-top:22px;">Niet inbegrepen</h3><ul><li>Sjaal en veiligheidsbril tegen het stof</li><li>Persoonlijke uitgaven</li><li>Fooi</li><li>Foto's die ter plaatse worden aangeboden</li></ul></div><form class="tr-form" id="buchung" style="scroll-margin-top:80px" data-preis="25" data-einheit="person" data-tour="Quad Makadi Nachmittag ab 25 € pro Person">
-<label>Datum<input type="date" name="datum" required><span class="date-hint">DD.MM.JJJJ</span></label>
+<p class="br-preis"><span class="br-ab">ab</span><strong>25 €</strong><span class="br-einheit">per persoon</span></p>
+<ul class="br-vertrauen">
+<li>Betaling ter plaatse, geen vooruitbetaling</li>
+<li>Gratis annuleren tot 48 uur vooraf</li>
+<li>Taal bij boeking bevestigd</li>
+</ul>
+<form class="tr-form" id="buchung" style="scroll-margin-top:96px" data-preis="25" data-einheit="person" data-tour="Quad Makadi middag: 2 uur woestijn vanaf 25 €">
+<label>Datum<input type="date" name="datum" required></label>
+<div class="br-zwei">
 <label>Volwassenen<input type="number" name="erwachsene" min="1" max="20" value="2" required></label>
 <label>Kinderen<input type="number" name="kinder" min="0" max="10" value="0"></label>
-<label>Hotel of ophaaladres<input type="text" name="hotel" placeholder="Hotel in Hurghada, Marsa Alam oder Abholort" required></label>
-<label class="gruppe-zeile"><input type="checkbox" name="gruppe"> Groep vanaf 6 personen</label>
+</div>
+<label class="kinderalter-feld" hidden>Leeftijd van de kinderen<input type="text" name="kinderalter" placeholder="bv. 4 en 7" inputmode="numeric"></label>
+<label>Ophaalplaats<select name="abholort" required><option value="">Kies</option>
+<option value="Hurghada">Hurghada</option>
+<option value="El Gouna">El Gouna</option>
+<option value="Makadi Bay">Makadi Bay</option>
+<option value="Sahl Hasheesh">Sahl Hasheesh</option>
+<option value="Soma Bay">Soma Bay</option>
+<option value="Safaga">Safaga</option>
+<option value="El Quseir">El Quseir</option>
+<option value="Marsa Alam">Marsa Alam</option>
+<option value="Port Ghalib">Port Ghalib</option>
+<option value="Luxor">Luxor</option>
+<option value="Kairo">Kairo</option>
+<option value="Anderer Ort">Anderer Ort</option>
+</select></label>
+<label>Hotel<input type="text" name="hotel" placeholder="Naam van het hotel" required></label>
+<div class="br-zwei">
+<label>Naam<input type="text" name="name" autocomplete="name" required></label>
+<label>Telefoon<input type="tel" name="telefon" autocomplete="tel" required></label>
+</div>
+<label>E-mail<input type="email" name="email" autocomplete="email" required></label>
+<label>Bericht (optioneel)<textarea name="nachricht" rows="2"></textarea></label>
 <p class="preis-live" aria-live="polite"></p>
-<button type="submit">Aanvraag via WhatsApp sturen</button>
+<button type="submit">Aanvraag versturen</button>
+<p class="br-datenschutz">We gebruiken uw gegevens alleen voor deze aanvraag. <a href="/datenschutz.html">Privacy</a></p>
 </form>
 </div>
-<div class="card"><h2>Quadtochten in samenhang</h2><p>Alle quadtochten hangen samen: dezelfde woestijn, dezelfde gidsen, alleen andere duur en groep. Wat het beste past, staat op de betreffende pagina.</p><ul>
+<style>
+.booking-request{padding:18px 20px}
+.booking-request h2{font-size:1.12rem;margin:0 0 4px}
+.br-preis{margin:0;display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+.br-preis strong{font-size:1.85rem;line-height:1.05;color:#0b3a5a;font-weight:700}
+.br-ab{font-size:.85rem;color:#33566f}
+.br-einheit{font-size:.95rem;color:#33566f}
+.br-kind{margin:2px 0 0;font-size:.9rem;color:#33566f}
+.br-vertrauen{list-style:none;margin:10px 0 12px;padding:0;display:grid;gap:4px;font-size:.86rem;line-height:1.35;color:#33566f}
+.br-vertrauen li{padding-left:19px;position:relative}
+.br-vertrauen li::before{content:"\2713";position:absolute;left:0;top:0;color:#1a7f4b;font-weight:700}
+.booking-request form.tr-form{display:grid;grid-template-columns:1fr;gap:9px;margin-top:4px}
+.booking-request .br-zwei{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.booking-request label{display:flex;flex-direction:column;font-size:13px;color:#33566f;gap:3px}
+.booking-request input,.booking-request select,.booking-request textarea{padding:9px 10px;border:1px solid #cddced;border-radius:8px;font:inherit;font-size:15px;background:#fff;color:#12324f;width:100%;box-sizing:border-box}
+.booking-request textarea{resize:vertical;min-height:56px}
+.booking-request .date-hint{display:none}
+.booking-request label[hidden]{display:none}
+.booking-request .preis-live{margin:2px 0 0;font-weight:600;font-size:14px;color:#0b3a5a}
+.booking-request button{margin-top:2px;padding:13px 18px;border:0;border-radius:10px;background:#25D366;color:#fff;font-weight:bold;font-size:16px;cursor:pointer}
+.booking-request button:hover{background:#1ebe5a}
+.booking-request .br-datenschutz{margin:0;font-size:12px;line-height:1.4;color:#5a7288}
+@media(min-width:1001px){
+  main.tour{max-width:1180px;display:grid;grid-template-columns:minmax(0,1fr) 366px;column-gap:34px;align-items:start}
+  main.tour::before{content:"";grid-column:1/-1;grid-row:1;height:0}
+  main.tour>nav{grid-column:1/-1;grid-row:1}
+  main.tour>h1{grid-column:1/-1;grid-row:2}
+  main.tour>.card.hero{grid-column:1;grid-row:3}
+  main.tour>*{grid-column:1;min-width:0}
+  main.tour>.booking-request{grid-column:2;grid-row:3/span 200;position:sticky;top:84px;align-self:start;box-sizing:border-box;max-height:calc(100vh - 120px);overflow:auto}
+}
+@media(max-width:1000px){
+  main.tour{display:flex;flex-direction:column}
+  main.tour>*{order:5}
+  main.tour>nav{order:1}
+  main.tour>h1{order:2}
+  main.tour>.card.hero{order:3}
+  main.tour>.booking-request{order:4;position:static;max-height:none}
+}
+</style><div class="card"><h2>Quadtochten in samenhang</h2><p>Alle quadtochten hangen samen: dezelfde woestijn, dezelfde gidsen, alleen andere duur en groep. Wat het beste past, staat op de betreffende pagina.</p><ul>
 <li><a href="/quad-ausflug.html">Quad Hurghada: quads rijden in de woestijn</a></li><li><a href="/quad-ausflug-makadi-bay-vormittag-wueste.html">Quad Safari Makadi Bay in de ochtend</a></li><li><a href="/quad-ausflug-makadi-bay-vormittag-wueste.html">Quad Makadi ochtend: twee uur woestijn</a></li><li><a href="/quad-makadi-sonnenuntergang.html">Quad Makadi zonsondergang: twee uur</a></li><li><a href="/quad-makadi-privat.html">Quad Makadi Bay privé met eigen gids</a></li><li><a href="/quad-ausflug-hurghada24.html">Quad Safari Hurghada voor de hele groep vanaf 40 €</a></li><li><a href="/quad-ausflug.html">Quadtochten vanuit Hurghada in één oogopslag</a></li>
 </ul></div>
 

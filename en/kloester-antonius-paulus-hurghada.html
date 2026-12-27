@@ -553,13 +553,12 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 }
 </style>
 
-<main class="container">
+<main class="tour container">
 <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/en/">Home</a></li><li aria-current="page">The monasteries of St Anthony and St Paul – the oldest monastic site</li></ol></nav>
 <h1>The monasteries of St Anthony and St Paul – the oldest monastic site</h1>
 <div class="card hero">
 <picture><source srcset="/images/kloester-antonius-paulus/hero-480.webp 480w, /images/kloester-antonius-paulus/hero-720.webp 720w, /images/kloester-antonius-paulus/hero-960.webp 960w, /images/kloester-antonius-paulus/hero.webp 1200w" type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img srcset="/images/kloester-antonius-paulus/hero-480.webp 480w, /images/kloester-antonius-paulus/hero-720.webp 720w, /images/kloester-antonius-paulus/hero-960.webp 960w, /images/kloester-antonius-paulus/hero.webp 1200w" sizes="(max-width: 700px) 340px, 480px" src="/images/kloester-antonius-paulus/hero.webp" width="1200" height="480" alt="The outer wall of the monastery of St Anthony below the mountains of the Red Sea" loading="lazy"></picture>
 <div class="facts">
-<div class="fact"><b>from 50 €</b>per person</div>
 <div class="fact"><b>approx. 11 hrs</b></div>
 <div class="fact"><b>Entrance + lunch</b>included</div>
 <div class="fact"><b>No deposit</b>Pay on the day</div>
@@ -569,29 +568,88 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <a class="cta-wa" href="https://wa.me/201281758065?text=Hello%2C%20I%20would%20like%20to%20book%20the%20tour%20%22The%20monasteries%20of%20St%20Anthony%20and%20St%20Paul%20%E2%80%93%20the%20oldest%20monastic%20site%22." target="_blank" rel="noopener noreferrer"><img class="btn-wa-ico" src="/icons/whatsapp-btn.svg" alt="" width="18" height="18">Ask without obligation</a>
 </div>
 </div>
-<div class="card booking-request">
+<!-- buchung:v3 -->
+<div class="card booking-request" id="buchungsanfrage">
 <h2>Booking request</h2>
-<p>Date, number of guests and hotel are enough, plus your name, phone and email so that we can reply. You see the price stated on this page before you send; we confirm it together with the pickup time. Nothing is booked automatically and you only pay on site.</p>
-<p class="payment-note" style="margin:10px 0 0;font-size:14px;color:#0b3a5a">Payment on site in cash, euro or Egyptian pounds. No prepayment.</p><p class="cancel-note" style="margin:6px 0 0;font-size:14px;color:#0b3a5a">Free cancellation more than 48 hours before the trip.</p>
-<form class="tr-form" id="buchung" style="scroll-margin-top:80px" data-preis="50" data-einheit="person" data-tour="The monasteries of St Anthony and St Paul – the oldest monastic site">
-<label>Date<input type="date" name="datum" required><span class="date-hint">DD/MM/YYYY</span></label>
+<p class="br-preis"><span class="br-ab">ab</span><strong>50 €</strong><span class="br-einheit">per person</span></p>
+<ul class="br-vertrauen">
+<li>Payment on site, no prepayment</li>
+<li>Free cancellation up to 48 hours before</li>
+<li>Language confirmed at booking</li>
+</ul>
+<form class="tr-form" id="buchung" style="scroll-margin-top:96px" data-preis="50" data-einheit="person" data-tour="St Anthony and St Paul Monasteries 2027">
+<label>Date<input type="date" name="datum" required></label>
+<div class="br-zwei">
 <label>Adults<input type="number" name="erwachsene" min="1" max="20" value="2" required></label>
 <label>Children<input type="number" name="kinder" min="0" max="10" value="0"></label>
-<label>Hotel<input type="text" name="hotel" placeholder="Your hotel in Hurghada or Marsa Alam" required></label>
-<label class="gruppe-zeile"><input type="checkbox" name="gruppe"> Gruppe ab 6 Personen</label>
+</div>
+<label class="kinderalter-feld" hidden>Children's ages<input type="text" name="kinderalter" placeholder="e.g. 4 and 7" inputmode="numeric"></label>
+<label>Pickup<select name="abholort" required><option value="">Please choose</option>
+<option value="Hurghada">Hurghada</option>
+<option value="El Gouna">El Gouna</option>
+<option value="Makadi Bay">Makadi Bay</option>
+<option value="Sahl Hasheesh">Sahl Hasheesh</option>
+<option value="Soma Bay">Soma Bay</option>
+<option value="Safaga">Safaga</option>
+<option value="El Quseir">El Quseir</option>
+<option value="Marsa Alam">Marsa Alam</option>
+<option value="Port Ghalib">Port Ghalib</option>
+<option value="Luxor">Luxor</option>
+<option value="Kairo">Kairo</option>
+<option value="Anderer Ort">Anderer Ort</option>
+</select></label>
+<label>Hotel<input type="text" name="hotel" placeholder="Hotel name" required></label>
+<div class="br-zwei">
+<label>Name<input type="text" name="name" autocomplete="name" required></label>
+<label>Phone<input type="tel" name="telefon" autocomplete="tel" required></label>
+</div>
+<label>Email<input type="email" name="email" autocomplete="email" required></label>
+<label>Message (optional)<textarea name="nachricht" rows="2"></textarea></label>
 <p class="preis-live" aria-live="polite"></p>
-<button type="submit">Send request via WhatsApp</button>
+<button type="submit">Send request</button>
+<p class="br-datenschutz">We use your details only for this request. <a href="/en/privacy.html">Privacy</a></p>
 </form>
 </div>
 <style>
-.booking-request form.tr-form{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:8px}
-.booking-request label{display:flex;flex-direction:column;font-size:14px;color:#33566f;gap:4px}
-.booking-request input{padding:9px 10px;border:1px solid #cddced;border-radius:8px;font:inherit;background:#fff;color:#12324f}
-.booking-request button{grid-column:1/-1;margin-top:4px;padding:13px 18px;border:0;border-radius:10px;background:#25D366;color:#fff;font-weight:bold;font-size:16px;cursor:pointer}
+.booking-request{padding:18px 20px}
+.booking-request h2{font-size:1.12rem;margin:0 0 4px}
+.br-preis{margin:0;display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+.br-preis strong{font-size:1.85rem;line-height:1.05;color:#0b3a5a;font-weight:700}
+.br-ab{font-size:.85rem;color:#33566f}
+.br-einheit{font-size:.95rem;color:#33566f}
+.br-kind{margin:2px 0 0;font-size:.9rem;color:#33566f}
+.br-vertrauen{list-style:none;margin:10px 0 12px;padding:0;display:grid;gap:4px;font-size:.86rem;line-height:1.35;color:#33566f}
+.br-vertrauen li{padding-left:19px;position:relative}
+.br-vertrauen li::before{content:"\2713";position:absolute;left:0;top:0;color:#1a7f4b;font-weight:700}
+.booking-request form.tr-form{display:grid;grid-template-columns:1fr;gap:9px;margin-top:4px}
+.booking-request .br-zwei{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.booking-request label{display:flex;flex-direction:column;font-size:13px;color:#33566f;gap:3px}
+.booking-request input,.booking-request select,.booking-request textarea{padding:9px 10px;border:1px solid #cddced;border-radius:8px;font:inherit;font-size:15px;background:#fff;color:#12324f;width:100%;box-sizing:border-box}
+.booking-request textarea{resize:vertical;min-height:56px}
+.booking-request .date-hint{display:none}
+.booking-request label[hidden]{display:none}
+.booking-request .preis-live{margin:2px 0 0;font-weight:600;font-size:14px;color:#0b3a5a}
+.booking-request button{margin-top:2px;padding:13px 18px;border:0;border-radius:10px;background:#25D366;color:#fff;font-weight:bold;font-size:16px;cursor:pointer}
 .booking-request button:hover{background:#1ebe5a}
-@media(max-width:600px){.booking-request form.tr-form{grid-template-columns:1fr}}
-</style>
-<script>
+.booking-request .br-datenschutz{margin:0;font-size:12px;line-height:1.4;color:#5a7288}
+@media(min-width:1001px){
+  main.tour{max-width:1180px;display:grid;grid-template-columns:minmax(0,1fr) 366px;column-gap:34px;align-items:start}
+  main.tour::before{content:"";grid-column:1/-1;grid-row:1;height:0}
+  main.tour>nav{grid-column:1/-1;grid-row:1}
+  main.tour>h1{grid-column:1/-1;grid-row:2}
+  main.tour>.card.hero{grid-column:1;grid-row:3}
+  main.tour>*{grid-column:1;min-width:0}
+  main.tour>.booking-request{grid-column:2;grid-row:3/span 200;position:sticky;top:84px;align-self:start;box-sizing:border-box;max-height:calc(100vh - 120px);overflow:auto}
+}
+@media(max-width:1000px){
+  main.tour{display:flex;flex-direction:column}
+  main.tour>*{order:5}
+  main.tour>nav{order:1}
+  main.tour>h1{order:2}
+  main.tour>.card.hero{order:3}
+  main.tour>.booking-request{order:4;position:static;max-height:none}
+}
+</style><script>
 function trAnfrage(f){
  var t=document.title.split('|')[0].trim();
  var d=f.datum.value, e=f.erwachsene.value, k=f.kinder.value, ho=f.hotel.value;

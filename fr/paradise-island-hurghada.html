@@ -429,41 +429,101 @@ footer a{
 <nav class="tr-nav"><input type="checkbox" id="tr-navtoggle" class="tr-navtoggle"><label for="tr-navtoggle" class="tr-navburger">Menu</label><div class="tr-nav-in"><a href="/fr/toutes-les-excursions.html">Toutes les excursions</a><a href="/fr/eclipse-solaire-2027-louxor.html">Éclipse 2027</a></div></nav>
 <style></style>
 
-<main class="container"><nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/fr/">Accueil</a></li><li><a href="/fr/iles-et-bateaux-hurghada.html">Îles et bateaux</a></li><li aria-current="page">Paradise Island</li></ol></nav>
+<main class="tour container"><nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/fr/">Accueil</a></li><li><a href="/fr/iles-et-bateaux-hurghada.html">Îles et bateaux</a></li><li aria-current="page">Paradise Island</li></ol></nav>
 <h1>Paradise Island – banc de sable, récif et une journée en bateau</h1>
 
 <div class="card hero">
 <picture><source srcset="/images/paradise-island-hurghada/hero-480.webp 480w, /images/paradise-island-hurghada/hero-720.webp 720w, /images/paradise-island-hurghada/hero-960.webp 960w, /images/paradise-island-hurghada/hero.webp 1200w" type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img srcset="/images/paradise-island-hurghada/hero-480.webp 480w, /images/paradise-island-hurghada/hero-720.webp 720w, /images/paradise-island-hurghada/hero-960.webp 960w, /images/paradise-island-hurghada/hero.webp 1200w" sizes="(max-width: 700px) 340px, 480px" src="/images/paradise-island-hurghada/hero.webp"
  width="1200" height="480"
  alt="Eau turquoise et banc de sable blanc de Paradise Island près de Hurghada, avec un bateau d'excursion au premier plan" loading="lazy"></picture>
-<div class="facts"><div class="fact"><b>à partir de 45 €</b>par personne</div><div class="fact"><b>env. 8 h</b>durée</div><div class="fact"><b>Matériel + déjeuner</b>inclus</div><div class="fact"><b>Sans acompte</b>paiement sur place</div></div>
+<div class="facts"><div class="fact"><b>env. 8 h</b>durée</div><div class="fact"><b>Matériel + déjeuner</b>inclus</div><div class="fact"><b>Sans acompte</b>paiement sur place</div></div>
 <p class="price-note"><b>Enfants :</b> jusqu'à 4 ans gratuit, à partir de 5 ans moitié prix.<br><b>Famille et groupe :</b> prix spécial, indiquez-nous le nombre de personnes lors de la demande.</p>
 <p class="price-link"><a href="#buchung">Voir le prix</a></p>
 <div class="cta-box"><p class="tr-trust-lead">Au service des clients de la mer Rouge depuis février 2010</p><a class="cta-wa" href="https://wa.me/201281758065?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20Paradise%20Island." target="_blank" rel="noopener noreferrer"><img class="btn-wa-ico" src="/icons/whatsapp-btn.svg" alt="" width="18" height="18">Demander sans engagement</a></div>
 </div>
-<div class="card booking-request">
+<!-- buchung:v3 -->
+<div class="card booking-request" id="buchungsanfrage">
 <h2>Demande de réservation</h2>
-<p>La date, le nombre de personnes et l'hôtel suffisent, avec votre nom, votre téléphone et votre e-mail pour que nous puissions répondre. Vous voyez le prix indiqué sur cette page avant l'envoi ; nous le confirmons avec l'heure de prise en charge. Rien n'est réservé automatiquement et le paiement se fait sur place.</p>
-<p class="payment-note" style="margin:10px 0 0;font-size:14px;color:#0b3a5a">Paiement sur place en espèces, en euros ou en livres égyptiennes. Aucun acompte.</p><p class="cancel-note" style="margin:6px 0 0;font-size:14px;color:#0b3a5a">Annulation gratuite plus de 48 heures avant l’excursion.</p>
-<form class="tr-form" id="buchung" style="scroll-margin-top:80px" data-preis="45" data-einheit="person" data-kind="22.5" data-tour="Paradise Island – banc de sable, récif et une journée en bateau">
-<label>Date<input type="date" name="datum" required><span class="date-hint">JJ/MM/AAAA</span></label>
+<p class="br-preis"><span class="br-ab">ab</span><strong>45 €</strong><span class="br-einheit">par personne</span></p>
+<p class="br-kind">Enfants 22,5 €</p>
+<ul class="br-vertrauen">
+<li>Paiement sur place, sans acompte</li>
+<li>Annulation gratuite jusqu'à 48 heures avant</li>
+<li>Langue confirmée à la réservation</li>
+</ul>
+<form class="tr-form" id="buchung" style="scroll-margin-top:96px" data-preis="45" data-einheit="person" data-kind="22.5" data-tour="Paradise Island Hurghada : bateau et snorkeling">
+<label>Date<input type="date" name="datum" required></label>
+<div class="br-zwei">
 <label>Adultes<input type="number" name="erwachsene" min="1" max="20" value="2" required></label>
 <label>Enfants<input type="number" name="kinder" min="0" max="10" value="0"></label>
-<label>Hôtel<input type="text" name="hotel" placeholder="Votre hôtel à Hurghada ou Marsa Alam" required></label>
-<label class="gruppe-zeile"><input type="checkbox" name="gruppe"> Gruppe ab 6 Personen</label>
+</div>
+<label class="kinderalter-feld" hidden>Âge des enfants<input type="text" name="kinderalter" placeholder="p. ex. 4 et 7" inputmode="numeric"></label>
+<label>Lieu de prise en charge<select name="abholort" required><option value="">Choisir</option>
+<option value="Hurghada">Hurghada</option>
+<option value="El Gouna">El Gouna</option>
+<option value="Makadi Bay">Makadi Bay</option>
+<option value="Sahl Hasheesh">Sahl Hasheesh</option>
+<option value="Soma Bay">Soma Bay</option>
+<option value="Safaga">Safaga</option>
+<option value="El Quseir">El Quseir</option>
+<option value="Marsa Alam">Marsa Alam</option>
+<option value="Port Ghalib">Port Ghalib</option>
+<option value="Luxor">Luxor</option>
+<option value="Kairo">Kairo</option>
+<option value="Anderer Ort">Anderer Ort</option>
+</select></label>
+<label>Hôtel<input type="text" name="hotel" placeholder="Nom de l'hôtel" required></label>
+<div class="br-zwei">
+<label>Nom<input type="text" name="name" autocomplete="name" required></label>
+<label>Téléphone<input type="tel" name="telefon" autocomplete="tel" required></label>
+</div>
+<label>E-mail<input type="email" name="email" autocomplete="email" required></label>
+<label>Message (facultatif)<textarea name="nachricht" rows="2"></textarea></label>
 <p class="preis-live" aria-live="polite"></p>
-<button type="submit">Envoyer la demande via WhatsApp</button>
+<button type="submit">Envoyer la demande</button>
+<p class="br-datenschutz">Nous utilisons vos données uniquement pour cette demande. <a href="/datenschutz.html">Confidentialité</a></p>
 </form>
 </div>
 <style>
-.booking-request form.tr-form{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:8px}
-.booking-request label{display:flex;flex-direction:column;font-size:14px;color:#33566f;gap:4px}
-.booking-request input{padding:9px 10px;border:1px solid #cddced;border-radius:8px;font:inherit;background:#fff;color:#12324f}
-.booking-request button{grid-column:1/-1;margin-top:4px;padding:13px 18px;border:0;border-radius:10px;background:#25D366;color:#fff;font-weight:bold;font-size:16px;cursor:pointer}
+.booking-request{padding:18px 20px}
+.booking-request h2{font-size:1.12rem;margin:0 0 4px}
+.br-preis{margin:0;display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+.br-preis strong{font-size:1.85rem;line-height:1.05;color:#0b3a5a;font-weight:700}
+.br-ab{font-size:.85rem;color:#33566f}
+.br-einheit{font-size:.95rem;color:#33566f}
+.br-kind{margin:2px 0 0;font-size:.9rem;color:#33566f}
+.br-vertrauen{list-style:none;margin:10px 0 12px;padding:0;display:grid;gap:4px;font-size:.86rem;line-height:1.35;color:#33566f}
+.br-vertrauen li{padding-left:19px;position:relative}
+.br-vertrauen li::before{content:"\2713";position:absolute;left:0;top:0;color:#1a7f4b;font-weight:700}
+.booking-request form.tr-form{display:grid;grid-template-columns:1fr;gap:9px;margin-top:4px}
+.booking-request .br-zwei{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.booking-request label{display:flex;flex-direction:column;font-size:13px;color:#33566f;gap:3px}
+.booking-request input,.booking-request select,.booking-request textarea{padding:9px 10px;border:1px solid #cddced;border-radius:8px;font:inherit;font-size:15px;background:#fff;color:#12324f;width:100%;box-sizing:border-box}
+.booking-request textarea{resize:vertical;min-height:56px}
+.booking-request .date-hint{display:none}
+.booking-request label[hidden]{display:none}
+.booking-request .preis-live{margin:2px 0 0;font-weight:600;font-size:14px;color:#0b3a5a}
+.booking-request button{margin-top:2px;padding:13px 18px;border:0;border-radius:10px;background:#25D366;color:#fff;font-weight:bold;font-size:16px;cursor:pointer}
 .booking-request button:hover{background:#1ebe5a}
-@media(max-width:600px){.booking-request form.tr-form{grid-template-columns:1fr}}
-</style>
-<script>
+.booking-request .br-datenschutz{margin:0;font-size:12px;line-height:1.4;color:#5a7288}
+@media(min-width:1001px){
+  main.tour{max-width:1180px;display:grid;grid-template-columns:minmax(0,1fr) 366px;column-gap:34px;align-items:start}
+  main.tour::before{content:"";grid-column:1/-1;grid-row:1;height:0}
+  main.tour>nav{grid-column:1/-1;grid-row:1}
+  main.tour>h1{grid-column:1/-1;grid-row:2}
+  main.tour>.card.hero{grid-column:1;grid-row:3}
+  main.tour>*{grid-column:1;min-width:0}
+  main.tour>.booking-request{grid-column:2;grid-row:3/span 200;position:sticky;top:84px;align-self:start;box-sizing:border-box;max-height:calc(100vh - 120px);overflow:auto}
+}
+@media(max-width:1000px){
+  main.tour{display:flex;flex-direction:column}
+  main.tour>*{order:5}
+  main.tour>nav{order:1}
+  main.tour>h1{order:2}
+  main.tour>.card.hero{order:3}
+  main.tour>.booking-request{order:4;position:static;max-height:none}
+}
+</style><script>
 function trAnfrage(f){
  var t=document.title.split('|')[0].trim();
  var d=f.datum.value, e=f.erwachsene.value, k=f.kinder.value, ho=f.hotel.value;

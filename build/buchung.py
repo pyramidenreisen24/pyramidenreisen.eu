@@ -133,40 +133,73 @@ def euro(v):
     return s.replace('.', ',') + ' €'
 
 
+def _preis_aus_json(d, treffer):
+    if isinstance(d, dict):
+        off = d.get('offers')
+        if isinstance(off, dict):
+            v = off.get('price') or off.get('lowPrice')
+            if v is not None:
+                treffer.append(str(v))
+        for k, v in d.items():
+            if k in ('offers',):
+                continue
+            _preis_aus_json(v, treffer)
+    elif isinstance(d, list):
+        for v in d:
+            _preis_aus_json(v, treffer)
+
+
 def preis_daten(h):
+    """Preis, Einheit und Kinderpreis einer Seite.
+
+    Reihenfolge: strukturierte Daten (auch verschachtelt), dann der Text,
+    dann die Angaben am vorhandenen Formular. So kommt der Preis aus derselben
+    Quelle wie auf der Seite, egal in welcher Sprache.
+    """
     preis = None
+    treffer = []
     for blk in re.findall(r'(?s)<script type="application/ld\+json">(.*?)</script>', h):
         try:
-            d = json.loads(blk)
+            _preis_aus_json(json.loads(blk), treffer)
         except Exception:
             continue
-        for o in (d if isinstance(d, list) else [d]):
-            if isinstance(o, dict) and o.get('@type') == 'TouristTrip':
-                off = o.get('offers') or {}
-                if isinstance(off, list):
-                    off = off[0]
-                v = off.get('price') or off.get('lowPrice')
-                if v is not None:
-                    try:
-                        preis = float(str(v).replace(',', '.'))
-                    except ValueError:
-                        pass
+    for t in treffer:
+        try:
+            preis = float(str(t).replace(',', '.'))
+            break
+        except ValueError:
+            continue
     if preis is None:
-        m = re.search(r'ab (\d[\d.,]*) ?€', h)
+        m = re.search(r'(?i)(?:ab|from|vanaf|à partir de|od|från|de la|kezdve|incep[a-z]*)\s*(\d[\d.,]*)\s*€', h)
         if m:
             preis = float(m.group(1).replace('.', '').replace(',', '.'))
-    einheit = 'person'
-    b = re.sub(r'(?s)<(script|style).*?</\1>', ' ', h)
-    b = re.sub(r'(?s)<[^>]+>', ' ', b)
-    if preis is not None:
-        pv = ('%g' % preis).replace('.', ',')
-        m = re.search(r'ab ' + re.escape(pv) + r' ?€\s*pro (?:Boot|Fahrzeug|Gruppe)', b)
+    if preis is None:
+        m = re.search(r'data-preis="([\d.]+)"', h)
         if m:
-            einheit = 'boot' if 'Boot' in m.group(0) or 'Fahrzeug' in m.group(0) else 'gruppe'
-    m = re.search(r'(\d[\d.,]*) ?€\s*pro Kind', h)
+            preis = float(m.group(1))
+
+    einheit = 'person'
+    m = re.search(r'data-einheit="([a-z]+)"', h)
+    if m and m.group(1) in ('person', 'boot', 'gruppe'):
+        einheit = m.group(1)
+    else:
+        b = re.sub(r'(?s)<(script|style).*?</\1>', ' ', h)
+        b = re.sub(r'(?s)<[^>]+>', ' ', b)
+        if preis is not None:
+            pv = ('%g' % preis).replace('.', ',')
+            if re.search(r'(?:ab|from|vanaf) ' + re.escape(pv) + r' ?€\s*(?:pro|per|par|za|pe) (?:Boot|boat|bateau|barca|łódź|Fahrzeug)', b):
+                einheit = 'boot'
+            elif re.search(r'(?:ab|from|vanaf) ' + re.escape(pv) + r' ?€\s*(?:pro|per|par|za|pe) (?:Gruppe|group|groupe|grup|gruppo)', b):
+                einheit = 'gruppe'
+
     kind = None
+    m = re.search(r'data-kind="([\d.]+)"', h)
     if m:
-        kind = float(m.group(1).replace('.', '').replace(',', '.'))
+        kind = float(m.group(1))
+    else:
+        m = re.search(r'(?i)(?:Kinder|children|kids|enfants|copii|gyerekek|barn|kinderen|dzieci)[^€]{0,30}?(\d[\d.,]*)\s*€', h)
+        if m:
+            kind = float(m.group(1).replace('.', '').replace(',', '.'))
     return preis, einheit, kind
 
 
@@ -222,6 +255,39 @@ def baue(h, lang='de'):
        'tel': lb['tel'], 'mail': lb['mail'], 'msg': lb['msg'], 'btn': lb['btn'],
        'ds': lb['ds'], 'ds_link': lb['ds_link'], 'ds_href': lb['ds_href']}
     return block + STYLE
+
+
+
+def entferne_preis_hero(h):
+    """Entfernt den Preiskasten im Kopf der Seite: der Preis steht dann nur
+    noch in der Anfrage. Die Kacheln daneben bleiben stehen."""
+    start = h.find('<div class="price-hero">')
+    if start < 0:
+        return h
+    i = start
+    tiefe = 0
+    while True:
+        auf = h.find('<div', i)
+        zu = h.find('</div>', i)
+        if zu < 0:
+            return h
+        if auf >= 0 and auf < zu:
+            tiefe += 1
+            i = auf + 4
+        else:
+            tiefe -= 1
+            i = zu + 6
+            if tiefe == 0:
+                ende = i
+                break
+    return h[:start] + h[ende:].lstrip('\n')
+
+
+
+def entferne_preis_kachel(h):
+    """Nimmt die Preiskachel aus der Kachelreihe, damit der Preis nur an einer
+    Stelle steht: in der Anfrage. Die uebrigen Kacheln bleiben."""
+    return re.sub(r'<div class="fact">(?:(?!</div>)[\s\S])*?€(?:(?!</div>)[\s\S])*?</div>\s*', '', h)
 
 
 def entferne_alte_stile(h):
@@ -297,6 +363,8 @@ def main():
         grenze = alter_block(h2)
         start, ende = grenze
         h2 = h2[:start] + neu + h2[ende:]
+        h2 = entferne_preis_hero(h2)
+        h2 = entferne_preis_kachel(h2)
         h2, ok = setze_tour_klasse(h2)
         if '<script src="/buchung.js' not in h2:
             h2 = h2.replace('</body>', '<script src="/buchung.js" defer></script>\n</body>', 1)
