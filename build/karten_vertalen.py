@@ -10,6 +10,10 @@ NAMEN = {
   "Ablegen mit dem Speedboot": "Indulás a speedboattal",
   "Dolphin House, Shaab El Erg": "Dolphin House, Shaab El Erg",
   "Riffgebiet nördlich von Hurghada": "Zátonyterület Hurghadától északra",
+  "Route: Hotel, Marina und Magawish Island": "Útvonal: szálloda, marina és Magawish sziget",
+  "Ablegen": "Indulás",
+  "Magawish Island": "Magawish sziget",
+  "Insel mit Strand und Riff davor": "Sziget strandra és előtte zátony",
  },
 }
 
