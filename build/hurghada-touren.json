@@ -13,7 +13,7 @@
    "wuestensafaris-hurghada.html"
   ],
   "desc": "Zwei Stunden Quad bei Sonnenuntergang, direkt am Roten Meer und ohne Beduinendorf. Ab 25 € pro Person, Hoteltransfer inklusive, auch für Anfänger.",
-  "gruppe": "tauchen",
+  "gruppe": "wueste",
   "kategorie": "quad-ausflug.html"
  },
  {
@@ -40,8 +40,8 @@
    "touren-hurghada.html"
   ],
   "desc": "Drei Tage ab Hurghada mit Flug: Pyramiden in Kairo, Abu Simbel und Assuan, Tal der Könige in Luxor. Zwei Nächte im 5-Sterne-Hotel. Ab 365 €.",
-  "gruppe": "weitere",
-  "kategorie": ""
+  "gruppe": "kultur",
+  "kategorie": "wuestensafaris-hurghada.html"
  },
  {
   "slug": "amwaj-island-hurghada.html",
@@ -68,7 +68,7 @@
   ],
   "desc": "Zwei Tage ab Hurghada nach Assuan und Abu Simbel: Philae, Staudamm und die Tempel von Ramses II. Zug erster Klasse, Nacht im Hotel. Ab 270 €.",
   "gruppe": "kultur",
-  "kategorie": ""
+  "kategorie": "wuestensafaris-hurghada.html"
  },
  {
   "slug": "ballonfahrt-luxor.html",
@@ -97,7 +97,7 @@
    "touren-hurghada.html"
   ],
   "desc": "Mit dem Speedboot zu den Delfinspots vor Hurghada, ohne Massentourismus und mit eigenem Zeitplan. Termin nach Wunsch per WhatsApp.",
-  "gruppe": "inseln",
+  "gruppe": "privat",
   "kategorie": "private-bootstouren-hurghada.html"
  },
  {
@@ -114,7 +114,7 @@
    "touren-hurghada.html"
   ],
   "desc": "Delfine in freier Natur, Schnorchelstopp am Riff, Hoteltransfer inklusive. 5–7 Stunden auf dem Boot, ab 30 € pro Person, privat oder in kleiner Gruppe.",
-  "gruppe": "inseln",
+  "gruppe": "tauchen",
   "kategorie": "schnorchelausfluege-hurghada.html"
  },
  {
@@ -126,7 +126,7 @@
    "touren-hurghada.html"
   ],
   "desc": "Dendera Tempel ab Hurghada: Tagesausflug zum Hathor-Tempel mit Krypta, Dach und Zodiac, Reiseleiter, Eintritt und Lunch. Ab 70 € pro Person.",
-  "gruppe": "weitere",
+  "gruppe": "kultur",
   "kategorie": "kultur-geschichte-hurghada.html"
  },
  {
@@ -153,7 +153,7 @@
    "touren-hurghada.html"
   ],
   "desc": "El Gouna Stadtführung ab Hurghada: private Fahrt in die Lagunenstadt mit Marina, Downtown und Aussichtspunkten, Guide inklusive. Ab 18 € pro Person.",
-  "gruppe": "tauchen",
+  "gruppe": "kultur",
   "kategorie": "kultur-geschichte-hurghada.html"
  },
  {
@@ -194,7 +194,7 @@
    "touren-hurghada.html"
   ],
   "desc": "Schneller zur Giftun Insel als mit dem Ausflugsboot: Speedboot-Tour mit Schnorchelstopp am Riff, privat oder in kleiner Gruppe. Termin nach Wunsch.",
-  "gruppe": "inseln",
+  "gruppe": "privat",
   "kategorie": "private-bootstouren-hurghada.html"
  },
  {
@@ -237,7 +237,7 @@
    "touren-hurghada.html"
   ],
   "desc": "Hurghada Grand Aquarium: Ticket mit Aquarium, Zoo, Regenwald, Hängebrücke, Haifütterung und Wadi Al Hitan Museum. Ab 40 € pro Person, Transfer inklusive.",
-  "gruppe": "weitere",
+  "gruppe": "kultur",
   "kategorie": "kultur-geschichte-hurghada.html"
  },
  {
@@ -304,41 +304,8 @@
    "touren-hurghada.html"
   ],
   "desc": "Tagesausflug ab Hurghada zu den Klöstern St. Antonius und St. Paulus am Roten Meer: Fahrt durch die Wüste, Führung, Eintritte, Lunch. Ab 50 € pro Person.",
-  "gruppe": "weitere",
+  "gruppe": "kultur",
   "kategorie": "kultur-geschichte-hurghada.html"
- },
- {
-  "slug": "kultur-geschichte-hurghada.html",
-  "titel": "Kultur & Geschichte ab Hurghada 2027",
-  "preis": "",
-  "satz": "0003; Abholung am Hotel inklusive &#10003; Deutschsprachige Betreuung Was Sie hier buchen, ist das, was Sie bekommen: Abholung inklusive, Betreuung auf Deutsch, bezahlt wird erst vor Ort nach der Tour.",
-  "hubs": [
-   "aegypten-ausfluege.html",
-   "bootstouren-inseln-hurghada.html",
-   "cleopatra-luxury-resort-makadi-bay-ausfluege.html",
-   "kairo-ausfluege-hurghada.html",
-   "luxor-ausfluege-hurghada.html",
-   "makadi-bay-ausfluege.html",
-   "paket-tauchen-schnorcheln.html",
-   "private-ausfluege-aegypten.html",
-   "private-bootstouren-hurghada.html",
-   "quad-touren-hurghada.html",
-   "safaga-hafen-schnorcheln-orange-bay.html",
-   "sataya-nachttauchfahrt-marsa-alam.html",
-   "schnorchelausfluege-hurghada.html",
-   "schnuppertauchen-hurghada.html",
-   "schnuppertauchen-marsa-alam.html",
-   "seereisen-hurghada.html",
-   "tauchen-marsa-alam-tagesausflug.html",
-   "tauchen-padi-hurghada.html",
-   "tauchen-und-schnorcheln-marsa-alam.html",
-   "touren-hurghada.html",
-   "wuestensafaris-hurghada.html",
-   "wuestensafaris-marsa-alam.html"
-  ],
-  "desc": "Kulturausflüge ab Hurghada: Dendera, Luxor, Kairo, Sakkara, die Klöster am Roten Meer und El Gouna. Tagestouren mit Reiseleiter und Eintritten.",
-  "gruppe": "inseln",
-  "kategorie": ""
  },
  {
   "slug": "luxor-ausflug-tal-der-koenige-karnak.html",
@@ -368,7 +335,7 @@
   ],
   "desc": "Erst Luxor mit Tal der Könige und Karnak, dann Flug nach Kairo zu Pyramiden und Museum. Eine Nacht im 5-Sterne-Hotel. Ab 293 € pro Person.",
   "gruppe": "kultur",
-  "kategorie": ""
+  "kategorie": "wuestensafaris-hurghada.html"
  },
  {
   "slug": "luxor-zwei-tage.html",
@@ -412,7 +379,7 @@
   ],
   "desc": "Mahmya Insel ab Hurghada: Gruppenboot ab 80 € pro Person und 40 € pro Kind, 8 Stunden, Zahlung vor Ort. Privat ab 250 € pro Boot.",
   "gruppe": "inseln",
-  "kategorie": ""
+  "kategorie": "wuestensafaris-hurghada.html"
  },
  {
   "slug": "mini-egypt-park-hurghada.html",
@@ -423,7 +390,7 @@
    "touren-hurghada.html"
   ],
   "desc": "Mini Egypt Park Hurghada: alle Sehenswürdigkeiten Ägyptens als Miniaturen, mit privatem Reiseleiter und Transfer. Ab 40 € pro Person, Zahlung erst vor Ort.",
-  "gruppe": "weitere",
+  "gruppe": "kultur",
   "kategorie": "kultur-geschichte-hurghada.html"
  },
  {
@@ -435,7 +402,7 @@
    "touren-hurghada.html"
   ],
   "desc": "Nilkreuzfahrt mit 3 Nächten von Assuan nach Luxor: Vollpension, Ägyptologe, geführte Ausflüge, Eintritte und Transfers. Ab 531 € pro Person.",
-  "gruppe": "weitere",
+  "gruppe": "kultur",
   "kategorie": "nilkreuzfahrten-hurghada.html"
  },
  {
@@ -447,41 +414,8 @@
    "touren-hurghada.html"
   ],
   "desc": "Nilkreuzfahrt mit vier Nächten von Luxor nach Assuan: Vollpension, Ägyptologe, Ausflüge, Eintritte und Transfers. Ab 616 € pro Person.",
-  "gruppe": "weitere",
+  "gruppe": "kultur",
   "kategorie": "nilkreuzfahrten-hurghada.html"
- },
- {
-  "slug": "nilkreuzfahrten-hurghada.html",
-  "titel": "Nilkreuzfahrten ab Hurghada 2027",
-  "preis": "531",
-  "satz": "&#10003; Deutschsprachige Betreuung &#10003; Keine versteckten Kosten Was Sie hier buchen, ist das, was Sie bekommen: Abholung inklusive, Betreuung auf Deutsch, bezahlt wird erst vor Ort nach der Tour.",
-  "hubs": [
-   "aegypten-ausfluege.html",
-   "bootstouren-inseln-hurghada.html",
-   "cleopatra-luxury-resort-makadi-bay-ausfluege.html",
-   "kairo-ausfluege-hurghada.html",
-   "luxor-ausfluege-hurghada.html",
-   "makadi-bay-ausfluege.html",
-   "paket-tauchen-schnorcheln.html",
-   "private-ausfluege-aegypten.html",
-   "private-bootstouren-hurghada.html",
-   "quad-touren-hurghada.html",
-   "safaga-hafen-schnorcheln-orange-bay.html",
-   "sataya-nachttauchfahrt-marsa-alam.html",
-   "schnorchelausfluege-hurghada.html",
-   "schnuppertauchen-hurghada.html",
-   "schnuppertauchen-marsa-alam.html",
-   "seereisen-hurghada.html",
-   "tauchen-marsa-alam-tagesausflug.html",
-   "tauchen-padi-hurghada.html",
-   "tauchen-und-schnorcheln-marsa-alam.html",
-   "touren-hurghada.html",
-   "wuestensafaris-hurghada.html",
-   "wuestensafaris-marsa-alam.html"
-  ],
-  "desc": "Nilkreuzfahrten ab Hurghada: drei oder vier Nächte zwischen Luxor und Assuan auf 5-Sterne-Schiffen, mit Vollpension, Ägyptologe und geführten Ausflügen.",
-  "gruppe": "inseln",
-  "kategorie": ""
  },
  {
   "slug": "orange-bay-hurghada.html",
@@ -550,8 +484,8 @@
    "touren-hurghada.html"
   ],
   "desc": "Drei Inseltage ab Hurghada: Orange Bay, Paradise Island und Utopia Island. 110 €.",
-  "gruppe": "weitere",
-  "kategorie": ""
+  "gruppe": "pakete",
+  "kategorie": "wuestensafaris-hurghada.html"
  },
  {
   "slug": "paket-familie.html",
@@ -562,8 +496,8 @@
    "touren-hurghada.html"
   ],
   "desc": "Drei Touren für Familien: Glasbodenboot, U-Boot zur Magawish Island und Mini Egypt Park. 80 € pro Person.",
-  "gruppe": "weitere",
-  "kategorie": ""
+  "gruppe": "pakete",
+  "kategorie": "wuestensafaris-hurghada.html"
  },
  {
   "slug": "paket-flitterwochen.html",
@@ -574,8 +508,8 @@
    "touren-hurghada.html"
   ],
   "desc": "Für zwei: privater Bootstag, Hammam und Massage für beide und ein privater Luxor-Tag. 520 € pro Paar.",
-  "gruppe": "weitere",
-  "kategorie": ""
+  "gruppe": "pakete",
+  "kategorie": "wuestensafaris-hurghada.html"
  },
  {
   "slug": "paket-inseltag-wuestenabend.html",
@@ -586,8 +520,8 @@
    "touren-hurghada.html"
   ],
   "desc": "Zwei Tage, ein Preis: Orange Bay am Tag und Quad-Safari zum Sonnenuntergang. 45 €.",
-  "gruppe": "weitere",
-  "kategorie": ""
+  "gruppe": "pakete",
+  "kategorie": "wuestensafaris-hurghada.html"
  },
  {
   "slug": "paket-luxor-kairo.html",
@@ -598,8 +532,8 @@
    "touren-hurghada.html"
   ],
   "desc": "Luxor mit Karnak und Tal der Könige, Kairo mit Pyramiden und Grand Egyptian Museum. 160 € pro Person.",
-  "gruppe": "weitere",
-  "kategorie": ""
+  "gruppe": "pakete",
+  "kategorie": "wuestensafaris-hurghada.html"
  },
  {
   "slug": "paradise-island-hurghada.html",
@@ -676,8 +610,8 @@
    "touren-hurghada.html"
   ],
   "desc": "Vier Stunden mit dem privaten Speedboot ab Hurghada: Orange Bay in etwa 20 Minuten, optionaler Schnorchelstopp.",
-  "gruppe": "inseln",
-  "kategorie": ""
+  "gruppe": "privat",
+  "kategorie": "wuestensafaris-hurghada.html"
  },
  {
   "slug": "private-speedboot-inselhopping-hurghada.html",
@@ -737,7 +671,7 @@
   ],
   "desc": "Quad Safari in Makadi Bay am Vormittag: zwei Stunden Wüste und Küste, kleine Gruppen, Hoteltransfer inklusive, kein Führerschein nötig. Ab 25 € pro Person.",
   "gruppe": "wueste",
-  "kategorie": ""
+  "kategorie": "wuestensafaris-hurghada.html"
  },
  {
   "slug": "quad-ausflug.html",
@@ -768,7 +702,7 @@
   ],
   "desc": "Quad Makadi Nachmittag: zwei Stunden durch die Dünen nach dem Mittag, ohne Beduinendorf, mit Fotostopp am Roten Meer. Ab 25 € pro Person, Transfer inklusive.",
   "gruppe": "wueste",
-  "kategorie": ""
+  "kategorie": "wuestensafaris-hurghada.html"
  },
  {
   "slug": "quad-makadi-privat.html",
@@ -783,7 +717,7 @@
   ],
   "desc": "Private Quad Tour in Makadi Bay: die Strecke gehoert nur Ihrer Gruppe, Vormittag, Nachmittag oder Sonnenuntergang.",
   "gruppe": "wueste",
-  "kategorie": ""
+  "kategorie": "wuestensafaris-hurghada.html"
  },
  {
   "slug": "quad-makadi-sonnenuntergang.html",
@@ -798,7 +732,7 @@
   ],
   "desc": "Quad Makadi Sonnenuntergang: zwei Stunden durch die Dünen, die Tour endet mit dem Sonnenuntergang über der Wüste. Ab 25 € pro Person, Transfer inklusive.",
   "gruppe": "wueste",
-  "kategorie": ""
+  "kategorie": "wuestensafaris-hurghada.html"
  },
  {
   "slug": "safaga-hafen-luxor-tagesausflug.html",
@@ -810,8 +744,8 @@
    "touren-hurghada.html"
   ],
   "desc": "Landausflug ab dem Hafen Safaga nach Luxor: Karnak und Tal der Könige mit deutschsprachigem Reiseleiter und Eintritten. Privat ab 81 € pro Person.",
-  "gruppe": "weitere",
-  "kategorie": ""
+  "gruppe": "kultur",
+  "kategorie": "wuestensafaris-hurghada.html"
  },
  {
   "slug": "safaga-hafen-luxor-zwei-tage.html",
@@ -822,8 +756,8 @@
    "touren-hurghada.html"
   ],
   "desc": "Zwei Tage Luxor ab dem Hafen Safaga: West- und Ostufer ohne Zeitdruck, mit Ägyptologe und Eintritten. Ab 135 € pro Person, für Schiffe mit Übernachtung.",
-  "gruppe": "weitere",
-  "kategorie": ""
+  "gruppe": "kultur",
+  "kategorie": "wuestensafaris-hurghada.html"
  },
  {
   "slug": "safaga-hafen-reiten-strand.html",
@@ -835,8 +769,8 @@
    "touren-hurghada.html"
   ],
   "desc": "Reiten am Strand ab dem Hafen Safaga: zwei Stunden auf einem Arabianer mit Reitlehrer, Transfer vom Hafen. Ab 25 € pro Person, Zahlung erst vor Ort.",
-  "gruppe": "weitere",
-  "kategorie": ""
+  "gruppe": "wueste",
+  "kategorie": "wuestensafaris-hurghada.html"
  },
  {
   "slug": "safaga-hafen-schnorcheln-orange-bay.html",
@@ -849,8 +783,8 @@
    "touren-hurghada.html"
   ],
   "desc": "Schnorcheln ab dem Hafen Safaga: privates Speedboot mit Kapitän, Schnorchelstopp am Riff und Fahrt zur Orange Bay. Ab 25 € pro Person, Zahlung vor Ort.",
-  "gruppe": "privat",
-  "kategorie": ""
+  "gruppe": "inseln",
+  "kategorie": "wuestensafaris-hurghada.html"
  },
  {
   "slug": "sakkara-memphis-dahshur.html",
@@ -906,7 +840,7 @@
    "touren-hurghada.html"
   ],
   "desc": "Speedboot Hurghada privat mieten: 4 Stunden bis Orange Bay ab 180 € pro Boot, ganztags mit Inselhopping ab 340 €. Kapitän und Hoteltransfer inklusive.",
-  "gruppe": "inseln",
+  "gruppe": "privat",
   "kategorie": "private-bootstouren-hurghada.html"
  },
  {
@@ -978,38 +912,5 @@
   "desc": "White Island Hurghada: Speedboot zur weißen Sandbank, 25 € pro Person mit Hotelabholung, kostenlos stornierbar bis 48 Stunden vorher, Zahlung erst vor Ort.",
   "gruppe": "inseln",
   "kategorie": "bootstouren-inseln-hurghada.html"
- },
- {
-  "slug": "wuestensafaris-hurghada.html",
-  "titel": "Wüstensafaris Hurghada 2027: Jeep, Quad, Kamele",
-  "preis": "40",
-  "satz": "0003; Abholung am Hotel inklusive &#10003; Deutschsprachige Betreuung Was Sie hier buchen, ist das, was Sie bekommen: Abholung inklusive, Betreuung auf Deutsch, bezahlt wird erst vor Ort nach der Tour.",
-  "hubs": [
-   "aegypten-ausfluege.html",
-   "bootstouren-inseln-hurghada.html",
-   "cleopatra-luxury-resort-makadi-bay-ausfluege.html",
-   "kairo-ausfluege-hurghada.html",
-   "luxor-ausfluege-hurghada.html",
-   "makadi-bay-ausfluege.html",
-   "paket-tauchen-schnorcheln.html",
-   "private-ausfluege-aegypten.html",
-   "private-bootstouren-hurghada.html",
-   "quad-touren-hurghada.html",
-   "safaga-hafen-schnorcheln-orange-bay.html",
-   "sataya-nachttauchfahrt-marsa-alam.html",
-   "schnorchelausfluege-hurghada.html",
-   "schnuppertauchen-hurghada.html",
-   "schnuppertauchen-marsa-alam.html",
-   "seereisen-hurghada.html",
-   "tauchen-marsa-alam-tagesausflug.html",
-   "tauchen-padi-hurghada.html",
-   "tauchen-und-schnorcheln-marsa-alam.html",
-   "touren-hurghada.html",
-   "wuestensafaris-hurghada.html",
-   "wuestensafaris-marsa-alam.html"
-  ],
-  "desc": "Wüstensafaris ab Hurghada: Jeep-Touren nach Om Dalfa, die Geisterstadt Umm Al Huwaytat, Quad-Ausflüge und Reiten am Strand. Preise und Ablauf.",
-  "gruppe": "inseln",
-  "kategorie": ""
  }
 ]
