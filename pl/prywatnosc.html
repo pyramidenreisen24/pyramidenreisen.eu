@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prywatność</title>
+<meta name="description" content="Prywatność u Pyramiden Reisen EU: Google Analytics tylko za zgodą, bez reklamowych ciasteczek, formularz rezerwacji przez Google Apps Script, prawa według RODO.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<link rel="alternate" hreflang="pl" href="https://pyramidenreisen.eu/pl/prywatnosc.html">
+<link rel="alternate" hreflang="ro" href="https://pyramidenreisen.eu/ro/confidentialitate.html">
+<link rel="alternate" hreflang="de" href="https://pyramidenreisen.eu/datenschutz.html">
+<link rel="alternate" hreflang="en" href="https://pyramidenreisen.eu/en/privacy.html">
+<link rel="alternate" hreflang="x-default" href="https://pyramidenreisen.eu/datenschutz.html">
+<meta property="og:title" content="Prywatność">
+<meta property="og:description" content="Prywatność u Pyramiden Reisen EU: Google Analytics tylko za zgodą, bez reklamowych ciasteczek, formularz rezerwacji przez Google Apps Script, prawa według RODO.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pyramiden Reisen EU">
+<meta property="og:url" content="https://pyramidenreisen.eu/pl/prywatnosc.html">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:image" content="https://pyramidenreisen.eu/images/brand/og-card.png">
+<meta property="og:image:width" content="480">
+<meta property="og:image:height" content="211">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Pyramiden Reisen EU">
+<meta name="twitter:image" content="https://pyramidenreisen.eu/images/brand/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://pyramidenreisen.eu/pl/prywatnosc.html">
+<style>
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f4fbff;
+ color:#222;
+ line-height:1.7;
+}
+
+.topbar{
+ background:#ffb703;
+ text-align:center;
+ padding:12px;
+ font-weight:bold;
+}
+
+.container{
+ max-width:900px;
+ margin:auto;
+ padding:20px;
+}
+
+h1{
+ text-align:center;
+ color:#023e8a;
+ font-size:32px;
+ line-height:1.3;
+}
+
+h2{
+ color:#0077b6;
+ margin-top:0;
+}
+
+h3{
+ color:#023e8a;
+ margin-bottom:4px;
+}
+
+.card{
+ background:#fff;
+ padding:20px;
+ margin-top:18px;
+ border-radius:12px;
+ box-shadow:0 3px 10px rgba(0,0,0,0.08);
+}
+
+a{
+ color:#0077b6;
+ text-decoration:none;
+}
+
+a:hover{
+ text-decoration:underline;
+}
+
+.button{
+ display:inline-block;
+ margin-top:15px;
+ padding:12px 18px;
+ background:#ffb703;
+ color:#000;
+ font-weight:bold;
+ border-radius:8px;
+}
+
+.button:hover{
+ background:#faa307;
+ text-decoration:none;
+}
+
+ul{
+ padding-left:18px;
+}
+
+ul.clean{
+ list-style:none;
+ padding-left:0;
+}
+
+li{
+ margin-bottom:6px;
+}
+
+/* HERO */
+
+.hero img{
+ width:100%;
+ height:340px;
+ object-fit:cover;
+ object-position:center 50%;
+ display:block;
+ border-radius:12px;
+}
+
+.facts{
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:10px;
+ margin-top:16px;
+ text-align:center;
+}
+
+.fact{
+ background:#e8f4fb;
+ border-radius:10px;
+ padding:10px 8px;
+ font-size:14px;
+ line-height:1.35;
+}
+
+.fact b{
+ display:block;
+ color:#023e8a;
+ font-size:16px;
+}
+
+.cta-box{
+ text-align:center;
+ margin-top:16px;
+}
+
+.cta-wa{
+ display:inline-block;
+ background:#25D366;
+ color:#fff;
+ font-weight:bold;
+ padding:15px 26px;
+ border-radius:10px;
+ font-size:17px;
+}
+
+.cta-wa:hover{
+ background:#1ebe5a;
+ text-decoration:none;
+}
+
+.cta-mail{
+ display:inline-block;
+ margin-top:10px;
+ color:#0077b6;
+ font-size:15px;
+}
+
+/* PREIS */
+
+.price-box{
+ text-align:center;
+ background:#e8f9f1;
+ color:#0a7f5a;
+ border-radius:10px;
+ padding:16px;
+ font-weight:bold;
+ font-size:18px;
+}
+
+.price-box span{
+ font-size:26px;
+ color:#023e8a;
+}
+
+/* GALERIE */
+
+.gallery{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:12px;
+ margin-top:16px;
+}
+
+.gallery figure{
+ margin:0;
+}
+
+.gallery img{
+ width:100%;
+ aspect-ratio:4/3;
+ object-fit:cover;
+ height:auto;
+ display:block;
+ border-radius:10px;
+}
+
+.gallery figcaption{
+ font-size:13px;
+ color:#555;
+ padding-top:6px;
+}
+
+/* FAQ */
+
+.faq p{
+ margin:0 0 16px;
+}
+
+/* WHATSAPP BUTTON */
+
+.whatsapp-button{
+ position:fixed;
+ right:20px;
+ bottom:25px;
+ width:62px;
+ height:62px;
+ background:#25D366;
+ border-radius:50%;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ z-index:9999;
+ box-shadow:0 4px 15px rgba(0,0,0,0.3);
+ transition:transform 0.3s ease;
+ animation:whatsappFloat 2.2s infinite ease-in-out;
+}
+
+.whatsapp-button:hover{
+ transform:scale(1.12);
+ text-decoration:none;
+}
+
+.whatsapp-button svg{
+ width:34px;
+ height:34px;
+ fill:#fff;
+}
+
+@keyframes whatsappFloat{
+ 0%,100%{transform:translateY(0);}
+ 50%{transform:translateY(-7px);}
+}
+
+.whatsapp-button::after{
+ content:"";
+ position:absolute;
+ width:100%;
+ height:100%;
+ border-radius:50%;
+ border:3px solid #25D366;
+ animation:whatsappPulse 2s infinite;
+ box-sizing:border-box;
+}
+
+@keyframes whatsappPulse{
+ 0%{transform:scale(1);opacity:.7;}
+ 70%{transform:scale(1.35);opacity:0;}
+ 100%{transform:scale(1.35);opacity:0;}
+}
+
+/* FOOTER */
+
+footer{
+ text-align:center;
+ padding:25px 15px;
+ background:#023e8a;
+ color:white;
+ margin-top:20px;
+ font-size:14px;
+}
+
+footer.links{
+ margin-top:10px;
+ font-size:12px;
+ opacity:.75;
+}
+
+footer a{
+ color:white;
+}
+
+/* Mobile */
+@media(max-width:600px){
+
+.container{
+ padding:15px;
+ }
+
+ h1{
+ font-size:25px;
+ }
+
+.facts{
+ grid-template-columns:repeat(2,1fr);
+ }
+
+.hero img{
+ height:240px;
+ }
+
+.gallery{
+ grid-template-columns:1fr;
+ }
+
+.whatsapp-button{
+ width:58px;
+ height:58px;
+ right:15px;
+ bottom:20px;
+ }
+
+.whatsapp-button svg{
+ width:31px;
+ height:31px;
+ }
+}
+.hero picture,.gallery picture{display:block}/* plain list and note, as used on the site's list pages */
+ul.plain{list-style:none;padding:0;margin:0 0 14px}
+ul.plain li{padding:7px 0;border-bottom:1px solid #e3ecf5}
+ul.plain li:last-child{border-bottom:0}
+.note{font-size:.9rem;color:#5a7a8c;margin-top:18px}
+.breadcrumbs{font-size:13px;color:#5a7a8c;padding:14px 0 0}
+.breadcrumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.breadcrumbs li+li::before{content:"\203A";margin-right:6px;color:#9db4c2}
+</style>
+<link rel="stylesheet" href="/brand.css?v=20261227-trust5">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://pyramidenreisen.eu/#organization",
+   "telephone": "201281758065",
+   "sameAs": [
+    "https://www.youtube.com/@Hurghada.Marsa.Alam.Touren",
+    "https://www.facebook.com/Hurghada.Marsa.Alam.Touren",
+    "https://www.instagram.com/hurghada_marsa_alam_touren"
+   ],
+   "name": "Pyramiden Reisen EU",
+   "alternateName": "Pyramiden Reisen EU",
+   "url": "https://pyramidenreisen.eu/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://pyramidenreisen.eu/images/brand/og-card.png"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Sheraton Street",
+    "addressLocality": "Hurghada",
+    "addressRegion": "Red Sea Governorate",
+    "postalCode": "84511",
+    "addressCountry": "EG"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://pyramidenreisen.eu/#website",
+   "url": "https://pyramidenreisen.eu/",
+   "name": "Pyramiden Reisen EU",
+   "inLanguage": "de",
+   "publisher": {
+    "@id": "https://pyramidenreisen.eu/#organization"
+   }
+  }
+ ]
+}
+</script><link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/icons/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/icons/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/icons/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#023e8a">
+
+<style>@media(max-width:700px){table{display:block;width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}}</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://pyramidenreisen.eu/en/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Privacy",
+   "item": "https://pyramidenreisen.eu/en/privacy.html"
+  }
+ ]
+}
+</script>
+<!-- Google Analytics 4 (G-KTVJSBFE71), consent mode v2: no analytics storage until the visitor accepts -->
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',functionality_storage:'granted',security_storage:'granted',wait_for_update:500});
+(function(){function trLoadGA(){if(window.__trGaLoaded)return;window.__trGaLoaded=1;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-KTVJSBFE71';document.head.appendChild(s);gtag('js',new Date());gtag('config','G-KTVJSBFE71');}
+window.trLoadAnalytics=trLoadGA;
+window.addEventListener('tr-consent-granted',trLoadGA);
+var granted=false;try{granted=localStorage.getItem('tr_consent_v1')==='granted';}catch(e){}
+if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}})();
+</script>
+<script src="/assets/consent.js?v=20261227a" defer></script>
+<style>.tr-brandbar .tr-brandbar-badge{height:74px;width:auto;margin:-7px 0}@media (max-width:640px){.tr-brandbar .tr-brandbar-badge{height:48px;margin:-4px 0}}</style></head>
+<body>
+<div class="tr-brandbar"><a class="tr-brandbar-in" href="/pl/"><img class="tr-brandbar-logo" src="/images/brand/tuennes-reisen-lockup.svg" alt="Tünnes Reisen by Pyramiden Reisen EU" width="414" height="120" loading="eager"><span class="tr-brandbar-text"><span class="tr-brandbar-tag">Osobiście. Przejrzyście. Bez zaliczki. Odbiór z hotelu w cenie.</span></span></a></div>
+
+<nav class="tr-nav"><input type="checkbox" id="tr-navtoggle" class="tr-navtoggle"><label for="tr-navtoggle" class="tr-navburger">Menu</label><div class="tr-nav-in"><a href="/pl/wszystkie-wycieczki.html">Wszystkie wycieczki</a></div></nav>
+<style>@media(max-width:640px){.whatsapp-button{display:none}}</style>
+<style>@media(max-width:600px){
+ .whatsapp-button{right:12px;bottom:12px;width:50px;height:50px;box-shadow:0 3px 10px rgba(0,0,0,0.25)}
+ .whatsapp-button svg{width:26px;height:26px}
+ body{padding-bottom:78px}
+}
+</style>
+
+<main class="container">
+
+<nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/pl/">Strona główna</a></li><li aria-current="page">Prywatność</li></ol></nav>
+
+<h1>Prywatność</h1>
+<p>Ta strona jest celowo prosta: bez reklam, bez profili, nic nie jest przekazywane dalej w celach reklamowych. Używamy Google Analytics do pomiaru zasięgu, ale tylko jeśli zaakceptują Państwo w banerze. Poniżej dokładnie to, jakie dane się pojawiają i co się z nimi dzieje.</p>
+
+<div class="facts">
+<div class="fact"><b>1</b>usługa analityczna, tylko za Państwa zgodą</div>
+<div class="fact"><b>0</b>ciasteczek bez Państwa zgody</div>
+<div class="fact"><b>WhatsApp</b>tylko jeśli Państwo napiszą</div>
+</div>
+
+<div class="card">
+<h2>Kto jest odpowiedzialny</h2>
+<p>Pyramiden Reisen EU, Sheraton Street, Hurghada, Gubernatorstwo Morza Czerwonego 84511, Egipt. Telefon, WhatsApp i e-mail są w <a href="/impressum.html">danych prawnych</a>.</p>
+</div>
+
+<div class="card">
+<h2>Czego ta strona nie robi</h2>
+<p>Nie używamy sieci reklamowych, wtyczek mediów społecznościowych ani ciasteczek remarketingowych lub reklamowych. Nie ma kont użytkowników, newslettera ani profili o Państwu. Państwa dane nie są przekazywane ani sprzedawane w celach reklamowych. Jedyną usługą analityczną jest Google Analytics. Jej skrypt ładuje się dopiero po zaakceptowaniu w banerze: dopóki Państwo nie zdecydują, żadne zapytanie nie trafia do Google.</p>
+</div>
+
+<div class="card">
+<h2>Co ładuje się przy otwarciu strony</h2>
+<p>Krótko, bez żargonu: sama strona pochodzi z GitHub Pages. Ładuje się jeden skrypt zewnętrzny, ten od Google Analytics, i tylko po zaakceptowaniu go w banerze. Dopóki Państwo nie wybiorą, żadne zapytanie nie trafia do Google i nie jest ustawiane żadne ciasteczko. Obrazy i czcionki pochodzą z tej strony, a czcionki to te, które już są na Państwa urządzeniu.</p>
+<p>Czego się nie ładuje: mapy, osadzone filmy, czcionki z Google, wtyczki mediów społecznościowych, sieci reklamowe ani formularze. Nie ma formularza kontaktowego z wolnym tekstem; formularz rezerwacji na stronach wycieczek jest opisany poniżej i wysyła Państwa dane dopiero po jego wysłaniu. Państwa wybór w banerze jest przechowywany lokalnie w przeglądarce, nie w ciasteczku.</p>
+</div>
+
+<div class="card">
+<h2>Google Analytics</h2>
+<p>Do pomiaru zasięgu używamy Google Analytics 4, usługi Google Ireland Ltd., Gordon House, Barrow Street, Dublin 4, Irlandia. Bez Państwa zgody skrypt się nie ładuje: żadne zapytanie nie trafia do Google, nie są wysyłane dane pomiarowe i nie jest ustawiane żadne ciasteczko. Dopiero gdy klikną Państwo „Akceptuję” w banerze, strona ładuje skrypt, a Google Analytics ustawia wtedy swoje ciasteczka (_ga i _ga_…) i może rozpoznać sesję.</p>
+<p>Co jest mierzone: które strony są otwierane, jak długo, jaki kanał Państwa przyprowadził, plus kraj, urządzenie, przeglądarka i język. Służy to wyłącznie ulepszaniu naszych stron. Nie ma funkcji reklamowych, remarketingu ani przekazywania do sieci reklamowych. Google Analytics 4 nie przechowuje pełnych adresów IP.</p>
+<p>Podstawą prawną jest Państwa zgoda zgodnie z art. 6 ust. 1 lit. a RODO. Mogą ją Państwo wycofać w każdej chwili: <a href="#" onclick="window.trConsentReset();return false;">zmienić ustawienia ciasteczek</a>, a następnie wybrać „Odrzucam”. Spowoduje to usunięcie ciasteczek _ga ustawionych wcześniej przez stronę po jej przeładowaniu; mogą Państwo także w każdej chwili usunąć dane tej strony w przeglądarce. Nasze konto Analytics używa standardowych ustawień przechowywania: dane użytkownika są usuwane po 2 miesiącach, dane zdarzeń po 14 miesiącach.</p>
+<p>Google przetwarza dane również w Stanach Zjednoczonych. To przekazanie opiera się na standardowych klauzulach umownych Komisji UE oraz, tam gdzie Google jest certyfikowane, na unijno-amerykańskich ramach ochrony danych. Więcej w polityce prywatności Google: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a>.</p>
+</div>
+
+<div class="card">
+<h2>Hosting</h2>
+<p>Strona jest serwowana przez GitHub Pages, usługę GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Przy otwarciu strony GitHub przetwarza dane połączenia potrzebne do jej dostarczenia, takie jak Państwa adres IP, oraz do blokowania ataków. Nie widzimy tych logów i nie łączymy ich z niczym. GitHub przetwarza dane również w Stanach Zjednoczonych; to przekazanie opiera się na standardowych klauzulach umownych Komisji UE.</p>
+</div>
+
+<div class="card">
+<h2>Kalkulator ceny na stronach wycieczek</h2>
+<p>Kalkulator ceny działa w Państwa przeglądarce. To, co Państwo wpiszą (data, liczba dorosłych i dzieci, hotel, wybrana łódź), nie jest wysyłane do nas ani do nikogo innego i nie jest przechowywane; znika po zamknięciu strony. Nie używa ciasteczek ani żadnego identyfikatora.</p>
+<p>Do zapytania prosimy też o imię i nazwisko, numer telefonu i adres e-mail, abyśmy mogli odpowiedzieć. Te dane pozostają w Państwa przeglądarce do momentu wysłania zapytania. Dopiero gdy zapytanie zostanie wysłane, trafia do nas: formularz rezerwacji na stronach wycieczek wysyła dane do Google Apps Script na naszym własnym koncie Google, jak opisano w następnej sekcji. Do momentu wysłania wszystko pozostaje w Państwa przeglądarce.</p>
+</div>
+
+<div class="card">
+<h2>Zapytanie rezerwacyjne przez formularz</h2>
+<p>Gdy wysyłają Państwo formularz na stronie wycieczki, Państwa dane - wycieczka, data, liczba dorosłych i dzieci, hotel, imię i nazwisko, numer telefonu, adres e-mail, cena pokazana na stronie i adres strony, z której pochodzi zapytanie - trafiają do Google Apps Script na naszym własnym koncie Google i są tam przechowywane w arkuszu. My pozostajemy administratorem tych danych; Google dostarcza infrastrukturę (Google Ireland Ltd., Gordon House, Barrow Street, Dublin 4, Irlandia). Przekazanie jest szyfrowane.</p>
+<p>Używamy tych danych wyłącznie do odpowiedzi na Państwa zapytanie, a jeśli stanie się ono rezerwacją, do jej wykonania. Podstawą prawną jest art. 6 ust. 1 lit. b RODO (wykonanie i przygotowanie umowy); do przechowywania stosuje się dodatkowo ustawowe terminy przechowywania zgodnie z art. 6 ust. 1 lit. c RODO. Do każdego zapytania otrzymujemy też e-mail w naszej skrzynce. Zapytania, które nie stają się rezerwacją, są usuwane po ich załatwieniu, najpóźniej po dwunastu miesiącach. Nie przekazujemy danych stronom trzecim i nie używamy ich do reklamy.</p>
+<p>Zapytanie jest wysyłane automatycznie po jego wysłaniu. Jeśli przekazanie się nie uda, strona informuje o tym i proponuje wysłanie zapytania e-mailem lub przez WhatsApp.</p>
+</div>
+
+<div class="card">
+<h2>Kontakt przez WhatsApp</h2>
+<p>Zielony przycisk na każdej stronie otwiera WhatsApp. Jeśli go Państwo użyją, rozmowa przebiega przez WhatsApp Ireland Ltd., 4 Grand Canal Square, Dublin 2, Irlandia, i obowiązują warunki oraz informacje o prywatności WhatsApp. Widzimy tylko to, co Państwo nam tam napiszą, i używamy imienia, numeru i wiadomości wyłącznie do obsługi zapytania i rezerwacji.</p>
+</div>
+
+<div class="card">
+<h2>Kontakt e-mailem i telefonicznie</h2>
+<p>E-mail dociera do nas przez Gmail (Google Ireland Ltd., Gordon House, Barrow Street, Dublin 4, Irlandia) i jest tam przechowywany. Przy telefonie widzimy Państwa numer. W obu przypadkach używamy danych wyłącznie do Państwa zapytania.</p>
+</div>
+
+<div class="card">
+<h2>Filmy</h2>
+<p>Niektóre strony linkują do filmów. Nie ładują się automatycznie: dopiero po kliknięciu linku otwierają Państwo YouTube, usługę Google Ireland Ltd., i dopiero wtedy dane są wysyłane do YouTube. Wcześniej nic się nie dzieje.</p>
+</div>
+
+<div class="card">
+<h2>Opinie gości</h2>
+<p>Opinie na tej stronie to cytaty, które goście przesłali nam po wycieczce. Publikujemy tekst i imię w formie, w jakiej zostały przesłane. Jeśli chcą Państwo usunąć swoją opinię, wystarczy krótka wiadomość i zniknie.</p>
+</div>
+
+<div class="card">
+<h2>Jak długo przechowujemy dane</h2>
+<p>Zapytania, które nie stają się rezerwacją, są usuwane po załatwieniu, najpóźniej po dwunastu miesiącach. Jeśli zapytanie staje się rezerwacją, przechowujemy dane tak długo, jak wymaga tego wycieczka i ewentualne ustawowe terminy przechowywania, a następnie je usuwamy.</p>
+</div>
+
+<div class="card">
+<h2>Dane płatności</h2>
+<p>Płacą Państwo w dniu wycieczki, gotówką, w euro lub w funtach egipskich, po wycieczce. Przez tę stronę nie są zbierane, przechowywane ani przekazywane żadne dane płatności.</p>
+</div>
+
+<div class="card">
+<h2>Państwa prawa</h2>
+<p>Mogą Państwo w każdej chwili zapytać, jakie dane o Państwu przechowujemy, i zażądać ich sprostowania, usunięcia lub ograniczenia. Mogą Państwo sprzeciwić się przetwarzaniu i zażądać przeniesienia danych. Wystarczy krótka wiadomość; dane kontaktowe są w <a href="/impressum.html">danych prawnych</a>.</p>
+<p>Mogą Państwo również złożyć skargę do organu ochrony danych: w Niemczech organ właściwy dla Państwa landu, w Austrii Austriacki Urząd Ochrony Danych, w Szwajcarii Federalny Komisarz ds. Ochrony Danych i Informacji.</p>
+</div>
+
+<p class="note">Ostatnia aktualizacja: grudzień 2026.</p>
+
+</main>
+
+<footer class="tr-footer">
+<p>Sheraton Street, Hurghada&nbsp;· Licencja turystyczna nr 2466</p>
+<p class="tr-flinks"><span class="legal-note">Teksty prawne są w języku niemieckim, angielskim, rumuńskim i polskim.</span><br><a href="/impressum.html">Dane prawne (Impressum)</a> <a href="/pl/regulamin.html">Regulamin</a> <a href="/pl/anulowanie-i-zwrot.html">Anulowanie</a> <a href="/pl/prywatnosc.html">Prywatność</a> <span class="tr-langs"><a href="/datenschutz.html" hreflang="de" lang="de">Deutsch</a> <a href="/en/privacy.html" hreflang="en" lang="en">English</a> <a href="/fr/" hreflang="fr" lang="fr">Français</a> <a href="/ro/confidentialitate.html" hreflang="ro" lang="ro">Română</a> <a href="/hu/" hreflang="hu" lang="hu">Magyar</a> <a href="/nl/" hreflang="nl" lang="nl">Nederlands</a> <a href="/sv/" hreflang="sv" lang="sv">Svenska</a> <a href="/pl/prywatnosc.html" hreflang="pl" lang="pl">Polski</a></span> <span class="tr-footer-social"><a class="tr-social tr-social-youtube" href="https://www.youtube.com/@Hurghada.Marsa.Alam.Touren" target="_blank" rel="noopener me" aria-label="YouTube"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="5" width="20" height="14" rx="4" fill="#f22d39"/><path d="m10 8.5 6 3.5-6 3.5z" fill="#fff"/></svg></a><a class="tr-social tr-social-facebook" href="https://www.facebook.com/Hurghada.Marsa.Alam.Touren" target="_blank" rel="noopener me" aria-label="Facebook"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.42c0-3.03 1.79-4.7 4.53-4.7 1.31 0 2.69.24 2.69.24v2.97h-1.52c-1.49 0-1.95.93-1.95 1.88v2.26h3.32l-.53 3.49h-2.79V24C19.61 23.1 24 18.1 24 12.07Z"/></svg></a><a class="tr-social tr-social-instagram" href="https://www.instagram.com/hurghada_marsa_alam_touren" target="_blank" rel="noopener me" aria-label="Instagram"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".9" fill="currentColor" stroke="none"/></svg></a></span> <a href="https://www.auswaertiges-amt.de" target="_blank" rel="noopener noreferrer">Informacje podróżne niemieckiego Ministerstwa Spraw Zagranicznych</a> <a href="https://visa2egypt.gov.eg/eVisa/Home" target="_blank" rel="noopener noreferrer">Visa</a></p>
+</footer>
+</body>
+</html>
