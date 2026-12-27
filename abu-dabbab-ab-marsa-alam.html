@@ -98,7 +98,7 @@ summary{cursor:pointer;font-weight:bold;color:#023e8a}
 .yt-facade .yt-play{position:absolute;inset:0;display:grid;place-items:center;background:rgba(2,62,138,.18);transition:background .15s}
 .yt-facade:hover .yt-play{background:rgba(2,62,138,.28)}
 .yt-facade .yt-play i{width:74px;height:74px;border-radius:50%;background:#ff0000;position:relative;box-shadow:0 6px 20px rgba(0,0,0,.35)}
-.yt-facade .yt-play i::after{content:"";position:absolute;left:28px;top:22px;border-style:solid;border-width:15px 0 15px 24px;border-color:transparent transparent transparent #fff}
+.yt-facade .yt-play i::after{content:;position:absolute;left:28px;top:22px;border-style:solid;border-width:15px 0 15px 24px;border-color:transparent transparent transparent #fff}
 .yt-facade iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
 @media(max-width:640px){.yt-embed{max-width:100%}}
 </style>
@@ -199,7 +199,7 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <label>Kinder<input type="number" name="kinder" min="0" max="10" value="0"></label>
 </div>
 <label class="kinderalter-feld" hidden>Alter der Kinder<input type="text" name="kinderalter" placeholder="z. B. 4 und 7" inputmode="numeric"></label>
-<label>Abholort<select name="abholort" required><option value="">Bitte wählen</option>
+<label>Abholort<select name="abholort" required><option value=>Bitte wählen</option>
 <option value="Hurghada">Hurghada</option>
 <option value="El Gouna">El Gouna</option>
 <option value="Makadi Bay">Makadi Bay</option>
@@ -249,7 +249,7 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 .booking-request .br-datenschutz{margin:0;font-size:12px;line-height:1.4;color:#5a7288}
 @media(min-width:1001px){
   main.tour{max-width:1180px;display:grid;grid-template-columns:minmax(0,1fr) 366px;column-gap:34px;align-items:start}
-  main.tour::before{content:"";grid-column:1/-1;grid-row:1;height:0}
+  main.tour::before{content:;grid-column:1/-1;grid-row:1;height:0}
   main.tour>nav{grid-column:1/-1;grid-row:1}
   main.tour>h1{grid-column:1/-1;grid-row:2}
   main.tour>.card.hero{grid-column:1;grid-row:3}
