@@ -1,15 +1,32 @@
 {
-  "_zweck": "Vier Themengruppen der Website. Jede Tourseite gehoert genau einer Gruppe; der Hub der Gruppe verlinkt sie.",
+  "_zweck": "Vier Themengruppen der Website. Jede Tourseite gehoert genau einer regionalen Gruppe; der Hub der Gruppe verlinkt sie.",
   "stand": "2026-12-27",
+  "regel": "Region fuehrt. Jede Tourseite gehoert genau einer Region, Hurghada oder Marsa Alam. Der Privat-Hub verlinkt Tourseiten nur als Querverweis und begruendet keine eigene Gruppenzugehoerigkeit.",
   "gruppen": [
-    {"id": "hurghada", "name": "Hurghada Ausflüge", "hub": "/touren-hurghada.html", "status": "aktiv"},
-    {"id": "marsa-alam", "name": "Marsa Alam Ausflüge", "hub": "/marsa-alam-ausfluege.html", "status": "aktiv"},
+    {"id": "hurghada", "name": "Hurghada Ausflüge", "hub": "/touren-hurghada.html", "status": "aktiv",
+     "zaehlung": "60 Tour-Karten im Gitter (Zaehler auf der Seite: 60), dazu 8 weitere Tourlinks im Text",
+     "tourlinks": 68},
+    {"id": "marsa-alam", "name": "Marsa Alam Ausflüge", "hub": "/marsa-alam-ausfluege.html", "status": "aktiv",
+     "zaehlung": "41 Touren in vier Abschnitten gelistet, dazu ein Querverweis auf wuestensafaris-hurghada.html",
+     "tourlinks": 42},
     {"id": "rundreisen", "name": "Ägypten Rundreisen", "hub": null, "status": "geplant, Hub noch nicht gebaut, Preise offen"},
-    {"id": "privat", "name": "Private Ausflüge Ägypten", "hub": "/private-ausfluege-aegypten.html", "status": "aktiv, ueberschneidet sich mit den regionalen Gruppen"}
+    {"id": "privat", "name": "Private Ausflüge Ägypten", "hub": "/private-ausfluege-aegypten.html", "status": "aktiv, reiner Querverweis ohne eigene Gruppenzugehoerigkeit",
+     "zaehlung": "16 Tourlinks, alle zusaetzlich im jeweiligen Regionalhub",
+     "tourlinks": 16}
   ],
+  "safaga": {
+    "regel": "Safaga-Hafen-Touren gehoeren zur Gruppe Hurghada.",
+    "seiten": ["/safaga-hafen-luxor-tagesausflug.html", "/safaga-hafen-luxor-zwei-tage.html", "/safaga-hafen-reiten-strand.html", "/safaga-hafen-schnorcheln-orange-bay.html"],
+    "stand": "alle vier als Karten im Hurghada-Hub eingetragen"
+  },
+  "abdeckung": {
+    "tourseiten": 109,
+    "ohne_regionalhub": 0,
+    "in_beiden_regionalhubs": ["/wuestensafaris-hurghada.html"],
+    "anmerkung": "wuestensafaris-hurghada.html steht im Marsa-Hub nur in der Textzeile 'Alle Hurghada Ausflüge - Wüstensafaris - Bootstouren und Inseln', nicht als gelistete Tour."
+  },
   "offene_entscheidungen": [
-    "Private Touren stehen heute sowohl im regionalen Hub als auch im Privat-Hub. Der Nutzer will genau eine Gruppe pro Seite. Regel noetig: regionale Gruppe fuehrend und Privat-Hub nur als Querverweis, oder umgekehrt.",
-    "Drei Seiten haengen in keinem Hub: safaga-hafen-luxor-tagesausflug, safaga-hafen-luxor-zwei-tage, safaga-hafen-reiten-strand. Vorschlag: Gruppe Hurghada, weil Safaga im Hurghada-Gebiet liegt und der Hub Safaga schon als Abholgebiet fuehrt.",
-    "Rundreisen: Hub-URL unbekannt, deshalb null. Sobald der Nutzer Preise und Seitenumfang nennt, wird hier die URL eingetragen und die Gruppe bekommt ihre Seiten."
+    "Rundreisen: Hub-URL unbekannt, deshalb null. Sobald der Nutzer Preise und Seitenumfang nennt, wird hier die URL eingetragen und die Gruppe bekommt ihre Seiten.",
+    "Verlinkung fuer Rundreisen ist vorbereitet: der Platz im Hurghada- und Marsa-Hub ist als Verweiskachel vorhanden und muss spaeter nur eingetragen werden."
   ]
 }
