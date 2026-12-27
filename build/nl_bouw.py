@@ -8,23 +8,32 @@ def build(cfg_path):
     donor = open(cfg['donor'], encoding='utf-8').read()
     dm = re.search(r'<main[^>]*>(.*)</main>', de, re.S).group(1)
     parts = re.split(r'(<[^>]+>)', dm)
-    tr = cfg['segments']
+    tr = cfg.get('segments')
+    tmap = cfg.get('map')
     out = []; idx = 0; missing = []
     for p in parts:
         if p.startswith('<') or not p.strip():
             out.append(p); continue
         if '{' in p and '}' in p:
             out.append(p); idx += 1; continue
-        if idx < len(tr) and tr[idx] is not None:
+        key = p.strip()
+        if tmap is not None:
+            if key in tmap:
+                lead = p[:len(p) - len(p.lstrip())]
+                trail = p[len(p.rstrip()):]
+                out.append(lead + tmap[key].strip() + trail)
+            else:
+                missing.append(key); out.append(p)
+        elif tr is not None and idx < len(tr) and tr[idx] is not None:
             lead = p[:len(p) - len(p.lstrip())]
             trail = p[len(p.rstrip()):]
             out.append(lead + tr[idx].strip() + trail)
         else:
             missing.append(idx); out.append(p)
         idx += 1
-    if idx != len(tr):
+    if tr is not None and idx != len(tr):
         print(f"  !! segmente DE {idx} vs lijst {len(tr)}")
-    if missing: print("  !! ontbrekend:", missing)
+    if missing: print("  !! ontbrekend:", missing[:8])
     main = re.search(r'<main[^>]*>', de).group(0) + "".join(out) + "</main>"
     pre = donor[:donor.find('<main')]; suf = donor[donor.find('</main>')+len('</main>'):]
     title, desc, url, img = cfg['title'], cfg['desc'], cfg['url'], cfg['img']
