@@ -21,6 +21,8 @@ NAMEN = {
   "Strand mit Liegen und Buffet": "Strand napozóágyakkal és büfével",
   "Lage: Hotel und Mini Egypt Park": "Fekvés: szálloda és Mini Egypt Park",
   "Ägyptens Sehenswürdigkeiten im Miniaturformat": "Egyiptom nevezetességei kicsinyítve",
+  "Lage: Hotel und Hurghada Grand Aquarium": "Fekvés: szálloda és Hurghada Grand Aquarium",
+  "Aquarium, Unterwassertunnel, Zoo und Wadi Al Hitan Museum": "Akvárium, üvegalagút, állatkert és Wadi Al Hitan Múzeum",
  },
 }
 
