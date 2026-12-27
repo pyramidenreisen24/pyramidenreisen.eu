@@ -1,2 +1,4 @@
 # Arbeitsnotizen liegen ausserhalb des Repos: ~/pyramidenreisen-intern/_internal (Bildquellen-Register, Pruefskripte, Build-Skripte).
 _internal/
+__pycache__/
+*.pyc
