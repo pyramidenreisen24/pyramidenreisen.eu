@@ -6,7 +6,7 @@ import json, re, html
 daten = json.load(open('build/hurghada-touren.json', encoding='utf-8'))
 donor = open('touren-hurghada.html', encoding='utf-8').read()
 
-GRUPPEN = [('inseln', 'Inseln und Bootstouren', 'Bootstouren-inseln-hurghada.html'),
+GRUPPEN = [('inseln', 'Inseln und Bootstouren', 'bootstouren-inseln-hurghada.html'),
            ('kultur', 'Kairo, Luxor und Kultur', 'kultur-geschichte-hurghada.html'),
            ('wueste', 'Wüste, Quad und Reiten', 'wuestensafaris-hurghada.html'),
            ('tauchen', 'Tauchen und Schnorcheln', 'schnuppertauchen-hurghada.html'),
