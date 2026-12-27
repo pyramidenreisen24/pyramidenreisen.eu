@@ -26,6 +26,12 @@ NAMEN = {
   "Route: Hotel, Abu Tig Marina und der Segeltörn": "Útvonal: szálloda, Abu Tig Marina és a vitorlás út",
   "Abu Tig Marina, El Gouna": "Abu Tig Marina, El Gouna",
   "Einschiffen auf den Katamaran": "Beszállás a katamaránra",
+  "Route: die beiden Klöster in der Wüste": "Útvonal: a két kolostor a sivatagban",
+  "Abholung am Hotel in Hurghada": "Átvétel a szállodától Hurghadában",
+  "Kloster St. Antonius": "Szent Antal-kolostor",
+  "Das älteste Kloster Ägyptens": "Egyiptom legrégebbi kolostora",
+  "Kloster St. Paulus": "Szent Pál-kolostor",
+  "Rund 30 Kilometer südlich": "Körülbelül 30 kilométerre délre",
  },
 }
 
