@@ -23,6 +23,9 @@ NAMEN = {
   "Ägyptens Sehenswürdigkeiten im Miniaturformat": "Egyiptom nevezetességei kicsinyítve",
   "Lage: Hotel und Hurghada Grand Aquarium": "Fekvés: szálloda és Hurghada Grand Aquarium",
   "Aquarium, Unterwassertunnel, Zoo und Wadi Al Hitan Museum": "Akvárium, üvegalagút, állatkert és Wadi Al Hitan Múzeum",
+  "Route: Hotel, Abu Tig Marina und der Segeltörn": "Útvonal: szálloda, Abu Tig Marina és a vitorlás út",
+  "Abu Tig Marina, El Gouna": "Abu Tig Marina, El Gouna",
+  "Einschiffen auf den Katamaran": "Beszállás a katamaránra",
  },
 }
 
