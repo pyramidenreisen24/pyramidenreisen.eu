@@ -3,9 +3,9 @@
  "common": "build/pl-common.json",
  "de": "hula-hula-island-hurghada.html",
  "donor": "pl/wyspa-mahmya-hurghada.html",
- "out": "pl/hula-hula-island-hurghada.html",
+ "out": "pl/wyspa-hula-hula-hurghada.html",
  "de_url": "https://pyramidenreisen.eu/hula-hula-island-hurghada.html",
- "url": "https://pyramidenreisen.eu/pl/hula-hula-island-hurghada.html",
+ "url": "https://pyramidenreisen.eu/pl/wyspa-hula-hula-hurghada.html",
  "title": "Hula Hula Island Hurghada 2027 | rejs ze snorkelingiem i plażą",
  "desc": "Wyspa kąpielowa przed Hurghadą: snorkeling przy rafie, dwie godziny na plaży, obiad na pokładzie i transfer z hotelu. Od 25 € za osobę.",
  "img": "https://pyramidenreisen.eu/images/hula-hula-island-hurghada/hero-alt.jpg",
@@ -25,7 +25,7 @@
   ],
   [
    "Hula Hula Island",
-   "https://pyramidenreisen.eu/pl/hula-hula-island-hurghada.html"
+   "https://pyramidenreisen.eu/pl/wyspa-hula-hula-hurghada.html"
   ]
  ],
  "links": {

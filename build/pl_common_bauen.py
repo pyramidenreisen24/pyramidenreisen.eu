@@ -45,5 +45,10 @@ for f in sorted(glob.glob('pl/*.html') + glob.glob('pl/*/*.html') + glob.glob('p
             if g == p: continue
             if g in paare and paare[g] != p: konflikt += 1; continue
             paare[g] = p
+import os as _os
+if _os.path.exists('build/pl-hand.json'):
+    hand = json.load(open('build/pl-hand.json', encoding='utf-8'))
+    paare.update(hand)
+    print("Handliste uebernommen:", len(hand))
 print("Seiten ausgerichtet:", seiten, "| Paare:", len(paare), "| Konflikte:", konflikt)
 json.dump(paare, open('build/pl-common.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1, sort_keys=True)
