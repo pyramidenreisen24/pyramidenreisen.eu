@@ -1,0 +1,15 @@
+{
+  "_zweck": "Vier Themengruppen der Website. Jede Tourseite gehoert genau einer Gruppe; der Hub der Gruppe verlinkt sie.",
+  "stand": "2026-12-27",
+  "gruppen": [
+    {"id": "hurghada", "name": "Hurghada Ausflüge", "hub": "/touren-hurghada.html", "status": "aktiv"},
+    {"id": "marsa-alam", "name": "Marsa Alam Ausflüge", "hub": "/marsa-alam-ausfluege.html", "status": "aktiv"},
+    {"id": "rundreisen", "name": "Ägypten Rundreisen", "hub": null, "status": "geplant, Hub noch nicht gebaut, Preise offen"},
+    {"id": "privat", "name": "Private Ausflüge Ägypten", "hub": "/private-ausfluege-aegypten.html", "status": "aktiv, ueberschneidet sich mit den regionalen Gruppen"}
+  ],
+  "offene_entscheidungen": [
+    "Private Touren stehen heute sowohl im regionalen Hub als auch im Privat-Hub. Der Nutzer will genau eine Gruppe pro Seite. Regel noetig: regionale Gruppe fuehrend und Privat-Hub nur als Querverweis, oder umgekehrt.",
+    "Drei Seiten haengen in keinem Hub: safaga-hafen-luxor-tagesausflug, safaga-hafen-luxor-zwei-tage, safaga-hafen-reiten-strand. Vorschlag: Gruppe Hurghada, weil Safaga im Hurghada-Gebiet liegt und der Hub Safaga schon als Abholgebiet fuehrt.",
+    "Rundreisen: Hub-URL unbekannt, deshalb null. Sobald der Nutzer Preise und Seitenumfang nennt, wird hier die URL eingetragen und die Gruppe bekommt ihre Seiten."
+  ]
+}
