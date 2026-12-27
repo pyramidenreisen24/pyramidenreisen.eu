@@ -16,7 +16,9 @@ def build(cfg_path):
         if '{' in p and '}' in p:
             out.append(p); idx += 1; continue
         if idx < len(tr) and tr[idx] is not None:
-            out.append(tr[idx])
+            lead = p[:len(p) - len(p.lstrip())]
+            trail = p[len(p.rstrip()):]
+            out.append(lead + tr[idx].strip() + trail)
         else:
             missing.append(idx); out.append(p)
         idx += 1

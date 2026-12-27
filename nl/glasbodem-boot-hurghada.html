@@ -482,7 +482,7 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <label>Volwassenen<input type="number" name="erwachsene" min="1" max="20" value="2" required></label>
 <label>Kinderen<input type="number" name="kinder" min="0" max="10" value="0"></label>
 <label>Hotel of ophaaladres<input type="text" name="hotel" placeholder="Hotel in Hurghada, Marsa Alam of ophaaladres" required></label>
-<label class="gruppe-zeile"><input type="checkbox" name="gruppe">Groep vanaf 6 personen</label>
+<label class="gruppe-zeile"><input type="checkbox" name="gruppe"> Groep vanaf 6 personen</label>
 <p class="preis-live" aria-live="polite"></p>
 <button type="submit">Aanvraag via WhatsApp versturen</button>
 </form>
@@ -523,7 +523,7 @@ function trAnfrage(f){
  var t=document.title.split('|')[0].trim();
  var d=f.datum.value, e=f.erwachsene.value, k=f.kinder.value, ho=f.hotel.value;
  var p=d.split('-'), df=p.length===3?p[2]+'.'+p[1]+'.'+p[0]:d;
- var m='Hallo Pyramiden Reisen EU, ik heb interesse in: '+t+'\nDatum: '+df+'\nVolwassenen: '+e+'\nKinderen: '+k+'\nHotel: '+ho;
+ var m='Hallo Pyramiden Reisen EU, ich interessiere mich für: '+t+'\nDatum: '+df+'\nErwachsene: '+e+'\nKinder: '+k+'\nHotel: '+ho;
  window.open('https://wa.me/201281758065?text='+encodeURIComponent(m),'_blank');
  return false;
 }
@@ -538,7 +538,7 @@ function trAnfrage(f){
 
 <div class="facts"><div class="fact"><b>Ophalen bij het hotel</b> inbegrepen</div><div class="fact"><b>Geen aanbetaling</b> Betaling ter plaatse</div><div class="fact"><b>Begeleiding in het Nederlands</b> Taal bij boeking bevestigd</div></div><div class="cta-box">
 
-<a class="cta-wa" href="https://wa.me/201281758065?text=Hallo%2C%20ik%20ben%20geinteresseerd%20in%20de%20tour%20%22Glasbodem%20boot%20Hurghada%202027%22." target="_blank" rel="noopener noreferrer"><img class="btn-wa-ico" src="/icons/whatsapp-btn.svg" alt="" width="18" height="18">Vrijblijvend aanvragen</a>
+<a class="cta-wa" href="https://wa.me/201281758065?text=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20die%20Tour%20%22Glasbodenboot%20Hurghada%20%E2%80%93%20das%20Riff%2C%20ohne%20nass%20zu%20werden%22." target="_blank" rel="noopener noreferrer"><img class="btn-wa-ico" src="/icons/whatsapp-btn.svg" alt="" width="18" height="18">Vrijblijvend aanvragen</a>
 
 </div>
 
@@ -587,7 +587,7 @@ function trAnfrage(f){
 <p>De tocht duurt ongeveer twee uur en gaat naar de riffen voor Hurghada. Wie wil, stapt tussendoor voor een korte snorkelstop in het water; wie niet, blijft zitten en kijkt verder door de ramen.</p>
 <p>Voor gezinnen met kleine kinderen, oudere gasten en iedereen die niet kan of wil snorkelen, is dit de eenvoudigste manier om het rif te zien.</p>
 
-<p>Wat het verschil is tussen een glasbodem boot en een onderzeeër, staat in de gidsRif zonder nat te worden.</p>
+<p>Wat het verschil is tussen een glasbodem boot en een onderzeeër, staat in de gids Rif zonder nat te worden.</p>
 
 </div>
 
@@ -598,11 +598,11 @@ function trAnfrage(f){
 <p>Ongeveer twee uur op het water, plus transfer van het hotel.</p>
 
 <ol>
-<li><b>Ophalen bij het hotel</b>– met de transfer naar de haven.</li>
-<li><b>Instappen en afvaren</b>– plaatsen bij de glasbodem of boven op het dek.</li>
-<li><b>Tocht over het rif</b>– koralen en vissen door de ramen in de romp.</li>
-<li><b>Snorkelstop</b>– wie wil, gaat twintig minuten het water in.</li>
-<li><b>Terugtocht</b>– terug naar de haven en het hotel.</li>
+<li><b>Ophalen bij het hotel</b> – met de transfer naar de haven.</li>
+<li><b>Instappen en afvaren</b> – plaatsen bij de glasbodem of boven op het dek.</li>
+<li><b>Tocht over het rif</b> – koralen en vissen door de ramen in de romp.</li>
+<li><b>Snorkelstop</b> – wie wil, gaat twintig minuten het water in.</li>
+<li><b>Terugtocht</b> – terug naar de haven en het hotel.</li>
 </ol>
 
 </div>
@@ -612,11 +612,11 @@ function trAnfrage(f){
 <h2>Wat is inbegrepen?</h2>
 
 <ul class="clean">
-<li>Hoteltransfer heen en terug</li>
-<li>Tocht met de glasbodem boot</li>
-<li>Water aan boord</li>
-<li>Zwemvesten</li>
-<li>Snorkelgids tijdens de tocht</li>
+<li> Hoteltransfer heen en terug</li>
+<li> Tocht met de glasbodem boot</li>
+<li> Water aan boord</li>
+<li> Zwemvesten</li>
+<li> Snorkelgids tijdens de tocht</li>
 </ul>
 
 <h3 style="margin-top:22px;">Niet inbegrepen</h3>
@@ -641,7 +641,9 @@ function trAnfrage(f){
 
 <h2>Prijs</h2>
 
-<div class="price-box">Prijs vanaf<span>20 €</span>per persoon</div>
+<div class="price-box">
+Prijs vanaf <span>20 €</span> per persoon
+</div>
 
 <p style="margin-top:16px;">De tocht kost vanaf 20 € per persoon, inclusief transfer, boottocht, water, zwemvesten en gids. Je betaalt pas ter plaatse.</p>
 <p>Kinderen betalen minder. Laat bij het boeken de leeftijd weten, dan bevestigen we de prijs.</p>
@@ -668,7 +670,11 @@ function trAnfrage(f){
 <picture><source srcset="/images/glasbodenboot-hurghada/glasbodenboot-hurghada-fenster-gaeste-720.webp 720w, /images/glasbodenboot-hurghada/glasbodenboot-hurghada-fenster-gaeste.webp 1200w" type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img srcset="/images/glasbodenboot-hurghada/glasbodenboot-hurghada-fenster-gaeste-720.webp 720w, /images/glasbodenboot-hurghada/glasbodenboot-hurghada-fenster-gaeste.webp 1200w" sizes="(max-width: 700px) 340px, 480px" src="/images/glasbodenboot-hurghada/glasbodenboot-hurghada-fenster-gaeste.webp" width="675" height="900" loading="lazy" decoding="async" alt="Gasten aan boord van de glasbodem boot onder het zonnescherm"></picture>
 <figcaption>Aan boord: gasten onder het zonnescherm, het rif ligt onder de boot.</figcaption>
 </figure>
-</div>Voor deze tocht hebben we geen eigen foto van de boot. De foto hierboven toont de aanlegsteiger in Hurghada. Zodra we eigen opnamen hebben, vullen we de galerij aan.</div>
+</div>
+
+Voor deze tocht hebben we geen eigen foto van de boot. De foto hierboven toont de aanlegsteiger in Hurghada. Zodra we eigen opnamen hebben, vullen we de galerij aan.
+
+</div>
 
 <div class="card">
 <h2>Meenemen</h2>
@@ -733,7 +739,7 @@ function trAnfrage(f){
 ========================= -->
 
 <a
- href="https://wa.me/201281758065?text=Hallo%2C%20ik%20ben%20geinteresseerd%20in%20de%20tour%20%22Glasbodem%20boot%20Hurghada%202027%22."
+ href="https://wa.me/201281758065?text=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20die%20Tour%20%22Glasbodenboot%20Hurghada%20%E2%80%93%20das%20Riff%2C%20ohne%20nass%20zu%20werden%22."
  class="whatsapp-button"
  target="_blank"
  rel="noopener noreferrer"
@@ -749,7 +755,7 @@ function trAnfrage(f){
 </a>
 
 
-<div class="wrap"><div class="card" id="related"><h2>Categorie</h2><p>Deze tocht hoort bij <a href="/nl/alle-excursies.html">Boottochten & eilanden</a>. Daar staan alle tochten van dit soort met prijs en duur. Ook:alle watersporttochten.</p><h2>Dit past er ook bij</h2><ul><li>Katamaran El Gouna – zeilen, snorkelen, eten aan boord</li><li>Submarine Hurghada – onderzeeërtocht en Magawish Island</li></ul></div></div>
+<div class="wrap"><div class="card" id="related"><h2>Categorie</h2><p>Deze tocht hoort bij <a href="/nl/alle-excursies.html">Boottochten & eilanden</a>. Daar staan alle tochten van dit soort met prijs en duur. Ook: alle watersporttochten.</p><h2>Dit past er ook bij</h2><ul><li>Katamaran El Gouna – zeilen, snorkelen, eten aan boord</li><li>Submarine Hurghada – onderzeeërtocht en Magawish Island</li></ul></div></div>
 </main>
 <footer class="tr-footer">
 <p>Sheraton Street, Hurghada&nbsp;· Toeristenlicentie nr. 2466</p>
