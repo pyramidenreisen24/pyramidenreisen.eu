@@ -1,0 +1,37 @@
+#!/usr/bin/env python3
+"""Vertaalt de teksten in het kaartblok (aria-label en de data-map JSON) per taal."""
+import re, sys, html, json
+
+NAMEN = {
+ "hu": {
+  "Karte der Route": "Az útvonal térképe",
+  "Hotelabholung in Hurghada": "Átvétel a szállodától Hurghadában",
+  "Marina Hurghada": "Hurghada marina",
+  "Ablegen mit dem Speedboot": "Indulás a speedboattal",
+  "Dolphin House, Shaab El Erg": "Dolphin House, Shaab El Erg",
+  "Riffgebiet nördlich von Hurghada": "Zátonyterület Hurghadától északra",
+ },
+}
+
+def run(path, lang):
+    m = NAMEN.get(lang)
+    if not m: print("  !! geen woordenlijst voor", lang); return
+    t = open(path, encoding='utf-8').read(); o = t
+    for a, b in m.items():
+        t = t.replace('aria-label="%s"' % a, 'aria-label="%s"' % b)
+    def fix(mm):
+        d = json.loads(html.unescape(mm.group(1)))
+        rest = []
+        for s in d.get("stops", []):
+            for k in ("name", "note"):
+                if k in s:
+                    if s[k] in m: s[k] = m[s[k]]
+                    else: rest.append(s[k])
+        return 'data-map="%s"' % html.escape(json.dumps(d, ensure_ascii=False), quote=True)
+    t = re.sub(r'data-map="([^"]+)"', fix, t)
+    if t != o: open(path, 'w', encoding='utf-8').write(t)
+    offen = [x for x in re.findall(r'"name": "([^"]+)"', t) if x not in m.values()]
+    print("  kaart vertaald:", t != o, "| onvertaald:", offen[:5])
+
+if __name__ == '__main__':
+    run(sys.argv[1], sys.argv[2])
