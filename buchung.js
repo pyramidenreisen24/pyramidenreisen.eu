@@ -516,7 +516,7 @@
         var leiste = document.querySelector('.tr-bar');
         if (leiste) { leiste.style.display = 'none'; }
         var waKnoepfe = document.querySelectorAll('.whatsapp-button');
-        for (var wk = 0; wk < waKnoepfe.length; wk++) { waKnoepfe[wk].style.setProperty('display', 'none', 'important'); }
+        for (var wk = 0; wk < waKnoepfe.length; wk++) { waKnoepfe[wk].dataset.trAus = '1'; waKnoepfe[wk].style.setProperty('display', 'none', 'important'); }
         if (box.scrollIntoView) box.scrollIntoView({ block: 'nearest' });
         return box;
       }
@@ -551,7 +551,7 @@
       var leiste = document.querySelector('.tr-bar');
       if (leiste) { leiste.style.display = 'none'; }
       var waKnoepfe = document.querySelectorAll('.whatsapp-button');
-      for (var wk = 0; wk < waKnoepfe.length; wk++) { waKnoepfe[wk].style.setProperty('display', 'none', 'important'); }
+      for (var wk = 0; wk < waKnoepfe.length; wk++) { waKnoepfe[wk].dataset.trAus = '1'; waKnoepfe[wk].style.setProperty('display', 'none', 'important'); }
       if (box.scrollIntoView) box.scrollIntoView({ block: 'nearest' });
       return box;
     }
