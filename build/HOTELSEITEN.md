@@ -45,3 +45,26 @@ Kein Push aus der Sandbox. Pro Charge ein Bundle und ein Patch:
 `git bundle create <datei> <basis>..HEAD` und `git format-patch -1 HEAD`.
 Der Patch wird in einer Arbeitskopie der Basis mit `git am` geprueft, danach muss
 der Baum identisch sein.
+
+## Abgleich vor jeder Charge (Stand 29.12.2026)
+
+`build/hotels-offen.json` ist jetzt nach dem Abgleich mit `hotels/*.html` aufgeteilt:
+`offen`, `gebaut` (Seite existiert, bei anderem Namen mit `seite`), `pruefen` (mit
+`grund`), `ausgeschlossen` (mit `grund`). Nur `offen` bauen.
+
+Bekannte Doppelungen: "The Three Corners Rihanna Resort" = `three-corners-rihana-resort-el-gouna`,
+"Jungle Aqua Park Resort" = `pickalbatros-jungle-aqua-park-neverland-hurghada`,
+"JAZ Elite Asteria" = `jaz-asteria-sahl-hasheesh`, "Iberotel Casa Del Mar" = `jaz-casa-del-mar-resort`,
+"Sentido Mamlouk Palace" = `sunrise-mamlouk-palace-resort`, "Hawaii Le Jardin" = `sunrise-azalea-aqua-park-resort`,
+"Steigenberger Makadi Golf" = `steigenberger-makadi`, "Seagull Beach Club" = `seagull-beach-resort-hurghada`,
+"Arabia Azur" = `arabella-azur-resort` (Schreibfehler in OpenStreetMap, 210 m Abstand).
+
+## Regeln, die dazugekommen sind
+
+- Namen: gegen die offizielle Hotelseite pruefen. Kein Beleg, keine Seite: `pruefen` mit Grund.
+- Touren: nur was in diesem Gebiet abholt. Gebietsfremde Titel (z.B. "Pferde reiten Hurghada"
+  auf einer Safaga-Seite) werden entfernt, solange mindestens vier eigene Touren bleiben;
+  sonst bleibt die Gebietsliste stehen, weil diese Touren laut ihrer eigenen Seite dort abholen.
+- Hub-H1 ohne Zahl ("die Haeuser, die wir geprueft haben"), Hub-Datum auf den Tag des Laufs.
+- Unter den Fakten steht der Hinweis, dass Fahrzeit und Strecke die berechnete Route
+  von der New Marina Hurghada sind.
