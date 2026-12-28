@@ -528,7 +528,7 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <li>Deutschsprachige Betreuung</li>
 </ul>
 <form class="tr-form" id="buchung" style="scroll-margin-top:96px" data-preis="750" data-einheit="person" data-tour="Drei Tage Assuan und Luxor ab Marsa Alam ab 750 €">
-<label>Datum<input type="date" name="datum" required></label>
+<label>Datum<input type="date" name="datum" required><span class="date-hint">tt.mm.jjjj</span></label>
 <div class="br-zwei">
 <label>Erwachsene<input type="number" name="erwachsene" min="1" max="20" value="2" required></label>
 <label>Kinder<input type="number" name="kinder" min="0" max="10" value="0"></label>
@@ -576,7 +576,6 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 .booking-request label{display:flex;flex-direction:column;font-size:13px;color:#33566f;gap:3px}
 .booking-request input,.booking-request select,.booking-request textarea{padding:9px 10px;border:1px solid #cddced;border-radius:8px;font:inherit;font-size:15px;background:#fff;color:#12324f;width:100%;box-sizing:border-box}
 .booking-request textarea{resize:vertical;min-height:56px}
-.booking-request .date-hint{display:none}
 .booking-request label[hidden]{display:none}
 .booking-request .preis-live{margin:2px 0 0;font-weight:600;font-size:14px;color:#0b3a5a}
 .booking-request button{margin-top:2px;padding:13px 18px;border:0;border-radius:10px;background:#25D366;color:#fff;font-weight:bold;font-size:16px;cursor:pointer}
