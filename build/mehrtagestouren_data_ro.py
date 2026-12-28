@@ -84,7 +84,7 @@ RO["r7-wueste"] = dict(
  incl=["5 nopți hotel la Cairo cu mic dejun", "1 noapte tabără în Deșertul Alb cu pensiune completă", "Vehicule 4x4 și șoferi în deșert", "Bilete de intrare conform programului"] + INCL_BASIS,
  excl=EXCL_BASIS + ["Cina la hotelurile din Cairo"],
  why="Deșertul Alb nu se poate face rezonabil într-o zi din Hurghada. Pentru câmpurile de calcar și Deșertul Negru este nevoie de cel puțin o noapte acolo. Această săptămână pune acea noapte la mijloc și include Cairo, fără a rezerva o croazieră.",
- faq=[("Cât de confortabilă este tabăra?", "Se doarme în corturi cu saltele și pături, instalațiile sanitare sunt simple și comune. Dacă preferați o unitate fixă în oază, spuneți la cerere."),
+ faq=[("Cât de confortabilă este tabăra?", "Dotarea taberei o comunicăm la cerere, ea vine cu confirmarea înainte de rezervare. Dacă preferați o unitate fixă în oază, spuneți la cerere."),
       ("Noaptea în deșert este potrivită pentru copii?", "Da, de la aproximativ șase ani. Noaptea este frig, luați haine calde."),
       ("De ce nu există croazieră pe această rută?", "Pentru că deșertul are nevoie de două zile, iar săptămâna ar deveni prea plină. Dacă vreți ambele, alegeți ruta de 10 sau 12 zile.")],
 )
@@ -464,7 +464,7 @@ RO["r3-wueste"] = dict(
  incl=["1 noapte hotel la Cairo cu mic dejun", "1 noapte tabără în Deșertul Alb cu pensiune completă", "Vehicule 4x4 și șoferi în deșert"] + INCL_BASIS,
  excl=EXCL_BASIS + ["Cina la hotelul din Cairo"],
  why="Trei zile sunt minimul pentru Deșertul Alb din Hurghada: drumul spre Cairo și mai departe la Bahariya ocupă prima zi, deșertul a doua, întoarcerea a treia.",
- faq=[("Tabăra este un cort cu paturi?", "Se doarme în corturi cu saltele și pături, instalațiile sanitare sunt simple și comune. Dacă doriți o unitate fixă, spuneți la cerere."),
+ faq=[("Tabăra este un cort cu paturi?", "Dotarea taberei o comunicăm la cerere, ea vine cu confirmarea înainte de rezervare. Dacă doriți o unitate fixă, spuneți la cerere."),
       ("Pot începe excursia la Cairo?", "Da, atunci începe la aeroport sau la hotelul din Cairo, iar prima zi de drum dispare."),
       ("Noaptea în deșert este inclusă?", "Da, cu cină și mic dejun în tabără.")],
 )

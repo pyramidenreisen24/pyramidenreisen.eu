@@ -106,6 +106,7 @@ def render(r):
     title = r["mt"]
     desc = r["desc"]
     hero = f"/images/{r['img']}"
+    has_flight = any(x.lower().startswith("inlandsfl") for x in r["incl"])
     price = price_for(r["id"])
     title = r["mt"].replace(f"{r['price']} €", f"{eur(price)} €")
     desc = r["desc"].replace(f"{r['price']} €", f"{eur(price)} €")
@@ -163,10 +164,15 @@ def render(r):
     intro = "".join(f"<p>{html.escape(p)}</p>" for p in r["intro"])
 
     form = FORM.replace('data-preis="155"', f'data-preis="{price}"')
+    if has_flight:
+        form = form.replace('<li>Zahlung vor Ort, keine Vorauszahlung</li>', '<li>Flugticket im Voraus, Rest vor Ort</li>')
     form = re.sub(r'data-tour="[^"]*"', f'data-tour="{html.escape(r["h1"])}"', form)
     form = re.sub(r'<p class="br-preis"><span class="br-ab">ab</span><strong>\d+ €</strong>',
                   f'<p class="br-preis"><span class="br-ab">ab</span><strong>{eur(price)} €</strong>', form)
 
+    zahlung = ("Für die Inlandsflüge zahlen Sie das Flugticket im Voraus, den Rest vor Ort. Kostenlose Stornierung bis 48 Stunden vor der Abholung, danach nach der Staffel unter <a href=\"/stornierung.html\">Stornierung und Rücktritt</a>."
+               if has_flight else
+               "Bezahlt wird erst vor Ort, keine Vorauszahlung. Kostenlose Stornierung bis 48 Stunden vor der Abholung, danach nach der Staffel unter <a href=\"/stornierung.html\">Stornierung und Rücktritt</a>.")
     main = f"""<main class="tour container">
 <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Startseite</a></li><li><a href="/mehrtagestouren-hurghada.html">Mehrtägige Routen</a></li><li aria-current="page">{html.escape(r["h1"].split(":")[0])}</li></ol></nav>
 <h1>{html.escape(r["h1"])}</h1>
@@ -175,7 +181,7 @@ def render(r):
 <picture><source srcset="{hero}-480.webp 480w, {hero}-720.webp 720w, {hero}-960.webp 960w, {hero}.webp 1200w" type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img srcset="{hero}-480.webp 480w, {hero}-720.webp 720w, {hero}-960.webp 960w, {hero}.webp 1200w" sizes="(max-width: 700px) 340px, 480px" src="{hero}.webp" width="760" height="219" alt="{html.escape(r["hero_alt"])}" loading="lazy"></picture>
 <p class="price-note"><b>Abholung:</b> am Hotel in Hurghada, El Gouna, Makadi Bay, Sahl Hasheesh, Soma Bay und Safaga. Im Preis enthalten, mit Rücktransfer zum Hotel.</p>
 <div class="facts">{facts}</div>
-<p class="price-note"><b>Kinder:</b> Preis auf Anfrage, er hängt vom Alter und von den Flügen ab.<br><b>Familie und Gruppe:</b> Sonderpreis, sagen Sie uns bei der Anfrage die Personenzahl.</p>
+<p class="price-note"><b>Kinder:</b> Preis auf Anfrage, Bestätigung vor der Buchung.<br><b>Familie und Gruppe:</b> Sonderpreis, sagen Sie uns bei der Anfrage die Personenzahl.</p>
 <p class="price-link"><a href="#buchung">Preis berechnen</a></p>
 <div class="cta-box"><p class="tr-trust-lead">Deutschsprachige Betreuung, Zahlung vor Ort, keine Anzahlung.</p>
 <a class="cta-wa" href="{wa(r["h1"])}" target="_blank" rel="noopener noreferrer"><img class="btn-wa-ico" src="/icons/whatsapp-btn.svg" alt="" width="18" height="18">Unverbindlich anfragen</a>
@@ -203,14 +209,14 @@ def render(r):
 <div class="card">
 <h2>Preis</h2>
 <p style="font-size:1.5rem;font-weight:700;color:#0b3a5a;margin:6px 0 10px">ab {eur(price)} € pro Person</p>
-<p>{r["ndays"]} Tage, {r["nights"]} Nächte. Der Preis gilt pro Person im Doppelzimmer. Für Einzelzimmer, Familien und Gruppen nennen wir den Preis in der Bestätigung. Die Abholung am Hotel ist im Preis enthalten, auch in El Gouna, Makadi Bay, Sahl Hasheesh, Soma Bay und Safaga.</p>
-<p>Bezahlt wird erst vor Ort, keine Vorauszahlung. Kostenlose Stornierung bis 48 Stunden vor der Abholung, danach nach der Staffel unter <a href="/stornierung.html">Stornierung und Rücktritt</a>.</p>
+<p>{r["ndays"]} Tage, {r["nights"]} Nächte. Der Preis gilt pro Person im Doppelzimmer. Für Einzelzimmer, Familien und Gruppen nennen wir den Preis auf Anfrage, mit Bestätigung vor der Buchung. Die Abholung am Hotel ist im Preis enthalten, auch in El Gouna, Makadi Bay, Sahl Hasheesh, Soma Bay und Safaga.</p>
+<p>{zahlung}</p>
 </div>
 
 <div class="card">
 <h2>Gut zu wissen</h2>
 <h3>Hotels</h3>
-<p>Übernachtet wird in Hotels der Mittelklasse mit Frühstück, auf dem Nil in einer Doppelkabine mit Vollpension. Kategorie und Name des jeweiligen Hauses stehen in der Bestätigung, weil sie vom Termin abhängen.</p>
+<p>Übernachtet wird in Hotels mit Frühstück, auf dem Nil in einer Doppelkabine mit Vollpension. Kategorie und Name des jeweiligen Hauses nennen wir auf Anfrage, sie kommen mit der Bestätigung vor der Buchung.</p>
 <h3>Flüge</h3>
 <p>Inlandsflüge sind dort im Preis, wo sie im Ablauf stehen. Internationale Flüge nach Ägypten buchen Sie selbst; wir nennen auf Wunsch passende Verbindungen.</p>
 <h3>Reiseleitung</h3>
@@ -303,7 +309,7 @@ def hub():
 <div class="card hero">
 <p class="price-note"><b>Abholung:</b> am Hotel in Hurghada, El Gouna, Makadi Bay, Sahl Hasheesh, Soma Bay und Safaga, im Preis enthalten.</p>
 <div class="facts">{facts}</div>
-<p class="price-note">Alle Routen sind privat, also nur mit Ihrer Gruppe und eigenem Fahrzeug. Bezahlt wird erst vor Ort.</p>
+<p class="price-note">Alle Routen sind privat, also nur mit Ihrer Gruppe und eigenem Fahrzeug. Bezahlt wird vor Ort; bei Routen mit Inlandsflug zahlen Sie das Flugticket im Voraus.</p>
 <div class="cta-box"><p class="tr-trust-lead">Deutschsprachige Betreuung, Zahlung vor Ort, keine Anzahlung.</p><a class="cta-wa" href="{wa("mehrtägige Touren ab Hurghada")}" target="_blank" rel="noopener noreferrer"><img class="btn-wa-ico" src="/icons/whatsapp-btn.svg" alt="" width="18" height="18">Unverbindlich anfragen</a></div>
 </div>
 <div class="card">

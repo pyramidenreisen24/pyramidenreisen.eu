@@ -64,6 +64,7 @@ def render(rid):
     mt = e['mt'].replace(f"{r['price']} €", f"{eur(price)} €")
     desc = e['desc'].replace(f"{r['price']} €", f"{eur(price)} €")
     hero = f"/images/{r['img']}"
+    has_flight = any(x.lower().startswith("domestic flight") for x in e["incl"])
     ro_link = f'<link rel="alternate" hreflang="ro" href="https://pyramidenreisen.eu/ro/{RO_SLUGS[rid]}.html">\n' if rid in RO_SLUGS else ""
     head = f"""<!DOCTYPE html>
 <html lang="en">
@@ -102,6 +103,8 @@ def render(rid):
     faq = "\n".join(f"<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>" for q, a in e["faq"])
     intro = "".join(f"<p>{html.escape(p)}</p>" for p in e["intro"])
     form = FORM.replace('data-preis="270"', f'data-preis="{price}"')
+    if has_flight:
+        form = form.replace('<li>Payment on site, no prepayment</li>', '<li>Flight ticket in advance, the rest on site</li>')
     form = re.sub(r'data-tour="[^"]*"', f'data-tour="{html.escape(e["h1"])}"', form)
     form = form.replace('data-kind="135"', '')
     form = re.sub(r'<p class="br-kind">[^<]*</p>', '', form)
@@ -117,12 +120,15 @@ def render(rid):
         xs.append(f'<a class="xsell-card" href="/en/{EN[o["id"]]["slug"]}.html">' + PIC.format(i=o["img"], a=html.escape(EN[o["id"]]["hero_alt"])) +
                   f'<div class="xsell-b"><h3>{html.escape(EN[o["id"]]["h1"])}</h3><p class="xsell-price">from {eur(price_for(o["id"]))} € per person · {o["ndays"]} days</p></div></a>')
     xs.append(f'<a class="xsell-card" href="/en/{HUB["slug"]}.html"><div class="xsell-b"><h3>All multi-day routes from Hurghada</h3><p class="xsell-price">fourteen routes from 3 to 16 days</p></div></a>')
+    zahlung = ("For the domestic flights you pay the flight ticket in advance, the rest on site. Free cancellation up to 48 hours before pickup, after that according to the scale in our <a href=\"/en/cancellation.html\">cancellation policy</a>."
+               if has_flight else
+               "Payment is on site, no prepayment. Free cancellation up to 48 hours before pickup, after that according to the scale in our <a href=\"/en/cancellation.html\">cancellation policy</a>.")
     main = f"""<main class="tour container">
 <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/en/">Home</a></li><li><a href="/en/{HUB['slug']}.html">Multi-day tours</a></li><li aria-current="page">{html.escape(e['h1'].split(':')[0])}</li></ol></nav>
 <h1>{html.escape(e['h1'])}</h1>
 <div class="card hero">
 <picture><source srcset="{hero}-480.webp 480w, {hero}-720.webp 720w, {hero}-960.webp 960w, {hero}.webp 1200w" type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img srcset="{hero}-480.webp 480w, {hero}-720.webp 720w, {hero}-960.webp 960w, {hero}.webp 1200w" sizes="(max-width: 700px) 340px, 480px" src="{hero}.webp" width="760" height="219" alt="{html.escape(e['hero_alt'])}" loading="lazy"></picture>
-<p class="price-note"><b>Pickup:</b> at your hotel in Hurghada, El Gouna, Makadi Bay, Sahl Hasheesh, Soma Bay and Safaga. Included in the price, with return transfer.<br><b>Children:</b> price on request, it depends on age and on the flights.<br><b>Families and groups:</b> we quote a group price, tell us the number of travellers with the request.</p>
+<p class="price-note"><b>Pickup:</b> at your hotel in Hurghada, El Gouna, Makadi Bay, Sahl Hasheesh, Soma Bay and Safaga. Included in the price, with return transfer.<br><b>Children:</b> price on request, confirmation before booking.<br><b>Families and groups:</b> we quote a group price, tell us the number of travellers with the request.</p>
 <div class="facts">{facts}</div>
 <p class="price-link"><a href="#buchung">Calculate the price</a></p>
 <div class="cta-box"><p class="tr-trust-lead">English-speaking support, payment on site, no prepayment.</p>
@@ -148,13 +154,13 @@ def render(rid):
 <div class="card">
 <h2>Price</h2>
 <p style="font-size:1.5rem;font-weight:700;color:#0b3a5a;margin:6px 0 10px">from {eur(price)} € per person</p>
-<p>{r['ndays']} days, {r['nights']} nights. The price is per person in a double room. For single rooms, families and groups we quote in the confirmation. Hotel pickup is included, also in El Gouna, Makadi Bay, Sahl Hasheesh, Soma Bay and Safaga.</p>
-<p>Payment is on site, no prepayment. Free cancellation up to 48 hours before pickup, after that according to the scale in our <a href="/en/cancellation.html">cancellation policy</a>.</p>
+<p>{r['ndays']} days, {r['nights']} nights. The price is per person in a double room. For single rooms, families and groups we quote on request, with confirmation before booking. Hotel pickup is included, also in El Gouna, Makadi Bay, Sahl Hasheesh, Soma Bay and Safaga.</p>
+<p>{zahlung}</p>
 </div>
 <div class="card">
 <h2>Good to know</h2>
 <h3>Hotels</h3>
-<p>You stay in mid-range hotels with breakfast, and in a double cabin with full board on the Nile. Category and name of each hotel appear in the confirmation because they depend on the dates.</p>
+<p>You stay in hotels with breakfast, and in a double cabin with full board on the Nile. We name category and name of each hotel on request; they come with the confirmation before booking.</p>
 <h3>Flights</h3>
 <p>Domestic flights are included where the itinerary lists them. International flights to Egypt you book yourself; we name suitable connections on request.</p>
 <h3>Guiding</h3>
@@ -224,7 +230,7 @@ def hub():
 <div class="card hero">
 <p class="price-note"><b>Pickup:</b> at your hotel in Hurghada, El Gouna, Makadi Bay, Sahl Hasheesh, Soma Bay and Safaga, included in the price.</p>
 <div class="facts"><div class="fact"><b>14 routes</b>3 to 16 days</div><div class="fact"><b>from 390 €</b>per person</div><div class="fact"><b>Private</b>your own group</div><div class="fact"><b>No prepayment</b>payment on site</div></div>
-<p class="price-note">Every route is private, so only your group and your own vehicle. Payment is on site.</p>
+<p class="price-note">Every route is private, so only your group and your own vehicle. Payment is on site; on routes with domestic flights you pay the flight ticket in advance.</p>
 <div class="cta-box"><p class="tr-trust-lead">English-speaking support, payment on site, no prepayment.</p><a class="cta-wa" href="{wa('multi-day tours from Hurghada')}" target="_blank" rel="noopener noreferrer"><img class="btn-wa-ico" src="/icons/whatsapp-btn.svg" alt="" width="18" height="18">Ask without obligation</a></div>
 </div>
 <div class="card"><h2>Which route suits how many days?</h2><p>{html.escape(HUB['why'])}</p><p>Every route can be adjusted in length and order. Tell us dates, number of travellers and hotel with the request, and you get the itinerary and the price for your group.</p></div>

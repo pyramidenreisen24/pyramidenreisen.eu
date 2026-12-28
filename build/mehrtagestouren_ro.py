@@ -61,6 +61,7 @@ def render(rid):
     de_url = f"https://pyramidenreisen.eu/{DE_SLUGS[rid]}.html"
     en_url = f"https://pyramidenreisen.eu/en/{EN_TXT[rid]['slug']}.html"
     hero = f"/images/{r['img']}"
+    has_flight = any(x.lower().startswith("zbor") for x in e["incl"])
     head = f"""<!DOCTYPE html>
 <html lang="ro">
 <head>
@@ -99,6 +100,8 @@ def render(rid):
     faq = "\n".join(f"<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>" for q, a in e["faq"])
     intro = "".join(f"<p>{html.escape(p)}</p>" for p in e["intro"])
     form = FORM.replace('data-preis="147"', f'data-preis="{price}"')
+    if has_flight:
+        form = form.replace('<li>Plata la fața locului, fără avans</li>', '<li>Biletul de avion în avans, restul la fața locului</li>')
     form = re.sub(r'data-tour="[^"]*"', f'data-tour="{html.escape(e["h1"])}"', form)
     form = re.sub(r'<p class="br-preis"><span class="br-ab">de la</span><strong>\d+ €</strong>',
                   f'<p class="br-preis"><span class="br-ab">de la</span><strong>{eur(price)} €</strong>', form)
@@ -112,12 +115,15 @@ def render(rid):
         xs.append(f'<a class="xsell-card" href="/ro/{RO[o["id"]]["slug"]}.html">' + PIC.format(i=o["img"], a=html.escape(RO[o["id"]]["hero_alt"])) +
                   f'<div class="xsell-b"><h3>{html.escape(RO[o["id"]]["h1"])}</h3><p class="xsell-price">de la {eur(price_for(o["id"], "ro"))} € de persoană · {o["ndays"]} zile</p></div></a>')
     xs.append(f'<a class="xsell-card" href="/ro/{HUB["slug"]}.html"><div class="xsell-b"><h3>Toate rutele de mai multe zile din Hurghada</h3><p class="xsell-price">paisprezece rute de la 3 la 16 zile</p></div></a>')
+    zahlung = ("Pentru zborurile interne plătiți biletul de avion în avans, restul la fața locului. Anulare gratuită până la 48 de ore înainte de preluare, apoi conform treptelor de la <a href=\"/stornierung.html\">Anulare și retragere</a>."
+               if has_flight else
+               "Plata se face la fața locului, fără avans. Anulare gratuită până la 48 de ore înainte de preluare, apoi conform treptelor de la <a href=\"/stornierung.html\">Anulare și retragere</a>.")
     main = f"""<main class="tour container">
 <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/ro/">Acasă</a></li><li><a href="/ro/{HUB['slug']}.html">Excursii de mai multe zile</a></li><li aria-current="page">{html.escape(e['h1'].split(':')[0])}</li></ol></nav>
 <h1>{html.escape(e['h1'])}</h1>
 <div class="card hero">
 <picture><source srcset="{hero}-480.webp 480w, {hero}-720.webp 720w, {hero}-960.webp 960w, {hero}.webp 1200w" type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img srcset="{hero}-480.webp 480w, {hero}-720.webp 720w, {hero}-960.webp 960w, {hero}.webp 1200w" sizes="(max-width: 700px) 340px, 480px" src="{hero}.webp" width="760" height="219" alt="{html.escape(e['hero_alt'])}" loading="lazy"></picture>
-<p class="price-note"><b>Preluare:</b> de la hotel în Hurghada, El Gouna, Makadi Bay, Sahl Hasheesh, Soma Bay și Safaga. Inclus în preț, cu transfer înapoi.<br><b>Copii:</b> preț la cerere, depinde de vârstă și de zboruri.<br><b>Familie și grup:</b> calculăm un preț de grup, spuneți-ne numărul de persoane la cerere.</p>
+<p class="price-note"><b>Preluare:</b> de la hotel în Hurghada, El Gouna, Makadi Bay, Sahl Hasheesh, Soma Bay și Safaga. Inclus în preț, cu transfer înapoi.<br><b>Copii:</b> preț la cerere, confirmare înainte de rezervare.<br><b>Familie și grup:</b> calculăm un preț de grup, spuneți-ne numărul de persoane la cerere.</p>
 <div class="facts">{facts}</div>
 <p class="price-link"><a href="#buchung">Calculează prețul</a></p>
 <div class="cta-box"><p class="tr-trust-lead">Asistență în limba română, plata la fața locului, fără avans.</p>
@@ -143,13 +149,13 @@ def render(rid):
 <div class="card">
 <h2>Preț</h2>
 <p style="font-size:1.5rem;font-weight:700;color:#0b3a5a;margin:6px 0 10px">de la {eur(price)} € de persoană</p>
-<p>{r['ndays']} zile, {r['nights']} nopți. Prețul este pe persoană în cameră dublă. Pentru cameră single, familii și grupuri comunicăm prețul în confirmare. Preluarea de la hotel este inclusă, și în El Gouna, Makadi Bay, Sahl Hasheesh, Soma Bay și Safaga.</p>
-<p>Plata se face la fața locului, fără avans. Anulare gratuită până la 48 de ore înainte de preluare, apoi conform treptelor de la <a href="/stornierung.html">Anulare și retragere</a>.</p>
+<p>{r['ndays']} zile, {r['nights']} nopți. Prețul este pe persoană în cameră dublă. Pentru cameră single, familii și grupuri comunicăm prețul la cerere, cu confirmare înainte de rezervare. Preluarea de la hotel este inclusă, și în El Gouna, Makadi Bay, Sahl Hasheesh, Soma Bay și Safaga.</p>
+<p>{zahlung}</p>
 </div>
 <div class="card">
 <h2>Bine de știut</h2>
 <h3>Hoteluri</h3>
-<p>Se dorme în hoteluri de categoria medie cu mic dejun, iar pe Nil într-o cabină dublă cu pensiune completă. Categoria și numele fiecărui hotel apar în confirmare, pentru că depind de date.</p>
+<p>Se dorme în hoteluri cu mic dejun, iar pe Nil într-o cabină dublă cu pensiune completă. Categoria și numele fiecărui hotel le comunicăm la cerere, cu confirmare înainte de rezervare.</p>
 <h3>Zboruri</h3>
 <p>Zborurile interne sunt incluse acolo unde apar în program. Zborurile internaționale spre Egipt le rezervați dumneavoastră; la cerere vă propunem conexiuni potrivite.</p>
 <h3>Ghidaj</h3>
@@ -219,7 +225,7 @@ def hub():
 <div class="card hero">
 <p class="price-note"><b>Preluare:</b> de la hotel în Hurghada, El Gouna, Makadi Bay, Sahl Hasheesh, Soma Bay și Safaga, inclus în preț.</p>
 <div class="facts"><div class="fact"><b>14 rute</b>de la 3 la 16 zile</div><div class="fact"><b>de la {eur(price_for('r3-wueste','ro'))} €</b>de persoană</div><div class="fact"><b>Privat</b>grupul dumneavoastră</div><div class="fact"><b>Fără avans</b>plata la fața locului</div></div>
-<p class="price-note">Toate rutele sunt private, doar cu grupul dumneavoastră și vehicul propriu. Plata se face la fața locului.</p>
+<p class="price-note">Toate rutele sunt private, doar cu grupul dumneavoastră și vehicul propriu. Plata se face la fața locului; la rutele cu zbor intern plătiți biletul de avion în avans.</p>
 <div class="cta-box"><p class="tr-trust-lead">Asistență în limba română, plata la fața locului, fără avans.</p><a class="cta-wa" href="{wa('excursii de mai multe zile din Hurghada')}" target="_blank" rel="noopener noreferrer"><img class="btn-wa-ico" src="/icons/whatsapp-btn.svg" alt="" width="18" height="18">Întreabă fără obligație</a></div>
 </div>
 <div class="card"><h2>Care rută se potrivește la câte zile?</h2><p>{html.escape(HUB['why'])}</p><p>Fiecare rută poate fi ajustată ca durată și ordine. Spuneți-ne la cerere data, numărul de persoane și hotelul, iar dumneavoastră primiți programul și prețul pentru grupul dumneavoastră.</p></div>

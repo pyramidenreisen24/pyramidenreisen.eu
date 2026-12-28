@@ -84,7 +84,7 @@ EN["r7-wueste"] = dict(
  incl=["5 nights hotel in Cairo with breakfast", "1 night camp in the White Desert with full board", "Four-wheel drives and drivers in the desert", "Entry tickets as per itinerary"] + INCL_BASIS,
  excl=EXCL_BASIS + ["Dinner in the hotels in Cairo"],
  why="The White Desert cannot sensibly be done as a day trip from Hurghada. Seeing the chalk fields and the Black Desert needs at least one night there. This week puts that night in the middle and takes Cairo in as well, without booking a cruise.",
- faq=[("How comfortable is the camp?", "You sleep in tents with mattresses and blankets, the sanitary facilities are simple and shared. If you prefer a fixed lodge in the oasis, tell us with the request."),
+ faq=[("How comfortable is the camp?", "We name the camp equipment on request; it comes with the confirmation before booking. If you prefer a fixed lodge in the oasis, tell us with the request."),
       ("Is the desert night suitable for children?", "Yes, from about six years. It gets cold at night, so bring warm clothes."),
       ("Why no Nile cruise on this route?", "Because the desert needs two days and the week would otherwise be too full. If you want both, take the 10 or 12 day route.")],
 )
@@ -464,7 +464,7 @@ EN["r3-wueste"] = dict(
  incl=["1 night hotel in Cairo with breakfast", "1 night camp in the White Desert with full board", "Four-wheel drives and drivers in the desert"] + INCL_BASIS,
  excl=EXCL_BASIS + ["Dinner in the hotel in Cairo"],
  why="Three days is the minimum for the White Desert from Hurghada: the drive to Cairo and on to Bahariya takes the first day, the desert the second, the return the third.",
- faq=[("Is the camp a tent with beds?", "You sleep in tents with mattresses and blankets, the sanitary facilities are simple and shared. If you want a fixed lodge, tell us with the request."),
+ faq=[("Is the camp a tent with beds?", "We name the camp equipment on request; it comes with the confirmation before booking. If you want a fixed lodge, tell us with the request."),
       ("Can I start the trip in Cairo?", "Yes, then it begins at the airport or your hotel in Cairo and the first driving day falls away."),
       ("Is the desert night included?", "Yes, with dinner and breakfast in the camp.")],
 )
