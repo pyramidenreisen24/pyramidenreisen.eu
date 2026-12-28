@@ -145,11 +145,12 @@ def page(h, lang):
         meta = f'Abholung &amp; Touren &middot; Stand {STAND}'
         intro = (f'{name} liegt in {area["label_de"]}. Diese Seite sagt, welche Touren dort abholen, wie lange die Fahrt '
                  f'zum Bootsanleger dauert und wie die Abholung läuft.')
-        facts = [('Gebiet', area['label_de']),
-                 ('Fahrt zum Boot', f'etwa {minute} Minuten'),
-                 ('Straßenroute', f'{km} km zur New Marina Hurghada'),
-                 ('Abholung', 'am Hoteltor, im Preis enthalten'),
-                 ('Bezahlung', 'vor Ort nach dem Ausflug')]
+        facts = [('Gebiet', area['label_de'])]
+        if minute:
+            facts += [('Fahrt zum Boot', f'etwa {minute} Minute' + ('' if minute == 1 else 'n')),
+                      ('Straßenroute', f'{km} km zur New Marina Hurghada')]
+        facts += [('Abholung', 'am Hoteltor, im Preis enthalten'),
+                  ('Bezahlung', 'vor Ort nach dem Ausflug')]
         h2t = f'Welche Touren am {name} abholen'
         lead = (f'Diese Touren fahren in {area["label_de"]} und holen am Hotel ab. Der Preis auf der jeweiligen Seite ist '
                 f'der Endpreis pro Person mit Transfer.')
@@ -163,8 +164,10 @@ def page(h, lang):
                   'Kostenlose Stornierung bis 48 Stunden vorher.',
                   'Deutschsprachige Betreuung.',
                   'Bei Wüsten- und Kulturtouren liegt der Treffpunkt nicht am Bootsanleger. Die Abholzeit am Hotel stimmen wir trotzdem am Vortag ab.']
-        faq = [(f'Wird man am {name} abgeholt?', f'Ja, am Hoteltor. Die Abholzeit bestätigen wir am Vortag per WhatsApp.'),
-               ('Wie lange dauert die Fahrt zum Boot?', f'Etwa {minute} Minuten über die Straße, rund {km} km bis zur New Marina Hurghada.'),
+        faq = [(f'Wird man am {name} abgeholt?', f'Ja, am Hoteltor. Die Abholzeit bestätigen wir am Vortag per WhatsApp.')]
+        if minute:
+            faq.append(('Wie lange dauert die Fahrt zum Boot?', f'Etwa {minute} Minute' + ('' if minute == 1 else 'n') + f' über die Straße, rund {km} km bis zur New Marina Hurghada.'))
+        faq += [
                ('Was kostet der Transfer?', 'Nichts extra. Der Transfer ist im Preis der Tour enthalten.'),
                ('Muss ich im Voraus bezahlen?', 'Nein. Bezahlt wird vor Ort nach dem Ausflug.')]
         h2f, h2r = 'Häufige Fragen', 'Weiterlesen'
@@ -183,11 +186,12 @@ def page(h, lang):
         meta = f'Pickup &amp; tours &middot; as of {STAND_EN}'
         intro = (f'{name} is in {area["label_en"]}. This page shows which tours pick up there, how long the drive to the '
                  f'boat jetty takes, and how pickup works.')
-        facts = [('Area', area['label_en']),
-                 ('Drive to the boat', f'about {minute} minutes'),
-                 ('Road route', f'{km} km to New Marina Hurghada'),
-                 ('Pickup', 'at the hotel gate, included'),
-                 ('Payment', 'on site after the trip')]
+        facts = [('Area', area['label_en'])]
+        if minute:
+            facts += [('Drive to the boat', f'about {minute} minute' + ('' if minute == 1 else 's')),
+                      ('Road route', f'{km} km to New Marina Hurghada')]
+        facts += [('Pickup', 'at the hotel gate, included'),
+                  ('Payment', 'on site after the trip')]
         h2t = f'Which tours pick up at {name}'
         lead = (f'These tours run in {area["label_en"]} and pick up at the hotel. The price on each page is the final '
                 f'price per person including transfer.')
@@ -201,8 +205,10 @@ def page(h, lang):
                   'Free cancellation up to 48 hours before.',
                   'German-speaking support.',
                   'Desert and culture tours do not start at the boat jetty. We still agree the pickup time at the hotel the day before.']
-        faq = [(f'Do you pick up at {name}?', 'Yes, at the hotel gate. We confirm the pickup time the day before on WhatsApp.'),
-               ('How long is the drive to the boat?', f'About {minute} minutes by road, around {km} km to New Marina Hurghada.'),
+        faq = [(f'Do you pick up at {name}?', 'Yes, at the hotel gate. We confirm the pickup time the day before on WhatsApp.')]
+        if minute:
+            faq.append(('How long is the drive to the boat?', f'About {minute} minute' + ('' if minute == 1 else 's') + f' by road, around {km} km to New Marina Hurghada.'))
+        faq += [
                ('Does the transfer cost extra?', 'No. The transfer is included in the tour price.'),
                ('Do I have to pay in advance?', 'No. You pay on site after the trip.')]
         h2f, h2r = 'Frequently asked questions', 'Read next'
