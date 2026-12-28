@@ -874,7 +874,7 @@ input[type=date],input[type=text],input[type=email],input[type=tel],select,texta
 
 <script src="/buchung.js?v=20261228b" defer></script>
 
-<div class="tr-bar" data-tr-base-bottom="0"><span class="tr-bar-p">de la 200 € de persoană</span><a
+<div class="tr-bar" data-tr-base-bottom="0"><span class="tr-bar-p">De la 200 € de persoană</span><a
  href="https://wa.me/201281758065?text=Bun%C4%83%2C+m%C4%83+intereseaz%C4%83+zborul+cu+balonul+peste+Luxor+la+r%C4%83s%C4%83rit."
  class="whatsapp-button tr-bar-wa"
  target="_blank"
@@ -899,6 +899,13 @@ input[type=date],input[type=text],input[type=email],input[type=tel],select,texta
 body:not(:has(.tr-bar)):has(.whatsapp-button){padding-bottom:84px}
 </style>
 }
+</style>
+<style>
+.breadcrumbs{ font-size:13px; color:#5a7a8c; padding:14px 0 0; }
+.breadcrumbs ol{ list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:6px; }
+.breadcrumbs li+li::before{ content:"›"; margin-right:6px; color:#9db4c2; }
+.breadcrumbs a{ color:#0f5c86; text-decoration:none }
+.breadcrumbs a:hover{ text-decoration:underline }
 </style>
 </body>
 </html>
