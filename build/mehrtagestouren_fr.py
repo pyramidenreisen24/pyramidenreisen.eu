@@ -114,10 +114,16 @@ def render(rid):
 {''.join(LINKS)}
 </head>"""
     ro_bar = f'<a href="/ro/{RO_SLUGS[rid]}.html" hreflang="ro" lang="ro">RO</a>' if rid in RO_SLUGS else ""
-    en_bar = f'<a href="/en/{EN_SLUGS[rid]}.html" hreflang="en" lang="en">EN</a>' if rid in EN_SLUGS else ""
+    en_bar = f'<a href="/en/{EN_SLUGS[rid]}.html" hreflang="en" lang="en">EN</a>' if rid in EN_SLUGS else '<a href="/en/" hreflang="en" lang="en">EN</a>'
+    ro_bar = f'<a href="/ro/{RO_SLUGS[rid]}.html" hreflang="ro" lang="ro">RO</a>' if rid in RO_SLUGS else '<a href="/ro/" hreflang="ro" lang="ro">RO</a>'
     langbar = ('<nav class="tr-langbar" aria-label="Langue"><div class="tr-langbar-in">'
-               f'<a href="/{DE_SLUGS[rid]}.html" hreflang="de" lang="de">DE</a>{en_bar}{ro_bar}'
+               f'<a href="/{DE_SLUGS[rid]}.html" hreflang="de" lang="de">DE</a>{en_bar}'
                f'<a href="/fr/{slug}.html" hreflang="fr" lang="fr" aria-current="true">FR</a>'
+               '<a href="/hu/" hreflang="hu" lang="hu">HU</a>'
+               '<a href="/nl/" hreflang="nl" lang="nl">NL</a>'
+               '<a href="/pl/" hreflang="pl" lang="pl">PL</a>'
+               f'{ro_bar}'
+               '<a href="/sv/" hreflang="sv" lang="sv">SV</a>'
                '</div></nav>')
     chrome = re.sub(r'<nav class="tr-langbar".*?</nav>', langbar, CHROME_TOP, flags=re.S)
     facts = "".join(f'<div class="fact"><b>{html.escape(b)}</b>{html.escape(s)}</div>' for b, s in e["facts"])
@@ -250,8 +256,13 @@ def hub():
     langbar = ('<nav class="tr-langbar" aria-label="Langue"><div class="tr-langbar-in">'
                '<a href="/mehrtagestouren-hurghada.html" hreflang="de" lang="de">DE</a>'
                '<a href="/en/multi-day-tours-hurghada.html" hreflang="en" lang="en">EN</a>'
+               f'<a href="/fr/{HUB["slug"]}.html" hreflang="fr" lang="fr" aria-current="true">FR</a>'
+               '<a href="/hu/" hreflang="hu" lang="hu">HU</a>'
+               '<a href="/nl/" hreflang="nl" lang="nl">NL</a>'
+               '<a href="/pl/" hreflang="pl" lang="pl">PL</a>'
                '<a href="/ro/excursii-mai-multe-zile-hurghada.html" hreflang="ro" lang="ro">RO</a>'
-               f'<a href="/fr/{HUB["slug"]}.html" hreflang="fr" lang="fr" aria-current="true">FR</a></div></nav>')
+               '<a href="/sv/" hreflang="sv" lang="sv">SV</a>'
+               '</div></nav>')
     chrome = re.sub(r'<nav class="tr-langbar".*?</nav>', langbar, CHROME_TOP, flags=re.S)
     main = f"""<main class="tour container">
 <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/fr/">Accueil</a></li><li><a href="/fr/excursions-hurghada.html">Excursions depuis Hurghada</a></li><li aria-current="page">Circuits de plusieurs jours</li></ol></nav>
