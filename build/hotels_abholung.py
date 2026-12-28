@@ -63,7 +63,8 @@ def label_of(path):
         a, b = t.split(':', 1)
         if len(a.split()) >= 2: t = a
     t = re.sub(r'\s*(ab\s*)?\d+([.,]\d+)?\s*€.*$', '', t)
-    t = re.sub(r'[:\s]+$', '', t).strip()
+    t = re.sub(r'[,\s]+(from|ab|von)\s*$', '', t, flags=re.I)
+    t = re.sub(r'[:,\s]+$', '', t).strip()
     return t or h1(path)
 
 def short_title(t):
@@ -91,11 +92,21 @@ def tours_for(area):
                     'en_url': en_url, 'en_title': short_title(en_t) if en_t else short_title(de_t)})
     for slug in TOUR_ORDER:
         if slug in have: add(slug)
-        if len(out) >= 10: return out
-    for slug in orte[area]['touren']:
-        if slug in TOUR_ORDER: continue
-        add(slug)
-        if len(out) >= 8: return out
+        if len(out) >= 10: break
+    else:
+        for slug in orte[area]['touren']:
+            if slug in TOUR_ORDER: continue
+            add(slug)
+            if len(out) >= 8: break
+    # Touren mit dem Gebiet im Namen zuerst
+    a = area.lower()
+    out.sort(key=lambda t: 0 if a in t['de_title'].lower() else 1)
+    # Gebietsfremde Titel raus, solange mindestens vier eigene Touren bleiben
+    if area != 'Hurghada':
+        andere = [x.lower() for x in AREAS if x != area]
+        eigen = [t for t in out if not any(x in t['de_title'].lower() or x in t['en_title'].lower() for x in andere)]
+        if len(eigen) >= 4:
+            out = eigen
     return out
 
 def shell(lang):
@@ -144,7 +155,9 @@ def page(h, lang):
         h1t = f'Ausflüge ab {name}'
         meta = f'Abholung &amp; Touren &middot; Stand {STAND}'
         intro = (f'{name} liegt in {area["label_de"]}. Diese Seite sagt, welche Touren dort abholen, wie lange die Fahrt '
-                 f'zum Bootsanleger dauert und wie die Abholung läuft.')
+                 f'zum Bootsanleger dauert und wie die Abholung läuft.') if minute else (
+                f'{name} liegt in {area["label_de"]}. Diese Seite sagt, welche Touren dort abholen und wie die Abholung '
+                f'läuft. Die Abholung am Hoteltor bestätigen wir per WhatsApp und nennen die Zeit vor der Tour.')
         facts = [('Gebiet', area['label_de'])]
         if minute:
             facts += [('Fahrt zum Boot', f'etwa {minute} Minute' + ('' if minute == 1 else 'n')),
@@ -185,7 +198,9 @@ def page(h, lang):
         h1t = f'Tours from {name}'
         meta = f'Pickup &amp; tours &middot; as of {STAND_EN}'
         intro = (f'{name} is in {area["label_en"]}. This page shows which tours pick up there, how long the drive to the '
-                 f'boat jetty takes, and how pickup works.')
+                 f'boat jetty takes, and how pickup works.') if minute else (
+                f'{name} is in {area["label_en"]}. This page shows which tours pick up there and how pickup works. '
+                f'We confirm pickup at the hotel gate on WhatsApp and name the time before the tour.')
         facts = [('Area', area['label_en'])]
         if minute:
             facts += [('Drive to the boat', f'about {minute} minute' + ('' if minute == 1 else 's')),
@@ -255,6 +270,11 @@ def page(h, lang):
 </script>
 """
 
+    route_note = ''
+    if minute:
+        route_note = ('<p class="small">Fahrzeit und Strecke sind die berechnete Straßenroute von der New Marina Hurghada '
+                      'zum Hotel, auf volle Minuten gerundet.</p>') if lang == 'de' else ('<p class="small">Drive time and '
+                      'distance are the calculated road route from New Marina Hurghada to the hotel, rounded to full minutes.</p>')
     facts_html = ''.join(f'<div class="fact"><b>{html.escape(k)}</b>{html.escape(v)}</div>' for k, v in facts)
     tours_html = '\n'.join(f'<li><a href="{u}">{html.escape(t)}</a></li>' for u, t in tours_l)
     steps_html = '\n'.join(f'<li>{html.escape(s)}</li>' for s in steps)
@@ -279,6 +299,7 @@ def page(h, lang):
 
 <div class="card">
 <div class="facts">{facts_html}</div>
+{route_note}
 </div>
 
 <div class="card">
