@@ -4,39 +4,12 @@
  "hinweis": "Offene Liste nach Abgleich mit hotels/*.html. gebaut = Seite existiert, doppelt = Seite existiert unter anderem Namen.",
  "offen": [
   {
-   "name": "Ali Pasha El Gouna",
-   "area": "El Gouna",
-   "lat": 27.4064948,
-   "lon": 33.67393,
-   "min": 35,
-   "km": 37.9,
-   "status": "offen"
-  },
-  {
-   "name": "Captain’s Inn",
-   "area": "El Gouna",
-   "lat": 27.4085394,
-   "lon": 33.6738714,
-   "min": 36,
-   "km": 38.1,
-   "status": "offen"
-  },
-  {
    "name": "Panorama",
    "area": "El Gouna",
    "lat": 27.3945493,
    "lon": 33.6798909,
    "min": 34,
    "km": 37.2,
-   "status": "offen"
-  },
-  {
-   "name": "Turtle's Inn",
-   "area": "El Gouna",
-   "lat": 27.4079968,
-   "lon": 33.6739688,
-   "min": 36,
-   "km": 38.1,
    "status": "offen"
   },
   {
@@ -49,33 +22,6 @@
    "status": "offen"
   },
   {
-   "name": "Alf Leila Wa Leila",
-   "area": "Hurghada",
-   "lat": 27.0920683,
-   "lon": 33.8236234,
-   "min": 17,
-   "km": 18.7,
-   "status": "offen"
-  },
-  {
-   "name": "Alhambra",
-   "area": "Hurghada",
-   "lat": 27.1675313,
-   "lon": 33.8221024,
-   "min": 10,
-   "km": 9.8,
-   "status": "offen"
-  },
-  {
-   "name": "Ananea Hurghada",
-   "area": "Hurghada",
-   "lat": 27.2577102,
-   "lon": 33.8323733,
-   "min": 8,
-   "km": 5.2,
-   "status": "offen"
-  },
-  {
    "name": "Aqua Fun",
    "area": "Hurghada",
    "lat": 27.2141106,
@@ -85,102 +31,12 @@
    "status": "offen"
   },
   {
-   "name": "Arabia Azur",
-   "area": "Hurghada",
-   "lat": 27.242131,
-   "lon": 33.8461112,
-   "min": 4,
-   "km": 2.4,
-   "status": "offen"
-  },
-  {
-   "name": "Bellagio",
-   "area": "Hurghada",
-   "lat": 27.3079725,
-   "lon": 33.720523,
-   "min": 17,
-   "km": 16.1,
-   "status": "offen"
-  },
-  {
-   "name": "Biba Hotel",
-   "area": "Hurghada",
-   "lat": 27.2186677,
-   "lon": 33.8377804,
-   "min": 3,
-   "km": 1.0,
-   "status": "offen"
-  },
-  {
-   "name": "Canary Hotel Hurghada",
-   "area": "Hurghada",
-   "lat": 27.2489122,
-   "lon": 33.8275078,
-   "min": 5,
-   "km": 3.7,
-   "status": "offen"
-  },
-  {
-   "name": "Casablanca Beach",
-   "area": "Hurghada",
-   "lat": 27.2736867,
-   "lon": 33.7843348,
-   "min": 10,
-   "km": 8.6,
-   "status": "offen"
-  },
-  {
-   "name": "Casablanca Resort",
-   "area": "Hurghada",
-   "lat": 27.3020363,
-   "lon": 33.746599,
-   "min": 16,
-   "km": 14.1,
-   "status": "offen"
-  },
-  {
-   "name": "Casablanca star",
-   "area": "Hurghada",
-   "lat": 27.2918717,
-   "lon": 33.7565848,
-   "min": 14,
-   "km": 12.1,
-   "status": "offen"
-  },
-  {
    "name": "Desert Inn",
    "area": "Hurghada",
    "lat": 27.1711233,
    "lon": 33.8225077,
    "min": 10,
    "km": 10.2,
-   "status": "offen"
-  },
-  {
-   "name": "Desert Pearl",
-   "area": "Hurghada",
-   "lat": 27.1902187,
-   "lon": 33.8271042,
-   "min": 9,
-   "km": 8.0,
-   "status": "offen"
-  },
-  {
-   "name": "Eiffel Hotel",
-   "area": "Hurghada",
-   "lat": 27.2213257,
-   "lon": 33.8409202,
-   "min": 2,
-   "km": 0.7,
-   "status": "offen"
-  },
-  {
-   "name": "El Arusa Hotel",
-   "area": "Hurghada",
-   "lat": 27.2583322,
-   "lon": 33.8219566,
-   "min": 8,
-   "km": 6.1,
    "status": "offen"
   },
   {
@@ -202,15 +58,6 @@
    "status": "offen"
   },
   {
-   "name": "Elite Sea Sky Resort",
-   "area": "Hurghada",
-   "lat": 27.1150029,
-   "lon": 33.8259816,
-   "min": 16,
-   "km": 16.6,
-   "status": "offen"
-  },
-  {
    "name": "Fun&Sun Family",
    "area": "Hurghada",
    "lat": 27.3079124,
@@ -220,30 +67,12 @@
    "status": "offen"
   },
   {
-   "name": "Golden Rose Hotel",
-   "area": "Hurghada",
-   "lat": 27.2208427,
-   "lon": 33.8401963,
-   "min": 2,
-   "km": 0.7,
-   "status": "offen"
-  },
-  {
    "name": "Golf Hotel",
    "area": "Hurghada",
    "lat": 27.2218105,
    "lon": 33.8374311,
    "min": 2,
    "km": 0.6,
-   "status": "offen"
-  },
-  {
-   "name": "Grand Blue Saint Maria Aqua Park",
-   "area": "Hurghada",
-   "lat": 27.1506144,
-   "lon": 33.8275704,
-   "min": 13,
-   "km": 11.9,
    "status": "offen"
   },
   {
@@ -265,24 +94,6 @@
    "status": "offen"
   },
   {
-   "name": "Hawaii Le Jardin Aqua Park",
-   "area": "Hurghada",
-   "lat": 27.3048772,
-   "lon": 33.7273514,
-   "min": 16,
-   "km": 15.3,
-   "status": "offen"
-  },
-  {
-   "name": "Horus Hotel",
-   "area": "Hurghada",
-   "lat": 27.259543,
-   "lon": 33.8207209,
-   "min": 7,
-   "km": 5.7,
-   "status": "offen"
-  },
-  {
    "name": "Hotel Cindrella",
    "area": "Hurghada",
    "lat": 27.2587141,
@@ -292,57 +103,12 @@
    "status": "offen"
   },
   {
-   "name": "Hotel Luxor",
-   "area": "Hurghada",
-   "lat": 27.2584338,
-   "lon": 33.8191453,
-   "min": 7,
-   "km": 5.4,
-   "status": "offen"
-  },
-  {
-   "name": "Hun summer",
-   "area": "Hurghada",
-   "lat": 27.2129598,
-   "lon": 33.841863,
-   "min": 4,
-   "km": 1.8,
-   "status": "offen"
-  },
-  {
-   "name": "Hurghada Dreams Hotel",
-   "area": "Hurghada",
-   "lat": 27.2507335,
-   "lon": 33.8360899,
-   "min": 6,
-   "km": 4.0,
-   "status": "offen"
-  },
-  {
    "name": "Hurghada porto view",
    "area": "Hurghada",
    "lat": 27.1846675,
    "lon": 33.8300076,
    "min": 10,
    "km": 8.4,
-   "status": "offen"
-  },
-  {
-   "name": "Iberotel Casa Del Mar Resort",
-   "area": "Hurghada",
-   "lat": 27.1573897,
-   "lon": 33.8244477,
-   "min": 12,
-   "km": 11.1,
-   "status": "offen"
-  },
-  {
-   "name": "King Tut Hotel",
-   "area": "Hurghada",
-   "lat": 27.2538703,
-   "lon": 33.8349098,
-   "min": 6,
-   "km": 4.1,
    "status": "offen"
   },
   {
@@ -364,15 +130,6 @@
    "status": "offen"
   },
   {
-   "name": "Lamera hotel",
-   "area": "Hurghada",
-   "lat": 27.2227042,
-   "lon": 33.8372674,
-   "min": 2,
-   "km": 0.5,
-   "status": "offen"
-  },
-  {
    "name": "Lavanda beach resort",
    "area": "Hurghada",
    "lat": 27.3089742,
@@ -391,66 +148,12 @@
    "status": "offen"
   },
   {
-   "name": "Marlin Inn",
-   "area": "Hurghada",
-   "lat": 27.1917979,
-   "lon": 33.8356908,
-   "min": 10,
-   "km": 4.6,
-   "status": "offen"
-  },
-  {
-   "name": "Mercure",
-   "area": "Hurghada",
-   "lat": 27.1309573,
-   "lon": 33.8275825,
-   "min": 15,
-   "km": 14.7,
-   "status": "offen"
-  },
-  {
-   "name": "Minamark",
-   "area": "Hurghada",
-   "lat": 27.2179717,
-   "lon": 33.8386943,
-   "min": 5,
-   "km": 2.1,
-   "status": "offen"
-  },
-  {
-   "name": "Nefertity vilage",
-   "area": "Hurghada",
-   "lat": 27.2713789,
-   "lon": 33.7880404,
-   "min": 10,
-   "km": 8.2,
-   "status": "offen"
-  },
-  {
    "name": "Neverland City",
    "area": "Hurghada",
    "lat": 27.0887692,
    "lon": 33.8228481,
    "min": 18,
    "km": 18.6,
-   "status": "offen"
-  },
-  {
-   "name": "New Ramoza Hotel",
-   "area": "Hurghada",
-   "lat": 27.2106587,
-   "lon": 33.8421271,
-   "min": 7,
-   "km": 3.0,
-   "status": "offen"
-  },
-  {
-   "name": "Palma House Hotel",
-   "area": "Hurghada",
-   "lat": 27.1962873,
-   "lon": 33.8430527,
-   "min": 9,
-   "km": 4.5,
    "status": "offen"
   },
   {
@@ -463,30 +166,12 @@
    "status": "offen"
   },
   {
-   "name": "Paradiana Lagune Village Hotel",
-   "area": "Hurghada",
-   "lat": 27.2113112,
-   "lon": 33.843728,
-   "min": 5,
-   "km": 2.1,
-   "status": "offen"
-  },
-  {
    "name": "Reemyvera Resort",
    "area": "Hurghada",
    "lat": 27.0933689,
    "lon": 33.8439022,
    "min": 22,
    "km": 19.5,
-   "status": "offen"
-  },
-  {
-   "name": "Regina Resort",
-   "area": "Hurghada",
-   "lat": 27.219816,
-   "lon": 33.8396254,
-   "min": 2,
-   "km": 0.7,
    "status": "offen"
   },
   {
@@ -499,75 +184,12 @@
    "status": "offen"
   },
   {
-   "name": "Roma Hotel managed by DEXON Hotel",
-   "area": "Hurghada",
-   "lat": 27.2124994,
-   "lon": 33.8421197,
-   "min": 4,
-   "km": 1.8,
-   "status": "offen"
-  },
-  {
-   "name": "Royal City Hotel",
-   "area": "Hurghada",
-   "lat": 27.2214659,
-   "lon": 33.8392731,
-   "min": 2,
-   "km": 0.6,
-   "status": "offen"
-  },
-  {
-   "name": "Saphire Hotel",
-   "area": "Hurghada",
-   "lat": 27.0924073,
-   "lon": 33.8358616,
-   "min": 18,
-   "km": 18.3,
-   "status": "offen"
-  },
-  {
-   "name": "Sea Horse Hotel",
-   "area": "Hurghada",
-   "lat": 27.25992,
-   "lon": 33.8127839,
-   "min": 7,
-   "km": 5.7,
-   "status": "offen"
-  },
-  {
-   "name": "Selena Bay beach resort",
-   "area": "Hurghada",
-   "lat": 27.3173674,
-   "lon": 33.7105756,
-   "min": 19,
-   "km": 17.8,
-   "status": "offen"
-  },
-  {
-   "name": "Sentido Mamlouk Palace",
-   "area": "Hurghada",
-   "lat": 27.101119,
-   "lon": 33.8295118,
-   "min": 18,
-   "km": 18.0,
-   "status": "offen"
-  },
-  {
    "name": "Snafer Hotel",
    "area": "Hurghada",
    "lat": 27.2600467,
    "lon": 33.8195947,
    "min": 7,
    "km": 5.6,
-   "status": "offen"
-  },
-  {
-   "name": "Sphinx Resort",
-   "area": "Hurghada",
-   "lat": 27.2544603,
-   "lon": 33.8347048,
-   "min": 9,
-   "km": 5.2,
    "status": "offen"
   },
   {
@@ -580,111 +202,12 @@
    "status": "offen"
   },
   {
-   "name": "Sun & Sea Hotel",
-   "area": "Hurghada",
-   "lat": 27.2089967,
-   "lon": 33.8447448,
-   "min": 5,
-   "km": 2.3,
-   "status": "offen"
-  },
-  {
-   "name": "Sunny Days El Palacio Resort & Spa",
-   "area": "Hurghada",
-   "lat": 27.2467428,
-   "lon": 33.8464459,
-   "min": 6,
-   "km": 3.0,
-   "status": "offen"
-  },
-  {
-   "name": "Tabia Hotel",
-   "area": "Hurghada",
-   "lat": 27.2111703,
-   "lon": 33.8418871,
-   "min": 4,
-   "km": 1.9,
-   "status": "offen"
-  },
-  {
-   "name": "The Bay Hotel Hurghada Marina",
-   "area": "Hurghada",
-   "lat": 27.2238077,
-   "lon": 33.8404684,
-   "min": 0,
-   "km": 0.0,
-   "status": "offen"
-  },
-  {
-   "name": "The View",
-   "area": "Hurghada",
-   "lat": 27.204655,
-   "lon": 33.8485752,
-   "min": 6,
-   "km": 2.9,
-   "status": "offen"
-  },
-  {
-   "name": "Tiba Hotel",
-   "area": "Hurghada",
-   "lat": 27.2005448,
-   "lon": 33.841108,
-   "min": 7,
-   "km": 3.3,
-   "status": "offen"
-  },
-  {
-   "name": "Tiba Rose",
-   "area": "Hurghada",
-   "lat": 27.2584625,
-   "lon": 33.8266455,
-   "min": 7,
-   "km": 5.2,
-   "status": "offen"
-  },
-  {
-   "name": "Titanic Beach Hotel Spa and Aquapark",
-   "area": "Hurghada",
-   "lat": 27.0901443,
-   "lon": 33.8501301,
-   "min": 22,
-   "km": 20.4,
-   "status": "offen"
-  },
-  {
    "name": "Toppaz Golden 5 Hotel",
    "area": "Hurghada",
    "lat": 27.0909793,
    "lon": 33.8377198,
    "min": 19,
    "km": 18.6,
-   "status": "offen"
-  },
-  {
-   "name": "Triton Empire Hotel",
-   "area": "Hurghada",
-   "lat": 27.2616017,
-   "lon": 33.8205945,
-   "min": 8,
-   "km": 6.1,
-   "status": "offen"
-  },
-  {
-   "name": "Triton Inn Hotel",
-   "area": "Hurghada",
-   "lat": 27.2583063,
-   "lon": 33.8181756,
-   "min": 7,
-   "km": 5.5,
-   "status": "offen"
-  },
-  {
-   "name": "Zahbia Beach Resort",
-   "area": "Hurghada",
-   "lat": 27.244015,
-   "lon": 33.8421115,
-   "min": 5,
-   "km": 3.8,
    "status": "offen"
   },
   {
@@ -706,15 +229,6 @@
    "status": "offen"
   },
   {
-   "name": "Makadi waterworld",
-   "area": "Makadi Bay",
-   "lat": 26.9866488,
-   "lon": 33.9006597,
-   "min": 38,
-   "km": 37.5,
-   "status": "offen"
-  },
-  {
    "name": "Serenity Alma Heights",
    "area": "Makadi Bay",
    "lat": 26.9698575,
@@ -724,30 +238,12 @@
    "status": "offen"
   },
   {
-   "name": "Xanadu Club Makadi Bay",
-   "area": "Makadi Bay",
-   "lat": 26.9954006,
-   "lon": 33.8922692,
-   "min": 35,
-   "km": 35.7,
-   "status": "offen"
-  },
-  {
    "name": "Ali Baba",
    "area": "Safaga",
    "lat": 26.7919405,
    "lon": 33.9318471,
    "min": 41,
    "km": 54.7,
-   "status": "offen"
-  },
-  {
-   "name": "Amarina Abu Soma Resort & Aquapark",
-   "area": "Safaga",
-   "lat": 26.7973303,
-   "lon": 33.9413024,
-   "min": 42,
-   "km": 54.5,
    "status": "offen"
   },
   {
@@ -832,24 +328,6 @@
    "status": "offen"
   },
   {
-   "name": "Gravity Sahl Hasheesh",
-   "area": "Sahl Hasheesh",
-   "lat": 27.0190282,
-   "lon": 33.8923942,
-   "min": 37,
-   "km": 37.4,
-   "status": "offen"
-  },
-  {
-   "name": "JAZ Elite Asteria",
-   "area": "Sahl Hasheesh",
-   "lat": 27.0157089,
-   "lon": 33.8958666,
-   "min": 37,
-   "km": 37.1,
-   "status": "offen"
-  },
-  {
    "name": "Palm Beach Piazza",
    "area": "Sahl Hasheesh",
    "lat": 27.0476957,
@@ -874,24 +352,6 @@
    "lon": 33.8930275,
    "min": 32,
    "km": 29.6,
-   "status": "offen"
-  },
-  {
-   "name": "Kempinski Soma Bay",
-   "area": "Soma Bay",
-   "lat": 26.8473632,
-   "lon": 33.9877521,
-   "min": 47,
-   "km": 57.8,
-   "status": "offen"
-  },
-  {
-   "name": "Robinson Club Soma Bay",
-   "area": "Soma Bay",
-   "lat": 26.8474252,
-   "lon": 33.9904789,
-   "min": 47,
-   "km": 57.7,
    "status": "offen"
   }
  ],
@@ -1148,6 +608,478 @@
    "status": "gebaut",
    "seite": "al-mas-palace-hurghada",
    "aehnlichkeit": 0.88
+  },
+  {
+   "name": "Ali Pasha El Gouna",
+   "area": "El Gouna",
+   "lat": 27.4064948,
+   "lon": 33.67393,
+   "min": 35,
+   "km": 37.9,
+   "status": "gebaut",
+   "seite": "ali-pasha-hotel-el-gouna",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Captain’s Inn",
+   "area": "El Gouna",
+   "lat": 27.4085394,
+   "lon": 33.6738714,
+   "min": 36,
+   "km": 38.1,
+   "status": "gebaut",
+   "seite": "captains-inn-el-gouna",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Turtle's Inn",
+   "area": "El Gouna",
+   "lat": 27.4079968,
+   "lon": 33.6739688,
+   "min": 36,
+   "km": 38.1,
+   "status": "gebaut",
+   "seite": "turtles-inn-el-gouna",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Alf Leila Wa Leila",
+   "area": "Hurghada",
+   "lat": 27.0920683,
+   "lon": 33.8236234,
+   "min": 17,
+   "km": 18.7,
+   "status": "gebaut",
+   "seite": "pickalbatros-alf-leila-wa-leila",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Ananea Hurghada",
+   "area": "Hurghada",
+   "lat": 27.2577102,
+   "lon": 33.8323733,
+   "min": 8,
+   "km": 5.2,
+   "status": "gebaut",
+   "seite": "ananea-hurghada",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Arabia Azur",
+   "area": "Hurghada",
+   "lat": 27.242131,
+   "lon": 33.8461112,
+   "min": 4,
+   "km": 2.4,
+   "status": "gebaut",
+   "seite": "arabella-azur-resort",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Bellagio",
+   "area": "Hurghada",
+   "lat": 27.3079725,
+   "lon": 33.720523,
+   "min": 17,
+   "km": 16.1,
+   "status": "gebaut",
+   "seite": "bellagio-beach-resort-spa",
+   "aehnlichkeit": 1,
+   "offiziell": "Bellagio Beach Resort & Spa"
+  },
+  {
+   "name": "Biba Hotel",
+   "area": "Hurghada",
+   "lat": 27.2186677,
+   "lon": 33.8377804,
+   "min": 3,
+   "km": 1.0,
+   "status": "gebaut",
+   "seite": "biba-hotel",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Canary Hotel Hurghada",
+   "area": "Hurghada",
+   "lat": 27.2489122,
+   "lon": 33.8275078,
+   "min": 5,
+   "km": 3.7,
+   "status": "gebaut",
+   "seite": "canary-hotel-hurghada",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Eiffel Hotel",
+   "area": "Hurghada",
+   "lat": 27.2213257,
+   "lon": 33.8409202,
+   "min": 2,
+   "km": 0.7,
+   "status": "gebaut",
+   "seite": "eiffel-hotel",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "El Arusa Hotel",
+   "area": "Hurghada",
+   "lat": 27.2583322,
+   "lon": 33.8219566,
+   "min": 8,
+   "km": 6.1,
+   "status": "gebaut",
+   "seite": "el-arosa-boutique-hotel",
+   "aehnlichkeit": 1,
+   "offiziell": "El Arosa Boutique Hotel"
+  },
+  {
+   "name": "Elite Sea Sky Resort",
+   "area": "Hurghada",
+   "lat": 27.1150029,
+   "lon": 33.8259816,
+   "min": 16,
+   "km": 16.6,
+   "status": "gebaut",
+   "seite": "elite-sea-sky-beach-resort",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Golden Rose Hotel",
+   "area": "Hurghada",
+   "lat": 27.2208427,
+   "lon": 33.8401963,
+   "min": 2,
+   "km": 0.7,
+   "status": "gebaut",
+   "seite": "golden-rose-hotel",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Grand Blue Saint Maria Aqua Park",
+   "area": "Hurghada",
+   "lat": 27.1506144,
+   "lon": 33.8275704,
+   "min": 13,
+   "km": 11.9,
+   "status": "gebaut",
+   "seite": "grand-blue-saint-maria-hotel-aquapark",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Hawaii Le Jardin Aqua Park",
+   "area": "Hurghada",
+   "lat": 27.3048772,
+   "lon": 33.7273514,
+   "min": 16,
+   "km": 15.3,
+   "status": "gebaut",
+   "seite": "sunrise-azalea-aqua-park-resort",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Hotel Luxor",
+   "area": "Hurghada",
+   "lat": 27.2584338,
+   "lon": 33.8191453,
+   "min": 7,
+   "km": 5.4,
+   "status": "gebaut",
+   "seite": "hotel-luxor",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Hun summer",
+   "area": "Hurghada",
+   "lat": 27.2129598,
+   "lon": 33.841863,
+   "min": 4,
+   "km": 1.8,
+   "status": "gebaut",
+   "seite": "hun-summer-resort",
+   "aehnlichkeit": 1,
+   "offiziell": "Hun Summer Resort"
+  },
+  {
+   "name": "Hurghada Dreams Hotel",
+   "area": "Hurghada",
+   "lat": 27.2507335,
+   "lon": 33.8360899,
+   "min": 6,
+   "km": 4.0,
+   "status": "gebaut",
+   "seite": "hurghada-dreams",
+   "aehnlichkeit": 1,
+   "offiziell": "Hurghada Dreams"
+  },
+  {
+   "name": "Iberotel Casa Del Mar Resort",
+   "area": "Hurghada",
+   "lat": 27.1573897,
+   "lon": 33.8244477,
+   "min": 12,
+   "km": 11.1,
+   "status": "gebaut",
+   "seite": "jaz-casa-del-mar-resort",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "King Tut Hotel",
+   "area": "Hurghada",
+   "lat": 27.2538703,
+   "lon": 33.8349098,
+   "min": 6,
+   "km": 4.1,
+   "status": "gebaut",
+   "seite": "king-tut-aqua-park-beach-resort",
+   "aehnlichkeit": 1,
+   "offiziell": "King Tut Aqua Park Beach Resort"
+  },
+  {
+   "name": "Lamera hotel",
+   "area": "Hurghada",
+   "lat": 27.2227042,
+   "lon": 33.8372674,
+   "min": 2,
+   "km": 0.5,
+   "status": "gebaut",
+   "seite": "lamera-hotel",
+   "aehnlichkeit": 1,
+   "offiziell": "Lamera Hotel"
+  },
+  {
+   "name": "Marlin Inn",
+   "area": "Hurghada",
+   "lat": 27.1917979,
+   "lon": 33.8356908,
+   "min": 10,
+   "km": 4.6,
+   "status": "gebaut",
+   "seite": "marlin-inn-azur-resort",
+   "aehnlichkeit": 1,
+   "offiziell": "Marlin Inn Azur Resort"
+  },
+  {
+   "name": "Mercure",
+   "area": "Hurghada",
+   "lat": 27.1309573,
+   "lon": 33.8275825,
+   "min": 15,
+   "km": 14.7,
+   "status": "gebaut",
+   "seite": "mercure-hurghada",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Minamark",
+   "area": "Hurghada",
+   "lat": 27.2179717,
+   "lon": 33.8386943,
+   "min": 5,
+   "km": 2.1,
+   "status": "gebaut",
+   "seite": "minamark-beach-resort-spa",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "New Ramoza Hotel",
+   "area": "Hurghada",
+   "lat": 27.2106587,
+   "lon": 33.8421271,
+   "min": 7,
+   "km": 3.0,
+   "status": "gebaut",
+   "seite": "new-ramoza-hotel",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Regina Resort",
+   "area": "Hurghada",
+   "lat": 27.219816,
+   "lon": 33.8396254,
+   "min": 2,
+   "km": 0.7,
+   "status": "gebaut",
+   "seite": "regina-resort",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Roma Hotel managed by DEXON Hotel",
+   "area": "Hurghada",
+   "lat": 27.2124994,
+   "lon": 33.8421197,
+   "min": 4,
+   "km": 1.8,
+   "status": "gebaut",
+   "seite": "dexon-roma-hotel-aqua-park",
+   "aehnlichkeit": 1,
+   "offiziell": "Dexon Roma Hotel & Aqua Park"
+  },
+  {
+   "name": "Royal City Hotel",
+   "area": "Hurghada",
+   "lat": 27.2214659,
+   "lon": 33.8392731,
+   "min": 2,
+   "km": 0.6,
+   "status": "gebaut",
+   "seite": "royal-city-hotel",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Sea Horse Hotel",
+   "area": "Hurghada",
+   "lat": 27.25992,
+   "lon": 33.8127839,
+   "min": 7,
+   "km": 5.7,
+   "status": "gebaut",
+   "seite": "sea-horse-hotel",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Selena Bay beach resort",
+   "area": "Hurghada",
+   "lat": 27.3173674,
+   "lon": 33.7105756,
+   "min": 19,
+   "km": 17.8,
+   "status": "gebaut",
+   "seite": "selena-bay-resort",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Sentido Mamlouk Palace",
+   "area": "Hurghada",
+   "lat": 27.101119,
+   "lon": 33.8295118,
+   "min": 18,
+   "km": 18.0,
+   "status": "gebaut",
+   "seite": "sunrise-mamlouk-palace-resort",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Sun & Sea Hotel",
+   "area": "Hurghada",
+   "lat": 27.2089967,
+   "lon": 33.8447448,
+   "min": 5,
+   "km": 2.3,
+   "status": "gebaut",
+   "seite": "sun-and-sea-hotel-aquapark",
+   "aehnlichkeit": 1,
+   "offiziell": "Sun and Sea Hotel & Aqua Park"
+  },
+  {
+   "name": "Sunny Days El Palacio Resort & Spa",
+   "area": "Hurghada",
+   "lat": 27.2467428,
+   "lon": 33.8464459,
+   "min": 6,
+   "km": 3.0,
+   "status": "gebaut",
+   "seite": "sunny-days-el-palacio-resort-spa",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Tabia Hotel",
+   "area": "Hurghada",
+   "lat": 27.2111703,
+   "lon": 33.8418871,
+   "min": 4,
+   "km": 1.9,
+   "status": "gebaut",
+   "seite": "el-tabia-hotel",
+   "aehnlichkeit": 1,
+   "offiziell": "El Tabia Hotel"
+  },
+  {
+   "name": "Titanic Beach Hotel Spa and Aquapark",
+   "area": "Hurghada",
+   "lat": 27.0901443,
+   "lon": 33.8501301,
+   "min": 22,
+   "km": 20.4,
+   "status": "gebaut",
+   "seite": "titanic-beach-spa-aquapark-hurghada",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Makadi waterworld",
+   "area": "Makadi Bay",
+   "lat": 26.9866488,
+   "lon": 33.9006597,
+   "min": 38,
+   "km": 37.5,
+   "status": "gebaut",
+   "seite": "grand-waterworld-makadi",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Xanadu Club Makadi Bay",
+   "area": "Makadi Bay",
+   "lat": 26.9954006,
+   "lon": 33.8922692,
+   "min": 35,
+   "km": 35.7,
+   "status": "gebaut",
+   "seite": "xanadu-makadi-bay",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Amarina Abu Soma Resort & Aquapark",
+   "area": "Safaga",
+   "lat": 26.7973303,
+   "lon": 33.9413024,
+   "min": 42,
+   "km": 54.5,
+   "status": "gebaut",
+   "seite": "amarina-abu-soma-resort-safaga",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Gravity Sahl Hasheesh",
+   "area": "Sahl Hasheesh",
+   "lat": 27.0190282,
+   "lon": 33.8923942,
+   "min": 37,
+   "km": 37.4,
+   "status": "gebaut",
+   "seite": "gravity-hotel-aquapark-sahl-hasheesh",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "JAZ Elite Asteria",
+   "area": "Sahl Hasheesh",
+   "lat": 27.0157089,
+   "lon": 33.8958666,
+   "min": 37,
+   "km": 37.1,
+   "status": "gebaut",
+   "seite": "jaz-asteria-sahl-hasheesh",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Kempinski Soma Bay",
+   "area": "Soma Bay",
+   "lat": 26.8473632,
+   "lon": 33.9877521,
+   "min": 47,
+   "km": 57.8,
+   "status": "gebaut",
+   "seite": "kempinski-hotel-soma-bay",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Robinson Club Soma Bay",
+   "area": "Soma Bay",
+   "lat": 26.8474252,
+   "lon": 33.9904789,
+   "min": 47,
+   "km": 57.7,
+   "status": "gebaut",
+   "seite": "robinson-soma-bay",
+   "aehnlichkeit": 1
   }
  ],
  "pruefen": [
@@ -1190,6 +1122,186 @@
    "km": 36.4,
    "status": "pruefen",
    "grund": "als Grand Waterworld Makadi gebaut (Name der offiziellen Seite)"
+  },
+  {
+   "name": "Alhambra",
+   "area": "Hurghada",
+   "lat": 27.1675313,
+   "lon": 33.8221024,
+   "min": 10,
+   "km": 9.8,
+   "status": "pruefen",
+   "grund": "mehrere Wohnanlagen Alhambra, kein Hotelbetrieb belegt"
+  },
+  {
+   "name": "Casablanca Beach",
+   "area": "Hurghada",
+   "lat": 27.2736867,
+   "lon": 33.7843348,
+   "min": 10,
+   "km": 8.6,
+   "status": "pruefen",
+   "grund": "drei Varianten unter dem Namen, Betreiber nicht belegt"
+  },
+  {
+   "name": "Casablanca Resort",
+   "area": "Hurghada",
+   "lat": 27.3020363,
+   "lon": 33.746599,
+   "min": 16,
+   "km": 14.1,
+   "status": "pruefen",
+   "grund": "Buchung fuehrt es als Apartment, kein Hotelbetrieb belegt"
+  },
+  {
+   "name": "Casablanca star",
+   "area": "Hurghada",
+   "lat": 27.2918717,
+   "lon": 33.7565848,
+   "min": 14,
+   "km": 12.1,
+   "status": "pruefen",
+   "grund": "drei Varianten unter dem Namen, Betreiber nicht belegt"
+  },
+  {
+   "name": "Desert Pearl",
+   "area": "Hurghada",
+   "lat": 27.1902187,
+   "lon": 33.8271042,
+   "min": 9,
+   "km": 8.0,
+   "status": "pruefen",
+   "grund": "Buchung fuehrt es als Apartment"
+  },
+  {
+   "name": "Horus Hotel",
+   "area": "Hurghada",
+   "lat": 27.259543,
+   "lon": 33.8207209,
+   "min": 7,
+   "km": 5.7,
+   "status": "pruefen",
+   "grund": "nur Verzeichnisse, kein Buchungsportal-Beleg"
+  },
+  {
+   "name": "Nefertity vilage",
+   "area": "Hurghada",
+   "lat": 27.2713789,
+   "lon": 33.7880404,
+   "min": 10,
+   "km": 8.2,
+   "status": "pruefen",
+   "grund": "Name unklar: evtl. Nefertiti Aqua Park Beach Resort"
+  },
+  {
+   "name": "Palma House Hotel",
+   "area": "Hurghada",
+   "lat": 27.1962873,
+   "lon": 33.8430527,
+   "min": 9,
+   "km": 4.5,
+   "status": "pruefen",
+   "grund": "nur Verzeichnisse und Apartments, kein Hotelbetrieb belegt"
+  },
+  {
+   "name": "Paradiana Lagune Village Hotel",
+   "area": "Hurghada",
+   "lat": 27.2113112,
+   "lon": 33.843728,
+   "min": 5,
+   "km": 2.1,
+   "status": "pruefen",
+   "grund": "Listungen vorhanden, eine fuehrt das Haus als geschlossen"
+  },
+  {
+   "name": "Saphire Hotel",
+   "area": "Hurghada",
+   "lat": 27.0924073,
+   "lon": 33.8358616,
+   "min": 18,
+   "km": 18.3,
+   "status": "pruefen",
+   "grund": "kein Beleg gefunden"
+  },
+  {
+   "name": "Sphinx Resort",
+   "area": "Hurghada",
+   "lat": 27.2544603,
+   "lon": 33.8347048,
+   "min": 9,
+   "km": 5.2,
+   "status": "pruefen",
+   "grund": "Name unklar: evtl. gleiches Haus wie Sphinx Aqua Park Beach Resort"
+  },
+  {
+   "name": "The Bay Hotel Hurghada Marina",
+   "area": "Hurghada",
+   "lat": 27.2238077,
+   "lon": 33.8404684,
+   "min": 0,
+   "km": 0.0,
+   "status": "pruefen",
+   "grund": "Suche fuehrt nur auf AJIRA Bay / AJIRA Hurghada Marina, Name nicht belegt"
+  },
+  {
+   "name": "The View",
+   "area": "Hurghada",
+   "lat": 27.204655,
+   "lon": 33.8485752,
+   "min": 6,
+   "km": 2.9,
+   "status": "pruefen",
+   "grund": "mehrere Haeuser gleichen Namens (The View Hurghada, The View Club House), dazu eine Wohnanlage The View"
+  },
+  {
+   "name": "Tiba Hotel",
+   "area": "Hurghada",
+   "lat": 27.2005448,
+   "lon": 33.841108,
+   "min": 7,
+   "km": 3.3,
+   "status": "pruefen",
+   "grund": "Suche fuehrt auf Tiba Golden Resort, Name unklar"
+  },
+  {
+   "name": "Tiba Rose",
+   "area": "Hurghada",
+   "lat": 27.2584625,
+   "lon": 33.8266455,
+   "min": 7,
+   "km": 5.2,
+   "status": "pruefen",
+   "grund": "Buchung als Grand Blue Tiba Rose, Schreibweise unklar"
+  },
+  {
+   "name": "Triton Empire Hotel",
+   "area": "Hurghada",
+   "lat": 27.2616017,
+   "lon": 33.8205945,
+   "min": 8,
+   "km": 6.1,
+   "status": "pruefen",
+   "grund": "heute Empire Hotel Aqua Park (ex Triton Empire), Schreibweise unklar"
+  },
+  {
+   "name": "Triton Inn Hotel",
+   "area": "Hurghada",
+   "lat": 27.2583063,
+   "lon": 33.8181756,
+   "min": 7,
+   "km": 5.5,
+   "status": "pruefen",
+   "grund": "nur eine Listung, Name nicht belegt"
+  },
+  {
+   "name": "Zahbia Beach Resort",
+   "area": "Hurghada",
+   "lat": 27.244015,
+   "lon": 33.8421115,
+   "min": 5,
+   "km": 3.8,
+   "status": "pruefen",
+   "grund": "Name unklar: evtl. Zahabia Resort (Schreibweise)"
   }
  ],
  "ausgeschlossen": [

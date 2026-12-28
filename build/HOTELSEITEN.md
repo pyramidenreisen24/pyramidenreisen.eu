@@ -68,3 +68,24 @@ Bekannte Doppelungen: "The Three Corners Rihanna Resort" = `three-corners-rihana
 - Hub-H1 ohne Zahl ("die Haeuser, die wir geprueft haben"), Hub-Datum auf den Tag des Laufs.
 - Unter den Fakten steht der Hinweis, dass Fahrzeit und Strecke die berechnete Route
   von der New Marina Hurghada sind.
+
+## Charge 7b: sechs Stadthotels (29.12.2026)
+
+Sechs Haeuser, die auf main (293de8cd) noch keine Seite hatten: Lamera Hotel, Hun Summer
+Resort, Dexon Roma Hotel & Aqua Park, El Tabia Hotel, Hurghada Dreams, New Ramoza Hotel.
+Betreiberdomain bei Lamera (lamerahotel.com) und Dexon Roma (dexonhotels.com), sonst zwei
+unabhaengige Listungen: Hun Summer (redseahub, hotels1000, yandex maps), El Tabia
+(HostelsClub, a-1hotels), Hurghada Dreams (Expedia, Kayak, Karta), New Ramoza (Trip.com,
+ZenHotels, admiral.travel, Roomundo).
+
+Offizielle Schreibweise statt OpenStreetMap: Hun summer -> Hun Summer Resort, Tabia Hotel ->
+El Tabia Hotel, Roma Hotel managed by DEXON Hotel -> Dexon Roma Hotel & Aqua Park,
+Hurghada Dreams Hotel -> Hurghada Dreams.
+
+`build/hotels-offen.json` auf dieser Basis nachgezogen: 42 Eintraege auf gebaut (die sechs,
+die 14 der Charge 7 des Vorgaengers und 22 Schreibvarianten, die schon eine Seite hatten),
+18 auf pruefen mit Grund. Offen bleiben 39.
+
+Vor jeder Charge `git fetch origin` und die Kandidaten gegen `hotels/*.html` auf dem
+aktuellen main abgleichen, nicht gegen den Stand vom Beginn des Laufs. Zwei Laeufe parallel
+haben sonst dieselben Haeuser doppelt gebaut.
