@@ -44,6 +44,13 @@ HAND = {
     'hu/kultura-tortenelem-hurgada.html': 'kultur-geschichte-hurghada.html',
     'hu/buvarozas-padi-hurgada.html': 'tauchen-padi-hurghada.html',
     'hu/nil-cruise-hurgada.html': 'nilkreuzfahrten-hurghada.html',
+    'hu/padi-open-water-hurgada.html': 'padi-open-water-hurghada.html',
+    'hu/padi-advanced-hurgada.html': 'padi-advanced-hurghada.html',
+    'ro/toate-excursiile.html': 'touren-hurghada.html',
+    'ro/zboruri-egipt.html': 'fluege-aegypten.html',
+    'fr/dauphins-hurghada.html': 'delfin-aktivitaeten-hurghada.html',
+    'fr/hurghada-et-alentours.html': 'hurghada-umgebung.html',
+    'fr/sports-nautiques-hurghada.html': 'wassersport-hurghada.html',
 }
 
 
