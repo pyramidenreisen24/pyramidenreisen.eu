@@ -104,13 +104,13 @@ def kopf(titel, desc, pfad, de_pfad):
         return neu
 
     pre = einmal(r'<title>.*?</title>', '<title>%s</title>' % titel, pre)
-    pre = einmal(r'<meta name="description" content="[^"]*">',
+    pre = einmal(r'<meta name="description" content="[^"]*">>*',
                  '<meta name="description" content="%s">' % desc, pre)
     pre = einmal(r'<link rel="canonical" href="[^"]*">',
                  '<link rel="canonical" href="%s%s">' % (BASIS, pfad), pre)
-    pre = einmal(r'<meta property="og:title" content="[^"]*">',
+    pre = einmal(r'<meta property="og:title" content="[^"]*">>*',
                  '<meta property="og:title" content="%s">' % titel, pre)
-    pre = einmal(r'<meta property="og:description" content="[^"]*">',
+    pre = einmal(r'<meta property="og:description" content="[^"]*">>*',
                  '<meta property="og:description" content="%s">' % desc, pre)
     pre = einmal(r'<meta property="og:url" content="[^"]*">',
                  '<meta property="og:url" content="%s%s">' % (BASIS, pfad), pre)
