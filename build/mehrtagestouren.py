@@ -6,6 +6,7 @@ Inhalte aus build/mehrtagestouren_data.py, Preise = niedrigster Vergleichspreis
 von Memnon und Helios. Keine Texte oder Fotos der Wettbewerber."""
 import re, json, sys, os, html
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import mehrtagestouren_i18n as I18N
 from mehrtagestouren_data import ROUTES, price_for, active_routes, HIDDEN
 _WORT = {13: 'dreizehn', 14: 'vierzehn'}[len(active_routes())]
 try:
@@ -151,8 +152,7 @@ def render(r):
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(desc)}">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-{en_link}<link rel="alternate" hreflang="x-default" href="{url}">
-<link rel="canonical" href="{url}">
+{I18N.alternates('de', r["id"])}<link rel="canonical" href="{url}">
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:type" content="article">
@@ -174,9 +174,7 @@ def render(r):
     en_bar = f'<a href="/en/{EN_SLUGS[r["id"]]}.html" hreflang="en" lang="en">EN</a>' if r["id"] in EN_SLUGS else ""
     if r["id"] in RO_SLUGS:
         en_bar += f'<a href="/ro/{RO_SLUGS[r["id"]]}.html" hreflang="ro" lang="ro">RO</a>' 
-    langbar = ('<nav class="tr-langbar" aria-label="Sprache"><div class="tr-langbar-in">'
-               f'<a href="/{slug}.html" hreflang="de" lang="de" aria-current="true">DE</a>{en_bar}'
-               '</div></nav>')
+    langbar = I18N.langbar("de", r["id"], "Sprache")
     chrome = re.sub(r'<nav class="tr-langbar".*?</nav>', langbar, CHROME_TOP, flags=re.S)
 
     facts = "".join(f'<div class="fact"><b>{html.escape(b)}</b>{html.escape(s)}</div>' for b, s in r["facts"])
@@ -307,15 +305,7 @@ def hub():
 <title>{title}</title>
 <meta name="description" content="{desc}">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-<link rel="alternate" hreflang="de" href="https://pyramidenreisen.eu/mehrtagestouren-hurghada.html">
-<link rel="alternate" hreflang="en" href="https://pyramidenreisen.eu/en/multi-day-tours-hurghada.html">
-<link rel="alternate" hreflang="fr" href="https://pyramidenreisen.eu/fr/circuits-plusieurs-jours-hurghada.html">
-<link rel="alternate" hreflang="sv" href="https://pyramidenreisen.eu/sv/flerdagsturer-hurghada.html">
-<link rel="alternate" hreflang="nl" href="https://pyramidenreisen.eu/nl/meerdaagse-routes-hurghada.html">
-<link rel="alternate" hreflang="pl" href="https://pyramidenreisen.eu/pl/wycieczki-wielodniowe-hurghada.html">
-<link rel="alternate" hreflang="ro" href="https://pyramidenreisen.eu/ro/excursii-mai-multe-zile-hurghada.html">
-<link rel="alternate" hreflang="hu" href="https://pyramidenreisen.eu/hu/tobbmapos-turak-hurghada.html">
-<link rel="canonical" href="{url}">
+{I18N.alternates('de')}<link rel="canonical" href="{url}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:type" content="article">
@@ -332,10 +322,7 @@ def hub():
 <link rel="manifest" href="/site.webmanifest">
 {STYLES}
 </head>"""
-    langbar = ('<nav class="tr-langbar" aria-label="Sprache"><div class="tr-langbar-in">'
-               f'<a href="/{slug}.html" hreflang="de" lang="de" aria-current="true">DE</a>'
-               '<a href="/en/multi-day-tours-hurghada.html" hreflang="en" lang="en">EN</a>'
-               '<a href="/ro/excursii-mai-multe-zile-hurghada.html" hreflang="ro" lang="ro">RO</a></div></nav>')
+    langbar = I18N.langbar("de", None, "Sprache")
     chrome = re.sub(r'<nav class="tr-langbar".*?</nav>', langbar, CHROME_TOP, flags=re.S)
     main = f"""<main class="tour container">
 <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Startseite</a></li><li><a href="/touren-hurghada.html">Touren ab Hurghada</a></li><li aria-current="page">Mehrtägige Routen</li></ol></nav>
