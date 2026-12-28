@@ -163,7 +163,16 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 </script>
 <script src="/assets/consent.js?v=20261227a" defer></script>
 <style>.tr-brandbar .tr-brandbar-badge{height:74px;width:auto;margin:-7px 0}@media (max-width:640px){.tr-brandbar .tr-brandbar-badge{height:48px;margin:-4px 0}}</style><style>@media(max-width:640px){.whatsapp-button{display:none}}</style>
-<style>.container > .card:not(.hero), .wrap > .card:not(.hero){background:#fff;box-shadow:0 3px 10px rgba(0,0,0,0.08);border-radius:12px;border-top:0;padding:20px;margin-top:18px}</style>
+<style>.container > .card:not(.hero), .wrap > .card:not(.hero){background:#fff;box-shadow:0 3px 10px rgba(0,0,0,0.08);border-radius:12px;border-top:0;padding:20px;margin-top:18px}
+/* Mobil: Buchung erreichbar und bedienbar */
+@media(max-width:640px){
+.tr-langbar-in a{display:inline-flex;align-items:center;min-height:44px;padding:0 8px}
+.booking-request input,.booking-request select,.booking-request textarea,
+.tr-form input,.tr-form select,.tr-form textarea,
+input[type=date],input[type=text],input[type=email],input[type=tel],select,textarea{font-size:16px!important}
+.whatsapp-button{display:flex!important;align-items:center;justify-content:center}
+}
+</style>
 <link rel="alternate" hreflang="de" href="https://pyramidenreisen.eu/hurghada-ausfluege.html">
 <link rel="alternate" hreflang="en" href="https://pyramidenreisen.eu/en/hurghada-excursions.html">
 <link rel="alternate" hreflang="fr" href="https://pyramidenreisen.eu/fr/excursions-hurghada-choisir.html">
