@@ -89,3 +89,31 @@ die 14 der Charge 7 des Vorgaengers und 22 Schreibvarianten, die schon eine Seit
 Vor jeder Charge `git fetch origin` und die Kandidaten gegen `hotels/*.html` auf dem
 aktuellen main abgleichen, nicht gegen den Stand vom Beginn des Laufs. Zwei Laeufe parallel
 haben sonst dieselben Haeuser doppelt gebaut.
+
+## Charge 8: elf Stadthotels in Hurghada, vier in Safaga (29.12.2026)
+
+Hurghada: Golf Hotel, Cindrella Hotel, Elaria Hotel, La Perla Hotel, Al Mashrabiya Beach
+Resort, Desert Inn Hotel, Les Rois Hotel, Hurghada Porto View, La Boutique Residence, Rewaya
+Majestic Resort, Golden 5 Topaz Suites Hotel. Safaga: Ali Baba Hotel, Toubia Hotel, El Jawhara
+Inn, Dolphin Hotel Safaga.
+
+Belege: Betreiberdomain bei Elaria (elaria-hotel.com), La Perla (laperlahotel-eg.com),
+Hurghada Porto View (hurghadaportoview.com), Rewaya (rewaya-resorts.com), Ali Baba
+(hotel-alibaba.com), El Jawhara Inn (booking + hotels1000 + Google hotels); sonst zwei
+unabhaengige Listungen (Booking, Expedia, Kayak, Hotels.com, Tripadvisor, ZenHotels,
+Hotelplanner, Trivago, Destinia, freedom-divers).
+
+Offizielle Schreibweise statt OpenStreetMap: Hotel Cindrella -> Cindrella Hotel, Elaria ->
+Elaria Hotel, La Perla -> La Perla Hotel, Al Mashrabiya -> Al Mashrabiya Beach Resort,
+Desert Inn -> Desert Inn Hotel, Les Rois -> Les Rois Hotel, Hurghada porto view -> Hurghada
+Porto View, La Boutique -> La Boutique Residence, Toppaz Golden 5 Hotel -> Golden 5 Topaz
+Suites Hotel, Ali Baba (Safaga) -> Ali Baba Hotel, Dolphin Hotel -> Dolphin Hotel Safaga.
+
+Ali Baba in Safaga ist nicht das Ali Baba Palace Resort in Hurghada, deshalb eigene Seite.
+
+In `pruefen` mit Grund: Basma Hotel, Nile Hotel, Orca Village (2023 geschlossen), Sunrise
+Romance Resort (evtl. KaiSol Romance), Palm Beach Piazza (Apartment), Lemon & Soul Makadi Bay
+(nur Makadi Garden belegt), Summerland, Fun&Sun Family, Lavanda beach resort, Palma Resort,
+Aqua Fun, Grand Solei Moon Valley, Neverland City, Gravity, El Goundol Hotel.
+
+Safaga-Seiten zeigen nur die vier Safaga-Touren, die dort abholen. Offen bleiben neun.

@@ -13,159 +13,6 @@
    "status": "offen"
   },
   {
-   "name": "Al Mashrabiya",
-   "area": "Hurghada",
-   "lat": 27.1924573,
-   "lon": 33.8362786,
-   "min": 10,
-   "km": 4.5,
-   "status": "offen"
-  },
-  {
-   "name": "Aqua Fun",
-   "area": "Hurghada",
-   "lat": 27.2141106,
-   "lon": 33.8415801,
-   "min": 4,
-   "km": 1.7,
-   "status": "offen"
-  },
-  {
-   "name": "Desert Inn",
-   "area": "Hurghada",
-   "lat": 27.1711233,
-   "lon": 33.8225077,
-   "min": 10,
-   "km": 10.2,
-   "status": "offen"
-  },
-  {
-   "name": "El Goundol Hotel",
-   "area": "Hurghada",
-   "lat": 27.1521425,
-   "lon": 33.8247697,
-   "min": 12,
-   "km": 11.4,
-   "status": "offen"
-  },
-  {
-   "name": "Elaria",
-   "area": "Hurghada",
-   "lat": 27.1959929,
-   "lon": 33.8404347,
-   "min": 9,
-   "km": 4.4,
-   "status": "offen"
-  },
-  {
-   "name": "Fun&Sun Family",
-   "area": "Hurghada",
-   "lat": 27.3079124,
-   "lon": 33.720599,
-   "min": 17,
-   "km": 16.1,
-   "status": "offen"
-  },
-  {
-   "name": "Golf Hotel",
-   "area": "Hurghada",
-   "lat": 27.2218105,
-   "lon": 33.8374311,
-   "min": 2,
-   "km": 0.6,
-   "status": "offen"
-  },
-  {
-   "name": "Grand Solei Moon Valley Hotel",
-   "area": "Hurghada",
-   "lat": 27.2105016,
-   "lon": 33.8425045,
-   "min": 5,
-   "km": 2.1,
-   "status": "offen"
-  },
-  {
-   "name": "Gravity",
-   "area": "Hurghada",
-   "lat": 27.1562737,
-   "lon": 33.8269231,
-   "min": 11,
-   "km": 11.1,
-   "status": "offen"
-  },
-  {
-   "name": "Hotel Cindrella",
-   "area": "Hurghada",
-   "lat": 27.2587141,
-   "lon": 33.8236626,
-   "min": 8,
-   "km": 6.1,
-   "status": "offen"
-  },
-  {
-   "name": "Hurghada porto view",
-   "area": "Hurghada",
-   "lat": 27.1846675,
-   "lon": 33.8300076,
-   "min": 10,
-   "km": 8.4,
-   "status": "offen"
-  },
-  {
-   "name": "La Boutique",
-   "area": "Hurghada",
-   "lat": 27.296135,
-   "lon": 33.7495588,
-   "min": 14,
-   "km": 13.0,
-   "status": "offen"
-  },
-  {
-   "name": "La Perla",
-   "area": "Hurghada",
-   "lat": 27.1970008,
-   "lon": 33.840069,
-   "min": 9,
-   "km": 4.4,
-   "status": "offen"
-  },
-  {
-   "name": "Lavanda beach resort",
-   "area": "Hurghada",
-   "lat": 27.3089742,
-   "lon": 33.7191975,
-   "min": 17,
-   "km": 16.3,
-   "status": "offen"
-  },
-  {
-   "name": "Les Rois",
-   "area": "Hurghada",
-   "lat": 27.2000707,
-   "lon": 33.8420085,
-   "min": 10,
-   "km": 5.1,
-   "status": "offen"
-  },
-  {
-   "name": "Neverland City",
-   "area": "Hurghada",
-   "lat": 27.0887692,
-   "lon": 33.8228481,
-   "min": 18,
-   "km": 18.6,
-   "status": "offen"
-  },
-  {
-   "name": "Palma Resort",
-   "area": "Hurghada",
-   "lat": 27.3041938,
-   "lon": 33.7298229,
-   "min": 16,
-   "km": 15.0,
-   "status": "offen"
-  },
-  {
    "name": "Reemyvera Resort",
    "area": "Hurghada",
    "lat": 27.0933689,
@@ -175,48 +22,12 @@
    "status": "offen"
   },
   {
-   "name": "Rewaya Majestic Resort",
-   "area": "Hurghada",
-   "lat": 27.3128217,
-   "lon": 33.7152264,
-   "min": 18,
-   "km": 16.9,
-   "status": "offen"
-  },
-  {
    "name": "Snafer Hotel",
    "area": "Hurghada",
    "lat": 27.2600467,
    "lon": 33.8195947,
    "min": 7,
    "km": 5.6,
-   "status": "offen"
-  },
-  {
-   "name": "Summerland",
-   "area": "Hurghada",
-   "lat": 27.301817,
-   "lon": 33.7368733,
-   "min": 15,
-   "km": 14.3,
-   "status": "offen"
-  },
-  {
-   "name": "Toppaz Golden 5 Hotel",
-   "area": "Hurghada",
-   "lat": 27.0909793,
-   "lon": 33.8377198,
-   "min": 19,
-   "km": 18.6,
-   "status": "offen"
-  },
-  {
-   "name": "Lemon & Soul Makadi Bay",
-   "area": "Makadi Bay",
-   "lat": 26.9744667,
-   "lon": 33.9046208,
-   "min": 35,
-   "km": 37.4,
    "status": "offen"
   },
   {
@@ -238,48 +49,12 @@
    "status": "offen"
   },
   {
-   "name": "Ali Baba",
-   "area": "Safaga",
-   "lat": 26.7919405,
-   "lon": 33.9318471,
-   "min": 41,
-   "km": 54.7,
-   "status": "offen"
-  },
-  {
-   "name": "Basma Hotel",
-   "area": "Safaga",
-   "lat": 26.7540284,
-   "lon": 33.9421817,
-   "min": 45,
-   "km": 59.0,
-   "status": "offen"
-  },
-  {
-   "name": "Dolphin Hotel",
-   "area": "Safaga",
-   "lat": 26.7273363,
-   "lon": 33.9393804,
-   "min": 48,
-   "km": 61.9,
-   "status": "offen"
-  },
-  {
    "name": "Eagle Paradise Abu Soma",
    "area": "Safaga",
    "lat": 26.7962851,
    "lon": 33.9398953,
    "min": 42,
    "km": 54.8,
-   "status": "offen"
-  },
-  {
-   "name": "El Jawhara Inn",
-   "area": "Safaga",
-   "lat": 26.7463746,
-   "lon": 33.9401326,
-   "min": 46,
-   "km": 62.2,
    "status": "offen"
   },
   {
@@ -301,57 +76,12 @@
    "status": "offen"
   },
   {
-   "name": "Nile Hotel",
-   "area": "Safaga",
-   "lat": 26.753013,
-   "lon": 33.9417856,
-   "min": 46,
-   "km": 59.2,
-   "status": "offen"
-  },
-  {
-   "name": "Orca Village",
-   "area": "Safaga",
-   "lat": 26.7934346,
-   "lon": 33.9365769,
-   "min": 42,
-   "km": 55.3,
-   "status": "offen"
-  },
-  {
-   "name": "Toubia Hotel",
-   "area": "Safaga",
-   "lat": 26.766041,
-   "lon": 33.9430831,
-   "min": 44,
-   "km": 57.8,
-   "status": "offen"
-  },
-  {
-   "name": "Palm Beach Piazza",
-   "area": "Sahl Hasheesh",
-   "lat": 27.0476957,
-   "lon": 33.8892831,
-   "min": 31,
-   "km": 29.3,
-   "status": "offen"
-  },
-  {
    "name": "Srnty",
    "area": "Sahl Hasheesh",
    "lat": 27.0483049,
    "lon": 33.8988143,
    "min": 33,
    "km": 30.5,
-   "status": "offen"
-  },
-  {
-   "name": "Sunrise Romance Resort",
-   "area": "Sahl Hasheesh",
-   "lat": 27.0486131,
-   "lon": 33.8930275,
-   "min": 32,
-   "km": 29.6,
    "status": "offen"
   }
  ],
@@ -1080,6 +810,182 @@
    "status": "gebaut",
    "seite": "robinson-soma-bay",
    "aehnlichkeit": 1
+  },
+  {
+   "name": "Al Mashrabiya",
+   "area": "Hurghada",
+   "lat": 27.1924573,
+   "lon": 33.8362786,
+   "min": 10,
+   "km": 4.5,
+   "status": "gebaut",
+   "seite": "al-mashrabiya-beach-resort",
+   "aehnlichkeit": 1,
+   "offiziell": "Al Mashrabiya Beach Resort"
+  },
+  {
+   "name": "Desert Inn",
+   "area": "Hurghada",
+   "lat": 27.1711233,
+   "lon": 33.8225077,
+   "min": 10,
+   "km": 10.2,
+   "status": "gebaut",
+   "seite": "desert-inn-hotel",
+   "aehnlichkeit": 1,
+   "offiziell": "Desert Inn Hotel"
+  },
+  {
+   "name": "Elaria",
+   "area": "Hurghada",
+   "lat": 27.1959929,
+   "lon": 33.8404347,
+   "min": 9,
+   "km": 4.4,
+   "status": "gebaut",
+   "seite": "elaria-hotel",
+   "aehnlichkeit": 1,
+   "offiziell": "Elaria Hotel"
+  },
+  {
+   "name": "Golf Hotel",
+   "area": "Hurghada",
+   "lat": 27.2218105,
+   "lon": 33.8374311,
+   "min": 2,
+   "km": 0.6,
+   "status": "gebaut",
+   "seite": "golf-hotel",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Hotel Cindrella",
+   "area": "Hurghada",
+   "lat": 27.2587141,
+   "lon": 33.8236626,
+   "min": 8,
+   "km": 6.1,
+   "status": "gebaut",
+   "seite": "cindrella-hotel",
+   "aehnlichkeit": 1,
+   "offiziell": "Cindrella Hotel"
+  },
+  {
+   "name": "Hurghada porto view",
+   "area": "Hurghada",
+   "lat": 27.1846675,
+   "lon": 33.8300076,
+   "min": 10,
+   "km": 8.4,
+   "status": "gebaut",
+   "seite": "hurghada-porto-view",
+   "aehnlichkeit": 1,
+   "offiziell": "Hurghada Porto View"
+  },
+  {
+   "name": "La Boutique",
+   "area": "Hurghada",
+   "lat": 27.296135,
+   "lon": 33.7495588,
+   "min": 14,
+   "km": 13.0,
+   "status": "gebaut",
+   "seite": "la-boutique-residence",
+   "aehnlichkeit": 1,
+   "offiziell": "La Boutique Residence"
+  },
+  {
+   "name": "La Perla",
+   "area": "Hurghada",
+   "lat": 27.1970008,
+   "lon": 33.840069,
+   "min": 9,
+   "km": 4.4,
+   "status": "gebaut",
+   "seite": "la-perla-hotel",
+   "aehnlichkeit": 1,
+   "offiziell": "La Perla Hotel"
+  },
+  {
+   "name": "Les Rois",
+   "area": "Hurghada",
+   "lat": 27.2000707,
+   "lon": 33.8420085,
+   "min": 10,
+   "km": 5.1,
+   "status": "gebaut",
+   "seite": "les-rois-hotel",
+   "aehnlichkeit": 1,
+   "offiziell": "Les Rois Hotel"
+  },
+  {
+   "name": "Rewaya Majestic Resort",
+   "area": "Hurghada",
+   "lat": 27.3128217,
+   "lon": 33.7152264,
+   "min": 18,
+   "km": 16.9,
+   "status": "gebaut",
+   "seite": "rewaya-majestic-resort",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Toppaz Golden 5 Hotel",
+   "area": "Hurghada",
+   "lat": 27.0909793,
+   "lon": 33.8377198,
+   "min": 19,
+   "km": 18.6,
+   "status": "gebaut",
+   "seite": "golden-5-topaz-suites-hotel",
+   "aehnlichkeit": 1,
+   "offiziell": "Golden 5 Topaz Suites Hotel"
+  },
+  {
+   "name": "Ali Baba",
+   "area": "Safaga",
+   "lat": 26.7919405,
+   "lon": 33.9318471,
+   "min": 41,
+   "km": 54.7,
+   "status": "gebaut",
+   "seite": "ali-baba-hotel-safaga",
+   "aehnlichkeit": 1,
+   "offiziell": "Ali Baba Hotel"
+  },
+  {
+   "name": "Dolphin Hotel",
+   "area": "Safaga",
+   "lat": 26.7273363,
+   "lon": 33.9393804,
+   "min": 48,
+   "km": 61.9,
+   "status": "gebaut",
+   "seite": "dolphin-hotel-safaga",
+   "aehnlichkeit": 1,
+   "offiziell": "Dolphin Hotel Safaga"
+  },
+  {
+   "name": "El Jawhara Inn",
+   "area": "Safaga",
+   "lat": 26.7463746,
+   "lon": 33.9401326,
+   "min": 46,
+   "km": 62.2,
+   "status": "gebaut",
+   "seite": "el-jawhara-inn-safaga",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Toubia Hotel",
+   "area": "Safaga",
+   "lat": 26.766041,
+   "lon": 33.9430831,
+   "min": 44,
+   "km": 57.8,
+   "status": "gebaut",
+   "seite": "toubia-hotel-safaga",
+   "aehnlichkeit": 1
   }
  ],
  "pruefen": [
@@ -1302,6 +1208,156 @@
    "km": 3.8,
    "status": "pruefen",
    "grund": "Name unklar: evtl. Zahabia Resort (Schreibweise)"
+  },
+  {
+   "name": "Aqua Fun",
+   "area": "Hurghada",
+   "lat": 27.2141106,
+   "lon": 33.8415801,
+   "min": 4,
+   "km": 1.7,
+   "status": "pruefen",
+   "grund": "drei Namen unter dem Punkt (Club Hotel Aqua Fun, Hurghada Aqua Fun resort, Aqua Fun Residence)"
+  },
+  {
+   "name": "El Goundol Hotel",
+   "area": "Hurghada",
+   "lat": 27.1521425,
+   "lon": 33.8247697,
+   "min": 12,
+   "km": 11.4,
+   "status": "pruefen",
+   "grund": "nur Verzeichnisse und OpenStreetMap-Ableger"
+  },
+  {
+   "name": "Fun&Sun Family",
+   "area": "Hurghada",
+   "lat": 27.3079124,
+   "lon": 33.720599,
+   "min": 17,
+   "km": 16.1,
+   "status": "pruefen",
+   "grund": "mehrere FUN&SUN-FAMILY-Haeuser, Zuordnung unklar"
+  },
+  {
+   "name": "Grand Solei Moon Valley Hotel",
+   "area": "Hurghada",
+   "lat": 27.2105016,
+   "lon": 33.8425045,
+   "min": 5,
+   "km": 2.1,
+   "status": "pruefen",
+   "grund": "laut Listung heute Mojito Moon Valley Resort, Schreibweise unklar"
+  },
+  {
+   "name": "Gravity",
+   "area": "Hurghada",
+   "lat": 27.1562737,
+   "lon": 33.8269231,
+   "min": 11,
+   "km": 11.1,
+   "status": "pruefen",
+   "grund": "evtl. gleiches Haus wie Gravity Hotel & Aquapark Sahl Hasheesh"
+  },
+  {
+   "name": "Lavanda beach resort",
+   "area": "Hurghada",
+   "lat": 27.3089742,
+   "lon": 33.7191975,
+   "min": 17,
+   "km": 16.3,
+   "status": "pruefen",
+   "grund": "Wohnanlage mit Apartments, kein Hotelbetrieb belegt"
+  },
+  {
+   "name": "Neverland City",
+   "area": "Hurghada",
+   "lat": 27.0887692,
+   "lon": 33.8228481,
+   "min": 18,
+   "km": 18.6,
+   "status": "pruefen",
+   "grund": "evtl. gleiches Haus wie Pickalbatros Jungle Aqua Park (Neverland)"
+  },
+  {
+   "name": "Palma Resort",
+   "area": "Hurghada",
+   "lat": 27.3041938,
+   "lon": 33.7298229,
+   "min": 16,
+   "km": 15.0,
+   "status": "pruefen",
+   "grund": "Buchung fuehrt es als Apartment"
+  },
+  {
+   "name": "Summerland",
+   "area": "Hurghada",
+   "lat": 27.301817,
+   "lon": 33.7368733,
+   "min": 15,
+   "km": 14.3,
+   "status": "pruefen",
+   "grund": "nur Apartments und Verzeichnisse, kein Hotelbetrieb belegt"
+  },
+  {
+   "name": "Lemon & Soul Makadi Bay",
+   "area": "Makadi Bay",
+   "lat": 26.9744667,
+   "lon": 33.9046208,
+   "min": 35,
+   "km": 37.4,
+   "status": "pruefen",
+   "grund": "nur Lemon & Soul Makadi Garden belegt, Makadi Bay nicht"
+  },
+  {
+   "name": "Basma Hotel",
+   "area": "Safaga",
+   "lat": 26.7540284,
+   "lon": 33.9421817,
+   "min": 45,
+   "km": 59.0,
+   "status": "pruefen",
+   "grund": "nur ein Verzeichniseintrag, kein Buchungsportal-Beleg"
+  },
+  {
+   "name": "Nile Hotel",
+   "area": "Safaga",
+   "lat": 26.753013,
+   "lon": 33.9417856,
+   "min": 46,
+   "km": 59.2,
+   "status": "pruefen",
+   "grund": "nur Verzeichnisse, kein Buchungsportal-Beleg"
+  },
+  {
+   "name": "Orca Village",
+   "area": "Safaga",
+   "lat": 26.7934346,
+   "lon": 33.9365769,
+   "min": 42,
+   "km": 55.3,
+   "status": "pruefen",
+   "grund": "Taucherbasis Ende 2023 geschlossen und umgezogen"
+  },
+  {
+   "name": "Palm Beach Piazza",
+   "area": "Sahl Hasheesh",
+   "lat": 27.0476957,
+   "lon": 33.8892831,
+   "min": 31,
+   "km": 29.3,
+   "status": "pruefen",
+   "grund": "Apartment, kein Hotelbetrieb belegt"
+  },
+  {
+   "name": "Sunrise Romance Resort",
+   "area": "Sahl Hasheesh",
+   "lat": 27.0486131,
+   "lon": 33.8930275,
+   "min": 32,
+   "km": 29.6,
+   "status": "pruefen",
+   "grund": "evtl. gleiches Haus wie KaiSol Romance Resort Sahl Hasheesh"
   }
  ],
  "ausgeschlossen": [
