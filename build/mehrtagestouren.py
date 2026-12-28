@@ -7,6 +7,7 @@ von Memnon und Helios. Keine Texte oder Fotos der Wettbewerber."""
 import re, json, sys, os, html
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from mehrtagestouren_data import ROUTES, price_for, active_routes, HIDDEN
+_WORT = {13: 'dreizehn', 14: 'vierzehn'}[len(active_routes())]
 try:
     from mehrtagestouren_data_en import EN as EN_TXT, HUB as EN_HUB
     EN_SLUGS = {k: v["slug"] for k, v in EN_TXT.items()}
@@ -96,7 +97,7 @@ def xsell_html(r):
             o = route_by_id(x)
             if not o: continue
             out.append(f'<a class="xsell-card" href="/{SLUGS[x]}.html">' + PIC.format(i=o["img"], a=html.escape(o["hero_alt"])) + f'<div class="xsell-b"><h3>{o["h1"]}</h3><p class="xsell-price">ab {eur(price_for(o["id"]))} € pro Person · {o["ndays"]} Tage</p></div></a>')
-    out.append(f'<a class="xsell-card" href="/mehrtagestouren-hurghada.html"><div class="xsell-b"><h3>Alle mehrtägigen Routen ab Hurghada</h3><p class="xsell-price">vierzehn Routen von 3 bis 16 Tagen</p></div></a>')
+    out.append(f'<a class="xsell-card" href="/mehrtagestouren-hurghada.html"><div class="xsell-b"><h3>Alle mehrtägigen Routen ab Hurghada</h3><p class="xsell-price">{_WORT} Routen von 3 bis 16 Tagen</p></div></a>')
     out.append("</div></div>")
     return "\n".join(out)
 

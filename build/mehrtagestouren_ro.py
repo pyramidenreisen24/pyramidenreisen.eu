@@ -6,6 +6,7 @@ import re, json, sys, os, html
 from urllib.parse import quote
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from mehrtagestouren_data import ROUTES, price_for, active_routes, HIDDEN
+_WORT = {13: 'treisprezece', 14: 'paisprezece'}[len(active_routes())]
 from mehrtagestouren_data_ro import RO, HUB
 from mehrtagestouren import SLUGS as DE_SLUGS, PIC
 from mehrtagestouren_data_en import EN as EN_TXT
@@ -114,7 +115,7 @@ def render(rid):
             continue
         xs.append(f'<a class="xsell-card" href="/ro/{RO[o["id"]]["slug"]}.html">' + PIC.format(i=o["img"], a=html.escape(RO[o["id"]]["hero_alt"])) +
                   f'<div class="xsell-b"><h3>{html.escape(RO[o["id"]]["h1"])}</h3><p class="xsell-price">de la {eur(price_for(o["id"], "ro"))} € de persoană · {o["ndays"]} zile</p></div></a>')
-    xs.append(f'<a class="xsell-card" href="/ro/{HUB["slug"]}.html"><div class="xsell-b"><h3>Toate rutele de mai multe zile din Hurghada</h3><p class="xsell-price">paisprezece rute de la 3 la 16 zile</p></div></a>')
+    xs.append(f'<a class="xsell-card" href="/ro/{HUB["slug"]}.html"><div class="xsell-b"><h3>Toate rutele de mai multe zile din Hurghada</h3><p class="xsell-price">{_WORT} rute de la 3 la 16 zile</p></div></a>')
     zahlung = ("Pentru zborurile interne plătiți biletul de avion în avans, restul la fața locului. Anulare gratuită până la 48 de ore înainte de preluare, apoi conform treptelor de la <a href=\"/stornierung.html\">Anulare și retragere</a>."
                if has_flight else
                "Plata se face la fața locului, fără avans. Anulare gratuită până la 48 de ore înainte de preluare, apoi conform treptelor de la <a href=\"/stornierung.html\">Anulare și retragere</a>.")

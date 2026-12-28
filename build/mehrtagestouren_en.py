@@ -8,6 +8,7 @@ import re, json, sys, os, html
 from urllib.parse import quote
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from mehrtagestouren_data import ROUTES, price_for, active_routes, HIDDEN
+_WORT = {13: 'thirteen', 14: 'fourteen'}[len(active_routes())]
 from mehrtagestouren_data_en import EN, HUB
 try:
     from mehrtagestouren_data_ro import RO as RO_TXT
@@ -119,7 +120,7 @@ def render(rid):
             continue
         xs.append(f'<a class="xsell-card" href="/en/{EN[o["id"]]["slug"]}.html">' + PIC.format(i=o["img"], a=html.escape(EN[o["id"]]["hero_alt"])) +
                   f'<div class="xsell-b"><h3>{html.escape(EN[o["id"]]["h1"])}</h3><p class="xsell-price">from {eur(price_for(o["id"]))} € per person · {o["ndays"]} days</p></div></a>')
-    xs.append(f'<a class="xsell-card" href="/en/{HUB["slug"]}.html"><div class="xsell-b"><h3>All multi-day routes from Hurghada</h3><p class="xsell-price">fourteen routes from 3 to 16 days</p></div></a>')
+    xs.append(f'<a class="xsell-card" href="/en/{HUB["slug"]}.html"><div class="xsell-b"><h3>All multi-day routes from Hurghada</h3><p class="xsell-price">{_WORT} routes from 3 to 16 days</p></div></a>')
     zahlung = ("For the domestic flights you pay the flight ticket in advance, the rest on site. Free cancellation up to 48 hours before pickup, after that according to the scale in our <a href=\"/en/cancellation.html\">cancellation policy</a>."
                if has_flight else
                "Payment is on site, no prepayment. Free cancellation up to 48 hours before pickup, after that according to the scale in our <a href=\"/en/cancellation.html\">cancellation policy</a>.")
