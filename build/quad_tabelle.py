@@ -45,7 +45,7 @@ ZEILEN = [
     ('Quad Makadi Sonnenuntergang', '/quad-makadi-sonnenuntergang.html',
      'Gruppe', 'ab 25 € pro Person', 'quad-makadi-sonnenuntergang.html'),
     ('Quad Safari Hurghada 2027', '/quad-ausflug-hurghada24.html',
-     'Gruppe', 'ab 40 € pro Gruppe', 'quad-ausflug-hurghada24.html'),
+     'privat', 'ab 40 € pro Gruppe', 'quad-ausflug-hurghada24.html'),
     ('Quad Makadi Bay privat', '/quad-makadi-privat.html',
      'privat', 'ab 30 € pro Person', 'quad-makadi-privat.html'),
 ]
