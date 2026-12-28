@@ -49,6 +49,7 @@ def lies_sitemap(pfad):
     return out
 
 def schreibe_sitemap(pfad, zeilen):
+    # Gleiche Schreibweise wie die vorhandenen Dateien: ein <url>-Block je Zeile.
     body = ''.join('<url><loc>%s</loc><lastmod>%s</lastmod></url>\n' % (u, d) for u, d in zeilen)
     with open(pfad, 'w', encoding='utf-8') as fh:
         fh.write('<?xml version="1.0" encoding="UTF-8"?>\n'
