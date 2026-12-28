@@ -237,7 +237,7 @@ def hub():
         e = EN[r["id"]]
         rows.append(f'<a class="xsell-card" href="/sv/{e["slug"]}.html">' + PIC.format(i=r["img"], a=html.escape(e["hero_alt"])) +
                     f'<div class="xsell-b"><h3>{html.escape(e["h1"])}</h3><p class="xsell-price">från {eur(price_for(r["id"]))} € per person · {r["ndays"]} dagar</p></div></a>')
-    url = f"https://pyramidenreisen.eu/en/{HUB['slug']}.html"
+    url = f"https://pyramidenreisen.eu/sv/{HUB['slug']}.html"
     head = f"""<!DOCTYPE html>
 <html lang="sv">
 <head>
@@ -273,7 +273,7 @@ def hub():
                '</div></nav>')
     chrome = re.sub(r'<nav class="tr-langbar".*?</nav>', langbar, CHROME_TOP, flags=re.S)
     main = f"""<main class="tour container">
-<nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/sv/">Hem</a></li><li><a href="/sv/utflykter-hurghada.html">Utflykter från Hurghada</a></li><li aria-current="page">Flerdagsturer</li></ol></nav>
+<nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/sv/">Hem</a></li><li><a href="/sv/alla-utflykter.html">Utflykter från Hurghada</a></li><li aria-current="page">Flerdagsturer</li></ol></nav>
 <h1>{html.escape(HUB['h1'])}</h1>
 <div class="card hero">
 <p class="price-note"><b>Upphämtning:</b> vid ditt hotell i Hurghada, El Gouna, Makadi Bay, Sahl Hasheesh, Soma Bay och Safaga, ingår i priset.</p>

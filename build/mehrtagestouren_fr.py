@@ -230,7 +230,7 @@ def hub():
         e = EN[r["id"]]
         rows.append(f'<a class="xsell-card" href="/fr/{e["slug"]}.html">' + PIC.format(i=r["img"], a=html.escape(e["hero_alt"])) +
                     f'<div class="xsell-b"><h3>{html.escape(e["h1"])}</h3><p class="xsell-price">à partir de {eur(price_for(r["id"]))} € par personne · {r["ndays"]} jours</p></div></a>')
-    url = f"https://pyramidenreisen.eu/en/{HUB['slug']}.html"
+    url = f"https://pyramidenreisen.eu/fr/{HUB['slug']}.html"
     head = f"""<!DOCTYPE html>
 <html lang="fr">
 <head>

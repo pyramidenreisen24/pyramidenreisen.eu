@@ -210,6 +210,8 @@ def hub():
 <link rel="alternate" hreflang="de" href="https://pyramidenreisen.eu/mehrtagestouren-hurghada.html">
 <link rel="alternate" hreflang="en" href="{url}">
 <link rel="alternate" hreflang="ro" href="https://pyramidenreisen.eu/ro/excursii-mai-multe-zile-hurghada.html">
+<link rel="alternate" hreflang="fr" href="https://pyramidenreisen.eu/fr/circuits-plusieurs-jours-hurghada.html">
+<link rel="alternate" hreflang="sv" href="https://pyramidenreisen.eu/sv/flerdagsturer-hurghada.html">
 <link rel="alternate" hreflang="x-default" href="https://pyramidenreisen.eu/mehrtagestouren-hurghada.html">
 <link rel="canonical" href="{url}">
 <meta property="og:title" content="{HUB['mt']}">
