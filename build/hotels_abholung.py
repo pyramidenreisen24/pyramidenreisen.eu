@@ -108,6 +108,7 @@ def shell(lang):
     j = body.index('</nav>', i) + len('</nav>')
     body = body[:i] + '@@LANGBAR@@' + body[j:]
     tail = h[h.index('</main>'):]
+    tail = tail.replace('</style>\n}\n</style>\n</body>', '</style>\n</body>')
     return prefix, css, body, tail
 
 def slugify(name):
@@ -309,10 +310,23 @@ def page(h, lang):
 </ul>
 </div>
 """
-    return prefix + head + css + '</head>\n' + body + main + tail
+    mob = '''<style>
+/* Mobil: Platz fuer den WhatsApp-Knopf, damit er ueber keiner Zeile sitzt */
+@media(max-width:640px){
+ body{padding-bottom:104px}
+ .container{padding-left:16px;padding-right:58px}
+ .whatsapp-button{width:46px;height:46px;right:6px;bottom:14px}
+ .whatsapp-button svg{width:26px;height:26px}
+ .facts{grid-template-columns:repeat(2,1fr)}
+}
+</style>
+'''
+    return prefix + head + css + '</head>\n' + body + main + mob + tail
 
 def main():
-    data = json.load(open('/tmp/hotels-batch1.json', encoding='utf-8'))
+    src = '/tmp/hotels-batch1.json'
+    if '--data' in sys.argv: src = sys.argv[sys.argv.index('--data') + 1]
+    data = json.load(open(src, encoding='utf-8'))
     only = None
     if '--only' in sys.argv: only = sys.argv[sys.argv.index('--only') + 1]
     made = []

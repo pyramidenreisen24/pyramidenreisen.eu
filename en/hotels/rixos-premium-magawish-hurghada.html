@@ -604,6 +604,16 @@ input[type=date],input[type=text],input[type=email],input[type=tel],select,texta
 <li><a href="/en/tours-hurghada.html">All tours and prices</a></li>
 </ul>
 </div>
+<style>
+/* Mobil: Platz fuer den WhatsApp-Knopf, damit er ueber keiner Zeile sitzt */
+@media(max-width:640px){
+ body{padding-bottom:104px}
+ .container{padding-left:16px;padding-right:58px}
+ .whatsapp-button{width:46px;height:46px;right:6px;bottom:14px}
+ .whatsapp-button svg{width:26px;height:26px}
+ .facts{grid-template-columns:repeat(2,1fr)}
+}
+</style>
 </main>
 
 <footer class="tr-footer">
@@ -619,8 +629,6 @@ input[type=date],input[type=text],input[type=email],input[type=tel],select,texta
 .tr-bar .whatsapp-button{position:static!important;right:auto!important;bottom:auto!important;width:44px;height:44px;flex:0 0 auto;box-shadow:none;margin-right:2px}
 .tr-bar .whatsapp-button svg{width:24px;height:24px}
 body:not(:has(.tr-bar)):has(.whatsapp-button){padding-bottom:84px}
-</style>
-}
 </style>
 </body>
 </html>
