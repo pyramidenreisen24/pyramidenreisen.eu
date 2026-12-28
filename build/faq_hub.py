@@ -82,6 +82,9 @@ def schale():
     kopf = h[:h.index('<body>')]
     nav = h[h.index('<div class="tr-brandbar">'):h.index('<main')]
     nav = re.sub(r'(?s)<nav class="tr-langbar".*?</nav>\s*', '', nav)
+    # Menue-Reihenfolge verbindlich aus der Startseite, nicht aus einer Unterseite
+    start = open('index.html', encoding='utf-8').read()
+    nav = re.sub(r'(?s)<nav class="tr-nav">.*?</nav>', re.search(r'(?s)<nav class="tr-nav">.*?</nav>', start).group(0), nav, count=1)
     rest = h[h.index('</main>'):]
     rest = re.sub(r'(?s)<script type="application/ld\+json">.*?</script>\s*', '', rest)
     return kopf, nav, rest
