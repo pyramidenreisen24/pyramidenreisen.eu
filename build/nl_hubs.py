@@ -13,6 +13,63 @@ import sys
 VORLAGE = 'nl/paradise-island-hurghada.html'
 BASIS = 'https://pyramidenreisen.eu'
 SPRACHEN = ('de', 'en', 'fr', 'hu', 'nl', 'pl', 'ro', 'sv')
+START = {'de': '/', 'en': '/en/', 'fr': '/fr/', 'hu': '/hu/', 'nl': '/nl/', 'pl': '/pl/', 'ro': '/ro/', 'sv': '/sv/'}
+LABEL = {'de': 'Sprache', 'en': 'Language', 'fr': 'Langue', 'hu': 'Nyelv',
+         'nl': 'Taal', 'pl': 'Język', 'ro': 'Limbă', 'sv': 'Språk'}
+
+
+def ohne_video_skript(text):
+    """Entfernt den Video-Lightbox-Block der Vorlage (gehoert zu einer anderen Tour)."""
+    marke = "<script>\ndocument.addEventListener('click'"
+    i = text.find(marke)
+    if i < 0:
+        return text
+    j = text.find('</script>', i)
+    if j < 0:
+        return text
+    return text[:i] + text[j + len('</script>'):].lstrip('\n')
+
+
+def jsonld(h1, desc, pfad, preis=None, kinder=None, art='TouristTrip'):
+    """Strukturierte Daten der Seite selbst: Breadcrumb und, bei Touren, die Tour.
+
+    Die Vorlage bringt fremde Bloecke mit (Video, andere Tour); die werden ersetzt,
+    nicht uebernommen.
+    """
+    import json as _json
+    url = BASIS + pfad
+    crumbs = {'@type': 'BreadcrumbList', 'itemListElement': [
+        {'@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': BASIS + '/nl/'},
+        {'@type': 'ListItem', 'position': 2, 'name': 'Alle excursies',
+         'item': BASIS + '/nl/alle-excursies.html'},
+        {'@type': 'ListItem', 'position': 3, 'name': h1, 'item': url}]}
+    graph = [crumbs]
+    if preis is not None:
+        trip = {'@type': 'TouristTrip', 'name': h1, 'description': desc, 'url': url,
+                'inLanguage': 'nl',
+                'provider': {'@type': 'Organization', 'name': 'Pyramiden Reisen EU',
+                             'url': BASIS + '/', 'telephone': '+201281758065'},
+                'offers': {'@type': 'Offer', 'price': str(preis), 'priceCurrency': 'EUR',
+                           'availability': 'https://schema.org/InStock', 'url': url,
+                           'priceValidUntil': '2027-12-31'}}
+        graph.append(trip)
+    block = _json.dumps({'@context': 'https://schema.org', '@graph': graph},
+                        ensure_ascii=False)
+    return '<script type="application/ld+json">' + block + '</script>'
+
+
+def leiste(satz, eigene='nl'):
+    """Achtsprachige Leiste: vorhandene Sprachen verlinkt, fehlende auf die Startseite."""
+    a = []
+    for sp in SPRACHEN:
+        ziel = satz.get(sp) or START[sp]
+        if not ziel.startswith('/'):
+            ziel = '/' + ziel
+        cur = ' aria-current="true"' if sp == eigene else ''
+        a.append('<a href="%s" hreflang="%s" lang="%s"%s>%s</a>' % (ziel, sp, sp, cur, sp.upper()))
+    return ('<nav class="tr-langbar" aria-label="%s"><div class="tr-langbar-in">%s</div></nav>'
+            % (LABEL[eigene], ''.join(a)))
+
 FEHLT = []
 
 TABELLEN_CSS = ('<style>\n.hub-vergleich{width:100%;border-collapse:collapse;font-size:.96rem}\n'
@@ -58,6 +115,11 @@ def kopf(titel, desc, pfad, de_pfad):
     pre = einmal(r'<meta property="og:url" content="[^"]*">',
                  '<meta property="og:url" content="%s%s">' % (BASIS, pfad), pre)
     pre = re.sub(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">\s*', '', pre)
+    # Bilder und Video der Vorlage gehoeren zu einer anderen Tour
+    pre = re.sub(r'<meta property="og:image"[^>]*>\s*', '', pre)
+    pre = re.sub(r'<meta property="og:image:alt"[^>]*>\s*', '', pre)
+    pre = re.sub(r'<meta name="twitter:image[^"]*"[^>]*>\s*', '', pre)
+    pre = re.sub(r'<link rel="preload" as="image"[^>]*>\s*', '', pre)
 
     with open(de_pfad, encoding='utf-8') as fh:
         ds = fh.read()
@@ -71,12 +133,13 @@ def kopf(titel, desc, pfad, de_pfad):
     zeilen.append('<link rel="alternate" hreflang="x-default" href="%s/%s">' % (BASIS, ziel))
     pre = pre.replace('</head>', '\n'.join(zeilen) + '\n</head>', 1)
     pre = re.sub(r'"name": "[^"]{5,120}"', '"name": "%s"' % titel.split(':')[0], pre, count=1)
-    return pre, suf
+    return pre, suf, satz
 
 
-def tabelle(zeilen):
-    t = ['<table class="hub-vergleich"><thead><tr><th>Aanbod</th><th>Duur</th>'
-         '<th>Prijs</th><th>Wat je krijgt</th></tr></thead><tbody>']
+def tabelle(zeilen, kopf=None):
+    kopf = kopf or ('Aanbod', 'Duur', 'Prijs', 'Wat je krijgt')
+    t = ['<table class="hub-vergleich"><thead><tr>' +
+         ''.join('<th>%s</th>' % k for k in kopf) + '</tr></thead><tbody>']
     for name, url, dauer, preis, was in zeilen:
         t.append('<tr><td class="name" data-label="Aanbod"><a href="%s">%s</a></td>'
                  '<td data-label="Duur">%s</td><td data-label="Prijs">%s</td>'
@@ -86,7 +149,7 @@ def tabelle(zeilen):
 
 
 def baue(pfad, titel, desc, h1, lead, karten, siehe, apply):
-    pre, suf = kopf(titel, desc, pfad, DE[pfad])
+    pre, suf, satz = kopf(titel, desc, pfad, DE[pfad])
     out = [TABELLEN_CSS]
     out.append('<main class="container">')
     out.append('<nav class="breadcrumb" aria-label="Kruimelpad"><a href="/nl/">Home</a> '
@@ -102,16 +165,27 @@ def baue(pfad, titel, desc, h1, lead, karten, siehe, apply):
     out.append('<div class="card"><h2>Past er ook bij</h2><ul class="clean">' +
                ''.join('<li><a href="%s">%s</a></li>' % (u, t) for u, t in siehe) + '</ul></div>')
     out.append('</main>')
+    JSONLD = jsonld(h1, desc, pfad)
+    text = pre + '\n'.join(out) + suf
+    text = re.sub(r'<nav class="tr-langbar".*?</nav>', leiste(satz), text, count=1, flags=re.S)
+    text = ohne_video_skript(text)
+    bloecke = re.findall(r'<script type="application/ld[+]json">.*?</script>', text, re.S)
+    if bloecke:
+        text = text.replace(bloecke[0], JSONLD, 1)
+        for b in bloecke[1:]:
+            text = text.replace(b, '', 1)
     print(('geschreven: ' if apply else 'waere geschrieben: ') + pfad)
     if apply:
         with open(pfad.lstrip('/'), 'w', encoding='utf-8') as fh:
-            fh.write(pre + '\n'.join(out) + suf)
+            fh.write(text)
 
 
 DE = {
     '/nl/duiken-padi-hurghada.html': 'tauchen-padi-hurghada.html',
     '/nl/kloosters-en-tempel-hurghada.html': 'kloester-und-tempel-hurghada.html',
     '/nl/excursies-vanaf-marsa-alam.html': 'marsa-alam-ausfluege.html',
+    '/nl/vluchten-naar-egypte.html': 'fluege-aegypten.html',
+    '/nl/cultuur-geschiedenis-hurghada.html': 'kultur-geschichte-hurghada.html',
 }
 
 
@@ -232,6 +306,85 @@ precies die afstand.</p>
 dan zeggen we wat er gaat en wat het kost.</p></div>''',
          [('/nl/duiken-padi-hurghada.html', 'Duiken en PADI in Hurghada'),
           ('/nl/kloosters-en-tempel-hurghada.html', 'Kloosters en tempels vanaf Hurghada'),
+          ('/nl/alle-excursies.html', 'Alle excursies in Hurghada')], apply)
+
+    baue('/nl/vluchten-naar-egypte.html',
+         'Vluchten naar Hurghada en Marsa Alam: vergelijken en boeken',
+         'Vluchten naar Hurghada en Marsa Alam vergelijken: lijnvlucht of charter, '
+         'aankomst, visum en transfer. Prijzen noemen we bewust niet.',
+         'Vluchten naar Hurghada en Marsa Alam',
+         'Je plant je vakantie aan de Rode Zee en zoekt nog de vlucht? Vergelijk de '
+         'verbindingen bij Skyscanner. Prijzen noemen we hier bewust niet: vliegprijzen '
+         'veranderen per uur en elk cijfer hier zou morgen al fout zijn.',
+         '''<div class="card"><h2>Vluchten vergelijken</h2>
+<p><a class="cta" href="https://www.skyscanner.nl/" target="_blank" rel="noopener">Vluchten vergelijken bij Skyscanner &#8599;</a></p>
+<p class="smallnote">De zoekopdracht opent skyscanner.nl in een nieuw tabblad. Dat is een
+externe site die wij niet beheren: prijzen, beschikbaarheid en boeking liggen bij Skyscanner
+en de luchtvaartmaatschappijen. Wij krijgen daar geen prijzen en geen boekingsgegevens.</p>
+<h2 style="margin-top:18px">Lijnvlucht of chartervlucht: het verschil</h2>
+<p>Beide vind je in dezelfde zoekopdracht. Het verschil bepaalt vooral hoe flexibel je bent
+als je plannen veranderen.</p>
+<p><b>Lijnvlucht.</b> De maatschappij vliegt volgens een vaste dienstregeling, het hele jaar,
+ongeacht hoe vol het vliegtuig is. Het contract loopt met de maatschappij; omboeken en
+annuleren volgen de voorwaarden van je tarief. Vaak met een tussenlanding, bijvoorbeeld via
+Caïro, Istanbul of München.</p>
+<p><b>Chartervlucht.</b> Een reisorganisatie huurt het hele vliegtuig voor haar programma.
+Daarom vliegt het meestal alleen in het seizoen en vaak rechtstreeks. Plaatsen worden vooral
+in pakketten met hotel verkocht, soms ook als alleen de vlucht. De data liggen vast, de prijs
+is vaak lager, en valt de vlucht uit dan regelt de organisatie een vervanging.</p>
+<p>Of er vanaf jouw luchthaven een rechtstreekse verbinding naar Hurghada is, hangt af van de
+luchthaven en het seizoen. Naar Marsa Alam zijn er duidelijk minder verbindingen dan naar
+Hurghada. De zoekopdracht laat beide zien, ook verbindingen met een tussenlanding.</p>
+<h2 style="margin-top:18px">Aankomst: visum, transfer, eerste dag</h2>
+<ul><li><b>Paspoort:</b> bij binnenkomst nog minstens zes maanden geldig.</li>
+<li><b>Visum:</b> 30 USD bij aankomst op de luchthaven, of vooraf als e-visum via
+visa2egypt.gov.eg. De details en de actuele kosten staan op die officiële pagina.</li>
+<li><b>Transfer:</b> van de luchthaven naar je hotel in Hurghada of Marsa Alam regelen we op
+aanvraag, met de ophaaltijd die bij je vlucht past.</li></ul>
+<p>Schrijf ons je vluchtnummer en aankomsttijd, dan bevestigen we de ophaaltijd voor die
+aankomst.</p></div>''',
+         [('/nl/excursies-vanaf-marsa-alam.html', 'Excursies vanaf Marsa Alam'),
+          ('/nl/alle-excursies.html', 'Alle excursies in Hurghada')], apply)
+
+    baue('/nl/cultuur-geschiedenis-hurghada.html',
+         'Cultuur en geschiedenis vanaf Hurghada: Luxor, Caïro en de kloosters',
+         'Cultuurexcursies vanaf Hurghada: Dendera, Caïro, de kloosters van de woestijn en '
+         'El Gouna, met duur en prijs per persoon.',
+         'Cultuur en geschiedenis vanaf Hurghada',
+         'Hurghada zelf heeft weinig geschiedenis, maar de halve wereldgeschiedenis ligt '
+         'binnen bereik: Luxor op vier uur, Caïro op vijf, de koptische kloosters op twee.',
+         '''<div class="card"><h2>Kort gezegd</h2>
+<p>De culturexcursies vanaf Hurghada zijn dagtochten, en ze zijn lang omdat de reis lang is.
+Wie meer wil zien, kiest een tweedaagse met overnachting; dan blijft er tijd over op de
+plekken zelf. Wat er in het Nederlands beschikbaar is, staat hieronder met duur en prijs.</p>
+<h2 style="margin-top:18px">De excursies in vergelijking</h2>''' +
+         tabelle([
+             ('Dendera-tempel', '/nl/dendera-tempel-hurghada.html', 'ca. 8 uur',
+              'vanaf 70 € p.p.', 'de Hathortempel aan de Nijl'),
+             ('Caïro in twee dagen', '/nl/kairo-twee-dagen.html', '2 dagen',
+              'vanaf 155 € p.p.', 'piramiden, museum, bazaar'),
+             ('Kloosters Sint-Antonius en Sint-Paulus',
+              '/nl/kloosters-antonius-paulus.html', 'ca. 11 uur', 'vanaf 50 € p.p.',
+              'de oudste kloosterplek van Egypte'),
+             ('El Gouna stadstour', '/nl/el-gouna-stadstour.html', 'ca. 4 uur',
+              'vanaf 18 € p.p.', 'de lagunestad te voet'),
+             ('Hurghada Grand Aquarium', '/nl/grand-aquarium-hurghada.html', '2–3 uur',
+              'vanaf 40 € p.p.', 'haaien, koraal en Wadi Al Hitan'),
+             ('Mini Egypt Park', '/nl/mini-egypt-park-hurghada.html', '2 uur',
+              'vanaf 40 € p.p.', 'Egypte in het klein'),
+         ], ('Tour', 'Duur', 'Prijs', 'Waar het om gaat')) +
+         '''<p class="smallnote">De prijzen zijn per persoon en staan met alles wat
+inbegrepen is op de pagina van de excursie zelf. Kinderen: onder 4 jaar gratis, vanaf 5 jaar
+de helft.</p>
+<h2 style="margin-top:18px">Wat je moet weten</h2>
+<ul><li>De dagtochten naar Luxor en Caïro beginnen vroeg: de rit is vier tot vijf uur per
+kant.</li>
+<li>Bij de tempels en in de kloosters geldt een kledingvoorschrift: schouders en knieën
+bedekt.</li>
+<li>De gids bevestigen we bij de boeking, met de taal erbij.</li></ul>
+<p>Voor grotere groepen en families rekenen we een groepsprijs uit. Laat ons bij de aanvraag
+weten met hoeveel personen jullie komen.</p></div>''',
+         [('/nl/kloosters-en-tempel-hurghada.html', 'Kloosters en tempels vanaf Hurghada'),
           ('/nl/alle-excursies.html', 'Alle excursies in Hurghada')], apply)
 
 

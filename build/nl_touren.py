@@ -17,6 +17,63 @@ import sys
 VORLAGE = 'nl/paradise-island-hurghada.html'
 BASIS = 'https://pyramidenreisen.eu'
 SPRACHEN = ('de', 'en', 'fr', 'hu', 'nl', 'pl', 'ro', 'sv')
+START = {'de': '/', 'en': '/en/', 'fr': '/fr/', 'hu': '/hu/', 'nl': '/nl/', 'pl': '/pl/', 'ro': '/ro/', 'sv': '/sv/'}
+LABEL = {'de': 'Sprache', 'en': 'Language', 'fr': 'Langue', 'hu': 'Nyelv',
+         'nl': 'Taal', 'pl': 'Język', 'ro': 'Limbă', 'sv': 'Språk'}
+
+
+def ohne_video_skript(text):
+    """Entfernt den Video-Lightbox-Block der Vorlage (gehoert zu einer anderen Tour)."""
+    marke = "<script>\ndocument.addEventListener('click'"
+    i = text.find(marke)
+    if i < 0:
+        return text
+    j = text.find('</script>', i)
+    if j < 0:
+        return text
+    return text[:i] + text[j + len('</script>'):].lstrip('\n')
+
+
+def jsonld(h1, desc, pfad, preis=None, kinder=None, art='TouristTrip'):
+    """Strukturierte Daten der Seite selbst: Breadcrumb und, bei Touren, die Tour.
+
+    Die Vorlage bringt fremde Bloecke mit (Video, andere Tour); die werden ersetzt,
+    nicht uebernommen.
+    """
+    import json as _json
+    url = BASIS + pfad
+    crumbs = {'@type': 'BreadcrumbList', 'itemListElement': [
+        {'@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': BASIS + '/nl/'},
+        {'@type': 'ListItem', 'position': 2, 'name': 'Alle excursies',
+         'item': BASIS + '/nl/alle-excursies.html'},
+        {'@type': 'ListItem', 'position': 3, 'name': h1, 'item': url}]}
+    graph = [crumbs]
+    if preis is not None:
+        trip = {'@type': 'TouristTrip', 'name': h1, 'description': desc, 'url': url,
+                'inLanguage': 'nl',
+                'provider': {'@type': 'Organization', 'name': 'Pyramiden Reisen EU',
+                             'url': BASIS + '/', 'telephone': '+201281758065'},
+                'offers': {'@type': 'Offer', 'price': str(preis), 'priceCurrency': 'EUR',
+                           'availability': 'https://schema.org/InStock', 'url': url,
+                           'priceValidUntil': '2027-12-31'}}
+        graph.append(trip)
+    block = _json.dumps({'@context': 'https://schema.org', '@graph': graph},
+                        ensure_ascii=False)
+    return '<script type="application/ld+json">' + block + '</script>'
+
+
+def leiste(satz, eigene='nl'):
+    """Achtsprachige Leiste: vorhandene Sprachen verlinkt, fehlende auf die Startseite."""
+    a = []
+    for sp in SPRACHEN:
+        ziel = satz.get(sp) or START[sp]
+        if not ziel.startswith('/'):
+            ziel = '/' + ziel
+        cur = ' aria-current="true"' if sp == eigene else ''
+        a.append('<a href="%s" hreflang="%s" lang="%s"%s>%s</a>' % (ziel, sp, sp, cur, sp.upper()))
+    return ('<nav class="tr-langbar" aria-label="%s"><div class="tr-langbar-in">%s</div></nav>'
+            % (LABEL[eigene], ''.join(a)))
+
 
 FEHLT = []
 
@@ -58,6 +115,11 @@ def kopf(titel, desc, pfad, de_pfad):
     pre = einmal(r'<meta property="og:url" content="[^"]*">',
                  '<meta property="og:url" content="%s%s">' % (BASIS, pfad), pre)
     pre = re.sub(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">\s*', '', pre)
+    # Bilder und Video der Vorlage gehoeren zu einer anderen Tour
+    pre = re.sub(r'<meta property="og:image"[^>]*>\s*', '', pre)
+    pre = re.sub(r'<meta property="og:image:alt"[^>]*>\s*', '', pre)
+    pre = re.sub(r'<meta name="twitter:image[^"]*"[^>]*>\s*', '', pre)
+    pre = re.sub(r'<link rel="preload" as="image"[^>]*>\s*', '', pre)
 
     satz = de_satz(de_pfad)
     satz['nl'] = pfad.lstrip('/')
@@ -69,7 +131,7 @@ def kopf(titel, desc, pfad, de_pfad):
 
     # strukturierte Daten: Name der Tour
     pre = re.sub(r'"name": "[^"]{5,120}"', '"name": "%s"' % titel.split(':')[0], pre, count=1)
-    return pre, suf
+    return pre, suf, satz
 
 
 def baue(pfad, titel, desc, h1, lead, karten, faq, preis, kind, de_pfad, siehe, apply):
@@ -112,8 +174,16 @@ def baue(pfad, titel, desc, h1, lead, karten, faq, preis, kind, de_pfad, siehe, 
         if not os.path.exists(ziel):
             FEHLT.append(ziel)
 
-    pre, suf = kopf(titel, desc, pfad, de_pfad)
+    pre, suf, satz = kopf(titel, desc, pfad, de_pfad)
+    JSONLD = jsonld(h1, desc, pfad, preis, kind)
     text = pre + '\n'.join(out) + suf
+    text = re.sub(r'<nav class="tr-langbar".*?</nav>', leiste(satz), text, count=1, flags=re.S)
+    text = ohne_video_skript(text)
+    bloecke = re.findall(r'<script type="application/ld[+]json">.*?</script>', text, re.S)
+    if bloecke:
+        text = text.replace(bloecke[0], JSONLD, 1)
+        for b in bloecke[1:]:
+            text = text.replace(b, '', 1)
     print(('geschrieben: ' if apply else 'waere geschrieben: ') + pfad)
     if apply:
         with open(pfad.lstrip('/'), 'w', encoding='utf-8') as fh:
