@@ -509,7 +509,14 @@
         pv2.appendChild(a2);
         box.appendChild(pv2);
         form.style.display = 'none';
+        box.style.marginBottom = '96px';
         form.parentNode.insertBefore(box, form.nextSibling);
+        /* Die feste Leiste und der schwimmende WhatsApp-Knopf lagen ueber den
+           Absende-Knoepfen der Bestaetigung. Auf der Bestaetigung sind sie aus. */
+        var leiste = document.querySelector('.tr-bar');
+        if (leiste) { leiste.style.display = 'none'; }
+        var waKnoepfe = document.querySelectorAll('.whatsapp-button');
+        for (var wk = 0; wk < waKnoepfe.length; wk++) { waKnoepfe[wk].style.setProperty('display', 'none', 'important'); }
         if (box.scrollIntoView) box.scrollIntoView({ block: 'nearest' });
         return box;
       }
@@ -537,7 +544,14 @@
       box.appendChild(pv);
 
       form.style.display = 'none';
+      box.style.marginBottom = '96px';
       form.parentNode.insertBefore(box, form.nextSibling);
+      /* Die feste Leiste und der schwimmende WhatsApp-Knopf lagen ueber den
+         Absende-Knoepfen der Bestaetigung. Auf der Bestaetigung sind sie aus. */
+      var leiste = document.querySelector('.tr-bar');
+      if (leiste) { leiste.style.display = 'none'; }
+      var waKnoepfe = document.querySelectorAll('.whatsapp-button');
+      for (var wk = 0; wk < waKnoepfe.length; wk++) { waKnoepfe[wk].style.setProperty('display', 'none', 'important'); }
       if (box.scrollIntoView) box.scrollIntoView({ block: 'nearest' });
       return box;
     }
