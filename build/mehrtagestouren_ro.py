@@ -10,6 +10,16 @@ _WORT = {13: 'treisprezece', 14: 'paisprezece'}[len(active_routes())]
 from mehrtagestouren_data_ro import RO, HUB
 from mehrtagestouren import SLUGS as DE_SLUGS, PIC
 from mehrtagestouren_data_en import EN as EN_TXT
+try:
+    from mehrtagestouren_data_fr import FR as FR_TXT
+    FR_SLUGS = {k: v["slug"] for k, v in FR_TXT.items()}
+except Exception:
+    FR_SLUGS = {}
+try:
+    from mehrtagestouren_data_sv import SV as SV_TXT
+    SV_SLUGS = {k: v["slug"] for k, v in SV_TXT.items()}
+except Exception:
+    SV_SLUGS = {}
 
 SKEL = open("ro/excursie-cairo-doua-zile.html", encoding="utf-8").read()
 BODY = SKEL[SKEL.find("<body>") + 6:]
@@ -61,6 +71,8 @@ def render(rid):
     url = f"https://pyramidenreisen.eu/ro/{slug}.html"
     de_url = f"https://pyramidenreisen.eu/{DE_SLUGS[rid]}.html"
     en_url = f"https://pyramidenreisen.eu/en/{EN_TXT[rid]['slug']}.html"
+    fr_link = f'<link rel="alternate" hreflang="fr" href="https://pyramidenreisen.eu/fr/{FR_SLUGS[rid]}.html">\n' if rid in FR_SLUGS else ""
+    sv_link = f'<link rel="alternate" hreflang="sv" href="https://pyramidenreisen.eu/sv/{SV_SLUGS[rid]}.html">\n' if rid in SV_SLUGS else ""
     hero = f"/images/{r['img']}"
     has_flight = any(x.lower().startswith("zbor") for x in e["incl"])
     head = f"""<!DOCTYPE html>
@@ -74,7 +86,7 @@ def render(rid):
 <link rel="alternate" hreflang="de" href="{de_url}">
 <link rel="alternate" hreflang="en" href="{en_url}">
 <link rel="alternate" hreflang="ro" href="{url}">
-<link rel="alternate" hreflang="x-default" href="{de_url}">
+{fr_link}{sv_link}<link rel="alternate" hreflang="x-default" href="{de_url}">
 <link rel="canonical" href="{url}">
 <meta property="og:title" content="{html.escape(f(e['mt']))}">
 <meta property="og:description" content="{html.escape(f(e['desc']))}">

@@ -15,6 +15,16 @@ try:
     RO_SLUGS = {k: v["slug"] for k, v in RO_TXT.items()}
 except Exception:
     RO_SLUGS = {}
+try:
+    from mehrtagestouren_data_fr import FR as FR_TXT
+    FR_SLUGS = {k: v["slug"] for k, v in FR_TXT.items()}
+except Exception:
+    FR_SLUGS = {}
+try:
+    from mehrtagestouren_data_sv import SV as SV_TXT
+    SV_SLUGS = {k: v["slug"] for k, v in SV_TXT.items()}
+except Exception:
+    SV_SLUGS = {}
 from mehrtagestouren import SLUGS as DE_SLUGS, PIC
 
 SKEL = open("en/aswan-and-abu-simbel-from-hurghada.html", encoding="utf-8").read()
@@ -67,6 +77,8 @@ def render(rid):
     hero = f"/images/{r['img']}"
     has_flight = any(x.lower().startswith("domestic flight") for x in e["incl"])
     ro_link = f'<link rel="alternate" hreflang="ro" href="https://pyramidenreisen.eu/ro/{RO_SLUGS[rid]}.html">\n' if rid in RO_SLUGS else ""
+    fr_link = f'<link rel="alternate" hreflang="fr" href="https://pyramidenreisen.eu/fr/{FR_SLUGS[rid]}.html">\n' if rid in FR_SLUGS else ""
+    sv_link = f'<link rel="alternate" hreflang="sv" href="https://pyramidenreisen.eu/sv/{SV_SLUGS[rid]}.html">\n' if rid in SV_SLUGS else ""
     head = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -77,7 +89,7 @@ def render(rid):
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <link rel="alternate" hreflang="de" href="{de_url}">
 <link rel="alternate" hreflang="en" href="{url}">
-{ro_link}<link rel="alternate" hreflang="x-default" href="{de_url}">
+{ro_link}{fr_link}{sv_link}<link rel="alternate" hreflang="x-default" href="{de_url}">
 <link rel="canonical" href="{url}">
 <meta property="og:title" content="{html.escape(mt)}">
 <meta property="og:description" content="{html.escape(desc)}">

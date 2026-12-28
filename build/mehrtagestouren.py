@@ -18,6 +18,16 @@ try:
     RO_SLUGS = {k: v["slug"] for k, v in RO_TXT.items()}
 except Exception:
     RO_SLUGS = {}
+try:
+    from mehrtagestouren_data_fr import FR as FR_TXT
+    FR_SLUGS = {k: v["slug"] for k, v in FR_TXT.items()}
+except Exception:
+    FR_SLUGS = {}
+try:
+    from mehrtagestouren_data_sv import SV as SV_TXT
+    SV_SLUGS = {k: v["slug"] for k, v in SV_TXT.items()}
+except Exception:
+    SV_SLUGS = {}
 
 SLUGS = {
  "r7-nil": "7-tage-aegypten-kairo-nilkreuzfahrt",
@@ -115,6 +125,10 @@ def render(r):
     en_link = f'<link rel="alternate" hreflang="en" href="https://pyramidenreisen.eu/en/{EN_SLUGS[r["id"]]}.html">\n' if r["id"] in EN_SLUGS else ""
     ro_link = f'<link rel="alternate" hreflang="ro" href="https://pyramidenreisen.eu/ro/{RO_SLUGS[r["id"]]}.html">\n' if r["id"] in RO_SLUGS else ""
     en_link = en_link + ro_link
+    if r["id"] in FR_SLUGS:
+        en_link += f'<link rel="alternate" hreflang="fr" href="https://pyramidenreisen.eu/fr/{FR_SLUGS[r["id"]]}.html">\n'
+    if r["id"] in SV_SLUGS:
+        en_link += f'<link rel="alternate" hreflang="sv" href="https://pyramidenreisen.eu/sv/{SV_SLUGS[r["id"]]}.html">\n'
     head = f"""<!DOCTYPE html>
 <html lang="de">
 <head>
