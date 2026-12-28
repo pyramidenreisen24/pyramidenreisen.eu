@@ -27,6 +27,11 @@ BODY = SKEL[SKEL.find("<body>") + 6:]
 CHROME_TOP = BODY[:BODY.find("<main")]
 FOOTER = BODY[BODY.find("</main>"):]
 STYLES = "\n".join(re.findall(r"<style>.*?</style>", SKEL, re.S))
+if ".breadcrumbs" not in STYLES:
+    STYLES += ("\n<style>.breadcrumbs{font-size:13px;color:#5a7a8c;padding:14px 0 0}"
+               ".breadcrumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}"
+               ".breadcrumbs li+li::before{content:\"\\203A\";margin-right:6px;color:#9db4c2}"
+               ".breadcrumbs a{color:inherit;text-decoration:none}</style>")
 LD = re.findall(r'<script type="application/ld\+json">(.*?)</script>', SKEL, re.S)
 ORG_LD = LD[1]
 
@@ -56,8 +61,11 @@ CARD_RULES = card_opt("Ce qui s'applique chez nous", """<div class="card"><h2>Ce
 CARD_TRANSFER = card_opt("Prise en charge", "")
 FORM = SKEL[SKEL.find("<!-- buchung:v3 -->"):SKEL.find('<div class="card')] if False else None
 # Formular: vom Marker bis zur Karte "Groups and families"
-FORM = SKEL[SKEL.find('<h2>Demande de réservation</h2>'):SKEL.find("<h2>Que signifie privé ici ?</h2>")]
-FORM = FORM[:FORM.rfind('<div class="card')]
+_fi = SKEL.find("<h2>Demande de réservation</h2>")
+_fs = SKEL.rfind('<div class="card', 0, _fi)
+_fn = SKEL.find('<div class="card', _fi)
+FORM = SKEL[_fs:_fn]
+FORM = FORM.replace("Accompagnement en allemand", "Accompagnement en français")
 
 LINKS = ('<link rel="stylesheet" href="/brand.css?v=20261227-trust5">\n'
  '<link rel="icon" href="/favicon.ico" sizes="any">\n'
@@ -215,7 +223,7 @@ def hub():
     for r in sorted(active_routes(), key=lambda x: x["ndays"]):
         e = EN[r["id"]]
         rows.append(f'<a class="xsell-card" href="/fr/{e["slug"]}.html">' + PIC.format(i=r["img"], a=html.escape(e["hero_alt"])) +
-                    f'<div class="xsell-b"><h3>{html.escape(e["h1"])}</h3><p class="xsell-price">from {eur(price_for(r["id"]))} € per person · {r["ndays"]} days</p></div></a>')
+                    f'<div class="xsell-b"><h3>{html.escape(e["h1"])}</h3><p class="xsell-price">à partir de {eur(price_for(r["id"]))} € par personne · {r["ndays"]} jours</p></div></a>')
     url = f"https://pyramidenreisen.eu/en/{HUB['slug']}.html"
     head = f"""<!DOCTYPE html>
 <html lang="fr">
