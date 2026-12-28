@@ -316,5 +316,16 @@ if(mq){if(mq.addEventListener){mq.addEventListener("change",sync)}else if(mq.add
 document.addEventListener('click',function(e){var a=e.target.closest('.yt-facade');if(!a||a.dataset.loaded)return;e.preventDefault();var id=a.getAttribute('data-id');var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=a.getAttribute('data-title')||'Video';f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';f.allowFullscreen=true;f.loading='lazy';a.dataset.loaded='1';a.innerHTML='';a.appendChild(f);});
 </script>
 
+
+<style>
+/* Mobil: WhatsApp-Knopf in der Leiste, kein Ueberdecken von Text */
+@media(max-width:640px){
+.tr-bar{flex-wrap:nowrap}
+.tr-bar .whatsapp-button{position:static!important;right:auto!important;bottom:auto!important;width:44px;height:44px;flex:0 0 auto;box-shadow:none;margin-right:2px}
+.tr-bar .whatsapp-button svg{width:24px;height:24px}
+body:not(:has(.tr-bar)):has(.whatsapp-button){padding-bottom:84px}
+</style>
+}
+</style>
 </body>
 </html>
