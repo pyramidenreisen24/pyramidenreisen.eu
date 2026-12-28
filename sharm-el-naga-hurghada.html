@@ -581,7 +581,7 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 {"@context": "https://schema.org", "@type": "VideoObject", "name": "Sharm El Naga Bucht bei Hurghada: Schnorcheln und Strandtag", "description": "Die Bucht von Sharm El Naga mit Badesteg über dem Riff, dazu Unterwasseraufnahmen vom Schnorcheln.", "thumbnailUrl": "https://pyramidenreisen.eu/images/video/I05m_6ttC54.jpg", "uploadDate": "2025-03-26", "duration": "PT51S", "contentUrl": "https://www.youtube.com/watch?v=I05m_6ttC54", "embedUrl": "https://www.youtube-nocookie.com/embed/I05m_6ttC54", "publisher": {"@type": "Organization", "name": "Pyramiden Reisen EU", "url": "https://pyramidenreisen.eu/"}}
 </script><style>@media(max-width:640px){.whatsapp-button{display:none}}</style>
 <link rel="stylesheet" href="/assets/trip-map.css?v=20261227a">
-</head>
+<style>/* Helios: Datum optional, Storno in der Leiste */.datum-hinweis{display:block;font-size:12px;line-height:1.45;color:#33566f;margin-top:2px;font-weight:400}.tr-bar-info{display:flex;flex-direction:column;gap:1px;min-width:0;flex:1 1 auto}.tr-bar-s{font-size:11px;line-height:1.25;font-weight:600;color:#0b7a3b}</style></head>
 
 <body>
 <div class="tr-brandbar"><a class="tr-brandbar-in" href="/"><img class="tr-brandbar-logo" src="/images/brand/tuennes-reisen-lockup-1332.webp" alt="Tünnes Reisen by Pyramiden Reisen EU" width="414" height="120" loading="eager"><span class="tr-brandbar-text"><span class="tr-brandbar-tag">Deutschsprachige Betreuung. Persönlich. Transparent. Ohne Vorauszahlung.</span></span></a></div>
@@ -640,13 +640,13 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <li>Deutschsprachige Betreuung</li>
 </ul>
 <form class="tr-form" id="buchung" style="scroll-margin-top:96px" data-preis="35" data-einheit="person" data-tour="Sharm El Naga Hurghada 2027">
-<label>Datum<input type="date" name="datum" required><span class="date-hint">tt.mm.jjjj</span></label>
+<label>Datum<input type="date" name="datum"><span class="date-hint">tt.mm.jjjj</span><span class="datum-hinweis">Datum noch offen? Lassen Sie das Feld leer, den Termin stimmen wir mit der Bestätigung ab.</span></label>
 <div class="br-zwei">
-<label>Erwachsene<input type="number" name="erwachsene" min="1" max="20" value="2" required></label>
+<label>Erwachsene<input type="number" name="erwachsene" min="1" max="20" value="2"></label>
 <label>Kinder<input type="number" name="kinder" min="0" max="10" value="0"></label>
 </div>
 <label class="kinderalter-feld" hidden>Alter der Kinder<input type="text" name="kinderalter" placeholder="z. B. 4 und 7" inputmode="numeric"></label>
-<label>Abholort<select name="abholort" required><option value=>Bitte wählen</option>
+<label>Abholort<select name="abholort"><option value=>Bitte wählen</option>
 <option value="Hurghada">Hurghada</option>
 <option value="El Gouna">El Gouna</option>
 <option value="Makadi Bay">Makadi Bay</option>
@@ -660,12 +660,12 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <option value="Kairo">Kairo</option>
 <option value="Anderer Ort">Anderer Ort</option>
 </select></label>
-<label>Hotel<input type="text" name="hotel" placeholder="Hotelname" required></label>
+<label>Hotel<input type="text" name="hotel" placeholder="Hotelname"></label>
 <div class="br-zwei">
-<label>Name<input type="text" name="name" autocomplete="name" required></label>
-<label>Telefon<input type="tel" name="telefon" autocomplete="tel" required></label>
+<label>Name<input type="text" name="name" autocomplete="name"></label>
+<label>Telefon<input pattern="[+0-9() ./-]{7,}" inputmode="tel" type="tel" name="telefon" autocomplete="tel" required placeholder="+49 170 1234567"></label>
 </div>
-<label>E-Mail<input type="email" name="email" autocomplete="email" required></label>
+<label>E-Mail<input type="email" name="email" autocomplete="email"></label>
 <label>Nachricht (optional)<textarea name="nachricht" rows="2"></textarea></label>
 <p class="preis-live" aria-live="polite"></p>
 <button type="submit">Anfrage senden</button>
@@ -990,10 +990,10 @@ input[type=date],input[type=text],input[type=email],input[type=tel],select,texta
 </footer>
 
 
-<script src="/buchung.js?v=20261228b" defer></script>
+<script src="/buchung.js?v=20261229a" defer></script>
 <script src="/assets/trip-map.js?v=20261227a" defer></script>
 
-<div class="tr-bar" data-tr-base-bottom="0"><span class="tr-bar-p">Ab 35 € pro Person</span><a
+<div class="tr-bar" data-tr-base-bottom="0"><span class="tr-bar-info"><span class="tr-bar-p">Ab 35 € pro Person</span><span class="tr-bar-s">Kostenlose Stornierung bis 48 Std. vorher</span></span><a
  href="https://wa.me/201026134719?text=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20die%20Tour%20%22Sharm%20El%20Naga%20%E2%80%93%20Schnorcheln%20am%20Hausriff%2C%20ohne%20Boot%22."
  class="whatsapp-button tr-bar-wa"
  target="_blank"

@@ -451,7 +451,7 @@ input[type=date],input[type=text],input[type=email],input[type=tel],select,texta
 .whatsapp-button{display:flex!important;align-items:center;justify-content:center}
 }
 </style>
-</head>
+<style>/* Helios: Datum optional, Storno in der Leiste */.datum-hinweis{display:block;font-size:12px;line-height:1.45;color:#33566f;margin-top:2px;font-weight:400}.tr-bar-info{display:flex;flex-direction:column;gap:1px;min-width:0;flex:1 1 auto}.tr-bar-s{font-size:11px;line-height:1.25;font-weight:600;color:#0b7a3b}</style></head>
 
 <body>
 <div class="tr-brandbar"><a class="tr-brandbar-in" href="/hu/"><img class="tr-brandbar-logo" src="/images/brand/tuennes-reisen-lockup-1332.webp" alt="Tünnes Reisen by Pyramiden Reisen EU" width="414" height="120" loading="eager"><span class="tr-brandbar-text"><span class="tr-brandbar-tag">Személyes. Átlátható. Előleg nélkül. Szállodai transzferrel.</span></span></a></div>
@@ -479,22 +479,22 @@ input[type=date],input[type=text],input[type=email],input[type=tel],select,texta
 <li>Német nyelvű kíséret</li>
 </ul>
 <form class="tr-form" id="buchung" style="scroll-margin-top:96px" data-preis="105" data-einheit="person" data-tour="Kairó privát egynapos túra">
-<label>Dátum<input type="date" name="datum" required><span class="date-hint">éééé. hh. nn.</span></label>
+<label>Dátum<input type="date" name="datum"><span class="date-hint">éééé. hh. nn.</span><span class="datum-hinweis">Még nincs dátum? A mező üresen is maradhat, a dátumot a visszaigazolással egyeztetjük.</span></label>
 <div class="br-zwei">
-<label>Felnőttek<input type="number" name="erwachsene" min="1" max="20" value="2" required></label>
+<label>Felnőttek<input type="number" name="erwachsene" min="1" max="20" value="2"></label>
 <label>Gyerekek<input type="number" name="kinder" min="0" max="10" value="0"></label>
 </div>
 <label class="kinderalter-feld" hidden>A gyerekek életkora<input type="text" name="kinderalter" placeholder="pl. 4 és 7" inputmode="numeric"></label>
-<label>Felvételi hely<select name="abholort" required><option value="">Válasszon</option>
+<label>Felvételi hely<select name="abholort"><option value="">Válasszon</option>
 <option value="Hurghada">Hurghada</option><option value="El Gouna">El Gouna</option><option value="Makadi Bay">Makadi Bay</option><option value="Sahl Hasheesh">Sahl Hasheesh</option><option value="Soma Bay">Soma Bay</option><option value="Safaga">Safaga</option><option value="El Quseir">El Quseir</option><option value="Marsa Alam">Marsa Alam</option><option value="Port Ghalib">Port Ghalib</option><option value="Luxor">Luxor</option><option value="Cairo">Cairo</option>
 <option value="Más hely">Más hely</option>
 </select></label>
-<label>Hotel<input type="text" name="hotel" placeholder="A hotel neve" required></label>
+<label>Hotel<input type="text" name="hotel" placeholder="A hotel neve"></label>
 <div class="br-zwei">
-<label>Név<input type="text" name="name" autocomplete="name" required></label>
-<label>Telefon<input type="tel" name="telefon" autocomplete="tel" required></label>
+<label>Név<input type="text" name="name" autocomplete="name"></label>
+<label>Telefon<input pattern="[+0-9() ./-]{7,}" inputmode="tel" type="tel" name="telefon" autocomplete="tel" required placeholder="+36 30 123 4567"></label>
 </div>
-<label>E-mail<input type="email" name="email" autocomplete="email" required></label>
+<label>E-mail<input type="email" name="email" autocomplete="email"></label>
 <label>Üzenet (nem kötelező)<textarea name="nachricht" rows="2"></textarea></label>
 <p class="preis-live" aria-live="polite"></p>
 <button type="submit">Kérés elküldése</button>
@@ -551,7 +551,7 @@ input[type=date],input[type=text],input[type=email],input[type=tel],select,texta
 </footer>
 
 
-<div class="tr-bar" data-tr-base-bottom="0"><span class="tr-bar-p">105 € személyenként</span><a href="https://wa.me/201281758065?text=J%C3%B3%20napot%2C%20%C3%A9rdekl%C5%91d%C3%B6m%20a%28z%29%20%22Kair%C3%B3%20priv%C3%A1t%20egynapos%20t%C3%BAra%22%20t%C3%BAra%20ir%C3%A1nt." class="whatsapp-button tr-bar-wa" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Kontakt" title="Per WhatsApp anfragen"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M19.11 17.37c-.27-.14-1.6-.79-1.85-.88-.25-.09-.43-.14-.61.14-.18.27-.7.88-.86 1.06-.16.18-.32.2-.59.07-.27-.14-1.13-.42-2.15-1.33-.8-.71-1.34-1.58-1.5-1.85-.16-.27-.02-.42.12-.56.12-.12.27-.32.41-.48.14-.16.18-.27.27-.45.09-.18.02-.33-.02-.47-.05-.14-.5-1.21-.68-1.65-.18-.43-.36-.37-.5-.38h-.43c-.14 0-.38.05-.58.27-.2.22-.75.73-.75 1.78s.77 2.06.88 2.2c.11.14 1.51 2.42 3.68 3.3.51.22.92.35 1.23.45.52.16.99.14 1.36.09.42-.06 1.29-.53 1.47-1.04.18-.51.18-.94.13-1.03-.05-.09-.18-.14-.38-.24z"/><path d="M16.04 3C9.4 3 4 8.4 4 15.04c0 2.12.55 4.19 1.6 6.01L4 29l8.15-1.56a12 12 0 0 0 3.89.65h.01c6.63 0 12.03-5.4 12.03-12.04C28.08 8.4 22.68 3 16.04 3zm0 21.94h-.01a10 10 0 0 1-3.35-.63l-.24-.09-4.84.93.94-4.72-.16-.25a9.94 9.94 0 0 1-1.52-5.3c0-5.5 4.48-9.98 9.99-9.98a9.98 9.98 0 0 1 0 19.96z"/></svg></a>
+<div class="tr-bar" data-tr-base-bottom="0"><span class="tr-bar-info"><span class="tr-bar-p">105 € személyenként</span><span class="tr-bar-s">Ingyenes lemondás 48 órával előtte</span></span><a href="https://wa.me/201281758065?text=J%C3%B3%20napot%2C%20%C3%A9rdekl%C5%91d%C3%B6m%20a%28z%29%20%22Kair%C3%B3%20priv%C3%A1t%20egynapos%20t%C3%BAra%22%20t%C3%BAra%20ir%C3%A1nt." class="whatsapp-button tr-bar-wa" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Kontakt" title="Per WhatsApp anfragen"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M19.11 17.37c-.27-.14-1.6-.79-1.85-.88-.25-.09-.43-.14-.61.14-.18.27-.7.88-.86 1.06-.16.18-.32.2-.59.07-.27-.14-1.13-.42-2.15-1.33-.8-.71-1.34-1.58-1.5-1.85-.16-.27-.02-.42.12-.56.12-.12.27-.32.41-.48.14-.16.18-.27.27-.45.09-.18.02-.33-.02-.47-.05-.14-.5-1.21-.68-1.65-.18-.43-.36-.37-.5-.38h-.43c-.14 0-.38.05-.58.27-.2.22-.75.73-.75 1.78s.77 2.06.88 2.2c.11.14 1.51 2.42 3.68 3.3.51.22.92.35 1.23.45.52.16.99.14 1.36.09.42-.06 1.29-.53 1.47-1.04.18-.51.18-.94.13-1.03-.05-.09-.18-.14-.38-.24z"/><path d="M16.04 3C9.4 3 4 8.4 4 15.04c0 2.12.55 4.19 1.6 6.01L4 29l8.15-1.56a12 12 0 0 0 3.89.65h.01c6.63 0 12.03-5.4 12.03-12.04C28.08 8.4 22.68 3 16.04 3zm0 21.94h-.01a10 10 0 0 1-3.35-.63l-.24-.09-4.84.93.94-4.72-.16-.25a9.94 9.94 0 0 1-1.52-5.3c0-5.5 4.48-9.98 9.99-9.98a9.98 9.98 0 0 1 0 19.96z"/></svg></a>
 <a class="tr-bar-b" href="#buchung">Kérés elküldése</a></div>
 <style>@media(max-width:640px){.tr-bar{position:fixed;left:0;right:0;bottom:0;z-index:2147482000;display:flex;align-items:center;justify-content:space-between;gap:10px;background:#fff;border-top:1px solid #cddced;padding:8px 12px;box-shadow:0 -2px 10px rgba(0,0,0,.12)}.tr-bar-p{font-size:13px;line-height:1.3;font-weight:700;color:#0b3a5a}.tr-bar-b{background:#25D366;color:#fff;border-radius:8px;padding:10px 14px;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap}body{padding-bottom:70px}}@media(min-width:641px){.tr-bar{display:none}}</style>
 
@@ -565,5 +565,6 @@ body:not(:has(.tr-bar)):has(.whatsapp-button){padding-bottom:84px}
 </style>
 }
 </style>
+<script src="/buchung.js?v=20261229a" defer></script>
 </body>
 </html>
