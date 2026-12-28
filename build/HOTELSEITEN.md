@@ -117,3 +117,22 @@ Romance Resort (evtl. KaiSol Romance), Palm Beach Piazza (Apartment), Lemon & So
 Aqua Fun, Grand Solei Moon Valley, Neverland City, Gravity, El Goundol Hotel.
 
 Safaga-Seiten zeigen nur die vier Safaga-Touren, die dort abholen. Offen bleiben neun.
+
+## Charge 9: die letzten acht Haeuser (29.12.2026)
+
+Panorama Bungalows Resort El Gouna, Snafer Hotel, Makadi Heights Hotel, Serenity Alma
+Heights, Eagles Paradise Abu Soma Resort, El Manzil, Nemo Dive Club & Hotel, SRNTY Sahl
+Hasheesh. Belege: Betreiberdomain bei Panorama (panorama-resorts.com), Serenity
+(serenitygroupegypt.com), Eagles Paradise (paradiseabusoma.com), El Manzil
+(elmanzil-safaga.com), Nemo (nemodive.com), SRNTY (srntyhotels.com), Makadi Heights
+(makadiheights.com); Snafer Hotel ueber yellowpages.com.eg, opentravelguide und ostrovok.
+
+Offizielle Schreibweise statt OpenStreetMap: Panorama -> Panorama Bungalows Resort El Gouna,
+Eagle Paradise Abu Soma -> Eagles Paradise Abu Soma Resort, Nemo -> Nemo Dive Club & Hotel,
+Srnty -> SRNTY Sahl Hasheesh.
+
+Reemyvera Resort hatte schon eine Seite (reemyvera-resort-marina) und wurde nur als gebaut
+markiert.
+
+Damit ist `offen` leer: 90 Eintraege gebaut, 37 in `pruefen` mit Grund, 9 in
+`ausgeschlossen` mit Grund.

@@ -2,89 +2,7 @@
  "stand": "2026-12-29",
  "quelle": null,
  "hinweis": "Offene Liste nach Abgleich mit hotels/*.html. gebaut = Seite existiert, doppelt = Seite existiert unter anderem Namen.",
- "offen": [
-  {
-   "name": "Panorama",
-   "area": "El Gouna",
-   "lat": 27.3945493,
-   "lon": 33.6798909,
-   "min": 34,
-   "km": 37.2,
-   "status": "offen"
-  },
-  {
-   "name": "Reemyvera Resort",
-   "area": "Hurghada",
-   "lat": 27.0933689,
-   "lon": 33.8439022,
-   "min": 22,
-   "km": 19.5,
-   "status": "offen"
-  },
-  {
-   "name": "Snafer Hotel",
-   "area": "Hurghada",
-   "lat": 27.2600467,
-   "lon": 33.8195947,
-   "min": 7,
-   "km": 5.6,
-   "status": "offen"
-  },
-  {
-   "name": "Makadi Heights Hotel",
-   "area": "Makadi Bay",
-   "lat": 26.9622501,
-   "lon": 33.8831772,
-   "min": 32,
-   "km": 39.6,
-   "status": "offen"
-  },
-  {
-   "name": "Serenity Alma Heights",
-   "area": "Makadi Bay",
-   "lat": 26.9698575,
-   "lon": 33.9139008,
-   "min": 36,
-   "km": 42.8,
-   "status": "offen"
-  },
-  {
-   "name": "Eagle Paradise Abu Soma",
-   "area": "Safaga",
-   "lat": 26.7962851,
-   "lon": 33.9398953,
-   "min": 42,
-   "km": 54.8,
-   "status": "offen"
-  },
-  {
-   "name": "El Manzil",
-   "area": "Safaga",
-   "lat": 26.7947014,
-   "lon": 33.9321036,
-   "min": 41,
-   "km": 54.5,
-   "status": "offen"
-  },
-  {
-   "name": "Nemo",
-   "area": "Safaga",
-   "lat": 26.7658933,
-   "lon": 33.9432353,
-   "min": 44,
-   "km": 57.9,
-   "status": "offen"
-  },
-  {
-   "name": "Srnty",
-   "area": "Sahl Hasheesh",
-   "lat": 27.0483049,
-   "lon": 33.8988143,
-   "min": 33,
-   "km": 30.5,
-   "status": "offen"
-  }
- ],
+ "offen": [],
  "gebaut": [
   {
    "name": "Fanadir Hotel",
@@ -986,6 +904,109 @@
    "status": "gebaut",
    "seite": "toubia-hotel-safaga",
    "aehnlichkeit": 1
+  },
+  {
+   "name": "Panorama",
+   "area": "El Gouna",
+   "lat": 27.3945493,
+   "lon": 33.6798909,
+   "min": 34,
+   "km": 37.2,
+   "status": "gebaut",
+   "seite": "panorama-bungalows-resort-el-gouna",
+   "aehnlichkeit": 1,
+   "offiziell": "Panorama Bungalows Resort El Gouna"
+  },
+  {
+   "name": "Reemyvera Resort",
+   "area": "Hurghada",
+   "lat": 27.0933689,
+   "lon": 33.8439022,
+   "min": 22,
+   "km": 19.5,
+   "status": "gebaut",
+   "seite": "reemyvera-resort-marina",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Snafer Hotel",
+   "area": "Hurghada",
+   "lat": 27.2600467,
+   "lon": 33.8195947,
+   "min": 7,
+   "km": 5.6,
+   "status": "gebaut",
+   "seite": "snafer-hotel",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Makadi Heights Hotel",
+   "area": "Makadi Bay",
+   "lat": 26.9622501,
+   "lon": 33.8831772,
+   "min": 32,
+   "km": 39.6,
+   "status": "gebaut",
+   "seite": "makadi-heights-hotel",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Serenity Alma Heights",
+   "area": "Makadi Bay",
+   "lat": 26.9698575,
+   "lon": 33.9139008,
+   "min": 36,
+   "km": 42.8,
+   "status": "gebaut",
+   "seite": "serenity-alma-heights",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Eagle Paradise Abu Soma",
+   "area": "Safaga",
+   "lat": 26.7962851,
+   "lon": 33.9398953,
+   "min": 42,
+   "km": 54.8,
+   "status": "gebaut",
+   "seite": "eagles-paradise-abu-soma-resort",
+   "aehnlichkeit": 1,
+   "offiziell": "Eagles Paradise Abu Soma Resort"
+  },
+  {
+   "name": "El Manzil",
+   "area": "Safaga",
+   "lat": 26.7947014,
+   "lon": 33.9321036,
+   "min": 41,
+   "km": 54.5,
+   "status": "gebaut",
+   "seite": "el-manzil-safaga",
+   "aehnlichkeit": 1
+  },
+  {
+   "name": "Nemo",
+   "area": "Safaga",
+   "lat": 26.7658933,
+   "lon": 33.9432353,
+   "min": 44,
+   "km": 57.9,
+   "status": "gebaut",
+   "seite": "nemo-dive-club-hotel",
+   "aehnlichkeit": 1,
+   "offiziell": "Nemo Dive Club & Hotel"
+  },
+  {
+   "name": "Srnty",
+   "area": "Sahl Hasheesh",
+   "lat": 27.0483049,
+   "lon": 33.8988143,
+   "min": 33,
+   "km": 30.5,
+   "status": "gebaut",
+   "seite": "srnty-sahl-hasheesh",
+   "aehnlichkeit": 1,
+   "offiziell": "SRNTY Sahl Hasheesh"
   }
  ],
  "pruefen": [
