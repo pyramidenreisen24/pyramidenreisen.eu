@@ -6,6 +6,31 @@ import re, json, sys, os, html
 from urllib.parse import quote
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from mehrtagestouren_data import ROUTES, price_for, active_routes, HIDDEN
+try:
+    from mehrtagestouren_data_nl import NL as NL_TXT
+    NL_SLUGS = {k: v["slug"] for k, v in NL_TXT.items()}
+except Exception:
+    NL_SLUGS = {}
+try:
+    from mehrtagestouren_data_pl import PL as PL_TXT
+    PL_SLUGS = {k: v["slug"] for k, v in PL_TXT.items()}
+except Exception:
+    PL_SLUGS = {}
+try:
+    from mehrtagestouren_data_ro import RO as RO_TXT
+    RO_SLUGS = {k: v["slug"] for k, v in RO_TXT.items()}
+except Exception:
+    RO_SLUGS = {}
+try:
+    from mehrtagestouren_data_en import EN as EN_TXT
+    EN_SLUGS = {k: v["slug"] for k, v in EN_TXT.items()}
+except Exception:
+    EN_SLUGS = {}
+try:
+    from mehrtagestouren_data_hu import HU as HU_TXT
+    HU_SLUGS = {k: v["slug"] for k, v in HU_TXT.items()}
+except Exception:
+    HU_SLUGS = {}
 _WORT = {13: 'treisprezece', 14: 'paisprezece'}[len(active_routes())]
 from mehrtagestouren_data_ro import RO, HUB
 from mehrtagestouren import SLUGS as DE_SLUGS, PIC
@@ -69,6 +94,11 @@ def render(rid):
     f = lambda s: s.replace("{p}", eur(price))
     slug = e["slug"]
     url = f"https://pyramidenreisen.eu/ro/{slug}.html"
+    _de = DE_SLUGS.get(rid)
+    _all = [("de", _de), ("en", EN_SLUGS.get(rid)), ("fr", FR_SLUGS.get(rid)),
+            ("sv", SV_SLUGS.get(rid)), ("nl", NL_SLUGS.get(rid)), ("pl", PL_SLUGS.get(rid)),
+            ("ro", RO_SLUGS.get(rid)), ("hu", HU_SLUGS.get(rid))]
+    _all_lang_links = "".join(f'<link rel="alternate" hreflang="{l}" href="https://pyramidenreisen.eu/{"" if l == "de" else l + "/"}{sl}.html">\n' for l, sl in _all if sl)
     de_url = f"https://pyramidenreisen.eu/{DE_SLUGS[rid]}.html"
     en_url = f"https://pyramidenreisen.eu/en/{EN_TXT[rid]['slug']}.html"
     fr_link = f'<link rel="alternate" hreflang="fr" href="https://pyramidenreisen.eu/fr/{FR_SLUGS[rid]}.html">\n' if rid in FR_SLUGS else ""
@@ -83,10 +113,11 @@ def render(rid):
 <title>{html.escape(f(e['mt']))}</title>
 <meta name="description" content="{html.escape(f(e['desc']))}">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-<link rel="alternate" hreflang="de" href="{de_url}">
-<link rel="alternate" hreflang="en" href="{en_url}">
-<link rel="alternate" hreflang="ro" href="{url}">
-{fr_link}{sv_link}<link rel="alternate" hreflang="x-default" href="{de_url}">
+{_all_lang_links}
+
+
+
+
 <link rel="canonical" href="{url}">
 <meta property="og:title" content="{html.escape(f(e['mt']))}">
 <meta property="og:description" content="{html.escape(f(e['desc']))}">
@@ -216,10 +247,12 @@ def hub():
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <link rel="alternate" hreflang="de" href="https://pyramidenreisen.eu/mehrtagestouren-hurghada.html">
 <link rel="alternate" hreflang="en" href="https://pyramidenreisen.eu/en/multi-day-tours-hurghada.html">
-<link rel="alternate" hreflang="ro" href="{url}">
 <link rel="alternate" hreflang="fr" href="https://pyramidenreisen.eu/fr/circuits-plusieurs-jours-hurghada.html">
 <link rel="alternate" hreflang="sv" href="https://pyramidenreisen.eu/sv/flerdagsturer-hurghada.html">
-<link rel="alternate" hreflang="x-default" href="https://pyramidenreisen.eu/mehrtagestouren-hurghada.html">
+<link rel="alternate" hreflang="nl" href="https://pyramidenreisen.eu/nl/meerdaagse-routes-hurghada.html">
+<link rel="alternate" hreflang="pl" href="https://pyramidenreisen.eu/pl/wycieczki-wielodniowe-hurghada.html">
+<link rel="alternate" hreflang="ro" href="https://pyramidenreisen.eu/ro/excursii-mai-multe-zile-hurghada.html">
+<link rel="alternate" hreflang="hu" href="https://pyramidenreisen.eu/hu/tobbmapos-turak-hurghada.html">
 <link rel="canonical" href="{url}">
 <meta property="og:title" content="{HUB['mt']}">
 <meta property="og:description" content="{HUB['desc'].replace('{p}', eur(price_for('r3-wueste','ro')))}">

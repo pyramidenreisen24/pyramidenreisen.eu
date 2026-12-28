@@ -98,6 +98,10 @@ def render(rid):
     e = EN[rid]
     slug = e["slug"]
     url = f"https://pyramidenreisen.eu/hu/{slug}.html"
+    _all = [("de", DE_SLUGS.get(rid)), ("en", EN_SLUGS.get(rid)), ("fr", FR_SLUGS.get(rid)),
+            ("sv", SV_SLUGS.get(rid)), ("nl", NL_SLUGS.get(rid)), ("pl", PL_SLUGS.get(rid)),
+            ("ro", RO_SLUGS.get(rid)), ("hu", EN[rid]["slug"] if rid in EN else None)]
+    _all_lang_links = "".join(f'<link rel="alternate" hreflang="{l}" href="https://pyramidenreisen.eu/{"" if l == "de" else l + "/"}{sl}.html">\n' for l, sl in _all if sl)
     de_url = f"https://pyramidenreisen.eu/{DE_SLUGS[rid]}.html"
     price = price_for(rid)
     mt = e['mt'].replace(f"{r['price']} €", f"{eur(price)} €")
@@ -117,10 +121,7 @@ def render(rid):
 <title>{html.escape(mt)}</title>
 <meta name="description" content="{html.escape(desc)}">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-<link rel="alternate" hreflang="de" href="{de_url}">
-{en_link}{fr_link}{sv_link}{nl_link}<link rel="alternate" hreflang="hu" href="{url}">
-{ro_link}<link rel="alternate" hreflang="x-default" href="{de_url}">
-<link rel="canonical" href="{url}">
+{_all_lang_links}<link rel="canonical" href="{url}">
 <meta property="og:title" content="{html.escape(mt)}">
 <meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:type" content="article">
@@ -266,9 +267,8 @@ def hub():
 <link rel="alternate" hreflang="sv" href="https://pyramidenreisen.eu/sv/flerdagsturer-hurghada.html">
 <link rel="alternate" hreflang="nl" href="https://pyramidenreisen.eu/nl/meerdaagse-routes-hurghada.html">
 <link rel="alternate" hreflang="pl" href="https://pyramidenreisen.eu/pl/wycieczki-wielodniowe-hurghada.html">
-<link rel="alternate" hreflang="hu" href="{url}">
 <link rel="alternate" hreflang="ro" href="https://pyramidenreisen.eu/ro/excursii-mai-multe-zile-hurghada.html">
-<link rel="alternate" hreflang="x-default" href="https://pyramidenreisen.eu/mehrtagestouren-hurghada.html">
+<link rel="alternate" hreflang="hu" href="https://pyramidenreisen.eu/hu/tobbmapos-turak-hurghada.html">
 <link rel="canonical" href="{url}">
 <meta property="og:title" content="{HUB['mt']}">
 <meta property="og:description" content="{HUB['desc']}">

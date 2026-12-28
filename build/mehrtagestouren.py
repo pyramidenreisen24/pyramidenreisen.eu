@@ -28,6 +28,21 @@ try:
     SV_SLUGS = {k: v["slug"] for k, v in SV_TXT.items()}
 except Exception:
     SV_SLUGS = {}
+try:
+    from mehrtagestouren_data_nl import NL as NL_TXT
+    NL_SLUGS = {k: v["slug"] for k, v in NL_TXT.items()}
+except Exception:
+    NL_SLUGS = {}
+try:
+    from mehrtagestouren_data_pl import PL as PL_TXT
+    PL_SLUGS = {k: v["slug"] for k, v in PL_TXT.items()}
+except Exception:
+    PL_SLUGS = {}
+try:
+    from mehrtagestouren_data_hu import HU as HU_TXT
+    HU_SLUGS = {k: v["slug"] for k, v in HU_TXT.items()}
+except Exception:
+    HU_SLUGS = {}
 
 SLUGS = {
  "r7-nil": "7-tage-aegypten-kairo-nilkreuzfahrt",
@@ -124,11 +139,10 @@ def render(r):
 
     en_link = f'<link rel="alternate" hreflang="en" href="https://pyramidenreisen.eu/en/{EN_SLUGS[r["id"]]}.html">\n' if r["id"] in EN_SLUGS else ""
     ro_link = f'<link rel="alternate" hreflang="ro" href="https://pyramidenreisen.eu/ro/{RO_SLUGS[r["id"]]}.html">\n' if r["id"] in RO_SLUGS else ""
-    en_link = en_link + ro_link
-    if r["id"] in FR_SLUGS:
-        en_link += f'<link rel="alternate" hreflang="fr" href="https://pyramidenreisen.eu/fr/{FR_SLUGS[r["id"]]}.html">\n'
-    if r["id"] in SV_SLUGS:
-        en_link += f'<link rel="alternate" hreflang="sv" href="https://pyramidenreisen.eu/sv/{SV_SLUGS[r["id"]]}.html">\n'
+    _all = [("de", SLUGS.get(r["id"])), ("en", EN_SLUGS.get(r["id"])), ("fr", FR_SLUGS.get(r["id"])),
+            ("sv", SV_SLUGS.get(r["id"])), ("nl", NL_SLUGS.get(r["id"])), ("pl", PL_SLUGS.get(r["id"])),
+            ("ro", RO_SLUGS.get(r["id"])), ("hu", HU_SLUGS.get(r["id"]))]
+    en_link = "".join(f'<link rel="alternate" hreflang="{l}" href="https://pyramidenreisen.eu/{"" if l == "de" else l + "/"}{sl}.html">\n' for l, sl in _all if sl)
     head = f"""<!DOCTYPE html>
 <html lang="de">
 <head>
@@ -137,7 +151,6 @@ def render(r):
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(desc)}">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-<link rel="alternate" hreflang="de" href="{url}">
 {en_link}<link rel="alternate" hreflang="x-default" href="{url}">
 <link rel="canonical" href="{url}">
 <meta property="og:title" content="{html.escape(title)}">
@@ -294,12 +307,14 @@ def hub():
 <title>{title}</title>
 <meta name="description" content="{desc}">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-<link rel="alternate" hreflang="de" href="{url}">
+<link rel="alternate" hreflang="de" href="https://pyramidenreisen.eu/mehrtagestouren-hurghada.html">
 <link rel="alternate" hreflang="en" href="https://pyramidenreisen.eu/en/multi-day-tours-hurghada.html">
-<link rel="alternate" hreflang="ro" href="https://pyramidenreisen.eu/ro/excursii-mai-multe-zile-hurghada.html">
 <link rel="alternate" hreflang="fr" href="https://pyramidenreisen.eu/fr/circuits-plusieurs-jours-hurghada.html">
 <link rel="alternate" hreflang="sv" href="https://pyramidenreisen.eu/sv/flerdagsturer-hurghada.html">
-<link rel="alternate" hreflang="x-default" href="{url}">
+<link rel="alternate" hreflang="nl" href="https://pyramidenreisen.eu/nl/meerdaagse-routes-hurghada.html">
+<link rel="alternate" hreflang="pl" href="https://pyramidenreisen.eu/pl/wycieczki-wielodniowe-hurghada.html">
+<link rel="alternate" hreflang="ro" href="https://pyramidenreisen.eu/ro/excursii-mai-multe-zile-hurghada.html">
+<link rel="alternate" hreflang="hu" href="https://pyramidenreisen.eu/hu/tobbmapos-turak-hurghada.html">
 <link rel="canonical" href="{url}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
