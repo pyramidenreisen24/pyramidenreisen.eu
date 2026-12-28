@@ -69,12 +69,7 @@ def card_opt(h2, fallback=""):
     except SystemExit:
         return fallback
 
-CARD_RULES = card_opt("Co u nas obowiązuje", """<div class="card"><h2>Ce qui s'applique chez nous</h2><ul class="clean">
-<li>Le circuit est privé : votre groupe, votre véhicule, aucun autre voyageur.</li>
-<li>La prise en charge à l'hôtel et le transfert retour sont inclus dans le prix.</li>
-<li>La langue du guide est confirmée avec la réservation.</li>
-<li>Ce qui n'est pas connu avec certitude est communiqué sur demande, avec confirmation avant la réservation.</li>
-<li>Paiement sur place, sans acompte ; pour les circuits avec vols intérieurs, le billet d'avion est payé à l'avance.</li></ul></div>""")
+CARD_RULES = card_opt("Co u nas obowiązuje", """<div class="card"><h2>Co u nas obowiązuje</h2><ul class="clean"><li>Trasa jest prywatna: Twoja grupa, własny pojazd, bez innych osób.</li><li>Odbiór z hotelu i transfer powrotny są w cenie.</li><li>Język przewodnika jest potwierdzany przy rezerwacji.</li><li>To, czego nie wiemy na pewno, podajemy na zapytanie, z potwierdzeniem przed rezerwacją.</li><li>Płatność na miejscu, bez zaliczki; przy trasach z lotami wewnętrznymi bilet lotniczy płaci się z góry.</li></ul></div>""")
 CARD_TRANSFER = card_opt("Odbiór", "")
 FORM = SKEL[SKEL.find("<!-- buchung:v3 -->"):SKEL.find('<div class="card')] if False else None
 # Formular: vom Marker bis zur Karte "Groups and families"
