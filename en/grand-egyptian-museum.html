@@ -196,7 +196,7 @@ footer.links{
 
 </style>
 
-<main class="container">
+<main class="container tour">
 <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/en/">Home</a></li><li><a href="/en/tours-hurghada.html">All tours</a></li><li aria-current="page">The Grand Egyptian Museum</li></ol></nav>
 
 <h1>The Grand Egyptian Museum: what is inside and how to get there from Hurghada</h1>
@@ -260,6 +260,98 @@ footer.links{
 <li><a href="/en/luxor-trips-hurghada.html">Luxor trips from Hurghada</a></li>
 </ul>
 </div>
+<div class="tr-bar" data-tr-base-bottom="0"><span class="tr-bar-info"><span class="tr-bar-p">From 95 € per person</span><span class="tr-bar-s">Entry included · Free cancellation up to 48 h before</span></span><a
+ href="https://wa.me/201281758065"
+ class="whatsapp-button tr-bar-wa"
+ target="_blank"
+ rel="noopener noreferrer"
+ aria-label="Contact us on WhatsApp"
+ title="Ask on WhatsApp"
+>
+
+<svg viewBox="0 0 32 32" aria-hidden="true">
+ <path d="M19.11 17.37c-.27-.14-1.6-.79-1.85-.88-.25-.09-.43-.14-.61.14-.18.27-.7.88-.86 1.06-.16.18-.32.2-.59.07-.27-.14-1.13-.42-2.15-1.33-.8-.71-1.34-1.58-1.5-1.85-.16-.27-.02-.42.12-.56.12-.12.27-.32.41-.48.14-.16.18-.27.27-.45.09-.18.05-.34-.02-.48-.07-.14-.61-1.47-.84-2.01-.22-.53-.45-.46-.61-.47-.16-.01-.34-.01-.52-.01-.18 0-.48.07-.73.34-.25.27-.95.93-.95 2.27s.98 2.63 1.11 2.81c.14.18 1.92 2.93 4.65 4.11.65.28 1.16.45 1.56.57.65.21 1.24.18 1.71.11.52-.08 1.6-.65 1.83-1.28.23-.63.23-1.17.16-1.28-.07-.11-.25-.18-.52-.32z"/>
+ <path d="M16.02 3C8.84 3 3 8.84 3 16.02c0 2.29.6 4.52 1.74 6.49L3 29l6.66-1.7a12.97 12.97 0 0 0 6.36 1.67h.01C23.2 28.97 29 23.13 29 16.02 29 8.84 23.2 3 16.02 3zm0 23.77h-.01c-2.02 0-4-.54-5.73-1.56l-.41-.24-3.95 1.01 1.05-3.85-.27-.4a10.74 10.74 0 0 1-1.65-5.71c0-5.94 4.84-10.78 10.8-10.78 2.88 0 5.59 1.12 7.63 3.16a10.72 10.72 0 0 1 3.15 7.64c0 5.96-4.84 10.73-10.61 10.73z"/>
+</svg></a>
+<a class="tr-bar-b" href="#buchung">Send request</a></div>
+<!-- buchung:v3 -->
+<div class="card booking-request" id="buchungsanfrage">
+<h2>Booking request</h2>
+<p class="br-preis"><span class="br-ab">from</span><strong>95 €</strong><span class="br-einheit">per person</span></p>
+<ul class="br-vertrauen">
+<li>Payment on site, no prepayment</li>
+<li>Free cancellation up to 48 hours before</li>
+<li>Language confirmed at booking</li>
+</ul>
+<form class="tr-form" id="buchung" style="scroll-margin-top:96px" data-preis="95" data-einheit="person" data-tour="The Grand Egyptian Museum: what is inside and how to get there from Hurghada">
+<label>Date<input type="date" name="datum"><span class="datum-hinweis">Date still open? Leave the field empty, we agree the date with the confirmation.</span></label>
+<div class="br-zwei">
+<label>Adults<input type="number" name="erwachsene" min="1" max="20" value="2"></label>
+<label>Children<input type="number" name="kinder" min="0" max="10" value="0"></label>
+</div>
+<label class="kinderalter-feld" hidden>Children's ages<input type="text" name="kinderalter" placeholder="e.g. 4 and 7" inputmode="numeric"></label>
+<div class="br-zwei">
+<label>Name<input type="text" name="name" autocomplete="name"></label>
+<label>Phone<input pattern="[+0-9() ./-]{7,}" inputmode="tel" type="tel" name="telefon" autocomplete="tel" required placeholder="+44 7700 900123"></label>
+</div>
+<label>Email<input type="email" name="email" autocomplete="email"></label>
+<label>Message (optional)<textarea name="nachricht" rows="2"></textarea></label>
+<p class="preis-live" aria-live="polite"></p>
+<button type="submit">Send request</button>
+<p class="br-datenschutz">We use your details only for this request. <a href="/en/privacy.html">Privacy</a></p>
+<noscript><p class="form-fallback" style="margin:10px 0 0;font-size:.9rem;line-height:1.5;color:#a8324a">Without JavaScript the request cannot be sent. Message us on WhatsApp or call <a href="tel:+201281758065">+20 128 175 8065</a>. Tell us the date, number of people and we reply with the price.</p></noscript>
+</form>
+</div>
+<style>
+.booking-request{padding:18px 20px}
+.booking-request h2{font-size:1.12rem;margin:0 0 4px}
+.br-preis{margin:0;display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+.br-preis strong{font-size:1.85rem;line-height:1.05;color:#0b3a5a;font-weight:700}
+.br-ab{font-size:.85rem;color:#33566f}
+.br-einheit{font-size:.95rem;color:#33566f}
+.br-kind{margin:2px 0 0;font-size:.9rem;color:#33566f}
+.br-vertrauen{list-style:none;margin:10px 0 12px;padding:0;display:grid;gap:4px;font-size:.86rem;line-height:1.35;color:#33566f}
+.br-vertrauen li{padding-left:19px;position:relative}
+.br-vertrauen li::before{content:"\2713";position:absolute;left:0;top:0;color:#1a7f4b;font-weight:700}
+.booking-request form.tr-form{display:grid;grid-template-columns:1fr;gap:9px;margin-top:4px}
+.booking-request .br-zwei{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.booking-request label{display:flex;flex-direction:column;font-size:13px;color:#33566f;gap:3px}
+.booking-request input,.booking-request select,.booking-request textarea{padding:9px 10px;border:1px solid #cddced;border-radius:8px;font:inherit;font-size:15px;background:#fff;color:#12324f;width:100%;box-sizing:border-box}
+.booking-request textarea{resize:vertical;min-height:56px}
+.booking-request label[hidden]{display:none}
+.booking-request .preis-live{margin:2px 0 0;font-weight:600;font-size:14px;color:#0b3a5a}
+.booking-request button{margin-top:2px;padding:13px 18px;border:0;border-radius:10px;background:#25D366;color:#fff;font-weight:bold;font-size:16px;cursor:pointer}
+.booking-request button:hover{background:#1ebe5a}
+.booking-request .br-datenschutz{margin:0;font-size:12px;line-height:1.4;color:#5a7288}
+@media(min-width:1001px){
+  main.tour{max-width:1180px;display:grid;grid-template-columns:minmax(0,1fr) 366px;column-gap:34px;align-items:start}
+  main.tour::before{content:"";grid-column:1/-1;grid-row:1;height:0}
+  main.tour>nav{grid-column:1/-1;grid-row:1}
+  main.tour>h1{grid-column:1/-1;grid-row:2}
+  main.tour>.card.hero{grid-column:1;grid-row:3}
+  main.tour>*{grid-column:1;min-width:0}
+  main.tour>.booking-request{grid-column:2;grid-row:3/span 200;position:sticky;top:84px;align-self:start;box-sizing:border-box;max-height:calc(100vh - 120px);overflow:auto}
+}
+@media(max-width:1000px){
+  main.tour{display:flex;flex-direction:column}
+  main.tour>*{order:5}
+  main.tour>nav{order:1}
+  main.tour>h1{order:2}
+  main.tour>.card.hero{order:3}
+  main.tour>.booking-request{order:4;position:static;max-height:none}
+}
+</style>
+<script>
+function trAnfrage(f){
+ var t=document.title.split('|')[0].trim();
+ var d=f.datum.value, e=f.erwachsene.value, k=f.kinder.value, ho=f.hotel.value;
+ var p=d.split('-'), df=p.length===3?p[2]+'.'+p[1]+'.'+p[0]:d;
+ var m='Hello Pyramiden Reisen EU, I am interested in: '+t+'\nDate: '+df+'\nAdults: '+e+'\nChildren: '+k+'\nHotel: '+ho;
+ window.open('https://wa.me/201281758065?text='+encodeURIComponent(m),'_blank');
+ return false;
+}
+</script>
+<script src="/buchung.js?v=20261229b" defer></script>
 </main>
 <footer class="tr-footer">
 <p>Sheraton Street, Hurghada&nbsp;· Tourism licence no. 2466</p>
