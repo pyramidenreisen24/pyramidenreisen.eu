@@ -324,6 +324,25 @@ def build_head(de_html, donor_html, spec):
     don_head = donor_html[: donor_html.find("<body")]
     head = re.sub(r'<script type="application/ld\+json">.*?</script>\s*', "", don_head, flags=re.S)
 
+    # Der Anbieter-Knoten kommt aus dem Baum, nicht aus diesem Skript: Name,
+    # legalName und Adresse stehen auf der deutschen Seite und werden dort
+    # gepflegt. Eine eigene Kopie waere eine Zeitbombe, die still veraltet.
+    anbieter_de = None
+    for m in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', de_head, re.S):
+        try:
+            d = json.loads(m.group(1))
+        except ValueError:
+            continue
+        knoten = d.get("@graph", []) if isinstance(d, dict) else []
+        for k in knoten:
+            if isinstance(k, dict) and k.get("@type") == "Organization":
+                anbieter_de = k
+                break
+        if anbieter_de:
+            break
+    if not anbieter_de or not anbieter_de.get("name"):
+        raise SystemExit("Organization-Knoten fehlt im deutschen Kopf: %s" % spec["de"])
+
     def sub1(pat, repl, s, what):
         new, n = re.subn(pat, repl, s, count=1, flags=re.S)
         if n == 0:
@@ -389,6 +408,20 @@ def build_head(de_html, donor_html, spec):
             continue
         if isinstance(data, dict) and data.get("@type") == "TouristTrip":
             continue  # wird unten neu gebaut
+        # Auch ein TouristTrip, der in einem @graph steckt, faellt raus: der deutsche
+        # Knoten traegt deutsche Angebotstexte und die deutsche Adresse. Meiner steht
+        # weiter unten in der Zielsprache.
+        if isinstance(data, dict) and isinstance(data.get("@graph"), list):
+            data["@graph"] = [k for k in data["@graph"]
+                              if not (isinstance(k, dict) and k.get("@type") in ("TouristTrip", "BreadcrumbList"))]
+            if not data["@graph"]:
+                continue
+        # BreadcrumbList aus der Vorlage faellt raus, meine kommt weiter unten.
+        if isinstance(data, dict) and data.get("@type") == "BreadcrumbList":
+            continue
+        # WebSite: die Sprache der Vorlage ist immer deutsch, hier gilt die Zielsprache.
+        if isinstance(data, dict) and data.get("@type") == "WebSite":
+            data["inLanguage"] = spec["lang"]
         data = _drop_unmapped_items(data, spec)
         data = _tr_value(data, spec, missing)
         if isinstance(data, dict) and data.get("@type") == "ItemList" and not data.get("itemListElement"):
@@ -398,10 +431,26 @@ def build_head(de_html, donor_html, spec):
     crumb = {"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList",
              "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": u}
                                  for i, (n, u) in enumerate(spec["crumbs"])]}]}
+    # Preis: der Wert steht in der Spec, der Sollwert auf der deutschen Seite. Weichen
+    # beide ab, bricht der Lauf ab, statt still einen alten Preis auszuliefern.
+    preis_de = None
+    for m in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', de_head, re.S):
+        try:
+            d = json.loads(m.group(1))
+        except ValueError:
+            continue
+        if isinstance(d, dict) and d.get("@type") == "TouristTrip":
+            preis_de = (d.get("offers") or {}).get("price")
+    if preis_de and str(preis_de) != str(spec["price"]):
+        raise SystemExit("Preis in der Spec (%s) weicht vom deutschen Blatt ab (%s): %s"
+                         % (spec["price"], preis_de, spec["de"]))
     trip = {"@context": "https://schema.org", "@type": "TouristTrip", "name": spec["trip_name"],
             "description": spec["trip_desc"], "url": spec["url"], "inLanguage": spec["lang"],
             "touristType": spec["trip_type"],
-            "provider": {"@id": "https://pyramidenreisen.eu/#organization"},
+            "provider": {"@type": "Organization", "name": anbieter_de["name"],
+                         "legalName": anbieter_de.get("legalName", anbieter_de["name"]),
+                         "url": anbieter_de.get("url", "https://pyramidenreisen.eu/"),
+                         "telephone": "+" + WA_DEFAULT},
             "offers": {"@type": "Offer", "price": spec["price"], "priceCurrency": "EUR",
                        "availability": "https://schema.org/InStock", "url": spec["url"],
                        "priceValidUntil": "2027-12-31"},
@@ -441,7 +490,11 @@ def build_head(de_html, donor_html, spec):
         for m in leftovers:
             if m not in uniq:
                 uniq.append(m)
-        raise SystemExit("DEUTSCHE TEXTE IM JSON-LD (%d):\n  " % len(uniq) + "\n  ".join(uniq))
+        raise SystemExit("DEUTSCHE SAETZE IM JSON-LD (%d):\n  " % len(uniq) + "\n  ".join(uniq))
+    # Der WebSite-Knoten kommt aus der Huelle und traegt dort die Sprache der Vorlage.
+    # Auf dieser Seite gilt die Zielsprache.
+    head = re.sub(r'("@type": "WebSite"[^{]*?"inLanguage": ")[a-z-]+(")',
+                  lambda m: m.group(1) + spec["lang"] + m.group(2), head)
     return head
 
 
@@ -503,6 +556,68 @@ def fix_whatsapp(page, de_html, spec):
     return page.replace("<body>", "<body>\n" + btn, 1)
 
 
+def baum_werte(de_html, spec):
+    """Angaben, die auch im Baum stehen, kommen aus dem Baum und nicht aus der Spec.
+    Preis und Jahr aus dem Offer-Knoten der deutschen Seite, Bild aus og:image.
+    Fehlt eine davon, bricht der Lauf ab: eine erfundene Kopie waere schlimmer."""
+    head = de_html[: de_html.find("<body")]
+    werte = {}
+    for m in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', head, re.S):
+        try:
+            d = json.loads(m.group(1))
+        except ValueError:
+            continue
+        knoten = []
+        if isinstance(d, dict):
+            knoten = d.get("@graph") or [d]
+        for k in knoten:
+            if isinstance(k, dict) and k.get("@type") == "TouristTrip":
+                off = k.get("offers") or {}
+                if isinstance(off, list):
+                    off = off[0] if off else {}
+                if off.get("price") and "preis" not in werte:
+                    werte["preis"] = str(off["price"])
+                if off.get("priceValidUntil") and "jahr" not in werte:
+                    werte["jahr"] = str(off["priceValidUntil"])[:4]
+    # Rueckfall: nicht jede deutsche Seite fuehrt ein Angebot im strukturierten Datum.
+    # Dann gilt die Preisleiste, die auf der Seite selbst steht.
+    if "preis" not in werte:
+        m = re.search(r'<span class="tr-bar-p">([^<]*)</span>', head) or \
+            re.search(r'<span class="tr-bar-p">([^<]*)</span>', de_html)
+        if m:
+            z = re.search(r'\d+(?:[.,]\d+)?', m.group(1))
+            if z:
+                werte["preis"] = z.group(0)
+    if "jahr" not in werte:
+        j = re.search(r'\b(20\d\d)\b', de_html)
+        if j:
+            werte["jahr"] = j.group(1)
+    # Dauer, wie sie im deutschen Titel steht ("8 Stunden"). Nur wo die Spec sie
+    # im Titel braucht; fehlt sie im Titel, gilt der erste Stunden-Wert der Seite.
+    t = re.search(r'<title>([^<]*)</title>', head)
+    d = re.search(r'(\d+(?:[.,]\d+)?)\s*Stunden?', t.group(1) if t else "")
+    if not d:
+        d = re.search(r'(\d+(?:[.,]\d+)?)\s*Std\b', de_html)
+    if d:
+        werte["dauer"] = d.group(1)
+    m = re.search(r'<meta property="og:image" content="([^"]*)"', head)
+    if m:
+        werte["bild"] = m.group(1)
+    for pflicht in ("preis", "bild"):
+        if pflicht not in werte:
+            raise SystemExit("%s fehlt im Baum: %s" % (pflicht, spec["de"]))
+    return werte
+
+
+def fuellen(text, werte, feld, spec):
+    """Setzt die Platzhalter ein und bricht ab, wenn einer stehen bleibt."""
+    for k, v in werte.items():
+        text = text.replace("{%s}" % k, v)
+    if re.search(r"\{[a-z]+\}", text):
+        raise SystemExit("Platzhalter nicht gefuellt in %s (%s): %r" % (feld, spec["de"], text))
+    return text
+
+
 def build(spec):
     if spec.get("common"):
         base = json.load(open(os.path.join(ROOT, spec["common"]), encoding="utf-8"))
@@ -510,12 +625,25 @@ def build(spec):
         spec["text"] = base
     de_html = read(spec["de"])
     donor_html = read(spec["donor"])
+    # Preis, Jahr und Bild stehen auch im Baum. Sie kommen von dort, die Spec liefert
+    # nur die uebersetzte Formulierung mit Platzhaltern ({preis}, {jahr}, {bild}).
+    werte = baum_werte(de_html, spec)
+    for feld in ("title", "desc", "trip_name", "trip_desc", "trip_type", "og_alt", "bar_p"):
+        if feld in spec and isinstance(spec[feld], str):
+            spec[feld] = fuellen(spec[feld], werte, feld, spec)
+    spec["img"] = werte["bild"]
+    spec["price"] = werte["preis"]
     main = re.search(r"<main[^>]*>(.*)</main>", de_html, re.S).group(1)
     # Die deutsche Seite bringt inzwischen selbst eine Breadcrumb mit. Die wird hier
     # verworfen: die sichtbare Spur entsteht unten aus spec["crumbs"], damit sie
     # dieselben Namen traegt wie die BreadcrumbList im strukturierten Datum.
     main = re.sub(r'<nav class="breadcrumbs?"[^>]*>.*?</nav>\s*', "", main, flags=re.S)
     main = prefilter_xsell(main, spec["lang"])
+    # Der Datumshinweis (tt.mm.jjjj) widerspricht dem nativen Datumsfeld: das Feld
+    # zeigt das Format des Browsers, der Hinweis eine feste Schreibweise. Wer mit
+    # deutschem Browser die niederlaendische Seite liest, sieht zwei Formate
+    # uebereinander. Der Hinweis faellt deshalb raus, das Feld zeigt sein Format selbst.
+    main = re.sub(r'<span class="date-hint">[^<]*</span>', "", main)
     main = translate_main(main, spec)
     main, unlinked = remap_links(main, spec)
     for a, b in spec.get("raw", {}).items():

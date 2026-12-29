@@ -2,6 +2,7 @@
 # Regel (b): nur Touren, die es auf Niederlaendisch gibt. Titel aus den vorhandenen
 # Seiten, Preise und Dauer aus der deutschen Hub-Seite, weil die gelten.
 import re, glob
+import hub_sprachen
 
 schale = open('nl/index.html', encoding='utf-8').read()
 kopf = schale[:schale.find('<main class="container">')]
@@ -28,17 +29,41 @@ def preis(t):
     t = t.replace('ab ', 'vanaf ').replace('p. P.', 'p.p.').replace('pro Boot', 'per boot').replace('pro Person', 'p.p.').replace('Kind', 'kind')
     return t
 def art(t):
-    return {'Gruppe': 'groep', 'privat': 'privé', '—': '—'}.get(t.strip(), t.strip())
+    return {'Gruppe': 'groep', 'privat': 'privé', 'privat buchbar': 'privé', '—': '—'}.get(t.strip(), t.strip())
 def mittag(t):
-    return {'an Bord': 'aan boord', 'Menü an Bord': 'menu aan boord', '—': '—'}.get(t.strip(), t.strip())
+    return {'an Bord': 'aan boord', 'Menü an Bord': 'menu aan boord', 'Buffet': 'buffet',
+            'Buffet an Bord': 'buffet aan boord',
+            'Buffet auf der Insel': 'buffetmiddag op het eiland',
+            'Buffet im Inselrestaurant': 'buffet in het eilandrestaurant',
+            'Lunch an Bord': 'lunch aan boord', 'Mittagessen': 'lunch',
+            'nein': 'nee', '—': '—'}.get(t.strip(), t.strip())
 def abholung(t):
-    return {'Hotel': 'hotel', 'auf Anfrage': 'op aanvraag', '—': '—'}.get(t.strip(), t.strip())
+    return {'Hotel': 'hotel', 'hotel': 'hotel', 'auf Anfrage': 'op aanvraag', '—': '—'}.get(t.strip(), t.strip())
+
+def label(titel, liste, quelle):
+    """Deutscher Zeilentitel -> Titel in der Zielsprache. Fehlt die Uebersetzung,
+    ist der deutsche Hub geaendert worden: dann abbrechen statt Deutsch zu schreiben."""
+    if titel not in liste:
+        raise SystemExit("keine Uebersetzung fuer die Zeile %r (%s)" % (titel, quelle))
+    return liste[titel]
 
 LABEL = {'Mahmya, Gruppenboot': 'Mahmya, groepboot', 'Mahmya, privates Boot': 'Mahmya, privé boot',
          'Giftun, Speedboot': 'Giftun, speedboot', 'Delfin, Speedboot': 'Dolfijn, speedboot',
-         'Glasbodenboot': 'Glasbodem boot', 'Private Bootstour': 'Privé boottocht',
+         'Glasbodenboot': 'Glasbodem boot', 'Private Bootstour': 'Privé-boot',
          'Submarine und Magawish': 'Submarine en Magawish', 'Delfin Tour': 'Dolfijntocht',
-         'Katamaran El Gouna': 'Catamaran El Gouna', 'Angeln': 'Vissen', 'Speedboot': 'Speedboot'}
+         'Katamaran El Gouna': 'Catamaran El Gouna', 'Angeln': 'Vissen', 'Speedboot': 'Speedboot',
+         'White Island': 'White Island',
+         'Orange Bay': 'Orange Bay',
+         'Hula Hula Island': 'Hula Hula Island',
+         'Paradise Island': 'Paradise Island',
+         'Utopia Island': 'Utopia Island',
+         'Magawish Island': 'Magawish Island',
+         'Eden Island': 'Eden Island',
+         'Amwaj Island': 'Amwaj Island',
+         'Ozirea Island': 'Ozirea Island',
+         'Waves Island': 'Waves Island',
+         'Sharm El Naga': 'Sharm El Naga',
+         'Abu Dabbab': 'Abu Dabbab'}
 
 zeilen = []
 for r in rows[1:]:
@@ -48,7 +73,7 @@ for r in rows[1:]:
     de = link.group(1)
     nl = rueck.get(de)
     if not nl: continue
-    titel = LABEL.get(zellen[0], zellen[0])
+    titel = label(zellen[0], LABEL, '_build/hub_nl.py')
     zeilen.append('<tr><td data-label="Tour"><a href="/%s">%s</a></td><td data-label="Duur">%s</td>'
                   '<td data-label="Groep of privé">%s</td><td data-label="Prijs">%s</td>'
                   '<td data-label="Lunch">%s</td><td data-label="Ophalen">%s</td></tr>'
@@ -88,12 +113,7 @@ kopf = re.sub(r'<meta property="og:title" content="[^"]*">', '<meta property="og
 kopf = re.sub(r'<meta property="og:description" content="[^"]*">', '<meta property="og:description" content="%s">' % beschr, kopf, count=1)
 kopf = re.sub(r'<meta name="twitter:title" content="[^"]*">', '<meta name="twitter:title" content="%s">' % titel, kopf, count=1)
 kopf = re.sub(r'<meta name="twitter:description" content="[^"]*">', '<meta name="twitter:description" content="%s">' % beschr, kopf, count=1)
-kopf = re.sub(r'<link rel="alternate" hreflang="[a-z-]+" href="[^"]*">\n?', '', kopf)
-alt = ('<link rel="alternate" hreflang="de" href="https://pyramidenreisen.eu/bootstouren-inseln-hurghada.html">\n'
-       '<link rel="alternate" hreflang="nl" href="https://pyramidenreisen.eu/nl/boottochten-hurghada.html">\n'
-       '<link rel="alternate" hreflang="x-default" href="https://pyramidenreisen.eu/bootstouren-inseln-hurghada.html">\n')
-kopf = kopf.replace('<link rel="canonical"', alt + '<link rel="canonical"', 1)
-kopf = re.sub(r'<script type="application/ld\+json">.*?</script>\n?', '', kopf, flags=re.S)
+kopf = hub_sprachen.kopf_fertig(kopf, 'nl')
 
 open('nl/boottochten-hurghada.html', 'w', encoding='utf-8').write(kopf + main + fuss)
 print('nl/boottochten-hurghada.html geschrieben, Zeilen in der Tabelle:', len(zeilen))

@@ -2,6 +2,7 @@
 # (b) szabály: csak olyan túrák, amelyek magyarul is megvannak. Címek a meglévő
 # magyar oldalakról, árak és időtartam a német hub oldalról, mert azok érvényesek.
 import re, glob
+import hub_sprachen
 
 schale = open('hu/index.html', encoding='utf-8').read()
 kopf = schale[:schale.find('<main class="container">')]
@@ -23,22 +24,51 @@ def dauer(t):
     return t.replace('ca. ', 'kb. ').replace('Std', 'óra')
 def preis(t):
     t = re.sub(r'\s+', ' ', t).strip()
-    t = t.replace('ab ', '').replace('p. P.', 'személyenként').replace('pro Boot', 'hajónként')
-    t = t.replace('pro Person', 'személyenként').replace('Kind', 'gyerek')
-    t = t.replace('·', '·')
+    von = t.startswith('ab ')
+    if von:
+        t = t[3:]
+    t = (t.replace('p. P.', 'személyenként').replace('pro Boot', 'hajónként')
+          .replace('pro Person', 'személyenként').replace('Kind', 'gyerek'))
+    # Das deutsche ab heisst im Ungarischen -tól am Preis, nicht ein Wort davor.
+    if von:
+        t = t.replace(' € ', ' €-tól ', 1)
     return t
 def art(t):
-    return {'Gruppe': 'csoport', 'privat': 'privát', '—': '—'}.get(t.strip(), t.strip())
+    return {'Gruppe': 'csoport', 'privat': 'privát', 'privat buchbar': 'privát', '—': '—'}.get(t.strip(), t.strip())
 def mittag(t):
-    return {'an Bord': 'a fedélzeten', 'Menü an Bord': 'menü a fedélzeten', '—': '—'}.get(t.strip(), t.strip())
+    return {'an Bord': 'a fedélzeten', 'Menü an Bord': 'menü a fedélzeten', 'Buffet': 'büfé',
+            'Buffet an Bord': 'büfé a fedélzeten',
+            'Buffet auf der Insel': 'büfé a szigeten',
+            'Buffet im Inselrestaurant': 'büfé a szigeti étteremben',
+            'Lunch an Bord': 'ebéd a fedélzeten', 'Mittagessen': 'ebéd',
+            'nein': 'nincs', '—': '—'}.get(t.strip(), t.strip())
 def abholung(t):
-    return {'Hotel': 'szálloda', 'auf Anfrage': 'kérésre', '—': '—'}.get(t.strip(), t.strip())
+    return {'Hotel': 'szálloda', 'hotel': 'szálloda', 'auf Anfrage': 'kérésre', '—': '—'}.get(t.strip(), t.strip())
+
+def label(titel, liste, quelle):
+    """Deutscher Zeilentitel -> Titel in der Zielsprache. Fehlt die Uebersetzung,
+    ist der deutsche Hub geaendert worden: dann abbrechen statt Deutsch zu schreiben."""
+    if titel not in liste:
+        raise SystemExit("keine Uebersetzung fuer die Zeile %r (%s)" % (titel, quelle))
+    return liste[titel]
 
 LABEL = {'Mahmya, Gruppenboot': 'Mahmya, csoportos hajó', 'Mahmya, privates Boot': 'Mahmya, privát hajó',
          'Giftun, Speedboot': 'Giftun, speedboat', 'Delfin, Speedboot': 'Delfin, speedboat',
-         'Glasbodenboot': 'Üvegaljú hajó', 'Private Bootstour': 'Privát hajótúra',
+         'Glasbodenboot': 'Üvegaljú hajó', 'Private Bootstour': 'Privát hajó',
          'Submarine und Magawish': 'Submarine és Magawish', 'Delfin Tour': 'Delfintúra',
-         'Katamaran El Gouna': 'Katamarán El Gouna', 'Angeln': 'Horgászat', 'Speedboot': 'Speedboat'}
+         'Katamaran El Gouna': 'Katamarán El Gouna', 'Angeln': 'Horgászat', 'Speedboot': 'Speedboat',
+         'White Island': 'White Island',
+         'Orange Bay': 'Orange Bay',
+         'Hula Hula Island': 'Hula Hula Island',
+         'Paradise Island': 'Paradise Island',
+         'Utopia Island': 'Utopia Island',
+         'Magawish Island': 'Magawish Island',
+         'Eden Island': 'Eden Island',
+         'Amwaj Island': 'Amwaj Island',
+         'Ozirea Island': 'Ozirea Island',
+         'Waves Island': 'Waves Island',
+         'Sharm El Naga': 'Sharm El Naga',
+         'Abu Dabbab': 'Abu Dabbab'}
 
 zeilen = []
 for r in rows[1:]:
@@ -50,7 +80,7 @@ for r in rows[1:]:
     zeilen.append('<tr><td data-label="Túra"><a href="/%s">%s</a></td><td data-label="Időtartam">%s</td>'
                   '<td data-label="Csoport vagy privát">%s</td><td data-label="Ár">%s</td>'
                   '<td data-label="Ebéd">%s</td><td data-label="Felvétel">%s</td></tr>'
-                  % (hu, LABEL.get(zellen[0], zellen[0]), dauer(zellen[1]), art(zellen[2]),
+                  % (hu, label(zellen[0], LABEL, '_build/hub_hu.py'), dauer(zellen[1]), art(zellen[2]),
                      preis(zellen[3]), mittag(zellen[4]), abholung(zellen[5])))
 
 main = '''<main class="container">
@@ -88,12 +118,7 @@ kopf = re.sub(r'<meta property="og:title" content="[^"]*">', '<meta property="og
 kopf = re.sub(r'<meta property="og:description" content="[^"]*">', '<meta property="og:description" content="%s">' % beschr, kopf, count=1)
 kopf = re.sub(r'<meta name="twitter:title" content="[^"]*">', '<meta name="twitter:title" content="%s">' % titel, kopf, count=1)
 kopf = re.sub(r'<meta name="twitter:description" content="[^"]*">', '<meta name="twitter:description" content="%s">' % beschr, kopf, count=1)
-kopf = re.sub(r'<link rel="alternate" hreflang="[a-z-]+" href="[^"]*">\n?', '', kopf)
-alt = ('<link rel="alternate" hreflang="de" href="https://pyramidenreisen.eu/bootstouren-inseln-hurghada.html">\n'
-       '<link rel="alternate" hreflang="hu" href="%s">\n'
-       '<link rel="alternate" hreflang="x-default" href="https://pyramidenreisen.eu/bootstouren-inseln-hurghada.html">\n') % url
-kopf = kopf.replace('<link rel="canonical"', alt + '<link rel="canonical"', 1)
-kopf = re.sub(r'<script type="application/ld\+json">.*?</script>\n?', '', kopf, flags=re.S)
+kopf = hub_sprachen.kopf_fertig(kopf, 'hu')
 
 open('hu/hajos-turak-hurghada.html', 'w', encoding='utf-8').write(kopf + main + fuss)
 print('hu/hajos-turak-hurghada.html geschrieben, Zeilen:', len(zeilen))

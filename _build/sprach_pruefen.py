@@ -17,6 +17,13 @@ HUB = {"nl": "nl/boottochten-hurghada.html",
        "hu": "hu/hajos-turak-hurghada.html"}
 MIN_HREFLANG = 5
 
+# Deutsche Woerter, die in den strukturierten Daten einer Zielsprachenseite nichts
+# zu suchen haben. Der Text dort ist unsichtbar, deshalb faellt er niemandem auf.
+DE_WORTE = re.compile(r'\b(und|nicht|Sie|wir|ist|sind|der|die|das|dem|den|mit|für|auf|im|am|'
+                      r'ein|eine|einen|beim|zum|zur|über|ohne|werden|wird|können|müssen|aber|'
+                      r'auch|nur|noch|schon|sehr|hier|dort|Stunden|Std|Kinder|Preis|Boot|Insel|'
+                      r'Abfahrt|Rückfahrt|inklusive|pro Person|pro Boot|Tour in)\b')
+
 
 def main():
     problems = []
@@ -46,9 +53,37 @@ def main():
         css = (re.search(r'brand\.css\?v=([^"&]*)', page) or [None, "-"])[1]
         con = (re.search(r'consent\.js\?v=([^"&]*)', page) or [None, "-"])[1]
         wa = re.search(r'class="whatsapp-button', page) is not None
-        print("%-40s hub=%-4s sm=%-4s hl=%-2d css=%-8s consent=%-11s wa=%-3s %s"
+        # Strukturierte Daten: genau ein TouristTrip, und darin kein deutscher Satz.
+        trips = 0
+        crumbs = 0
+        ld_deutsch = []
+        for b in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', page, re.S):
+            roh = b.group(1)
+            try:
+                daten = json.loads(roh)
+            except ValueError:
+                problems.append("%s: JSON-LD nicht lesbar" % out)
+                continue
+            knoten = daten.get("@graph") if isinstance(daten, dict) and daten.get("@graph") else [daten]
+            for k in knoten:
+                if isinstance(k, dict) and k.get("@type") == "TouristTrip":
+                    trips += 1
+                if isinstance(k, dict) and k.get("@type") == "BreadcrumbList":
+                    crumbs += 1
+                if isinstance(k, dict) and k.get("@type") == "WebSite":
+                    if k.get("inLanguage") != lang:
+                        problems.append("%s: WebSite inLanguage = %r" % (out, k.get("inLanguage")))
+            if len(DE_WORTE.findall(roh)) >= 2:
+                ld_deutsch.append(roh[:60])
+        if trips != 1:
+            problems.append("%s: %d TouristTrip-Knoten statt einem" % (out, trips))
+        if crumbs != 1:
+            problems.append("%s: %d BreadcrumbList-Knoten statt einem" % (out, crumbs))
+        if ld_deutsch:
+            problems.append("%s: deutscher Text im JSON-LD (%s)" % (out, ld_deutsch[0]))
+        print("%-40s hub=%-4s sm=%-4s hl=%-2d css=%-8s consent=%-11s wa=%-3s tt=%d %s"
               % (out, "ja" if in_hub else "NEIN", "ja" if in_sm else "NEIN", hl,
-                 css, con, "ja" if wa else "NEIN", gen))
+                 css, con, "ja" if wa else "NEIN", trips, gen))
         if not in_hub:
             problems.append("%s: keine Hub-Zeile in %s" % (out, HUB[lang]))
         if not in_sm:
