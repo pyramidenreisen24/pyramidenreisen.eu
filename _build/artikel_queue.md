@@ -41,3 +41,17 @@ Zahl beantwortet. Eigene Preise nur, wie sie auf unseren Seiten stehen.
   datePublished traegt; danach `python3 _build/magazin.py` laufen lassen.
 - Fusszeile und Navigation nicht von Hand anfassen, dafuer gibt es
   `_build/magazin_fusszeile.py` und `_build/fusszeile_alt.py`.
+
+## Recherche-Notizen zu Thema 1 (Nilkreuzfahrt mit Kindern)
+- Angebot im Baum: 7, 8, 9 (ab Hurghada und ab Luxor), 10, 11, 12, 14 und 16 Tage;
+  dazu nilkreuzfahrt-2-tage-mit-abu-simbel-marsa-alam.html.
+- Beispielpreis: 8-tage-aegypten-kairo-nilkreuzfahrt.html nennt 1.431 € pro Person.
+  Preise stehen auf den jeweiligen Seiten und gehoeren nicht in den Artikeltext.
+- Kinder: Das Buchungsformular erfasst Kinder bis 10 mit Alter ("Alter der Kinder").
+  Einen festen Kinderpreis oder eine Altersgrenze nennt die Seite NICHT. Der Artikel
+  darf deshalb keine Kinderalters-Regel behaupten, sondern erklaert, dass der Preis
+  je Kind nach Alter bei der Buchung genannt wird.
+- Kabine: "Kabine mit Vollpension" steht auf der Seite; Kategorie und Schiffsname
+  nennt der Veranstalter je Termin.
+- Was im Preis enthalten ist, steht auf den Tourseiten (Abholung, keine Anzahlung,
+  Zahlung vor Ort, deutschsprachige Betreuung) - im Artikel nur verweisen, nicht neu beziffern.
