@@ -101,12 +101,44 @@ def facts(path):
 
 
 def dauer_of(path):
-    for m in re.finditer(r'<div class="fact"><b>(.*?)</b>(.*?)</div>', read(path), re.S):
+    s = read(path)
+    # 1) Fakt mit Beschriftung Dauer/duration (Wert davor oder dahinter)
+    for m in re.finditer(r'<div class="fact"><b>(.*?)</b>(.*?)</div>', s, re.S):
         a, b = clean(m.group(1)), clean(m.group(2))
         if b.lower().startswith(('dauer', 'duration')):
             return a
         if a.lower().startswith(('dauer', 'duration')):
             return b
+    # 2) Fakt ohne Beschriftung, der selbst eine Dauer ist ("approx. 5-7 hrs")
+    for m in re.finditer(r'<div class="fact"><b>(.*?)</b>\s*</div>', s, re.S):
+        a = clean(m.group(1))
+        if re.search(r'\d', a) and re.search(r'(hrs|hours|Std|Stunden|Tage|days)', a, re.I):
+            return a
+    # 3) Satz mit "dauert" oder "Dauer" und einer Zeitangabe
+    txt = clean(re.sub(r'<script.*?</script>|<style.*?</style>', ' ', s, flags=re.S))
+    for satz in re.split(r'(?<=[.!?])\s+', txt):
+        if not re.search(r'dauert|Dauer|duration|lasts', satz, re.I):
+            continue
+        m = re.search(r'(\d+)\s*(?:bis\s*(\d+)\s*)?(Stunden|Std\.?|Tage|hours|hrs|days)', satz, re.I)
+        if m:
+            return m.group(0).strip()
+        m = re.search(r'(zwei|drei|vier|f\u00fcnf|sechs|sieben|acht|neun|zehn|two|three|four|five|six|seven|eight|nine|ten)\s*(Stunden|Tage|hours|days)', satz, re.I)
+        if m:
+            return m.group(0).strip()
+    # 3b) Satz, der mit einer Zeitangabe beginnt ("13 bis 14 Stunden von der Abholung ...")
+    for satz in re.split(r'(?<=[.!?])\s+', txt):
+        m = re.match(r'\s*(\d+)\s*(?:bis\s*(\d+)\s*)?(Stunden|Tage|hours|days)\b', satz, re.I)
+        if m:
+            return m.group(0).strip()
+    # 4) Kurzbeschreibung im JSON-LD ("... 13 Stunden ...")
+    for m in re.finditer(r'"description"\s*:\s*"([^"]{20,400})"', s):
+        d = m.group(1)
+        mm = re.search(r'(\d+)\s*(?:bis\s*(\d+)\s*)?(Stunden|Tage|hours|days)', d, re.I)
+        if mm and not re.search(r'(Stornier|vorher|Anfahrt|Fahrt)', d[max(0, mm.start() - 25):mm.start()]):
+            return mm.group(0).strip()
+        mm = re.search(r'(zwei|drei|vier|f\u00fcnf|sechs|sieben|acht|neun|zehn|two|three|four|five|six|seven|eight|nine|ten)\s*(Stunden|Tage|hours|days)', d, re.I)
+        if mm:
+            return mm.group(0).strip()
     return None
 
 
@@ -153,10 +185,12 @@ def prio(slug):
 
 
 def kurz(titel):
-    if ': ' in titel:
-        t = titel.split(': ', 1)[1].strip()
-        if len(t) > 8:
-            return t
+    kopf, sep, rest = titel.partition(': ')
+    if sep and re.match(r'^(Ausfl\u00fcge|Inselausfl\u00fcge|Touren|W\u00fcstensafaris|Trips|Tours|Excursions|Bootstouren)\b', kopf):
+        if len(rest) > 8:
+            return rest
+    if sep and len(kopf) > 8:
+        return kopf
     if ' – ' in titel:
         t = titel.split(' – ', 1)[0].strip()
         if len(t.split()) >= 2:
