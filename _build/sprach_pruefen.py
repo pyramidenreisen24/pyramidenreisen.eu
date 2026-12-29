@@ -94,6 +94,18 @@ def main():
             problems.append("%s: kein WhatsApp-Knopf" % out)
         if gen != "ok":
             problems.append("%s: Generatorpruefung fehlgeschlagen" % out)
+        # Zahl der #organization-Vorkommen gegen die deutsche Zwillingsseite.
+        # Nicht "mindestens eins": eine fehlende Referenz faellt niemandem auf, bis
+        # jemand sie zaehlt.
+        try:
+            seite = open(out, encoding="utf-8").read().count("#organization")
+            zwilling = open(spec["de"], encoding="utf-8").read().count("#organization")
+        except OSError as e:
+            problems.append("%s: Zwillingsseite nicht lesbar (%s)" % (out, e))
+        else:
+            if seite < zwilling:
+                problems.append("%s: %d #organization, Zwilling %s hat %d"
+                                % (out, seite, spec["de"], zwilling))
     print()
     if problems:
         print("PROBLEME (%d):" % len(problems))

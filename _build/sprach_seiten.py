@@ -447,10 +447,9 @@ def build_head(de_html, donor_html, spec):
     trip = {"@context": "https://schema.org", "@type": "TouristTrip", "name": spec["trip_name"],
             "description": spec["trip_desc"], "url": spec["url"], "inLanguage": spec["lang"],
             "touristType": spec["trip_type"],
-            "provider": {"@type": "Organization", "name": anbieter_de["name"],
-                         "legalName": anbieter_de.get("legalName", anbieter_de["name"]),
-                         "url": anbieter_de.get("url", "https://pyramidenreisen.eu/"),
-                         "telephone": "+" + WA_DEFAULT},
+            # Verweis, keine zweite Definition: der Organization-Knoten steht schon im
+            # Graphen der Vorlage. main traegt hier "provider" als Referenz.
+            "provider": {"@id": "https://pyramidenreisen.eu/#organization"},
             "offers": {"@type": "Offer", "price": spec["price"], "priceCurrency": "EUR",
                        "availability": "https://schema.org/InStock", "url": spec["url"],
                        "priceValidUntil": "2027-12-31"},
