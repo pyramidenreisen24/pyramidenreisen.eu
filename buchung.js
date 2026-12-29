@@ -489,27 +489,6 @@ kid: function (p) { return ', dzieci ' + p + ' za dziecko'; }, kidAsk: ', dzieci
     trPflichtNurTelefon(form);
     if (btn) btn.textContent = L.sendMail;
 
-    /* Zwei Wege, beide sichtbar: der Knopf sendet die Anfrage per E-Mail (ohne
-       Mailprogramm), der Link daneben oeffnet WhatsApp mit derselben Anfrage. */
-    if (btn && BOOKING_CONFIG.whatsapp) {
-      var wege = el('p', 'br-wege');
-      wege.style.cssText = 'margin:8px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13px;color:#5a7288';
-      wege.appendChild(el('span', null, L.oder || 'oder'));
-      var waLink = el('a', 'br-wa-link', L.sendWa);
-      waLink.target = '_blank';
-      waLink.rel = 'noopener';
-      waLink.style.cssText = 'display:inline-flex;align-items:center;gap:6px;background:#fff;color:#0b6b3a;border:1px solid #25d366;padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:600;font-size:15px';
-      wege.appendChild(waLink);
-      btn.parentNode.insertBefore(wege, btn.nextSibling);
-      var waStand = function () {
-        try { waLink.href = 'https://wa.me/' + L.wa + '?text=' + encodeURIComponent(nachricht(daten())); }
-        catch (e) { waLink.href = 'https://wa.me/' + L.wa; }
-      };
-      ['datum', 'erwachsene', 'kinder', 'kinderalter', 'abholort', 'hotel', 'nachricht', 'boot', 'tour'].forEach(function (n) {
-        if (form[n]) { form[n].addEventListener('input', waStand); form[n].addEventListener('change', waStand); }
-      });
-      waStand();
-    }
 
     var refFix = '';
     function daten() {
