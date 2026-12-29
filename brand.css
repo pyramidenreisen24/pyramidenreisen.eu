@@ -71,3 +71,9 @@ img.btn-wa-ico{width:1.05em !important;height:1.05em !important;aspect-ratio:aut
 .tr-navburger{min-height:44px}
 .tr-nav-in a{min-height:44px;display:flex;align-items:center}
 }
+
+/* Breadcrumb: einzige Quelle, die Seiten tragen kein eigenes Spur-CSS mehr */
+.breadcrumbs{font-size:13px;color:#5a7a8c;padding:14px 0 0}
+.breadcrumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0}
+.breadcrumbs li{list-style:none}
+.breadcrumbs li:not(:last-child)::after{content:" › ";color:#9db4c2}
