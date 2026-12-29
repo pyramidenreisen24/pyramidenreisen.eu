@@ -56,3 +56,12 @@ img.btn-wa-ico{width:1.05em !important;height:1.05em !important;aspect-ratio:aut
 .price-link{margin:10px 0 0;font-size:14px}
 .price-link a{color:#0b5c8a;text-decoration:underline;text-underline-offset:2px}
 .date-hint{display:block;font-size:13px;color:#3e6079;margin-top:3px}
+
+/* Tourseiten ohne Breadcrumb: die Ueberschrift gehoert in die erste Zeile.
+   Fehlt der Breadcrumb, blieb Zeile 1 leer und die erste Karte darunter
+   ("Gruppen und Familien") rutschte per Auto-Placement ueber die H1. */
+@media(min-width:1001px){
+  main.tour:not(:has(> nav))>h1{grid-row:1}
+  main.tour:not(:has(> nav))>.card.hero{grid-row:2}
+  main.tour:not(:has(> nav))>.booking-request{grid-row:2/span 200}
+}
