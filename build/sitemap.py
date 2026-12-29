@@ -113,8 +113,20 @@ def main():
         for u, d in sorted(kandidaten_per_lang.get(lang, [])):
             if u not in bekannt:
                 neu.append((u, d)); bekannt.add(u)
-        zeilen = [(u, d or lastmod(u.replace(BASE, '')) or datetime.date.today().isoformat())
-                  for u, d in vorhanden] + neu
+        # lastmod wird bei jedem Lauf neu aus der Datei bestimmt, damit es nicht
+        # einfriert. Die Reihenfolge und der Bestand bleiben unveraendert; fehlt die
+        # Datei zu einem alten Eintrag, bleibt dessen bisheriges Datum stehen.
+        def datei_zu(u):
+            pfad = u.replace(BASE, '')
+            if pfad == '' or pfad.endswith('/'):
+                pfad = pfad + 'index.html'
+            return pfad
+        zeilen = []
+        for u, d_alt in vorhanden:
+            f = datei_zu(u)
+            d_neu = lastmod(f) if os.path.exists(f) else d_alt
+            zeilen.append((u, d_neu or d_alt or datetime.date.today().isoformat()))
+        zeilen += neu
         gesamt_vorher += len(vorhanden); gesamt_nachher += len(zeilen)
         print('  %-16s vorher %4d  dazu %3d  weg 0  nachher %4d'
               % ('sitemap-%s.xml' % lang, len(vorhanden), len(neu), len(zeilen)))
@@ -140,7 +152,10 @@ def main():
             fh.write('<?xml version="1.0" encoding="UTF-8"?>\n'
                      '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
             for u in namen:
-                fh.write('<sitemap><loc>%s</loc><lastmod>%s</lastmod></sitemap>\n' % (u, heute))
+                datei = os.path.join(ziel, os.path.basename(u))
+                daten = [d for _, d in lies_sitemap(datei) if d]
+                fh.write('<sitemap><loc>%s</loc><lastmod>%s</lastmod></sitemap>\n'
+                         % (u, max(daten) if daten else heute))
             fh.write('</sitemapindex>\n')
     print('sitemap.xml: %d Sitemaps, gesamt vorher %d, nachher %d, entfernt 0'
           % (len(namen), gesamt_vorher, gesamt_nachher))
