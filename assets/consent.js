@@ -209,6 +209,14 @@
     inner.appendChild(p); inner.appendChild(btns); box.appendChild(inner);
     D.body.appendChild(box);
     reflow(true, box); setTimeout(function () { reflow(true, box); }, 450);
+    /* Waechst das Banner spaeter (Zeilenumbruch, groessere Schrift, Geraeteleiste), ruecken die
+       schwebenden Knoepfe nach. Ohne das blieb der WhatsApp-Knopf unter dem Banner haengen. */
+    var keepAbove = function () { if (!box.parentNode) return; reflow(true, box); };
+    try {
+      if (window.ResizeObserver) { new ResizeObserver(keepAbove).observe(box); }
+      window.addEventListener("resize", keepAbove);
+      window.addEventListener("orientationchange", keepAbove);
+    } catch (e) {}
   }
   function remove(el) { reflow(false); el && el.parentNode && el.parentNode.removeChild(el); }
 
