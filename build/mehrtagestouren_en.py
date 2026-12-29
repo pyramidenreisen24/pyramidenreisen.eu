@@ -74,7 +74,7 @@ FORM = SKEL[SKEL.find("<!-- buchung:v3 -->"):SKEL.find('<div class="card')] if F
 FORM = SKEL[SKEL.find("<!-- buchung:v3 -->"):SKEL.find("<h2>Groups and families</h2>")]
 FORM = FORM[:FORM.rfind('<div class="card')]
 
-LINKS = ('<link rel="stylesheet" href="/brand.css?v=20261229-css1">\n'
+LINKS = ('<link rel="stylesheet" href="/brand.css?v=20261229-css2">\n'
  '<link rel="icon" href="/favicon.ico" sizes="any">\n'
  '<link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png">\n'
  '<link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">\n'

@@ -158,10 +158,10 @@ for f in seiten:
 
     # buchung.js-Version hochziehen und fehlende Einbindung ergaenzen
     if '/buchung.js' in s:
-        s2 = re.sub(r'(/buchung\.js\?v=)[0-9a-z]+', r'\g<1>20261229a', s)
+        s2 = re.sub(r'(/buchung\.js\?v=)[0-9a-z]+', r'\g<1>20261229b', s)
         if s2 != s: s = s2; n_js += 1
     elif '<form class="tr-form"' in s:
-        s = s.replace('</body>', '<script src="/buchung.js?v=20261229a" defer></script>\n</body>', 1)
+        s = s.replace('</body>', '<script src="/buchung.js?v=20261229b" defer></script>\n</body>', 1)
         n_neu += 1
 
     if s != o and not TROCKEN:
