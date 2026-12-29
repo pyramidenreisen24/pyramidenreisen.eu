@@ -194,6 +194,48 @@ def de_slug_of(rel, pages, groups):
     return de_members[0][:-5] if de_members else None
 
 
+
+def freitext_meldungen(pages, src, groups):
+    """Dritte Klasse: Zahlen im Fliesstext. Kein Fehlschlag, eine Meldung.
+
+    Der Pruefer liest data-preis, tour-card und xsell-card - also alle Stellen,
+    die eine Maschine gesetzt hat. Zwei freie Saetze im Fliesstext liest er nicht;
+    dort haben am 29.12. zwei rumaenische Seiten den deutschen Preis behalten,
+    ohne dass irgendeine Pruefung angeschlagen hat.
+
+    Gemeldet wird zweierlei:
+    - der deutsche Preis einer Tour, der im Text einer fremdsprachigen Seite steht,
+      obwohl dort der umgerechnete gilt (das ist der gefundene Fehler);
+    - je Seite die Anzahl der Euro-Zahlen im Text, die zum Seitenpreis nicht passen
+      (Preisspannen, Museumseintritte, Querverkaeufe - deshalb nur eine Zahl).
+    """
+    meldungen = []
+    zaehler = []
+    for rel, d in sorted(pages.items()):
+        lang = lang_of(rel)
+        slug = de_slug_of(rel, pages, groups)
+        if not slug or slug not in src:
+            continue
+        base = float(src[slug]["preis"])
+        ov = (src[slug].get("seiten") or {}).get(rel)
+        erlaubt = {float(x) for x in ov} if ov else set()
+        if lang == "ro" and src[slug].get("ro_regel") != "gleich":
+            exp = float(int(base * 0.95 + 0.5))
+        else:
+            exp = base
+        eigene = {float(x) for x in re.findall(r'data-preis="([\d.]+)"', d["html"])}
+        text = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ',
+                re.sub(r'<(script|style)\b.*?</\1>', '', d["html"], flags=re.S)))
+        zahlen = {float(x.replace(",", ".")) for x in re.findall(r'(\d+(?:[.,]\d+)?)\s*(?:€|EUR|euro)', text, re.I)}
+        if lang != "de" and abs(base - exp) > 0.01 and base in zahlen:
+            meldungen.append((rel, lang, base, exp))
+        fremd = {z for z in zahlen if z not in eigene and z not in erlaubt
+                 and abs(z - exp) > 0.01 and abs(z - base) > 0.01}
+        if fremd:
+            zaehler.append((rel, len(fremd)))
+    return meldungen, zaehler
+
+
 def main():
     strict = "--strict" in sys.argv
     src = json.load(open(SRC, encoding="utf-8"))["touren"]
@@ -305,6 +347,16 @@ def main():
     if checked == 0:
         print("FEHLER: null Preisstellen gefunden. Ein Prueflauf ohne Dateien ist kein Ergebnis.")
         return 2
+    meldungen, zaehler = freitext_meldungen(pages, src, groups)
+    if meldungen:
+        print("MELDUNGEN: deutscher Preis im Fliesstext einer fremdsprachigen Seite "
+              "(kein Fehlschlag, bitte ansehen):")
+        for rel, lang, base, exp in meldungen:
+            print(f"  {rel:58s} deutsch {base:>6.0f}  erwartet {exp:>6.0f}  ({lang})")
+    if zaehler:
+        print(f"Zahlen im Fliesstext, die zum Seitenpreis nicht passen: "
+              f"{sum(n for _, n in zaehler)} auf {len(zaehler)} Seiten "
+              f"(Preisspannen, Eintritte, Querverkaeufe - nur ein Hinweis).")
     if not findings:
         print("Keine Abweichung.")
         return 0
