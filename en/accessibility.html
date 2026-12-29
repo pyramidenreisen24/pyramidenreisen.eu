@@ -86,7 +86,10 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 </script>
 <script src="/assets/consent.js?v=20261229e" defer></script>
 <style>.tr-brandbar .tr-brandbar-badge{height:74px;width:auto;margin:-7px 0}@media (max-width:640px){.tr-brandbar .tr-brandbar-badge{height:48px;margin:-4px 0}}</style><style>
-.card ul.problems{display:grid;grid-template-columns:1fr 1fr;gap:10px 30px;list-style:none;padding:0;margin:18px 0 0}
+.card ul.clean{display:grid;grid-template-columns:1fr 1fr;gap:10px 30px;list-style:none;padding:0;margin:18px 0 0}
+.clean li{position:relative;padding-left:30px;font-size:.98rem;line-height:1.55;color:#24384a}
+.clean li::before{content:"\2713";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:#e6f7ee;color:#1a9e57;font-size:.78rem;font-weight:700;display:grid;place-items:center}
+.problems{display:grid;grid-template-columns:1fr 1fr;gap:10px 30px;list-style:none;padding:0;margin:18px 0 0}
 .card ul.problems li{position:relative;padding-left:30px;font-size:.98rem;line-height:1.55;color:#24384a}
 .card ul.problems li::before{content:"\2013";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:#eef1f4;color:#4a5a6a;font-size:.95rem;font-weight:700;display:grid;place-items:center}
 @media(max-width:760px){.card ul.problems{grid-template-columns:1fr}}
@@ -131,6 +134,7 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <li>Text on a light background meets the usual contrast values on the pages we checked.</li>
 <li>Every page starts with a skip link to the content. The first Tab key goes past the menu straight to the main content. On 2122 of 2347 pages. The other 225 are 160 old addresses that redirect and 65 pages – mainly guides and spa sub-pages – that do not have a main area of their own yet.</li>
 <li>The "not found" page is set up for mobile screens as well.</li>
+<li>The mobile menu can be used with the keyboard as well: the control can be reached with the Tab key and opens and closes the menu with the space bar or Enter. On all 2188 pages that have a menu.</li>
 </ul>
 </div>
 
@@ -138,7 +142,6 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <h2>What is not yet accessible</h2>
 <p>These points are known. We list them here rather than keep quiet about them.</p>
 <ul class="problems">
-<li><strong>Mobile menu.</strong> On narrow screens the menu opens through a control that cannot be reached with the keyboard. It works with mouse and finger.</li>
 <li><strong>Two contrasts are too low:</strong> the guest review stars (yellow on a light background, 1.7 to 1) and the WhatsApp button (white text on green, 2.0 to 1).</li>
 <li><strong>Heading levels:</strong> on 13 pages the outline skips a level, from the main heading straight to the third level.</li>
 </ul>
@@ -182,5 +185,6 @@ Phone and WhatsApp: <a href="tel:+201026134719">+20 102 613 4719</a></p>
 
 
 </style>
+<script src="/assets/nav-menu.js?v=20261229" defer></script>
 </body>
 </html>
