@@ -145,7 +145,8 @@ def remap_links(page, spec):
 
     def one(m):
         whole, href = m.group(0), m.group(1)
-        if href.startswith("#") or href.startswith("http") or href.startswith("mailto"):
+        if (href.startswith("#") or href.startswith("http") or href.startswith("mailto")
+                or href.startswith("tel:") or href.startswith("sms:")):
             return whole
         if href == "/":
             return whole.replace('href="/"', 'href="/%s/"' % lang)
@@ -441,6 +442,7 @@ def build(spec):
                   lambda m: m.group(1) + "https://wa.me/" + WA_DEFAULT + "?text="
                   + quote(spec["wa_text"], safe="") + m.group(2), main)
     main = main.replace("wa.me/201026134719", "wa.me/" + WA_DEFAULT)
+    main = main.replace("tel:+201026134719", "tel:+" + WA_DEFAULT)
     main = translate_datamaps(main, spec)
     main_tag = re.search(r"<main[^>]*>", de_html).group(0)
     body = main_tag + main + "</main>"
@@ -467,7 +469,12 @@ def build(spec):
     return page, unlinked
 
 
-def checks(page, spec):
+def checks(page, spec, donor_html=""):
+    for asset in ("brand.css?v=", "buchung.js?v="):
+        want = re.search(re.escape(asset) + r'([^"&]*)', donor_html or "")
+        have = re.search(re.escape(asset) + r'([^"&]*)', page)
+        if want and have and want.group(1) != have.group(1):
+            problems.append("Cache-Parameter %s%s statt %s" % (asset, have.group(1), want.group(1)))
     problems = []
     lang = spec["lang"]
     if '<html lang="%s">' % lang not in page:
@@ -522,7 +529,7 @@ def main():
     grp.update({k: v for k, v in extra.items() if k not in grp or k == "de"})
     spec["group"] = grp
     page, unlinked = build(spec)
-    problems = checks(page, spec)
+    problems = checks(page, spec, read(spec["donor"]))
     write(spec["out"], page)
     print("geschrieben: %s (%d Zeichen)" % (spec["out"], len(page)))
     if unlinked:
