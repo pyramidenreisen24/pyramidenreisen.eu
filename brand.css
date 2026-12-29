@@ -153,3 +153,8 @@ ul { padding-left:18px; }
   main.tour>.booking-request { max-height:calc(100vh - 100px)!important; overflow-y:auto!important; overflow-x:hidden!important; }
   main.tour>.booking-request form>button[type=submit] { position:sticky!important; bottom:0!important; z-index:3!important; box-shadow:0 -10px 14px rgba(255,255,255,.97)!important; }
 }
+
+/* 2026-12-29 Faktenstreifen auf dem Handy direkt unter den Hero, vor die Buchungskarte */
+@media (max-width:1000px) {
+  main.tour>.facts { order:3; }
+}
