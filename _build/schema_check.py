@@ -3,7 +3,7 @@
 """Prueft das JSON-LD des ganzen Baums. Exit 1 bei Befunden.
 
 Regeln (jede aus einem echten Fehler entstanden):
-1. Je Seite hoechstens ein Organization-Knoten mit Feldern. Weitere nur als @id-Referenz.
+1. Je Seite hoechstens ein Marken-Knoten mit Feldern (Organization oder TravelAgency). Weitere nur als @id-Referenz.
 2. Je Seite hoechstens eine BreadcrumbList.
 3. TouristTrip darf mehrfach vorkommen, wenn es verschiedene Touren sind - aber
    kein Knoten darf auf eine andere Seite zeigen (@id fremder Seite = Vorlagenknoten).
@@ -61,14 +61,23 @@ def main():
         lang = (m.group(1) if m else 'de').split('-')[0]
         canon = re.search(r'<link rel="canonical" href="([^"]+)"', s)
         canon = canon.group(1) if canon else ''
-        orgs, crumbs, trips, websites = [], [], [], []
+        orgs, oben, crumbs, trips, websites = [], [], [], [], []
         for mm in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', s, re.S):
             try:
                 b = json.loads(mm.group(1))
             except ValueError:
                 befunde.append((f, 'JSON-LD nicht parsebar'))
                 continue
-            knoten(b, 'Organization', orgs)
+            for typ in ('Organization', 'TravelAgency'):
+                gefunden = []
+                knoten(b, typ, gefunden)
+                orgs.extend(gefunden)
+                if isinstance(b, dict):
+                    if b.get('@type') == typ:
+                        oben.append(b)
+                    for x in b.get('@graph', []) if isinstance(b.get('@graph'), list) else []:
+                        if isinstance(x, dict) and x.get('@type') == typ:
+                            oben.append(x)
             knoten(b, 'BreadcrumbList', crumbs)
             knoten(b, 'TouristTrip', trips)
             knoten(b, 'WebSite', websites)
@@ -80,9 +89,12 @@ def main():
                         continue
                     if DEUTSCH.search(t):
                         befunde.append((f, 'deutscher Text im JSON-LD: %s' % t[:60]))
-        voll = [o for o in orgs if len([k for k in o if not k.startswith('@')]) > 2]
+        # Nur Knoten auf oberster Ebene zaehlen (Blockwurzel oder direkt in @graph).
+        # Ein Organization-Knoten, der in einem TouristTrip als Veranstalter steckt,
+        # ist keine Doppelung: er beschreibt dort ein anderes Ding.
+        voll = [o for o in oben if len([k for k in o if not k.startswith('@')]) > 2]
         if len(voll) > 1:
-            befunde.append((f, '%d Organization-Knoten mit Feldern' % len(voll)))
+            befunde.append((f, '%d Marken-Knoten auf oberster Ebene' % len(voll)))
         if len(crumbs) > 1:
             befunde.append((f, '%d BreadcrumbList' % len(crumbs)))
         for t in trips:
