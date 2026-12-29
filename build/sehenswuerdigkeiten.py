@@ -16,7 +16,7 @@ os.chdir(ROOT)
 BASE = 'https://pyramidenreisen.eu'
 VORLAGE = 'memnonkolosse.html'
 WA = 'https://wa.me/201026134719?text='
-MAIL = 'pyramidenreisende@gmail.com'
+MAIL = 'info@pyramidenreisen.eu'
 
 PLAETZE = [
     {

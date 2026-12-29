@@ -164,7 +164,7 @@ berechnet.</p>
 <div class="planner-msg" id="tp-preview"></div>
 <div class="planner-bar">
 <a class="cta-wa" id="tp-wa" href="https://wa.me/201026134719" target="_blank" rel="noopener noreferrer">Per WhatsApp schicken</a>
-<a class="cta-mail" id="tp-mail" href="mailto:pyramidenreisende@gmail.com">Kein WhatsApp? Per E-Mail</a>
+<a class="cta-mail" id="tp-mail" href="mailto:info@pyramidenreisen.eu">Kein WhatsApp? Per E-Mail</a>
 </div>
 <p class="smallnote">Das ist keine Buchung und keine Zahlung. Die Auswahl bleibt in Ihrem Browser. Was Sie hier sehen, ist ein Vorschlag;
 wir bestätigen Zeiten, Reihenfolge und Preis, bevor etwas fest ist.</p>

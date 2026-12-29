@@ -144,7 +144,7 @@ def baue():
 
 <div class="cta-box">
 <a class="cta-wa" href="https://wa.me/201026134719?text=Hallo%2C%20ich%20habe%20eine%20Frage%20zu%20einer%20Tour." target="_blank" rel="noopener noreferrer"><img class="btn-wa-ico" src="/icons/whatsapp-btn.svg" alt="" width="18" height="18">Frage per WhatsApp</a>
-<p class="smallnote">pyramidenreisende@gmail.com</p>
+<p class="smallnote">info@pyramidenreisen.eu</p>
 </div>
 
 </div>
