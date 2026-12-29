@@ -798,7 +798,7 @@ body:not(:has(.tr-bar)):has(.whatsapp-button){padding-bottom:84px}
 <style>
 .breadcrumbs{ font-size:13px; color:#5a7a8c; padding:14px 0 0; }
 .breadcrumbs ol{ list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:6px; }
-.breadcrumbs li+li::before{ content:"›"; margin-right:6px; color:#9db4c2; }
+.breadcrumbs li:not(:last-child)::after{content:" ›";color:#9db4c2}
 .breadcrumbs a{ color:#0f5c86; text-decoration:none }
 .breadcrumbs a:hover{ text-decoration:underline }
 </style>

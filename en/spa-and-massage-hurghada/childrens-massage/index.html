@@ -59,11 +59,7 @@ body{
  gap:6px;
 }
 
-.breadcrumbs li+li::before{
- content:"›";
- margin-right:6px;
- color:#9db4c2;
-}
+.breadcrumbs li:not(:last-child)::after{content:" ›";color:#9db4c2}
 
 .topbar{
  background:#ffb703;

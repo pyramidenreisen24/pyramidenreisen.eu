@@ -457,11 +457,7 @@ footer a{
  gap:6px;
 }
 
-.breadcrumbs li+li::before{
- content:"›";
- margin-right:6px;
- color:#9db4c2;
-}
+.breadcrumbs li:not(:last-child)::after{content:" ›";color:#9db4c2}
 </style>
 <!-- Google Analytics 4 (G-KTVJSBFE71), consent mode v2: no analytics storage until the visitor accepts -->
 <script>
