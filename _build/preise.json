@@ -416,7 +416,7 @@
     },
     "safaga-hafen-luxor-tagesausflug": {
       "name": "Ausflüge ab Safaga: Luxor ab Safaga Hafen – Landausflug für Kreuzfahrtgäste",
-      "preis": 81.0,
+      "preis": 80.0,
       "einheit": "person"
     },
     "safaga-hafen-luxor-zwei-tage": {
@@ -558,6 +558,41 @@
     "zwei-tage-luxor-marsa-alam": {
       "name": "Ausflüge ab Marsa Alam: Luxor in zwei Tagen – Karnak, Tal der Könige und Hatschepsut",
       "preis": 230.0,
+      "einheit": "person"
+    },
+    "quad-ausflug": {
+      "name": "Wüstensafaris Hurghada: Quad Safari & Wüsten Abenteuer (5 Stunden)",
+      "preis": 30.0,
+      "einheit": "person"
+    },
+    "buggytour/index": {
+      "name": "Buggytour Makadi Bay – Wüste und Rotes Meer",
+      "preis": 50.0,
+      "einheit": "person"
+    },
+    "dasgrandegyptianmuseum": {
+      "name": "Grand Egyptian Museum",
+      "preis": 95.0,
+      "einheit": "person"
+    },
+    "hammam-massage-und-spa/ganzkoerpermassage-sauna-dampfbad/index": {
+      "name": "Ganzkörpermassage, Sauna und Dampfbad",
+      "preis": 25.0,
+      "einheit": "person"
+    },
+    "hammam-massage-und-spa/kindermassage/index": {
+      "name": "Massage für Kinder bis 12 Jahre",
+      "preis": 25.0,
+      "einheit": "kind"
+    },
+    "hammam-massage-und-spa/cleopatra-plus-massage/index": {
+      "name": "Cleopatra PLUS Programm und Ganzkörpermassage",
+      "preis": 40.0,
+      "einheit": "person"
+    },
+    "hammam-massage-und-spa/vip-komplettpaket-wellness-spa/index": {
+      "name": "VIP-Komplettpaket Wellness und Spa",
+      "preis": 60.0,
       "einheit": "person"
     }
   }

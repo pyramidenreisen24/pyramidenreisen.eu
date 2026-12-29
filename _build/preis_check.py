@@ -61,6 +61,59 @@ def price_spots(html):
     return out
 
 
+CARD_START = re.compile(r'<a class="(xsell-card|tour-card)" href="([^"]+)">')
+CARD_PRICE = re.compile(r'<(b|p)(?=[ >])([^>]*)>(.*?)</\1>', re.S)
+
+
+def card_spots(html):
+    """Preise in Tour- und Querkacheln: (art, ziel, wert, text).
+
+    Jede Kachel endet an der naechsten Kachel. Wichtig: die Kacheln enthalten
+    <picture> und teils verschachtelte Links; ein Muster mit .*? ueber die
+    ganze Seite greift sonst in die naechste Kachel (Fehlalarm am 29.12.2026).
+    """
+    starts = [m for m in CARD_START.finditer(html)]
+    out = []
+    for i, m in enumerate(starts):
+        end = starts[i + 1].start() if i + 1 < len(starts) else min(len(html), m.end() + 4000)
+        seg = html[m.end():end]
+        price = None
+        for tag, attrs, inner in CARD_PRICE.findall(seg):
+            text = re.sub(r"<[^>]+>", "", inner)
+            text = re.sub(r"\s+", " ", text).strip()
+            if "\u20ac" in text and re.search(r"\d", text):
+                price = text
+                break
+        if price is None:
+            continue
+        num_m = re.search(r"\d[\d.,]*", price)
+        out.append((m.group(1), m.group(2), num(num_m.group(0)) if num_m else None, price))
+    return out
+
+
+def books_price(html):
+    """Bucht die Seite einen einzelnen Preis? Sonst ist sie eine Listenseite.
+
+    Listenseiten (Kategorie-Hubs, "8 Touren ab 25 EUR") nennen in ihrer Kachel
+    den guenstigsten Eintrag; ein Vergleich mit einer einzelnen Tour waere dort
+    falsch. Erkennbar sind sie daran, dass sie keinen Preisblock und kein
+    Preisfeld haben.
+    """
+    return "price-hero-amount" in html or "data-preis=" in html
+
+
+def href_to_rel(href, pages):
+    """Ziel einer Kachel als Repo-Pfad, oder None."""
+    p = href.split("#")[0].split("?")[0]
+    p = re.sub(r"^https?://[^/]+/", "", p).lstrip("/")
+    if not p:
+        p = "index.html"
+    for c in (p, p + ".html", p + "index.html", p.rstrip("/") + "/index.html"):
+        if c in pages:
+            return c
+    return None
+
+
 def _walk(node):
     if isinstance(node, dict):
         yield node
@@ -205,7 +258,52 @@ def main():
             for v in vals:
                 if v < exp - 0.01 and abs(v - low) > 0.01:
                     findings.append((rel, kind, v, exp, base, lang, "unter Quellpreis"))
-    print(f"Geprueft: {checked} Seiten mit Preisangaben, {len(src)} Touren in der Quelle.")
+    # ---- Kachelpreise: Tour- und Querkacheln gegen die Quelle
+    cards_checked = 0
+    cards_skipped = 0
+    for rel, d in sorted(pages.items()):
+        for kind, href, val, text in card_spots(d["html"]):
+            if val is None:
+                continue
+            target = href_to_rel(href, pages)
+            if not target:
+                continue
+            slug = de_slug_of(target, pages, groups)
+            if not slug or slug not in src:
+                cards_skipped += 1
+                continue
+            # Listenseiten ohne eigene Preisangabe (Kategorie-Hubs): ihre Kachel
+            # nennt den guenstigsten Eintrag der Liste, nicht einen Tourpreis.
+            if not books_price(pages[target]["html"]):
+                cards_skipped += 1
+                continue
+            base = float(src[slug]["preis"])
+            # Listenseiten, die im hreflang-Bund einer Tour haengen, aber mehrere
+            # Touren zeigen (z.B. die englische Quad-Uebersicht): dort nennt die
+            # Kachel den guenstigsten Eintrag, nicht den Preis einer Tour.
+            if target in (src[slug].get("kachel_ziele") or []):
+                cards_skipped += 1
+                continue
+            lang = lang_of(target)
+            if lang == "ro" and src[slug].get("ro_regel") != "gleich":
+                exp = float(int(base * 0.95 + 0.5))
+            else:
+                exp = base
+            ov = (src[slug].get("seiten") or {}).get(target)
+            if ov and any(abs(val - float(x)) <= 0.01 for x in ov):
+                cards_checked += 1
+                continue
+            cards_checked += 1
+            if abs(val - exp) > 0.01:
+                findings.append((rel, "kachel:" + kind, val, exp, base, lang_of(rel), "Ziel " + target))
+
+    checked += cards_checked
+    print(f"Geprueft: {checked} Preisstellen ({checked - cards_checked} auf Seiten, "
+          f"{cards_checked} in Kacheln), {len(src)} Touren in der Quelle. "
+          f"Kacheln ohne Quellpreis uebersprungen: {cards_skipped}.")
+    if checked == 0:
+        print("FEHLER: null Preisstellen gefunden. Ein Prueflauf ohne Dateien ist kein Ergebnis.")
+        return 2
     if not findings:
         print("Keine Abweichung.")
         return 0
