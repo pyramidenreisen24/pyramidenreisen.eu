@@ -14,7 +14,7 @@ def seite_url(f):
 def sichtbare_krumen(s):
     m = re.search(r'<nav[^>]*class="[^"]*breadcrumb[^"]*"[^>]*>(.*?)</nav>', s, flags=re.S | re.I)
     if not m: return None
-    inhalt = m.group(1)
+    inhalt = html.unescape(m.group(1))          # &rsaquo; ist auf einigen Seiten der Trenner
     if re.search(r'<ol', inhalt, flags=re.I):
         teile = re.findall(r'<li[^>]*>(.*?)</li>', inhalt, flags=re.S | re.I)
     else:
