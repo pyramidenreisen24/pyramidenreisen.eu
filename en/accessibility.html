@@ -88,7 +88,7 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <style>.tr-brandbar .tr-brandbar-badge{height:74px;width:auto;margin:-7px 0}@media (max-width:640px){.tr-brandbar .tr-brandbar-badge{height:48px;margin:-4px 0}}</style><style>
 .card ul.problems{display:grid;grid-template-columns:1fr 1fr;gap:10px 30px;list-style:none;padding:0;margin:18px 0 0}
 .card ul.problems li{position:relative;padding-left:30px;font-size:.98rem;line-height:1.55;color:#24384a}
-.card ul.problems li::before{content:"!";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:#fdecea;color:#b3261e;font-size:.8rem;font-weight:700;display:grid;place-items:center}
+.card ul.problems li::before{content:"\2013";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:#eef1f4;color:#4a5a6a;font-size:.95rem;font-weight:700;display:grid;place-items:center}
 @media(max-width:760px){.card ul.problems{grid-template-columns:1fr}}
 </style>
 <style>.skip-link{position:absolute;left:-9999px;top:0;z-index:1000;background:#0b3c5d;color:#fff;padding:10px 16px;border-radius:0 0 8px 0;font-weight:600}.skip-link:focus{left:0;outline:3px solid #ffd166}</style></head>
@@ -138,7 +138,6 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <h2>What is not yet accessible</h2>
 <p>These points are known. We list them here rather than keep quiet about them.</p>
 <ul class="problems">
-<li><strong>Alternative texts:</strong> they are missing on 1162 images across 847 pages, mainly on the boat-tour, culture and desert-safari overview pages. We are adding them page by page.</li>
 <li><strong>Mobile menu.</strong> On narrow screens the menu opens through a control that cannot be reached with the keyboard. It works with mouse and finger.</li>
 <li><strong>Two contrasts are too low:</strong> the guest review stars (yellow on a light background, 1.7 to 1) and the WhatsApp button (white text on green, 2.0 to 1).</li>
 <li><strong>Heading levels:</strong> on 13 pages the outline skips a level, from the main heading straight to the third level.</li>
@@ -148,7 +147,7 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <div class="card">
 <h2>What we have not checked yet</h2>
 <ul class="clean">
-<li>Whether every alternative text really describes the image well, where one is present.</li>
+<li>Whether every descriptive alternative text really matches the image. Every image has an alt attribute; 1160 of them are empty, because there the icon sits directly next to its link text and adds nothing.</li>
 <li>A test with screen readers (NVDA, VoiceOver) and with people who use this website with assistive technology every day.</li>
 <li>A full audit against every success criterion of WCAG 2.1 level AA. That is why this page carries no conformance statement: as long as not everything has been checked, we do not claim that everything is met.</li>
 </ul>

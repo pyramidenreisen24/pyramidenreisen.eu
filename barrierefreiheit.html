@@ -75,6 +75,7 @@ ul.plain li:last-child{border-bottom:0}
 .card:not(.hero) ul.clean{display:grid;grid-template-columns:1fr 1fr;gap:10px 30px;list-style:none;padding:0;margin:18px 0 0}
 .card:not(.hero) ul.clean li{position:relative;padding-left:30px;font-size:.98rem;line-height:1.55;color:#24384a}
 .card:not(.hero) ul.clean li::before{content:"\2713";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:#e6f7ee;color:#1a9e57;font-size:.78rem;font-weight:700;display:grid;place-items:center}
+.card:not(.hero) ul.clean.open li::before{content:"\2013";background:#eef1f4;color:#4a5a6a;font-size:.95rem}
 .card:not(.hero) ol{counter-reset:st;list-style:none;padding:0;margin:20px 0 0}
 .card:not(.hero) ol li{counter-increment:st;position:relative;padding:0 0 22px 44px;font-size:1rem;line-height:1.6;color:#24384a}
 .card:not(.hero) ol li::before{content:counter(st);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:#eaf6fb;color:#0077b6;font-weight:700;display:grid;place-items:center;font-size:.9rem}
@@ -150,8 +151,7 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <div class="card">
 <h2>Was noch nicht barrierefrei ist</h2>
 <p>Diese Punkte sind bekannt. Wir schreiben sie hier hin, statt sie zu verschweigen.</p>
-<ul class="clean">
-<li><strong>Alternativtexte:</strong> Auf 847 Seiten fehlen sie bei 1162 Bildern, vor allem auf den Sammelseiten für Bootstouren, Kultur und Wüstensafari. Wir ergänzen sie Seite für Seite.</li>
+<ul class="clean open">
 <li><strong>Mobiles Menü.</strong> Auf schmalen Bildschirmen öffnet sich das Menü über einen Schalter, der mit der Tastatur nicht erreichbar ist. Mit Maus und Finger funktioniert er.</li>
 <li><strong>Zwei Kontraste reichen nicht:</strong> die Sterne der Gästebewertungen (gelb auf hellem Grund, 1,7 zu 1) und der WhatsApp-Knopf (weiße Schrift auf grünem Grund, 2,0 zu 1).</li>
 <li><strong>Überschriftenebenen:</strong> Auf 13 Seiten springt die Gliederung eine Ebene, von der Hauptüberschrift direkt zur dritten Ebene.</li>
@@ -161,7 +161,7 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <div class="card">
 <h2>Was wir noch nicht geprüft haben</h2>
 <ul class="clean">
-<li>Ob jeder Alternativtext den Bildinhalt wirklich gut beschreibt, auch wenn er vorhanden ist.</li>
+<li>Ob jeder beschreibende Alternativtext das Bild wirklich gut trifft. Ein Alt-Attribut hat jedes Bild; 1160 davon sind leer, weil dort ein Symbol direkt neben seinem Linktext steht und nichts Zusätzliches aussagt.</li>
 <li>Eine Prüfung mit Screenreadern (NVDA, VoiceOver) und mit Menschen, die diese Website täglich mit Hilfsmitteln nutzen.</li>
 <li>Eine vollständige Prüfung nach allen Erfolgskriterien der WCAG 2.1 Stufe AA. Deshalb steht auf dieser Seite keine Konformitätserklärung: Solange nicht alles geprüft ist, behaupten wir nicht, dass alles erfüllt ist.</li>
 </ul>
