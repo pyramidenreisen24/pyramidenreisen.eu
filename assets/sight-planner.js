@@ -7,7 +7,7 @@
 
   var KEY = 'tr_sights_v1';
   var PHONE = '201026134719';
-  var MAIL = 'pyramidenreisende@gmail.com';
+  var MAIL = 'info@pyramidenreisen.eu';
 
   function read() {
     try {

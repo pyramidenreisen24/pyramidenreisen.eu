@@ -6,7 +6,7 @@
   'use strict';
 
   var PHONE = '201026134719';
-  var MAIL = 'pyramidenreisende@gmail.com';
+  var MAIL = 'info@pyramidenreisen.eu';
   var GAP = 45; /* Minuten Pause und Transfer zwischen zwei Touren */
 
   function $(id) { return document.getElementById(id); }

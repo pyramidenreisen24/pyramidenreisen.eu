@@ -11,7 +11,7 @@
   'use strict';
   var BOOKING_CONFIG = {
     endpoint: 'https://script.google.com/macros/s/AKfycbworIeaiugfF7axkGXqtnCJt8tD2bezndL_O7jEF0eeDjfzy-5GKZROAL3zJjA2B8G7zw/exec',
-    email: 'pyramidenreisende@gmail.com',  /* erste Zustellung, wenn kein endpoint gesetzt ist */
+    email: 'info@pyramidenreisen.eu',  /* erste Zustellung, wenn kein endpoint gesetzt ist */
     whatsapp: true                         /* WhatsApp als zweiter Weg anbieten */
   };
   window.BOOKING_CONFIG = BOOKING_CONFIG;
