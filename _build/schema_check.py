@@ -92,6 +92,20 @@ def main():
         # Nur Knoten auf oberster Ebene zaehlen (Blockwurzel oder direkt in @graph).
         # Ein Organization-Knoten, der in einem TouristTrip als Veranstalter steckt,
         # ist keine Doppelung: er beschreibt dort ein anderes Ding.
+        # Sprachleiste: kein Knopf darf auf die Seite selbst zeigen und dabei eine
+        # andere Sprache behaupten. Ein DE-Knopf auf einer englischen Seite, der
+        # auf die englische Seite fuehrt, ist ein Knopf, der nichts tut.
+        lb = re.search(r'<nav[^>]*class="[^"]*langbar[^"]*"[^>]*>(.*?)</nav>', s, re.S)
+        if lb:
+            for a in re.finditer(r'<a\s[^>]*>', lb.group(1)):
+                tag = a.group(0)
+                h = re.search(r'href="([^"]+)"', tag)
+                hl = re.search(r'hreflang="([^"]+)"', tag)
+                if not h or not hl:
+                    continue
+                ziel = h.group(1).replace('https://pyramidenreisen.eu', '').lstrip('/')
+                if ziel in (f, f.replace('index.html', '')) and hl.group(1) != lang:
+                    befunde.append((f, 'Sprachknopf %s zeigt auf die Seite selbst' % hl.group(1).upper()))
         voll = [o for o in oben if len([k for k in o if not k.startswith('@')]) > 2]
         if len(voll) > 1:
             befunde.append((f, '%d Marken-Knoten auf oberster Ebene' % len(voll)))
