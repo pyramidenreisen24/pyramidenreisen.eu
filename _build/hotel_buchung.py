@@ -224,18 +224,19 @@ def touren_index():
             out[p]['en'] = {'path': en, 'titel': h1_of(en), 'preis_html': preis_html(en),
                             'preis_num': preis_num(en), 'einheit': einheit(en),
                             'dauer': dauer_of(en), 'gebiete': gebiete_of(en)}
-    # fehlende Angaben der EN-Fassung aus der DE-Fassung ziehen
+    # Fehlende Abholgebiete der EN-Fassung aus der DE-Fassung ziehen (gleiche Tour,
+    # Uebersetzungsluecke). Preis und Dauer NIE aus der anderen Sprache: fehlt der
+    # Wert, steht auf der Seite "auf Anfrage" und der Bericht nennt die Stelle.
+    fehlt = []
     for slug, t in out.items():
         if not t['en']:
             continue
         if not t['en']['gebiete']:
             t['en']['gebiete'] = t['de']['gebiete']
-        if not t['en']['dauer']:
-            t['en']['dauer'] = t['de']['dauer']
-        if not t['en']['preis_num']:
-            t['en']['preis_num'] = t['de']['preis_num']
-            t['en']['einheit'] = t['de']['einheit']
-            t['en']['preis_html'] = t['de']['preis_html']
+        for feld in ('preis_num', 'dauer'):
+            if not t['en'][feld]:
+                fehlt.append((slug, feld))
+    touren_index.fehlt = fehlt
     return out
 
 
