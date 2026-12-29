@@ -23,6 +23,7 @@ AUSNAHME = {
     'Grand Egyptian Museum', 'Tal der Könige', 'Hatschepsut-Tempel', 'Karnak-Tempel',
     'PADI Open Water Diver', 'PADI Advanced Open Water Diver', 'Jeep 4x4',
     'Baron Palace Sahl Hasheesh', 'Cleopatra Luxury Resort Makadi Bay',
+    'Hilton Marsa Alam Nubian Resort', 'Jaz Aquamarine Resort', 'Jaz Aquaviva', 'Kempinski Hotel Soma Bay', 'Mövenpick Resort & Spa El Gouna', 'Premier Le Rêve Hotel & Spa', 'Rixos Premium Magawish Suites & Villas', 'Sheraton Miramar Resort El Gouna', 'Steigenberger Aqua Magic', 'Steigenberger Coraya Beach', 'richter immobilien, Daniel Richter', 'Khan el-Khalili', 'Abu Tig Marina', 'Downtown El Gouna', 'Assuan-Staudamm', 'Al-Muizz-Straße', 'Tempel von Edfu',
 }
 FELDER = {'name', 'description', 'text', 'headline', 'alternateName', 'caption',
           'abstract', 'slogan', 'touristType', 'disambiguatingDescription'}
