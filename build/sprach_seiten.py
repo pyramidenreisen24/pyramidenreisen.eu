@@ -459,6 +459,8 @@ def checks(page, spec):
         if href.startswith(("/%s/" % lang, "/images", "/icons", "/assets")) or href in KEEP_HREF:
             continue
         problems.append("fremder interner Link: %s" % href)
+    if "+49 " in page or "Hotelname" in page:
+        problems.append("deutscher Platzhalter im Formular")
     if re.search(r'<meta property="og:image:alt" content=""', page):
         problems.append("og:image:alt leer")
     return problems
