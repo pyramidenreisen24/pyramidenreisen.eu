@@ -84,6 +84,10 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 </script>
 <script src="/assets/consent.js?v=20261229d" defer></script>
 <style>.tr-brandbar .tr-brandbar-badge{height:74px;width:auto;margin:-7px 0}@media (max-width:640px){.tr-brandbar .tr-brandbar-badge{height:48px;margin:-4px 0}}</style><style>@media(max-width:640px){.whatsapp-button{position:static;margin:22px auto;animation:none;transform:none}}</style>
+<style>/* Der Puls-Ring am WhatsApp-Knopf ist absolut positioniert und schiebt auf
+schmalen Bildschirmen die Seite seitlich auf. Auf Handy-Breite aus. */
+@media(max-width:640px){.whatsapp-button::after{content:none!important}}
+</style>
 </head>
 <body>
 <div class="tr-brandbar"><a class="tr-brandbar-in" href="/ro/"><img class="tr-brandbar-logo" src="/images/brand/tuennes-reisen-lockup-1332.webp" alt="Tünnes Reisen by Pyramiden Reisen EU" width="414" height="120" loading="eager"></a></div>

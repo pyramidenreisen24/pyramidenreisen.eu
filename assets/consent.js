@@ -186,7 +186,7 @@
     style();
     var box = D.createElement("div");
     box.id = "tr-consent"; box.setAttribute("role", "region"); box.setAttribute("aria-label", t.title);
-    box.style.cssText = "position:fixed;left:0;right:0;bottom:0;z-index:2147483000;background:#0b3d5c;color:#fff;font:13px/1.35 Arial,sans-serif;padding:10px 12px;box-shadow:0 -2px 12px rgba(0,0,0,.25)";
+    box.style.cssText = "position:fixed;left:0;right:0;bottom:0;z-index:2147483000;background:#0b3d5c;color:#fff;font:13px/1.35 Arial,sans-serif;padding:10px 12px;box-shadow:0 -2px 12px rgba(0,0,0,.25);max-width:100vw;box-sizing:border-box;overflow-wrap:anywhere";
     var inner = D.createElement("div");
     inner.style.cssText = "max-width:900px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between";
     var p = D.createElement("p"); p.id = "tr-consent-text";
