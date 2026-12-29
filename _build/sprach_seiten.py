@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Baut eine Sprachfassung einer Tourseite aus der deutschen Seite.
 
-Aufruf:  python3 _build/sprach_seiten.py _build/sprach/<name>.json [--check]
+Aufruf:  python3 build/sprach_seiten.py _build/sprach/<name>.json [--check]
 
 Die Schale (Kopf, Navigation, Fuss, feste Leiste, Skripte) kommt aus einer
 bestehenden Seite derselben Sprache, der Inhalt aus der deutschen Seite.
@@ -15,6 +15,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LANG_ORDER = ["de", "en", "fr", "hu", "nl", "pl", "ro", "sv"]
 LOCALE = {"nl": "nl_NL", "pl": "pl_PL", "hu": "hu_HU", "de": "de_DE",
           "en": "en_GB", "fr": "fr_FR", "ro": "ro_RO", "sv": "sv_SE"}
+CRUMB_LABEL = {"nl": "Kruimelpad", "pl": "\u015acie\u017cka", "hu": "Morzsamen\u00fc",
+               "de": "Brotkrumen", "en": "Breadcrumb", "fr": "Fil d\u2019Ariane",
+               "ro": "Firimituri", "sv": "Br\u00f6dsmulor"}
 WA = {"de": "201026134719"}
 WA_DEFAULT = "201281758065"
 KEEP_HREF = {"/impressum.html"}
@@ -422,6 +425,64 @@ def build_head(de_html, donor_html, spec):
     return head
 
 
+def fix_crumb_css(head):
+    """Breadcrumb-Formatierung gehoert in brand.css. Sobald brand.css sie enthaelt,
+    fliegt der Block aus der Spenderseite raus. Solange sie dort fehlt, bleibt der
+    Block stehen, aber die alte Trenner-Regel (li+li::before) wird auf die neue Form
+    umgestellt: der Trenner haengt am vorigen Glied, damit keine Zeile damit beginnt."""
+    brand = open(os.path.join(ROOT, "brand.css"), encoding="utf-8").read()
+    if re.search(r"\.breadcrumbs ol\{|breadcrumbs li:not\(:last-child\)::after", brand):
+        return re.sub(r"\.breadcrumbs?[^{]*\{[^}]*\}\s*", "", head), "brand.css"
+    return re.sub(r'\.breadcrumbs li\+li::before\{content:"[^"]*";margin-right:6px;color:([^}]*)\}',
+                  lambda m: '.breadcrumbs li:not(:last-child)::after{content:"\\00a0\\203A";color:%s}'
+                  % m.group(1), head), "inline"
+
+
+def crumb_nav(spec):
+    """Sichtbare Breadcrumb, gleiche Namen und Reihenfolge wie die BreadcrumbList
+    im strukturierten Datum (Google verlangt beides deckungsgleich)."""
+    items = spec["crumbs"]
+    parts = []
+    for i, (name, url) in enumerate(items):
+        name = html.escape(name, quote=False)
+        if i == len(items) - 1:
+            parts.append('<li aria-current="page">%s</li>' % name)
+        else:
+            parts.append('<li><a href="%s">%s</a></li>'
+                         % (url.replace("https://pyramidenreisen.eu", ""), name))
+    return ('<nav class="breadcrumbs" aria-label="%s"><ol>%s</ol></nav>'
+            % (CRUMB_LABEL.get(spec["lang"], "Breadcrumb"), "".join(parts)))
+
+
+WA_LABEL = {"nl": "WhatsApp-contact", "pl": "Kontakt WhatsApp", "hu": "WhatsApp kapcsolat"}
+
+
+def fix_whatsapp(page, de_html, spec):
+    """Regel des Site-Agenten: hat die Seite eine Buchungsleiste (.tr-bar), sitzt
+    der WhatsApp-Knopf in der Leiste (44 px, kein schwebender). Hat sie keine,
+    schwebt er vor <main> (58 px am Handy, 62 am Desktop). Der schwebende Knopf
+    wird aus der deutschen Seite uebernommen, damit Aussehen und SVG nicht
+    auseinanderlaufen; nur Nummer und aria-label sind je Sprache eigen."""
+    has_bar = re.search(r'<div[^>]*class="[^"]*\btr-bar\b[^"]*"', page) is not None
+    floating = re.search(r'<a\s+href="[^"]*"\s+class="whatsapp-button".*?</a>', page, re.S)
+    if has_bar:
+        if floating:
+            page = page.replace(floating.group(0), "", 1)
+        return page
+    if floating:
+        return page
+    de_btn = re.search(r'<a\s+href="[^"]*"\s+class="whatsapp-button".*?</a>', de_html, re.S)
+    if not de_btn:
+        return page
+    btn = de_btn.group(0)
+    btn = re.sub(r'href="[^"]*"',
+                 'href="https://wa.me/%s?text=%s"' % (WA_DEFAULT, quote(spec["wa_text"], safe="")),
+                 btn, count=1)
+    btn = re.sub(r'aria-label="[^"]*"',
+                 'aria-label="%s"' % WA_LABEL.get(spec["lang"], "WhatsApp"), btn, count=1)
+    return page.replace("<body>", "<body>\n" + btn, 1)
+
+
 def build(spec):
     if spec.get("common"):
         base = json.load(open(os.path.join(ROOT, spec["common"]), encoding="utf-8"))
@@ -430,6 +491,10 @@ def build(spec):
     de_html = read(spec["de"])
     donor_html = read(spec["donor"])
     main = re.search(r"<main[^>]*>(.*)</main>", de_html, re.S).group(1)
+    # Die deutsche Seite bringt inzwischen selbst eine Breadcrumb mit. Die wird hier
+    # verworfen: die sichtbare Spur entsteht unten aus spec["crumbs"], damit sie
+    # dieselben Namen traegt wie die BreadcrumbList im strukturierten Datum.
+    main = re.sub(r'<nav class="breadcrumbs?"[^>]*>.*?</nav>\s*', "", main, flags=re.S)
     main = prefilter_xsell(main, spec["lang"])
     main = translate_main(main, spec)
     main, unlinked = remap_links(main, spec)
@@ -445,7 +510,7 @@ def build(spec):
     main = main.replace("tel:+201026134719", "tel:+" + WA_DEFAULT)
     main = translate_datamaps(main, spec)
     main_tag = re.search(r"<main[^>]*>", de_html).group(0)
-    body = main_tag + main + "</main>"
+    body = main_tag + crumb_nav(spec) + main + "</main>"
     body = filter_xsell(body, spec)
 
     suffix = donor_html[donor_html.find("</main>") + len("</main>"):]
@@ -460,12 +525,21 @@ def build(spec):
     suffix = suffix.replace("wa.me/201026134719", "wa.me/" + WA_DEFAULT)
 
     head = build_head(de_html, donor_html, spec)
+    head, crumb_css = fix_crumb_css(head)
+    # Cache-Parameter nie aus der Spenderseite: die deutsche Seite gehoert main,
+    # mein Generator schreibt sie nie. Damit steht immer der Wert aus main drin.
+    for asset in ("brand.css", "consent.js", "buchung.js"):
+        want = re.search(re.escape(asset) + r'\?v=([^"&]*)', de_html)
+        if want and re.search(re.escape(asset) + r'\?v=', head):
+            head = re.sub(re.escape(asset) + r'\?v=[^"&]*',
+                          asset + "?v=" + want.group(1), head)
     page = head + "<body>" + donor_html[donor_html.find("<body>") + 6: donor_html.find("<main")]
     page = re.sub(r'<nav class="tr-langbar"[^>]*>.*?</nav>',
                   lambda m: '<nav class="tr-langbar" aria-label="%s">%s</nav>'
                   % (spec.get("langbar_label", "Language"), langbar(spec, de_html)),
                   page, count=1, flags=re.S)
     page = page + body + suffix
+    page = fix_whatsapp(page, de_html, spec)
     return page, unlinked
 
 
@@ -509,6 +583,15 @@ def checks(page, spec, donor_html=""):
             problems.append("deutscher Satz im JSON-LD: %s" % de)
     if "+49 " in page or "Hotelname" in page:
         problems.append("deutscher Platzhalter im Formular")
+    vis = re.search(r'<nav class="breadcrumbs"[^>]*>(.*?)</nav>', page, re.S)
+    if not vis:
+        problems.append("sichtbare Breadcrumb fehlt")
+    else:
+        names = [html.unescape(re.sub(r"<[^>]+>", "", li)).strip()
+                 for li in re.findall(r"<li[^>]*>(.*?)</li>", vis.group(1), re.S)]
+        want = [n for n, _ in spec["crumbs"]]
+        if names != want:
+            problems.append("Breadcrumb weicht von BreadcrumbList ab: %s != %s" % (names, want))
     if re.search(r'<meta property="og:image:alt" content=""', page):
         problems.append("og:image:alt leer")
     return problems

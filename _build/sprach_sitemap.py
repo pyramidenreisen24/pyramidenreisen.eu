@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Traegt eine neue Sprachfassung in die passende Sitemap ein.
-Aufruf: python3 _build/sprach_sitemap.py _build/sprach/<name>.json [datum]"""
+Aufruf: python3 build/sprach_sitemap.py _build/sprach/<name>.json [datum]"""
 import re, json, sys, os, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 spec = json.load(open(sys.argv[1], encoding="utf-8"))

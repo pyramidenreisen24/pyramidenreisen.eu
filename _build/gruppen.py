@@ -2,7 +2,7 @@
 """Baut die Zuordnung deutsche Seite -> vorhandene Fassungen in den anderen Sprachen.
 
 Quelle sind die hreflang-Verweise der Seiten selbst, nicht eine gepflegte Liste.
-Ergebnis: _build/sprachgruppen.json  {"/de-seite.html": {"de": "/...", "nl": "/...", ...}}
+Ergebnis: build/sprachgruppen.json  {"/de-seite.html": {"de": "/...", "nl": "/...", ...}}
 Wird fuer die Uebersetzungsarbeit gebraucht: Titel einer Tour werden aus der
 vorhandenen Seite der Zielsprache uebernommen, nicht neu uebersetzt.
 """

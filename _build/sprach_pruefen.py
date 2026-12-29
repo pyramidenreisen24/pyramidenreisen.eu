@@ -1,0 +1,68 @@
+#!/usr/bin/env python3
+"""Prueft alle Sprachseiten aus _build/sprach/ auf Vollstaendigkeit.
+
+Aufruf:  python3 build/sprach_pruefen.py
+
+Je Seite: existiert die Datei, steht sie in der Hub-Tabelle ihrer Sprache,
+steht sie in der Sitemap ihrer Sprache, wie viele hreflang-Fassungen hat sie,
+und laufen die Pruefungen des Generators durch.
+Nach jedem Rebase laufen lassen: ein Rebase kann Hub-Zeilen und Sitemap-Eintraege
+stillschweigend verlieren, wenn er die main-Fassung derselben Datei behaelt.
+"""
+import json, glob, re, os, subprocess, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+HUB = {"nl": "nl/boottochten-hurghada.html",
+       "pl": "pl/rejsy-lodzia-hurghada.html",
+       "hu": "hu/hajos-turak-hurghada.html"}
+MIN_HREFLANG = 5
+
+
+def main():
+    problems = []
+    print("%-42s %-4s %-8s %-4s %s" % ("Seite", "Hub", "Sitemap", "hl", "Generator"))
+    for path in sorted(glob.glob(os.path.join(ROOT, "__build/sprach/*.json"))):
+        spec = json.load(open(path, encoding="utf-8"))
+        out, lang = spec["out"], spec["lang"]
+        full = os.path.join(ROOT, out)
+        if not os.path.exists(full):
+            problems.append("%s fehlt" % out)
+            print("%-42s %-4s %-8s %-4s %s" % (out, "-", "-", "-", "FEHLT"))
+            continue
+        page = open(full, encoding="utf-8").read()
+        hub_path = os.path.join(ROOT, HUB[lang])
+        in_hub = ("/" + out) in open(hub_path, encoding="utf-8").read()
+        sm_path = os.path.join(ROOT, "sitemap-%s.xml" % lang)
+        in_sm = spec["url"] in open(sm_path, encoding="utf-8").read()
+        hl = len(re.findall(r'<link rel="alternate" hreflang=', page))
+        run = subprocess.run([sys.executable, os.path.join(ROOT, "_build/sprach_seiten.py"), path],
+                             cwd=ROOT, capture_output=True, text=True)
+        gen = "ok" if "Pruefungen: in Ordnung" in run.stdout else "FEHLER"
+        css = (re.search(r'brand\.css\?v=([^"&]*)', page) or [None, "-"])[1]
+        con = (re.search(r'consent\.js\?v=([^"&]*)', page) or [None, "-"])[1]
+        wa = 'whatsapp-button' in page
+        print("%-40s hub=%-4s sm=%-4s hl=%-2d css=%-8s consent=%-11s wa=%-3s %s"
+              % (out, "ja" if in_hub else "NEIN", "ja" if in_sm else "NEIN", hl,
+                 css, con, "ja" if wa else "NEIN", gen))
+        if not in_hub:
+            problems.append("%s: keine Hub-Zeile in %s" % (out, HUB[lang]))
+        if not in_sm:
+            problems.append("%s: fehlt in sitemap-%s.xml" % (out, lang))
+        if hl < MIN_HREFLANG:
+            problems.append("%s: nur %d hreflang-Fassungen" % (out, hl))
+        if not wa:
+            problems.append("%s: kein WhatsApp-Knopf" % out)
+        if gen != "ok":
+            problems.append("%s: Generatorpruefung fehlgeschlagen" % out)
+    print()
+    if problems:
+        print("PROBLEME (%d):" % len(problems))
+        for p in problems:
+            print("  -", p)
+        return 1
+    print("Alles vollstaendig.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

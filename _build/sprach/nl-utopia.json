@@ -1,6 +1,7 @@
 {
  "lang": "nl",
  "de": "utopia-island-hurghada.html",
+ "common": "_build/nl-common.json",
  "donor": "nl/witte-island-hurghada.html",
  "out": "nl/utopia-eiland-hurghada.html",
  "de_url": "https://pyramidenreisen.eu/utopia-island-hurghada.html",

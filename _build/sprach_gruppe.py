@@ -2,7 +2,7 @@
 """Traegt eine neue Sprachfassung in die hreflang-Gruppe und in die Sprachleiste
 der vorhandenen Fassungen ein (beide Richtungen).
 
-Aufruf: python3 _build/sprach_gruppe.py _build/sprach/<name>.json
+Aufruf: python3 build/sprach_gruppe.py _build/sprach/<name>.json
 """
 import re, json, sys, os
 

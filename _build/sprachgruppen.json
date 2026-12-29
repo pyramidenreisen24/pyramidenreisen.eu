@@ -360,6 +360,7 @@
 "fr": "/fr/delfin-speedboot-hurghada.html",
 "hu": "/hu/delfin-speedboat-hurgada.html",
 "nl": "/nl/dolfijn-speedboot-hurghada.html",
+"pl": "/pl/delfin-speedboat-hurghada.html",
 "ro": "/ro/excursie-barca-rapida-delfini-hurghada.html",
 "sv": "/sv/delfin-speedboat-hurghada.html"
 },
@@ -2536,6 +2537,9 @@
 "de": "/private-boot-hurghada.html",
 "en": "/en/private-boot-hurghada.html",
 "fr": "/fr/private-boot-hurghada.html",
+"hu": "/hu/privat-hajo-hurgada.html",
+"nl": "/nl/prive-boot-hurghada.html",
+"pl": "/pl/prywatna-lodz-hurghada.html",
 "ro": "/ro/excursie-privata-cu-barca-hurghada.html"
 },
 "/private-bootstouren-hurghada.html": {
@@ -3059,6 +3063,9 @@
 "/speedboot-tour-hurghada.html": {
 "de": "/speedboot-tour-hurghada.html",
 "en": "/en/speedboat-tour-hurghada.html",
+"hu": "/hu/speedboat-tour-hurgada.html",
+"nl": "/nl/speedboot-tour-hurghada.html",
+"pl": "/pl/speedboot-tour-hurghada.html",
 "ro": "/ro/tur-cu-barca-rapida-hurghada.html"
 },
 "/sphinx-gizeh.html": {
@@ -3103,6 +3110,8 @@
 "de": "/submarine-magawish-hurghada.html",
 "en": "/en/submarine-magawish-hurghada.html",
 "fr": "/fr/submarine-magawish-hurghada.html",
+"hu": "/hu/submarine-magawish-hurgada.html",
+"nl": "/nl/submarine-magawish-hurghada.html",
 "pl": "/pl/submarine-magawish-hurghada.html",
 "ro": "/ro/excursie-submarin-hurghada.html"
 },
