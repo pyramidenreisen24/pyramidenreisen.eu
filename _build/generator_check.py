@@ -52,6 +52,13 @@ def pruefe(wt, skript, extra=(), timeout=90):
     return {'skript': skript, 'status': 'veraltet', 'dateien': len(geaendert),
             'beispiele': geaendert[:6], 'code': code, 'meldung': err}
 
+def liste(name):
+    pfad = os.path.join(REPO, '_build', name)
+    if not os.path.exists(pfad):
+        return set()
+    return {z.strip() for z in open(pfad, encoding='utf-8')
+            if z.strip() and not z.strip().startswith('#')}
+
 def kandidaten():
     namen = []
     for f in sorted(os.listdir(os.path.join(REPO, '_build'))):
@@ -70,15 +77,56 @@ def main():
     ap.add_argument('--all', action='store_true')
     ap.add_argument('--json', action='store_true')
     ap.add_argument('--timeout', type=int, default=90)
+    ap.add_argument('--nur-neue', action='store_true',
+                    help='nur Generatoren pruefen, die nicht auf der Allowlist stehen')
     a = ap.parse_args()
     wt = worktree_neu()
     try:
         skripte = [a.script] if a.script else (kandidaten() if a.all else [])
+        if a.nur_neue:
+            bekannt = liste('generator_allowlist.txt')
+            skripte = [s for s in skripte if s not in bekannt]
         ergebnisse = [pruefe(wt, s, timeout=a.timeout) for s in skripte]
     finally:
         git('worktree', 'remove', '--force', WT)
+    bekannt = liste('generator_allowlist.txt')
+    ungeprueft_liste = liste('generator_ungeprueft.txt')
+    neu_veraltet = []
+    for e in ergebnisse:
+        if e['status'] == 'veraltet':
+            e['bekannt'] = e['skript'] in bekannt
+            if not e['bekannt']:
+                neu_veraltet.append(e['skript'])
+        elif e['status'] in ('fehler', 'fehlt'):
+            e['ungeprueft'] = True
     if a.json:
-        print(json.dumps(ergebnisse, ensure_ascii=False, indent=1)); return
+        print(json.dumps(ergebnisse, ensure_ascii=False, indent=1))
+    else:
+        for e in ergebnisse:
+            if e['status'] == 'aktuell':
+                print('  aktuell     %s' % e['skript'])
+            elif e['status'] == 'veraltet':
+                marke = 'bekannt' if e.get('bekannt') else 'NEU VERALTET'
+                print('  %-11s %-28s %3d Dateien  %s' % (marke, e['skript'], e['dateien'],
+                      ', '.join(e.get('beispiele', [])[:3])))
+            elif e['status'] == 'fehler':
+                print('  ungeprueft  %-28s %s' % (e['skript'], e.get('meldung', '')[:80]))
+            else:
+                print('  %s %s' % (e['status'], e['skript']))
+        n_v = sum(1 for e in ergebnisse if e['status'] == 'veraltet')
+        n_a = sum(1 for e in ergebnisse if e['status'] == 'aktuell')
+        n_f = sum(1 for e in ergebnisse if e['status'] in ('fehler', 'fehlt'))
+        print('\nGesamt: %d geprueft, %d aktuell, %d veraltet (%d davon neu), %d ungeprueft' %
+              (len(ergebnisse), n_a, n_v, len(neu_veraltet), n_f))
+        if neu_veraltet:
+            print('\nHALT: diese Generatoren sind veraltet und stehen nicht auf der Allowlist:')
+            for s2 in neu_veraltet:
+                print('  -', s2)
+            print('Entweder den Generator reparieren oder ihn mit Datum und Grund in')
+            print('_build/generator_allowlist.txt eintragen.')
+        elif n_v:
+            print('Alle veralteten Generatoren stehen auf der Allowlist, kein Halt.')
+    sys.exit(1 if neu_veraltet else 0)
     for e in ergebnisse:
         if e['status'] == 'aktuell':
             print('  aktuell   %s' % e['skript'])

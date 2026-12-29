@@ -1,0 +1,30 @@
+# Generatoren, die ohne Argumente oder Eingabedaten nicht laufen.
+# Sie werden nicht als veraltet gezaehlt, sind aber ungeprueft: solange sie keine
+# definierte Eingabe haben, kann niemand sagen, ob ihre Ausgabe noch stimmt.
+# Ziel: jedem hier eine definierte Eingabe geben oder ihn loeschen.
+
+buchung.py
+duplication.py
+hotels_abholung.py
+hotels_hub.py
+hreflang_hu.py
+hub_liste.py
+jahreszahl_raus.py
+nl_bouw.py
+pl_acht.py
+pl_drei.py
+pl_elf.py
+pl_fuenf.py
+pl_hula.py
+pl_neun.py
+pl_sechs.py
+pl_sieben.py
+pl_vier.py
+pl_zehn.py
+pl_zwei.py
+plan_wire.py
+quad_touren_kopf.py
+sprach_gruppe.py
+sprach_seiten.py
+stadtrundfahrt_eintritt.py
+stadtrundfahrt_eintritt2.py

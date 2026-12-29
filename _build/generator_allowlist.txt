@@ -1,0 +1,77 @@
+# Generatoren unter _build/, die heute veraltet sind.
+#
+# Bekannte Altlast, kein Fehler: ihre Ausgabe passt nicht mehr zu den Seiten im
+# Repo, weil die Seiten seit dem letzten Lauf von Hand weitergebaut wurden.
+# _build/generator_check.py haelt den Deploy nur an, wenn ein Generator veraltet
+# ist, der hier NICHT steht.
+#
+# Diese Liste darf nur kuerzer werden. Wer einen Generator repariert, nimmt ihn
+# hier heraus. Eintraege kommen nur hinzu, wenn ein neuer Generator bewusst
+# eingefroren wird, und dann mit Datum und Grund.
+
+ablauf.py
+ablauf2.py
+abzeichen.py
+anfrage_nummer.py
+en_plan_finish.py
+facts.py
+faq_hub.py
+fix_plan_alternates.py
+flug_zeile.py
+fr_hubs.py
+fr_hubs2.py
+fr_plan.py
+fr_touren.py
+gyg_pages.py
+hu_boot.py
+hu_hubs.py
+hu_plan.py
+hu_seiten.py
+hub_hu.py
+hub_nl.py
+hub_pl.py
+hurghada_seite.py
+hurghada_seite_en.py
+instagram_neu.py
+instagram_raus.py
+kategorie_kloester.py
+kategorien.py
+keywordmap.py
+langbar2.py
+langbar_normal.py
+lexikon.py
+marsa_privatboot.py
+mehrtagestouren.py
+mehrtagestouren_en.py
+mehrtagestouren_fr.py
+mehrtagestouren_hu.py
+mehrtagestouren_nl.py
+mehrtagestouren_pl.py
+mehrtagestouren_ro.py
+mehrtagestouren_sv.py
+menue.py
+nl_plan.py
+orte_bauen.py
+pillar_en.py
+pl_common_bauen.py
+pl_plan.py
+plan_bars.py
+pricezeile.py
+qualifier.py
+reiseplaner.py
+ro_plan.py
+ro_seiten.py
+saison2027.py
+sehenswuerdigkeiten.py
+sprach_pruefen.py
+sprachreinigung.py
+sprachreinigung2.py
+sprachreinigung6.py
+srcset.py
+sv_plan.py
+sv_seiten.py
+sv_touren.py
+tagesplaner.py
+transfers.py
+vergleich_hub.py
+ziele.py
