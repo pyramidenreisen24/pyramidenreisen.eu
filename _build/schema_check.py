@@ -1,0 +1,102 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Prueft das JSON-LD des ganzen Baums. Exit 1 bei Befunden.
+
+Regeln (jede aus einem echten Fehler entstanden):
+1. Je Seite hoechstens ein Organization-Knoten mit Feldern. Weitere nur als @id-Referenz.
+2. Je Seite hoechstens eine BreadcrumbList.
+3. TouristTrip darf mehrfach vorkommen, wenn es verschiedene Touren sind - aber
+   kein Knoten darf auf eine andere Seite zeigen (@id fremder Seite = Vorlagenknoten).
+4. WebSite.inLanguage muss die Sprache der Seite sein (html lang).
+5. Kein deutscher Text im JSON-LD einer nicht-deutschen Seite. Die Wortliste meidet
+   Woerter, die es in den Zielsprachen auch gibt (Hotel, Transfer, Ticket, inklusive),
+   sonst schlaegt die Pruefung bei richtigen Uebersetzungen an und wird abgeschaltet.
+"""
+import glob, json, re, sys
+
+DEUTSCH = re.compile(
+    r"(?<![\wÄÖÜäöüß])("
+    r"und|für|nicht|oder|auch|wird|werden|sind|Sie|Ihre|Ihnen|Abholung|Abholzeit|"
+    r"Abfahrt|Dauer|Preis|Preise|Kinder|Erwachsene|zum|zur|vom|beim|über|ohne|"
+    r"können|müssen|sowie|zwischen|während|ganzjährig|täglich|morgens|abends|"
+    r"Buchung|Anfrage|persönlich|Rückfahrt|Hinweise|Wichtig|Stunde|Stunden|Wüste|"
+    r"Fahrt|Bootsfahrt|Abenteuer|Inseln|Hafen|Tage|Dünen|Schnorchelstopp|"
+    r"Schnorchelgänge|Buchten|Mittagessen|Frühstück|Abendessen|Übungen|Theorie"
+    r")(?![\wÄÖÜäöüß])")
+TEXTFELDER = {'name', 'description', 'text', 'headline', 'alternateName', 'caption',
+              'abstract', 'slogan', 'disambiguatingDescription', 'answerExplanation'}
+
+
+def knoten(o, typ, acc):
+    if isinstance(o, dict):
+        if o.get('@type') == typ:
+            acc.append(o)
+        for v in o.values():
+            knoten(v, typ, acc)
+    elif isinstance(o, list):
+        for v in o:
+            knoten(v, typ, acc)
+
+
+def texte(o, acc):
+    if isinstance(o, dict):
+        for k, v in o.items():
+            if isinstance(v, str):
+                if k in TEXTFELDER:
+                    acc.append(v)
+            else:
+                texte(v, acc)
+    elif isinstance(o, list):
+        for v in o:
+            texte(v, acc)
+
+
+def main():
+    befunde = []
+    for f in sorted(glob.glob('**/*.html', recursive=True)):
+        if f.startswith(('_build/', 'images/', '_seo/', '_internal/')):
+            continue
+        s = open(f, encoding='utf-8', errors='ignore').read()
+        m = re.search(r'<html[^>]*lang="([^"]+)"', s)
+        lang = (m.group(1) if m else 'de').split('-')[0]
+        canon = re.search(r'<link rel="canonical" href="([^"]+)"', s)
+        canon = canon.group(1) if canon else ''
+        orgs, crumbs, trips, websites = [], [], [], []
+        for mm in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', s, re.S):
+            try:
+                b = json.loads(mm.group(1))
+            except ValueError:
+                befunde.append((f, 'JSON-LD nicht parsebar'))
+                continue
+            knoten(b, 'Organization', orgs)
+            knoten(b, 'BreadcrumbList', crumbs)
+            knoten(b, 'TouristTrip', trips)
+            knoten(b, 'WebSite', websites)
+            if lang != 'de':
+                acc = []
+                texte(b, acc)
+                for t in acc:
+                    if t.startswith('http') or '.html' in t:
+                        continue
+                    if DEUTSCH.search(t):
+                        befunde.append((f, 'deutscher Text im JSON-LD: %s' % t[:60]))
+        voll = [o for o in orgs if len([k for k in o if not k.startswith('@')]) > 2]
+        if len(voll) > 1:
+            befunde.append((f, '%d Organization-Knoten mit Feldern' % len(voll)))
+        if len(crumbs) > 1:
+            befunde.append((f, '%d BreadcrumbList' % len(crumbs)))
+        for t in trips:
+            i = str(t.get('@id', ''))
+            if i and canon and not i.startswith(canon):
+                befunde.append((f, 'TouristTrip zeigt auf fremde Seite: %s' % i))
+        for w in websites:
+            if (w.get('inLanguage') or '').split('-')[0] != lang:
+                befunde.append((f, 'WebSite.inLanguage %r, Seite ist %r' % (w.get('inLanguage'), lang)))
+    for f, was in befunde[:40]:
+        print('%-58s %s' % (f, was))
+    print('Befunde: %d' % len(befunde))
+    return 1 if befunde else 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
