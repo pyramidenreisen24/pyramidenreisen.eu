@@ -1,75 +1,60 @@
 #!/usr/bin/env python3
-"""Baut aegypten-lexikon.html: Begriffe, die auf unseren Touren vorkommen.
+"""Baut das Aegypten-Lexikon: den Hub aegypten-lexikon.html und die Eintraege
+unter /aegypten-lexikon/.
 
-Jeder Begriff: eine kurze Erklaerung und, wo es eine Seite dazu gibt, ein Link
-darauf. Keine erfundenen Zahlen, keine Jahreszahlen, keine Bewertungen.
+Ein Eintrag = eine eigene Seite mit eigenem Titel und eigener Beschreibung.
+Texte und Belege stehen in _build/lexikon_texte.py.
+
+Aufruf: python3 _build/lexikon.py
 """
 import json
 import os
 import re
+import sys
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+from lexikon_texte import BEGRIFFE, BEGRIFF_EINTRAAG, THEMEN, EINTRAEGE  # noqa: E402
+
+ROOT = os.path.dirname(HERE)
 os.chdir(ROOT)
 BASE = 'https://pyramidenreisen.eu'
 VORLAGE = 'memnonkolosse.html'
-
-# (Begriff, Erklaerung, Linkpfad oder None, Linktext)
-BEGRIFFE = [
-    ('Ägyptologe', 'Wer Ägyptologie studiert hat und die alte Geschichte des Landes aus Grabung, Sprache und Quellen kennt. In Ägypten führt nur, wer eine Lizenz des Tourismusministeriums hat.', None, None),
-    ('Aqaba, Golf von', 'Der nordöstliche Arm des Roten Meeres, zwischen dem Sinai und Saudi-Arabien. Unsere Touren fahren an der ägyptischen Westküste, also auf der anderen Seite der Sinai-Halbinsel.', None, None),
-    ('Bakschisch', 'Das Trinkgeld. In Ägypten bekommt es, wer eine Handreichung gemacht hat: der Bootsmann, der Fahrer, der Wärter am WC. Man gibt es direkt und freiwillig.', None, None),
-    ('Basar', 'Der Markt. In Kairo ist der Khan el-Khalili der bekannteste, in Hurghada sind es die Straßen rund um Sekalla.', '/khan-el-khalili.html', 'Khan el-Khalili in Kairo'),
-    ('Beduine', 'Nomade der Wüste. Beduinenfamilien leben in der Westwüste und im Sinai; auf Wüstentouren ist der Tee im Zelt ein üblicher Stopp.', '/um-dalfa-jeep-safari.html', 'Jeep-Safari nach Om Dalfa'),
-    ('Buggy', 'Ein vierrädriger Wüstenwagen für zwei Personen mit Überrollbügel, meist mit Automatik. Er fährt neben dem Quad, ist aber breiter und schwerer.', '/quad-buggy-makadi-bay.html', 'Quad und Buggy in Makadi Bay'),
-    ('Dromedar', 'Das einhöckrige Kamel. In Ägypten wird das Dromedar geritten; das zweihöckrige Trampeltier gibt es hier nicht.', '/kamelritt.html', 'Kamelritt'),
-    ('Dugong', 'Eine Seekuh, also ein pflanzenfressendes Meeressäugetier. Vor Abu Dabbab bei Marsa Alam fressen Dugongs die Seegraswiesen.', '/ratgeber/abu-dabbab-schildkroeten-dugong.html', 'Abu Dabbab: Schildkröten und Dugongs'),
-    ('Eintritt', 'Was Tempel, Gräber und Museen kosten. Die Preise legt der ägyptische Staat fest; sie stehen mit Stand auf den Sehenswürdigkeitsseiten.', '/luxor-sehenswuerdigkeiten.html', 'Sehenswürdigkeiten in Luxor'),
-    ('Feluke', 'Das hölzerne Segelboot auf dem Nil, ohne Motor. Auf dem Nil bei Luxor und Assuan ist es bis heute im Einsatz.', '/nilkreuzfahrten-hurghada.html', 'Nilkreuzfahrten'),
-    ('Galabeya', 'Das lange, knöchellange Gewand, das Männer in Oberägypten tragen. Auf dem Land ist es Alltagskleidung, in den Städten seltener.', None, None),
-    ('Gezeiten', 'Ebbe und Flut. Im Roten Meer fällt der Unterschied klein aus, bei einer flachen Sandbank reicht er trotzdem, um sie verschwinden zu lassen.', '/ratgeber/white-island-abu-mingar-gezeiten.html', 'White Island und die Gezeiten'),
-    ('Gota Abu Makadi', 'Ein Riff in der Bucht von Makadi Bay. Es liegt vor den Hotels und wird vom Strand aus und vom Boot angefahren.', '/ratgeber/makadi-bay-riff-schnorcheln.html', 'Makadi Bay: Riff und Schnorcheln'),
-    ('Hammam', 'Das Dampfbad. In Ägypten gehört zum Hammam oft mehr als der heiße Raum: Peeling mit dem Handschuh, Seife, Massage.', '/hammam-massage-und-spa/', 'Hammam, Massage und Spa in Hurghada'),
-    ('Hausriff', 'Das Riff direkt am Strand eines Hotels. Man schwimmt vom Ufer hin, ohne Boot.', '/sharm-el-naga-hurghada.html', 'Sharm El Naga'),
-    ('Hieroglyphen', 'Die Bildzeichen der alten Ägypter. Gelesen werden sie lautmalerisch und als Wortzeichen; an Tempelwänden stehen meist Titel und Opferformeln.', '/obelisken-aegypten.html', 'Obelisken in Ägypten'),
-    ('Hurghada', 'Die Küstenstadt am Roten Meer, von der die meisten unserer Touren starten. Sie besteht aus mehreren Teilen: Sekalla, Dahar, El Kawther und der Marina.', '/hurghada-ausfluege.html', 'Ausflüge ab Hurghada'),
-    ('Kairo', 'Die Hauptstadt am Nil. Die Pyramiden von Gizeh stehen am westlichen Stadtrand, das Grand Egyptian Museum daneben, die Altstadt mit dem Basar im Osten.', '/kairo-sehenswuerdigkeiten.html', 'Sehenswürdigkeiten in Kairo'),
-    ('Kamel', 'In Ägypten immer das Dromedar mit einem Höcker. Es läuft im Passgang, was für Reiter ungewohnt ist, und wird auf Wüstentouren als Reittier eingesetzt.', '/kamelritt.html', 'Kamelritt'),
-    ('Khan el-Khalili', 'Der Basar in der Altstadt von Kairo, seit dem Mittelalter Handelsstraße. Heute hängen dort Lampen, Gewürze und Schmuck in den Gassen.', '/khan-el-khalili.html', 'Khan el-Khalili'),
-    ('Kopten', 'Die christlichen Ägypter. Ihre Kirche ist die Koptisch-Orthodoxe Kirche mit eigenem Papst; die Klöster des heiligen Antonius und des Paulus liegen in der Wüste bei Hurghada.', '/kloester-antonius-paulus-hurghada.html', 'Klöster St. Antonius und St. Paulus'),
-    ('Küstenwache', 'Sie entscheidet, ob Boote bei Wind und Wellen auslaufen dürfen. Wenn sie die Fahrt untersagt, fällt die Tour aus, auch wenn es am Strand ruhig aussieht.', None, None),
-    ('Luxor', 'Die Stadt am Nil steht auf dem Boden des antiken Theben. Am Ostufer liegen Karnak und der Luxor-Tempel, am Westufer die Täler der Könige und der Königinnen.', '/luxor-sehenswuerdigkeiten.html', 'Sehenswürdigkeiten in Luxor'),
-    ('Makadi Bay', 'Eine Hotelbucht südlich von Hurghada, mit flachem Wasser und einem Riff vor der Küste. Von hier starten eigene Quad- und Schnorcheltouren.', '/makadi-bay-ausfluege.html', 'Ausflüge ab Makadi Bay'),
-    ('Marsa Alam', 'Die Küstenregion weit im Süden, mit eigenem Flughafen. Sie ist ruhiger als Hurghada, die Riffe liegen näher am Ufer.', '/marsa-alam-ausfluege.html', 'Ausflüge ab Marsa Alam'),
-    ('Maschinenraum', 'Der Raum unter Deck, in dem der Motor eines Bootes steht. Für Gäste ist er gesperrt; von dort hört die Crew, ob alles läuft.', None, None),
-    ('Minarett', 'Der Turm einer Moschee. Von ihm ruft der Muezzin zum Gebet, heute meist über Lautsprecher.', None, None),
-    ('Muezzin', 'Der Rufer, der zum Gebet ruft. In Hurghada hört man ihn fünfmal am Tag, am frühesten kurz vor Sonnenaufgang.', None, None),
-    ('Nilometer', 'Eine Messanlage am Nil, mit der früher der Wasserstand und damit die Flut des Jahres gemessen wurde. Das bekannteste steht auf der Insel Roda in Kairo.', '/nilometer-roda.html', 'Nilometer auf Roda'),
-    ('Oase', 'Eine Wasserstelle in der Wüste. Die Westwüste hat fünf große: Siwa, Bahariya, Farafra, Dakhla und Kharga.', '/oase-farafra.html', 'Oase Farafra'),
-    ('Quad', 'Ein vierrädriges Geländefahrzeug mit Lenker, für eine oder zwei Personen. Gefahren wird in der Wüste, mit Helm und auf ausgewiesenen Strecken.', '/quad-ausflug.html', 'Quad-Touren ab Hurghada'),
-    ('Ramadan', 'Der Fastenmonat, in dem tagsüber nicht gegessen und getrunken wird. Für Gäste ändern sich Öffnungszeiten und das Tempo; die Termine stehen im Ratgeber.', '/ratgeber/ramadan-in-aegypten-2027.html', 'Ramadan in Ägypten 2027'),
-    ('Reiseleiter', 'Der Guide, der eine Gruppe führt. In Ägypten braucht er eine Lizenz des Tourismusministeriums; die Sprache der Betreuung wird bei der Buchung bestätigt.', '/ausfluege-mit-deutschem-reiseleiter.html', 'Ausflüge mit deutschsprachigem Reiseleiter'),
-    ('Riff', 'Ein Riff aus Korallen, das im Roten Meer dicht unter der Oberfläche liegt. Es ist der Grund, warum hier geschnorchelt und getaucht wird.', '/schnorchelausfluege-hurghada.html', 'Schnorchelausflüge ab Hurghada'),
-    ('Safaga', 'Eine Hafenstadt südlich von Hurghada, mit Fähre nach Saudi-Arabien. Für Kreuzfahrtgäste ist sie der Ausgangspunkt nach Luxor.', '/safaga-ausfluege.html', 'Ausflüge ab Safaga'),
-    ('Sandbank', 'Eine flache Stelle aus Sand im Meer, die bei Ebbe auftaucht und bei Flut wieder verschwindet. White Island ist eine solche Sandbank.', '/white-island-hurghada.html', 'White Island Hurghada'),
-    ('Schnorchel', 'Maske mit Atemrohr. Man schwimmt an der Oberfläche und sieht beim Atmen nach unten; eine Pressluftflasche braucht man dafür nicht.', '/ratgeber/schnorcheln-in-hurghada-2027.html', 'Schnorcheln in Hurghada 2027'),
-    ('Sekalla', 'Der alte Kern von Hurghada. Hier liegen die Läden, Werkstätten und Straßenstände, und hier sieht man die Stadt ohne Hotelanlage.', '/stadtrundfahrt-hurghada-privat.html', 'Stadtrundfahrt Hurghada privat'),
-    ('Tuk-Tuk', 'Ein dreirädriges, motorisiertes Gefährt mit Dach. In Hurghada fährt es kurze Strecken in der Stadt, günstiger als ein Taxi.', '/stadtfuehrung-hurghada.html', 'Stadtführung Hurghada'),
-    ('Visa', 'Die Einreiseerlaubnis. Für Ägypten gibt es sie vorab als eVisa oder bei der Ankunft am Flughafen; was für Ihre Reise gilt, steht im Anreise-Ratgeber.', '/ratgeber/hurghada-anreise-visum-2027.html', 'Anreise, Visum und Flug 2027'),
-    ('Wadi', 'Ein Trockental, das nur nach Regen Wasser führt. Im Wadi el Gemal südlich von Marsa Alam liegt ein Nationalpark mit Mangroven und Gazellen.', '/wadi-el-gemal-marsa-alam.html', 'Wadi el Gemal'),
-]
+ORDNER = 'aegypten-lexikon'
+STAND = '2026-12-29'
 
 STIL = '''<style>
+.article-meta{font-size:13px;color:#5a7a8c;text-align:center;margin:-6px 0 14px}
+.answer-box{background:#e8f4fb;border-left:5px solid #0077b6;border-radius:8px;padding:14px 16px;margin:0 0 6px}
+.answer-box h2{margin:0 0 8px;font-size:19px}
+.answer-box ul{list-style:none;padding-left:0;margin:0}
+.answer-box li{padding:5px 0 5px 24px;position:relative;font-size:15px;line-height:1.5}
+.answer-box li::before{content:"\\2192";position:absolute;left:0;color:#0077b6;font-weight:bold}
+.readnext{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}
+.readnext a{display:block;background:#f2f8fc;border:1px solid #d8e7f1;border-radius:9px;padding:11px 13px;font-size:14px;line-height:1.4}
+.readnext a b{display:block;color:#023e8a;font-size:14.5px}
+.readnext a span{color:#5a7a8c;font-size:12.5px}
 .lex-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-@media(max-width:760px){.lex-grid{grid-template-columns:1fr}}
+.lex-entry{border:1px solid #e3ecf5;border-radius:12px;padding:16px 18px;background:#fff}
+.lex-entry h3{font-size:1.05rem;color:#023e8a;margin:0 0 6px;line-height:1.35}
+.lex-entry h3 a{color:#023e8a;text-decoration:none}
+.lex-entry h3 a:hover{text-decoration:underline}
+.lex-entry p{margin:0;color:#24384a;font-size:.96rem;line-height:1.65}
+.lex-entry p.lex-more{margin:10px 0 0;font-size:.92rem}
+.lex-entry p.lex-more a{color:#0f5c86}
 .lex-item{border:1px solid #e3ecf5;border-radius:12px;padding:14px 16px;background:#fff}
-.lex-item h2{font-size:1.02rem;color:#023e8a;margin:0 0 6px;line-height:1.35}
+.lex-item h3{font-size:1.02rem;color:#023e8a;margin:0 0 6px;line-height:1.35}
 .lex-item p{margin:0;color:#24384a;font-size:.96rem;line-height:1.65}
 .lex-item p.lex-more{margin:8px 0 0;font-size:.92rem}
 .lex-item p.lex-more a{color:#0f5c86}
 .lexaz{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}
 .lexaz a{display:inline-block;border:1px solid #dce8f1;border-radius:8px;padding:3px 8px;font-size:.88rem;color:#0f5c86;text-decoration:none}
+.lexkopf{margin:0 0 4px;font-size:.92rem;color:#4d6875}
+@media(max-width:760px){.lex-grid{grid-template-columns:1fr}.readnext{grid-template-columns:1fr}}
 </style>
 '''
+
+WA = ('https://wa.me/201026134719?text=Hallo%2C%20ich%20habe%20eine%20Frage%20zu%20einer%20Tour.')
 
 
 def schale():
@@ -78,27 +63,49 @@ def schale():
     nav = h[h.index('<div class="tr-brandbar">'):h.index('<main')]
     nav = re.sub(r'(?s)<nav class="tr-langbar".*?</nav>\s*', '', nav)
     start = open('index.html', encoding='utf-8').read()
-    nav = re.sub(r'(?s)<nav class="tr-nav">.*?</nav>', re.search(r'(?s)<nav class="tr-nav">.*?</nav>', start).group(0), nav, count=1)
-    rest = h[h.index('</main>'):]
+    nav = re.sub(r'(?s)<nav class="tr-nav">.*?</nav>',
+                 re.search(r'(?s)<nav class="tr-nav">.*?</nav>', start).group(0), nav, count=1)
+    rest = h[h.index('</main>') + len('</main>'):]
     rest = re.sub(r'(?s)<script type="application/ld\+json">.*?</script>\s*', '', rest)
+    # Der schwebende WhatsApp-Knopf der Vorlage traegt einen Text zu den Memnonkolossen.
+    rest = rest.replace(
+        'Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20die%20Memnonkolosse.%20Haltet%20ihr%20dort%20auf%20der%20Tour%3F',
+        'Hallo%2C%20ich%20habe%20eine%20Frage%20zu%20einer%20Tour.')
+    rest = rest.replace('aria-label="WhatsApp Kontakt"', 'aria-label="WhatsApp"')
     return kopf, nav, rest
 
 
-def kopf_anpassen(kopf, titel, desc, url):
-    kopf = re.sub(r'<title>.*?</title>', '<title>%s</title>' % titel, kopf, flags=re.S)
-    kopf = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="%s">' % desc, kopf)
-    kopf = re.sub(r'<link rel="canonical" href="[^"]*">', '<link rel="canonical" href="%s">' % url, kopf)
-    kopf = re.sub(r'<meta property="og:url" content="[^"]*">', '<meta property="og:url" content="%s">' % url, kopf)
-    kopf = re.sub(r'<meta property="og:title" content="[^"]*">', '<meta property="og:title" content="%s">' % titel, kopf)
-    kopf = re.sub(r'<meta property="og:description" content="[^"]*">', '<meta property="og:description" content="%s">' % desc, kopf)
-    kopf = re.sub(r'<meta name="twitter:title" content="[^"]*">', '<meta name="twitter:title" content="%s">' % titel, kopf)
-    kopf = re.sub(r'<meta name="twitter:description" content="[^"]*">', '<meta name="twitter:description" content="%s">' % desc, kopf)
+def kopf_anpassen(kopf, titel, desc, url, og_typ='article'):
+    def setz(muster, ersatz):
+        return re.sub(muster, ersatz, kopf, count=1, flags=re.S)
+    kopf = setz(r'<title>.*?</title>', '<title>%s</title>' % titel)
+    kopf = setz(r'<meta name="description" content="[^"]*">',
+                '<meta name="description" content="%s">' % desc)
+    kopf = setz(r'<link rel="canonical" href="[^"]*">', '<link rel="canonical" href="%s">' % url)
+    kopf = setz(r'<meta property="og:url" content="[^"]*">', '<meta property="og:url" content="%s">' % url)
+    kopf = setz(r'<meta property="og:title" content="[^"]*">', '<meta property="og:title" content="%s">' % titel)
+    kopf = setz(r'<meta property="og:description" content="[^"]*">',
+                '<meta property="og:description" content="%s">' % desc)
+    kopf = setz(r'<meta property="og:type" content="[^"]*">', '<meta property="og:type" content="%s">' % og_typ)
+    kopf = setz(r'<meta name="twitter:title" content="[^"]*">', '<meta name="twitter:title" content="%s">' % titel)
+    kopf = setz(r'<meta name="twitter:description" content="[^"]*">',
+                '<meta name="twitter:description" content="%s">' % desc)
     kopf = re.sub(r'\s*<link rel="alternate" hreflang="(en|ro|fr|hu|sv|nl|pl)"[^>]*>', '', kopf)
-    kopf = re.sub(r'<link rel="alternate" hreflang="de" href="[^"]*">', '<link rel="alternate" hreflang="de" href="%s">' % url, kopf)
-    kopf = re.sub(r'<link rel="alternate" hreflang="x-default" href="[^"]*">', '<link rel="alternate" hreflang="x-default" href="%s">' % url, kopf)
+    kopf = setz(r'<link rel="alternate" hreflang="de" href="[^"]*">',
+                '<link rel="alternate" hreflang="de" href="%s">' % url)
+    kopf = setz(r'<link rel="alternate" hreflang="x-default" href="[^"]*">',
+                '<link rel="alternate" hreflang="x-default" href="%s">' % url)
     kopf = re.sub(r'\s*<meta property="og:image[^>]*>', '', kopf)
+    kopf = re.sub(r'\s*<meta name="twitter:image"[^>]*>', '', kopf)
+    bild = ('\n<meta property="og:image" content="%s/images/brand/og-card.png">'
+            '\n<meta property="og:image:width" content="1200">'
+            '\n<meta property="og:image:height" content="630">'
+            '\n<meta property="og:image:type" content="image/png">'
+            '\n<meta property="og:image:alt" content="Tünnes Reisen by Pyramiden Reisen EU">'
+            '\n<meta name="twitter:image" content="%s/images/brand/og-card.png">'
+            '\n<meta name="twitter:card" content="summary_large_image">') % (BASE, BASE)
+    kopf = kopf.replace('</head>', bild + '\n' + STIL + '</head>', 1)
     kopf = re.sub(r'(?s)<script type="application/ld\+json">.*?</script>\s*', '', kopf)
-    kopf = kopf.replace('</head>', STIL + '</head>')
     return kopf
 
 
@@ -107,17 +114,156 @@ def lds(*objekte):
                    % json.dumps(o, ensure_ascii=False) for o in objekte)
 
 
-def baue():
-    url = BASE + '/aegypten-lexikon.html'
-    titel = 'Ägypten-Lexikon: Begriffe von A bis Z'
-    desc = ('Maschinenraum, Wadi, Feluke, Bakschisch, Sekalla: %d Begriffe aus dem Urlaub am Roten Meer, '
-            'kurz erklärt, mit Link auf die passende Seite.' % len(BEGRIFFE))
-    fehlend = [p for _, _, p, _ in BEGRIFFE if p and not os.path.exists(p.lstrip('/'))]
-    assert not fehlend, 'Linkziel fehlt: %s' % fehlend
+def org():
+    return {'@id': BASE + '/#organization', '@type': 'Organization',
+            'name': 'Tünnes Reisen by Pyramiden Reisen EU', 'url': BASE + '/',
+            'legalName': 'Pyramiden Reisen EU'}
 
+
+def crumb(*stationen):
+    items = [{'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': u}
+             for i, (n, u) in enumerate(stationen)]
+    return {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': items}
+
+
+def eintrag_url(slug):
+    return '%s/%s/%s.html' % (BASE, ORDNER, slug)
+
+
+def pruefen():
+    fehlt = []
+    for e in EINTRAEGE:
+        for pfad, _, _ in e['touren']:
+            if not os.path.exists(pfad.lstrip('/')):
+                fehlt.append(pfad)
+        for s in e['verwandt']:
+            if s not in [x['slug'] for x in EINTRAEGE]:
+                fehlt.append('verwandt:' + s)
+    for _, _, pfad, _ in BEGRIFFE:
+        if pfad and not os.path.exists(pfad.lstrip('/')):
+            fehlt.append(pfad)
+    assert not fehlt, 'Ziel fehlt: %s' % sorted(set(fehlt))
+
+
+def eintrag_seite(e):
+    url = eintrag_url(e['slug'])
     kopf0, nav, rest = schale()
-    kopf = kopf_anpassen(kopf0, titel, desc, url)
+    kopf = kopf_anpassen(kopf0, e['seitentitel'], e['desc'], url, og_typ='article')
 
+    fakten = '\n'.join('<li><b>%s:</b> %s</li>' % (b, t) for b, t in e['fakten'])
+    intro = '\n'.join('<p>%s</p>' % p for p in e['intro'])
+
+    abschnitte = ''
+    for h2, paras in e['abschnitte']:
+        inhalt = ''
+        for p in paras:
+            if isinstance(p, tuple) and p[0] == 'ul':
+                inhalt += '<ul class="clean">%s</ul>\n' % ''.join(
+                    '<li><b>%s</b> %s</li>' % (b, t) for b, t in p[1])
+            elif isinstance(p, tuple) and p[0] == 'table':
+                inhalt += '<table class="prakt">%s</table>\n' % ''.join(
+                    '<tr><th>%s</th><td>%s</td></tr>' % (b, t) for b, t in p[1])
+            else:
+                inhalt += '<p>%s</p>\n' % p
+        abschnitte += '<div class="card">\n<h2>%s</h2>\n%s</div>\n\n' % (h2, inhalt)
+
+    touren = '\n'.join(
+        '<a href="%s"><b>%s</b><span>%s</span></a>' % (pfad, name, satz)
+        for pfad, name, satz in e['touren'])
+    nach_slug = {x['slug']: x for x in EINTRAEGE}
+    verwandt = '\n'.join(
+        '<a href="/%s/%s.html"><b>%s</b><span>%s</span></a>'
+        % (ORDNER, s, nach_slug[s]['titel'], nach_slug[s]['teaser'])
+        for s in e['verwandt'])
+
+    main = f'''<main class="container">
+
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+<ol>
+<li><a href="/">Startseite</a></li>
+<li><a href="/aegypten-lexikon.html">Ägypten-Lexikon</a></li>
+<li aria-current="page">{e['titel']}</li>
+</ol>
+</nav>
+
+<h1>{e['titel']}</h1>
+
+<p class="article-meta">Ägypten-Lexikon &middot; Aktualisiert im Dezember 2026 &middot; Lesezeit etwa {e['lesezeit']} Minuten</p>
+
+<div class="card">
+{intro}
+</div>
+
+<div class="card">
+<div class="answer-box">
+<h2>Das Wichtigste in Kürze</h2>
+<ul>
+{fakten}
+</ul>
+</div>
+</div>
+
+{abschnitte}<div class="card">
+<h2>{e.get('touren_titel', 'Touren, bei denen Sie das sehen')}</h2>
+<div class="readnext">
+{touren}
+</div>
+<div class="facts"><div class="fact"><b>Hotelabholung</b>inklusive</div><div class="fact"><b>Keine Anzahlung</b>Zahlung erst vor Ort</div><div class="fact"><b>Deutschsprachige Betreuung</b>Sprache bei der Buchung bestätigt</div></div>
+<div class="cta-box" style="margin-top:18px">
+<a class="cta-wa" href="{WA}" target="_blank" rel="noopener noreferrer">Frage per WhatsApp</a>
+</div>
+</div>
+
+<div class="card">
+<h2>Verwandte Einträge</h2>
+<div class="readnext">
+{verwandt}
+</div>
+<p class="smallnote">Zurück zur Übersicht: <a href="/aegypten-lexikon.html">Ägypten-Lexikon</a></p>
+</div>
+
+</main>
+
+'''
+
+    artikel = {'@context': 'https://schema.org', '@type': 'Article',
+               '@id': url + '#article', 'headline': e['titel'], 'description': e['desc'],
+               'inLanguage': 'de-DE', 'mainEntityOfPage': {'@type': 'WebPage', '@id': url},
+               'author': {'@id': BASE + '/#organization'}, 'publisher': org(),
+               'datePublished': STAND, 'dateModified': STAND,
+               'isPartOf': {'@type': 'CollectionPage', '@id': BASE + '/aegypten-lexikon.html'}}
+    seite = kopf + '<body>\n' + nav + main + rest
+    seite = seite.replace('</body>', lds(artikel, crumb(
+        ('Startseite', BASE + '/'), ('Ägypten-Lexikon', BASE + '/aegypten-lexikon.html'),
+        (e['titel'], url))) + '</body>', 1)
+    ziel = os.path.join(ORDNER, e['slug'] + '.html')
+    os.makedirs(ORDNER, exist_ok=True)
+    open(ziel, 'w', encoding='utf-8').write(seite)
+    return ziel
+
+
+def hub_seite():
+    url = BASE + '/aegypten-lexikon.html'
+    titel = 'Ägypten-Lexikon: Land, Geschichte und Meer'
+    desc = ('Das Ägypten-Lexikon: zehn Einträge zu Rotem Meer, Korallenriff, Wüste, Beduinen, Nil, '
+            'Hieroglyphen und Göttern, dazu %d Begriffe von A bis Z.' % len(BEGRIFFE))
+    kopf0, nav, rest = schale()
+    kopf = kopf_anpassen(kopf0, titel, desc, url, og_typ='website')
+
+    # Themen-Navigation
+    nav_themen = ''.join('<a href="#%s">%s</a>' % (k, n) for k, n, _ in THEMEN)
+
+    themenblock = ''
+    for key, name, satz in THEMEN:
+        karten = ''
+        for e in [x for x in EINTRAEGE if x['thema'] == key]:
+            karten += ('<div class="lex-entry">\n<h3><a href="/%s/%s.html">%s</a></h3>\n'
+                       '<p>%s</p>\n<p class="lex-more"><a href="/%s/%s.html">Zum Eintrag</a></p>\n</div>\n'
+                       % (ORDNER, e['slug'], e['titel'], e['teaser'], ORDNER, e['slug']))
+        themenblock += ('<div class="card" id="%s">\n<h2>%s</h2>\n<p class="lexkopf">%s</p>\n'
+                        '<div class="lex-grid">\n%s</div>\n</div>\n\n' % (key, name, satz, karten))
+
+    # Begriffe von A bis Z
     def schluessel(wort):
         return wort.replace('Ä', 'A').replace('Ö', 'O').replace('Ü', 'U')[0]
 
@@ -128,7 +274,13 @@ def baue():
         anker = '' if k in gesetzt else ' id="%s"' % k
         gesetzt.add(k)
         mehr = ('<p class="lex-more">Mehr dazu: <a href="%s">%s</a></p>' % (pfad, ltext)) if pfad else ''
-        items += ('<div class="lex-item"%s>\n<h2>%s</h2>\n<p>%s</p>\n%s\n</div>\n' % (anker, begriff, text, mehr))
+        if begriff in BEGRIFF_EINTRAAG:
+            ziel = '/%s/%s.html' % (ORDNER, BEGRIFF_EINTRAAG[begriff])
+            mehr += ('<p class="lex-more">Ausführlich: <a href="%s">%s</a></p>'
+                     % (ziel, [x['titel'] for x in EINTRAEGE
+                               if x['slug'] == BEGRIFF_EINTRAAG[begriff]][0]))
+        items += ('<div class="lex-item"%s>\n<h3>%s</h3>\n<p>%s</p>\n%s\n</div>\n'
+                  % (anker, begriff, text, mehr))
 
     buchstaben = sorted({schluessel(b[0]) for b in BEGRIFFE if b[0].isalpha()})
     az = ''.join('<a href="#%s">%s</a>' % (b, b) for b in buchstaben)
@@ -142,14 +294,18 @@ def baue():
 </ol>
 </nav>
 
-<h1>Ägypten-Lexikon: Begriffe von A bis Z</h1>
+<h1>Ägypten-Lexikon</h1>
 
 <div class="card">
-<p>Die Wörter, die auf unseren Touren fallen, und die man vorher nicht unbedingt kennt: was ein Maschinenraum ist, warum eine Sandbank verschwindet, was Bakschisch heißt und wo Sekalla liegt. Jeder Begriff ist in zwei bis drei Sätzen erklärt; wo es eine Seite dazu gibt, steht der Link darunter.</p>
-<p>Die Begriffe beschreiben, was Gäste in Hurghada, Makadi Bay und Marsa Alam sehen und hören. Angaben zu Preisen und Öffnungszeiten stehen nicht hier, sondern auf der jeweiligen Seite mit Stand.</p>
+<p>Wer nach Hurghada oder Marsa Alam fliegt, sieht mehr als Hotel und Strand: eine Wüste, die bis ans Meer reicht, ein Riff direkt vor der Küste, Städte, die in wenigen Jahrzehnten gewachsen sind, und eine Geschichte, die über drei Jahrtausende zurückreicht. Dieses Lexikon erklärt die Begriffe und Zusammenhänge, die auf unseren Touren vorkommen.</p>
+<p>Auf dieser Seite stehen zehn Einträge in vier Themen: Land und Leute, Geschichte, Meer und Küste, Wüste und Fluss. Jeder Eintrag hat eine eigene Seite, weil ein Thema mehr Platz braucht als zwei Sätze. Darunter folgen {len(BEGRIFFE)} Begriffe von A bis Z, kurz erklärt: die kleinen Wörter, die unterwegs fallen, von Bakschisch bis Wadi.</p>
+<p class="lexkopf">Zu den Themen:</p>
+<div class="lexaz">{nav_themen}</div>
 </div>
 
-<div class="card">
+{themenblock}<div class="card" id="begriffe">
+<h2>Begriffe von A bis Z</h2>
+<p>Kurze Erklärungen für Wörter, die auf den Touren vorkommen und die man vorher nicht unbedingt kennt. Wo es eine Seite dazu gibt, steht der Link darunter.</p>
 <div class="lexaz">{az}</div>
 <div class="lex-grid">
 {items}</div>
@@ -161,25 +317,47 @@ def baue():
 <p>Ein Begriff fehlt? Schreiben Sie uns; wir nehmen ihn auf, sobald er sich belegen lässt.</p>
 </div>
 
+</main>
+
 '''
 
-    crumb = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Startseite", "item": BASE + "/"},
-        {"@type": "ListItem", "position": 2, "name": "Ägypten-Lexikon", "item": url}]}
-    terms = []
-    for begriff, text, pfad, _ in BEGRIFFE:
-        t = {"@type": "DefinedTerm", "name": begriff, "description": text}
-        if pfad:
-            t["sameAs"] = BASE + pfad
-        terms.append(t)
-    lex = {"@context": "https://schema.org", "@type": "DefinedTermSet",
-           "name": "Ägypten-Lexikon", "url": url, "inLanguage": "de", "hasDefinedTerm": terms}
-
+    liste = {'@type': 'ItemList', 'numberOfItems': len(EINTRAEGE), 'itemListElement': [
+        {'@type': 'ListItem', 'position': i + 1, 'name': e['titel'], 'url': eintrag_url(e['slug'])}
+        for i, e in enumerate(EINTRAEGE)]}
+    sammlung = {'@context': 'https://schema.org', '@type': 'CollectionPage', '@id': url + '#page',
+                'name': titel, 'description': desc, 'url': url, 'inLanguage': 'de-DE',
+                'mainEntity': liste}
+    begriffe = {'@context': 'https://schema.org', '@type': 'DefinedTermSet',
+                '@id': url + '#begriffe', 'name': 'Ägypten-Lexikon: Begriffe von A bis Z',
+                'url': url, 'inLanguage': 'de',
+                'hasDefinedTerm': [{'@type': 'DefinedTerm', 'name': b, 'description': t}
+                                   for b, t, _, _ in BEGRIFFE]}
     seite = kopf + '<body>\n' + nav + main + rest
-    seite = seite.replace('</body>', lds(crumb, lex) + '</body>', 1)
+    seite = seite.replace('</body>', lds(sammlung, begriffe, crumb(
+        ('Startseite', BASE + '/'), ('Ägypten-Lexikon', url))) + '</body>', 1)
     open('aegypten-lexikon.html', 'w', encoding='utf-8').write(seite)
-    return len(BEGRIFFE)
+    return 'aegypten-lexikon.html'
+
+
+def sitemap():
+    p = 'sitemap-de.xml'
+    t = open(p, encoding='utf-8').read()
+    neu = ['%s/%s/%s.html' % (BASE, ORDNER, e['slug']) for e in EINTRAEGE]
+    fehlend = [u for u in neu if '<loc>%s</loc>' % u not in t]
+    if not fehlend:
+        return 0
+    block = ''.join('<url><loc>%s</loc><lastmod>%s</lastmod></url>\n' % (u, STAND) for u in fehlend)
+    anker = '<url><loc>%s/aegypten-lexikon.html</loc>' % BASE
+    i = t.index(anker)
+    j = t.index('</url>', i) + len('</url>')
+    t = t[:j] + '\n' + block.rstrip('\n') + t[j:]
+    open(p, 'w', encoding='utf-8').write(t)
+    return len(fehlend)
 
 
 if __name__ == '__main__':
-    print('geschrieben: aegypten-lexikon.html, Begriffe:', baue())
+    pruefen()
+    for e in EINTRAEGE:
+        print('geschrieben:', eintrag_seite(e))
+    print('geschrieben:', hub_seite())
+    print('Sitemap ergaenzt:', sitemap())
