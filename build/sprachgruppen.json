@@ -423,6 +423,7 @@
 "fr": "/fr/eden-island-hurghada.html",
 "hu": "/hu/eden-sziget-hurgada.html",
 "nl": "/nl/eden-island-hurghada.html",
+"pl": "/pl/wyspa-eden-hurghada.html",
 "ro": "/ro/excursie-insula-eden-hurghada.html",
 "sv": "/sv/eden-island-hurghada.html"
 },
@@ -2407,6 +2408,9 @@
 "de": "/ozirea-island-hurghada.html",
 "en": "/en/ozirea-island-hurghada.html",
 "fr": "/fr/ozirea-island-hurghada.html",
+"hu": "/hu/ozirea-sziget-hurgada.html",
+"nl": "/nl/ozirea-eiland-hurghada.html",
+"pl": "/pl/wyspa-ozirea-hurghada.html",
 "ro": "/ro/excursie-insula-ozirea-hurghada.html"
 },
 "/padi-advanced-hurghada.html": {
@@ -3263,6 +3267,7 @@
 "de": "/waves-island-hurghada.html",
 "en": "/en/waves-island-hurghada.html",
 "fr": "/fr/waves-island-hurghada.html",
+"nl": "/nl/waves-eiland-hurghada.html",
 "ro": "/ro/excursie-insula-waves-hurghada.html"
 },
 "/white-island-hurghada.html": {
