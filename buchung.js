@@ -373,8 +373,19 @@ kid: function (p) { return ', dzieci ' + p + ' za dziecko'; }, kidAsk: ', dzieci
     var bootSel = form.querySelector('[name="boot"]');
     var tourSel = form.querySelector('[name="tour"]');
     function syncTour() {
-      if (!tourSel || !bootSel) return;
+      if (!tourSel) return;
       var o = tourSel.options[tourSel.selectedIndex];
+      if (!o) return;
+      /* Hotelseite: jede Tour-Option traegt ihren eigenen Preis und ihre Einheit */
+      var tp = o.getAttribute('data-preis');
+      if (tp !== null) {
+        if (tp === '') { form.removeAttribute('data-preis'); preis = NaN; }
+        else { form.setAttribute('data-preis', tp); preis = parseFloat(tp); }
+        var te = o.getAttribute('data-einheit');
+        if (te) { form.setAttribute('data-einheit', te); einheit = te; }
+        if (typeof kalk === 'function') kalk();
+      }
+      if (!bootSel) return;
       var list = [];
       try { list = JSON.parse(o.getAttribute('data-boot') || '[]'); } catch (e) { list = []; }
       if (!list.length) return;

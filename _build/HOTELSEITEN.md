@@ -136,3 +136,30 @@ markiert.
 
 Damit ist `offen` leer: 90 Eintraege gebaut, 37 in `pruefen` mit Grund, 9 in
 `ausgeschlossen` mit Grund.
+
+## Hotelseiten als Buchungsseite (29.12.2026)
+
+`_build/hotel_buchung.py` setzt je Hotelseite eine Karte "Touren ab {Hotel}: Preis, Dauer und
+Anfrage": Tabelle mit Tour, Preis, Dauer und Anfrage-Link, darunter das Anfrageformular der
+Tourseite mit einer Tour-Auswahl, in der jede Option ihren Preis und ihre Einheit traegt.
+
+- Auswahl: nur Touren, deren Tourseite das Gebiet des Hotels im Block "Anfahrt je Abholgebiet"
+  fuehrt, gefiltert nach Region (Hurghada mit El Gouna, Makadi, Sahl Hasheesh, Soma Bay; Safaga;
+  Marsa Alam mit Port Ghalib und El Quseir), dann nach Gebiet im Titel, Reihenfolge der Tourenart
+  und Transferzeit. Hoechstens sechs. Mehrtagestouren und Kreuzfahrten bleiben draussen.
+- Preis und Dauer werden woertlich von der Tourseite uebernommen, nichts wird gerechnet und
+  nichts je Hotel veraendert. Fehlt eine Dauer, steht "nach Absprache" oder "auf Anfrage".
+- `buchung.js` setzt beim Wechsel der Tour Preis und Einheit aus der Option
+  (`data-preis`, `data-einheit`); ohne diese Attribute bleibt alles wie vorher.
+- Rueckweg: `--touren` setzt auf jeder beteiligten Tourseite die Karte "Hotels, die auf dieser
+  Tour abholen" mit zehn Haeusern (die Buchungsseiten zuerst, dann nach Fahrzeit) und Links zu
+  Hotel-Hub und Gebietsseite.
+- Der alte, angehaengte Block "Touren mit Abholung in diesem Hotel" entfaellt, weil er auf
+  jeder Seite dieselben sechs Touren und den falschen Gebiets-Hub zeigte.
+
+Aufruf: `python3 _build/hotel_buchung.py <slug> ...` und `python3 _build/hotel_buchung.py --touren <slug> ...`
+
+Erste zehn Haeuser nach Suchnachfrage in der Search Console (Hotelnamen als Suchanfragen,
+letzte drei Monate): Three Corners Sea Beach (Marsa Alam), Amarina Abu Soma, Pickalbatros
+Citadel, Baron Palace, Tropitel Sahl Hasheesh, Jaz Makadina, Steigenberger Ras Soma, Premier
+Le Reve, Sultan Bey El Gouna, Moevenpick El Gouna.

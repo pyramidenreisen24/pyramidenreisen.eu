@@ -336,6 +336,115 @@ table.compare td.name{font-weight:bold;color:#023e8a;}
 <a href="/en/luxor-day-trip-hurghada.html"><b>Luxor as a day trip</b><span>Valley of the Kings and Karnak</span></a>
 </div>
 </div>
+<!-- hotel-buchung:v1 -->
+<div class="card hotel-buchung" id="buchung">
+<h2>Tours from Sultan Bey: price, duration and enquiry</h2>
+<p>These tours pick up at Sultan Bey. Price and duration are the figures on each tour page and are the same for every hotel. The transfer from the hotel gate is included, you pay on site after the trip.</p>
+<table class="hb-tabelle">
+<thead><tr><th>Tour</th><th>Price</th><th>Duration</th><th></th></tr></thead>
+<tbody>
+<tr><td><a href="/en/el-gouna-stadtfuehrung.html">El Gouna city tour</a></td><td class="hb-preis"><span class="br-ab">from</span> <strong>18 €</strong> <span class="br-einheit">per person</span></td><td>on request</td><td><a class="hb-anfrage" href="#buchung" data-tour="El Gouna city tour">Enquire</a></td></tr>
+<tr><td><a href="/en/katamaran-el-gouna.html">Catamaran El Gouna</a></td><td class="hb-preis"><span class="br-ab">from</span> <strong>70 €</strong> <span class="br-einheit">per person</span></td><td>on request</td><td><a class="hb-anfrage" href="#buchung" data-tour="Catamaran El Gouna">Enquire</a></td></tr>
+<tr><td><a href="/en/white-island-hurghada.html">White Island Hurghada</a></td><td class="hb-preis"><span class="br-ab">from</span> <strong>25 €</strong> <span class="br-einheit">per person</span></td><td>by arrangement</td><td><a class="hb-anfrage" href="#buchung" data-tour="White Island Hurghada">Enquire</a></td></tr>
+<tr><td><a href="/en/orange-bay-hurghada.html">Orange Bay Hurghada</a></td><td class="hb-preis"><span class="br-ab">from</span> <strong>25 €</strong> <span class="br-einheit">per person</span></td><td>on request</td><td><a class="hb-anfrage" href="#buchung" data-tour="Orange Bay Hurghada">Enquire</a></td></tr>
+<tr><td><a href="/en/mahmya-island-hurghada.html">group boat or private boat</a></td><td class="hb-preis"><span class="br-ab">from</span> <strong>80 €</strong> <span class="br-einheit">per person</span></td><td>8 hours</td><td><a class="hb-anfrage" href="#buchung" data-tour="group boat or private boat">Enquire</a></td></tr>
+<tr><td><a href="/en/dolphin-speedboat-hurghada.html">Dolphin speedboat Hurghada</a></td><td class="hb-preis"><span class="br-ab">from</span> <strong>25 €</strong> <span class="br-einheit">per person</span></td><td>by arrangement</td><td><a class="hb-anfrage" href="#buchung" data-tour="Dolphin speedboat Hurghada">Enquire</a></td></tr>
+</tbody></table>
+<p class="small">Prices and durations are the figures from the tour page, as of 29 December 2026. Drive time and route from New Marina Hurghada are at the top of this page; we confirm the pickup time at the hotel gate the day before on WhatsApp.</p>
+<p><a class="button" href="/en/el-gouna-trips.html">All tours in El Gouna</a></p>
+<div class="booking-request">
+<h3>Enquiry for guests at Sultan Bey</h3>
+<p>Choose the tour, add date and number of guests: we confirm pickup time and price on WhatsApp. No advance payment.</p>
+<form class="tr-form" id="anfrage" style="scroll-margin-top:96px" data-preis="18" data-einheit="person" data-tour="El Gouna city tour">
+<label>Tour<select name="tour"><option value="El Gouna city tour" data-preis="18" data-einheit="person" selected>El Gouna city tour</option>
+<option value="Catamaran El Gouna" data-preis="70" data-einheit="person">Catamaran El Gouna</option>
+<option value="White Island Hurghada" data-preis="25" data-einheit="person">White Island Hurghada</option>
+<option value="Orange Bay Hurghada" data-preis="25" data-einheit="person">Orange Bay Hurghada</option>
+<option value="group boat or private boat" data-preis="80" data-einheit="person">group boat or private boat</option>
+<option value="Dolphin speedboat Hurghada" data-preis="25" data-einheit="person">Dolphin speedboat Hurghada</option></select></label>
+<label>Date<input type="date" name="datum"><span class="datum-hinweis">Date still open? Leave the field empty, we agree the date with the confirmation.</span></label>
+<div class="br-zwei">
+<label>Adults<input type="number" name="erwachsene" min="1" max="20" value="2"></label>
+<label>Children<input type="number" name="kinder" min="0" max="10" value="0"></label>
+</div>
+<label class="kinderalter-feld" hidden>Children's ages<input type="text" name="kinderalter" placeholder="e.g. 4 and 7" inputmode="numeric"></label>
+<label>Pickup<select name="abholort"><option value="">Please choose</option>
+<option value="Hurghada">Hurghada</option>
+<option value="El Gouna" selected>El Gouna</option>
+<option value="Makadi Bay">Makadi Bay</option>
+<option value="Sahl Hasheesh">Sahl Hasheesh</option>
+<option value="Soma Bay">Soma Bay</option>
+<option value="Safaga">Safaga</option>
+<option value="El Quseir">El Quseir</option>
+<option value="Marsa Alam">Marsa Alam</option>
+<option value="Port Ghalib">Port Ghalib</option>
+<option value="Luxor">Luxor</option>
+<option value="Kairo">Kairo</option>
+<option value="Anderer Ort">Anderer Ort</option>
+</select></label>
+<label>Hotel<input type="text" name="hotel" placeholder="Hotel name" value="Sultan Bey"></label>
+<div class="br-zwei">
+<label>Name<input type="text" name="name" autocomplete="name"></label>
+<label>Phone<input pattern="[+0-9() ./-]{7,}" inputmode="tel" type="tel" name="telefon" autocomplete="tel" required placeholder="+44 7700 900123"></label>
+</div>
+<label>Email<input type="email" name="email" autocomplete="email"></label>
+<label>Message (optional)<textarea name="nachricht" rows="2"></textarea></label>
+<p class="preis-live" aria-live="polite"></p>
+<button type="submit">Send request</button>
+<p class="br-datenschutz">We use your details only for this request. <a href="/en/privacy.html">Privacy</a></p>
+<noscript><p class="form-fallback" style="margin:10px 0 0;font-size:.9rem;line-height:1.5;color:#a8324a">Without JavaScript the request cannot be sent. Message us on WhatsApp or call <a href="tel:+201281758065">+20 128 175 8065</a>. Tell us the date, number of people and your hotel and we reply with the price.</p></noscript>
+</form>
+</div>
+<script>(function(){var f=document.getElementById('anfrage');if(!f)return;var s=f.querySelector('[name=tour]');var l=document.querySelectorAll('.hb-anfrage');for(var i=0;i<l.length;i++){l[i].addEventListener('click',function(){var v=this.getAttribute('data-tour');if(s){for(var j=0;j<s.options.length;j++){if(s.options[j].value===v){s.selectedIndex=j;}}s.dispatchEvent(new Event('change',{bubbles:true}));}});}})();</script>
+</div>
+<style>
+.booking-request{padding:18px 20px}
+.booking-request h2{font-size:1.12rem;margin:0 0 4px}
+.br-preis{margin:0;display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+.br-preis strong{font-size:1.85rem;line-height:1.05;color:#0b3a5a;font-weight:700}
+.br-ab{font-size:.85rem;color:#33566f}
+.br-einheit{font-size:.95rem;color:#33566f}
+.br-kind{margin:2px 0 0;font-size:.9rem;color:#33566f}
+.br-vertrauen{list-style:none;margin:10px 0 12px;padding:0;display:grid;gap:4px;font-size:.86rem;line-height:1.35;color:#33566f}
+.br-vertrauen li{padding-left:19px;position:relative}
+.br-vertrauen li::before{content:"\2713";position:absolute;left:0;top:0;color:#1a7f4b;font-weight:700}
+.booking-request form.tr-form{display:grid;grid-template-columns:1fr;gap:9px;margin-top:4px}
+.booking-request .br-zwei{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.booking-request label{display:flex;flex-direction:column;font-size:13px;color:#33566f;gap:3px}
+.booking-request input,.booking-request select,.booking-request textarea{padding:9px 10px;border:1px solid #cddced;border-radius:8px;font:inherit;font-size:15px;background:#fff;color:#12324f;width:100%;box-sizing:border-box}
+.booking-request textarea{resize:vertical;min-height:56px}
+.booking-request label[hidden]{display:none}
+.booking-request .preis-live{margin:2px 0 0;font-weight:600;font-size:14px;color:#0b3a5a}
+.booking-request button{margin-top:2px;padding:13px 18px;border:0;border-radius:10px;background:#0f7a3d;color:#fff;font-weight:bold;font-size:16px;cursor:pointer}
+.booking-request button:hover{background:#1ebe5a}
+.booking-request .br-datenschutz{margin:0;font-size:12px;line-height:1.4;color:#5a7288}
+@media(min-width:1001px){
+  main.tour{max-width:1180px;display:grid;grid-template-columns:minmax(0,1fr) 366px;column-gap:34px;align-items:start}
+  main.tour::before{content:"";grid-column:1/-1;grid-row:1;height:0}
+  main.tour>nav{grid-column:1/-1;grid-row:1}
+  main.tour>h1{grid-column:1/-1;grid-row:2}
+  main.tour>.card.hero{grid-column:1;grid-row:3}
+  main.tour>*{grid-column:1;min-width:0}
+  main.tour>.booking-request{grid-column:2;grid-row:3/span 200;position:sticky;top:84px;align-self:start;box-sizing:border-box;max-height:calc(100vh - 120px);overflow:auto}
+}
+@media(max-width:1000px){
+  main.tour{display:flex;flex-direction:column}
+  main.tour>*{order:5}
+  main.tour>nav{order:1}
+  main.tour>h1{order:2}
+  main.tour>.card.hero{order:3}
+  main.tour>.booking-request{order:4;position:static;max-height:none}
+}
+.hotel-buchung .booking-request{padding:0}
+.hotel-buchung .hb-tabelle{width:100%;border-collapse:collapse;margin:14px 0 8px;font-size:.95rem}
+.hotel-buchung .hb-tabelle th{text-align:left;font-weight:600;color:#023e8a;padding:8px 6px;border-bottom:2px solid #e3ecf5}
+.hotel-buchung .hb-tabelle td{padding:8px 6px;border-bottom:1px solid #eef3f8;vertical-align:top}
+.hotel-buchung .hb-preis{white-space:nowrap}
+.hotel-buchung .hb-anfrage{white-space:nowrap;font-weight:600}
+.hotel-buchung h3{margin-top:22px}
+@media(max-width:640px){.hotel-buchung .hb-tabelle{font-size:.9rem}
+.hotel-buchung .hb-tabelle th:nth-child(3),.hotel-buchung .hb-tabelle td:nth-child(3){display:none}}
+</style>
 
 <div class="card faq">
 <h2 id="faq">Frequently asked questions</h2>
@@ -378,5 +487,6 @@ table.compare td.name{font-weight:bold;color:#023e8a;}
 
 </style>
 <script src="/assets/nav-menu.js?v=20261229" defer></script>
+<script src="/buchung.js?v=20261229g"></script>
 </body>
 </html>
