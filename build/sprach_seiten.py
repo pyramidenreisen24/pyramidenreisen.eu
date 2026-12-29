@@ -243,6 +243,17 @@ def langbar(spec, de_html):
     return '<div class="tr-langbar-in">' + "".join(out) + "</div>"
 
 
+def _collect_strings(obj, out):
+    if isinstance(obj, str):
+        out.add(obj)
+    elif isinstance(obj, list):
+        for x in obj:
+            _collect_strings(x, out)
+    elif isinstance(obj, dict):
+        for x in obj.values():
+            _collect_strings(x, out)
+
+
 def _tr_value(v, spec, missing):
     if isinstance(v, str):
         if v in spec["text"]:
@@ -381,7 +392,32 @@ def build_head(de_html, donor_html, spec):
     out.append('<script type="application/ld+json">%s</script>' % json.dumps(trip, ensure_ascii=False))
     head = head.replace("</head>", "\n".join(out) + "\n</head>", 1)
     head = head.replace("+201026134719", "+" + WA_DEFAULT)
-    spec["_ld_missing"] = missing
+    de_strings = set()
+    for b in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', de_head, re.S):
+        try:
+            _collect_strings(json.loads(b.group(1)), de_strings)
+        except ValueError:
+            pass
+    for k, t in split_main(re.search(r"<main[^>]*>(.*)</main>", de_html, re.S).group(1)):
+        if k == "text":
+            de_strings.add(t.strip())
+    leftovers = []
+    for blk in out:
+        try:
+            data = json.loads(re.sub(r'^<script[^>]*>|</script>$', '', blk))
+        except ValueError:
+            continue
+        vals = set()
+        _collect_strings(data, vals)
+        for v in vals:
+            if v in de_strings and len(v) > 40 and not v.startswith("http"):
+                leftovers.append(v)
+    if leftovers:
+        uniq = []
+        for m in leftovers:
+            if m not in uniq:
+                uniq.append(m)
+        raise SystemExit("DEUTSCHE SAETZE IM JSON-LD (%d):\n  " % len(uniq) + "\n  ".join(uniq))
     return head
 
 
@@ -459,6 +495,11 @@ def checks(page, spec):
         if href.startswith(("/%s/" % lang, "/images", "/icons", "/assets")) or href in KEEP_HREF:
             continue
         problems.append("fremder interner Link: %s" % href)
+    for b in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', page, re.S):
+        block = b.group(1)
+        de = [w for w in DE_WORDS if re.search(w, block)]
+        if de:
+            problems.append("deutscher Satz im JSON-LD: %s" % de)
     if "+49 " in page or "Hotelname" in page:
         problems.append("deutscher Platzhalter im Formular")
     if re.search(r'<meta property="og:image:alt" content=""', page):
