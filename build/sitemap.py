@@ -145,8 +145,14 @@ def main():
     namen = [u for u in vorhandene_sitemaps]
     for lang in sorted(sprachen):
         u = BASE + 'sitemap-%s.xml' % lang
+        datei = os.path.join(ziel, 'sitemap-%s.xml' % lang)
+        # leere Sitemaps gehoeren nicht in den Index, Google meldet sie als Fehler
+        if not lies_sitemap(datei):
+            continue
         if u not in namen:
             namen.append(u)
+    # vorhandene Eintraege, die inzwischen leer oder verschwunden sind, entfernen
+    namen = [u for u in namen if lies_sitemap(os.path.join(ziel, os.path.basename(u)))]
     if not probelauf:
         with open(idx, 'w', encoding='utf-8') as fh:
             fh.write('<?xml version="1.0" encoding="UTF-8"?>\n'
