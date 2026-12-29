@@ -298,6 +298,7 @@ def main():
                 findings.append((rel, "kachel:" + kind, val, exp, base, lang_of(rel), "Ziel " + target))
 
     checked += cards_checked
+    findings.extend(pruefe_preisliste_json(ROOT))
     print(f"Geprueft: {checked} Preisstellen ({checked - cards_checked} auf Seiten, "
           f"{cards_checked} in Kacheln), {len(src)} Touren in der Quelle. "
           f"Kacheln ohne Quellpreis uebersprungen: {cards_skipped}.")
@@ -311,6 +312,59 @@ def main():
     for rel, kind, val, exp, base, lang, note in findings:
         print(f"  {rel:58s} {kind:10s} {val:>7.0f}  erwartet {exp:>7.0f}  (DE {base:.0f}, {lang}) {note}")
     return 1 if strict else 0
+
+
+def pruefe_preisliste_json(root):
+    """Sichtbare Zeilen, JSON-Knoten und die Abschnitte muessen dieselbe Zahl und dieselben Preise tragen."""
+    import json as _j, re as _re, os as _os
+    p = _os.path.join(root, "preise.html")
+    if not _os.path.exists(p):
+        return []
+    h = open(p, encoding="utf-8").read()
+    m = _re.search(r'<script type="application/ld\+json">(.*?)</script>', h, _re.S)
+    if not m:
+        return [("preise.html", "json:fehlt", 0, 0, 0, "de", "kein JSON-LD")]
+    try:
+        ld = _j.loads(m.group(1))
+    except Exception:
+        return [("preise.html", "json:ungueltig", 0, 0, 0, "de", "JSON-LD nicht parsebar")]
+    out = []
+    nodes = [g for g in ld.get("@graph", []) if g.get("@type") == "TouristTrip"]
+    body = h[h.find("<table"):h.find("</table>")]
+    rows, per, cur = [], {}, None
+    for r in _re.findall(r'<tr[^>]*>.*?</tr>', body, _re.S):
+        c = _re.search(r'<tr[^>]*class="([^"]*)"', r)
+        if c and c.group(1) == "grp":
+            cur = _re.sub(r'\s+', ' ', _re.sub(r'<[^>]+>', '', r)).strip(); per[cur] = 0; continue
+        if "<td" in r and cur:
+            rows.append(r); per[cur] = per.get(cur, 0) + 1
+    if len(rows) != len(nodes):
+        out.append(("preise.html", "json:zeilen", len(nodes), len(rows), 0, "de", "JSON-Knoten vs sichtbare Zeilen"))
+    jp, tp = [], []
+    for n in nodes:
+        try:
+            jp.append(float((n.get("offers") or {}).get("price")))
+        except (TypeError, ValueError):
+            jp.append(-1.0)
+    for r in rows:
+        c = _re.findall(r'<td[^>]*>(.*?)</td>', r, _re.S)
+        v = -1.0
+        if len(c) > 1:
+            mm = _re.search(r'([\d.]+)', _re.sub(r'<[^>]+>', '', c[1]))
+            if mm:
+                v = float(mm.group(1).replace(".", ""))
+        tp.append(v)
+    if sorted(jp) != sorted(tp):
+        out.append(("preise.html", "json:preise", len(nodes), len(rows), 0, "de", "Preise im JSON weichen von der Tabelle ab"))
+    for l in [g for g in ld.get("@graph", []) if g.get("@type") == "ItemList"]:
+        nm = _re.sub(r'\s+', ' ', l.get("name", "")).strip()
+        elems = len(l.get("itemListElement") or [])
+        rows_n = per.get(nm)
+        if rows_n is None:
+            out.append(("preise.html", "json:abschnitt", elems, 0, 0, "de", "Abschnitt ohne Tabellenzeilen: " + nm))
+        elif not (l.get("numberOfItems") == elems == rows_n):
+            out.append(("preise.html", "json:abschnitt", l.get("numberOfItems") or 0, rows_n, elems, "de", "numberOfItems/Eintraege/Zeilen: " + nm))
+    return out
 
 
 if __name__ == "__main__":
