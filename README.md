@@ -22,6 +22,6 @@ Website: https://pyramidenreisen.eu
 
 - Statische Seiten, eine Sprache pro Seite, jede Sprachfassung als eigene Datei; verbunden über Canonical und hreflang.
 - `brand.css` und die Seiten unter `assets/` liefern Layout, Navigation und die Buchungsanfrage.
-- `build/` enthält die Generatoren: `sitemap.py` (Sitemap-Index mit einer Datei je Sprache), `reiseplaner.py` (Reiseplaner), `saison2027.py` (Saison-Seite), `qualifier.py` (die beiden Listen-Seiten), `ziele.py` und `kategorien.py` (Zählungen auf der Startseite und den Kategorie-Seiten).
+- `_build/` enthält die Generatoren: `sitemap.py` (Sitemap-Index mit einer Datei je Sprache), `reiseplaner.py` (Reiseplaner), `saison2027.py` (Saison-Seite), `qualifier.py` (die beiden Listen-Seiten), `ziele.py` und `kategorien.py` (Zählungen auf der Startseite und den Kategorie-Seiten).
 - `_internal/` enthält Prüfskripte, darunter `seo/family_discount_all.py`.
 - `.github/scripts/check_sitemap.py` prüft die Sitemap vor jedem Push: sie darf ein `urlset` oder ein `sitemapindex` sein, muss vollständig schließen und darf keine doppelten oder fehlenden `loc` enthalten.

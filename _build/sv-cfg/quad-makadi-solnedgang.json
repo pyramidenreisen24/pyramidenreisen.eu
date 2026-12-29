@@ -1,0 +1,44 @@
+{
+ "lang": "sv",
+ "common": "_build/sv-common.json",
+ "de": "quad-makadi-sonnenuntergang.html",
+ "donor": "sv/quad-safari-hurghada.html",
+ "out": "sv/quad-makadi-bay-solnedgang.html",
+ "de_url": "https://pyramidenreisen.eu/quad-makadi-sonnenuntergang.html",
+ "url": "https://pyramidenreisen.eu/sv/quad-makadi-bay-solnedgang.html",
+ "title": "Quad Makadi Bay solnedgång 2027 | två timmar i dynerna",
+ "desc": "Quad Makadi solnedgång: två timmar genom dynerna, turen slutar med solnedgången över öknen. 25 € per person, transfer ingår.",
+ "img": "https://pyramidenreisen.eu/images/quad-makadi-bay/quad-tour-hurghada-quads-sonnenuntergang-hero.jpg",
+ "og_alt": "Quadar i öknen vid solnedgång nära Makadi Bay",
+ "price": "25",
+ "trip_name": "Quad Makadi Bay solnedgång 2027",
+ "trip_desc": "Två timmars quad-tur genom dynerna vid Makadi Bay som slutar med solnedgången, med hotelltransfer.",
+ "trip_type": "Par, familjer, nybörjare",
+ "crumbs": [
+  [
+   "Startsida",
+   "https://pyramidenreisen.eu/sv/"
+  ],
+  [
+   "Ökensafari",
+   "https://pyramidenreisen.eu/sv/okensafari-hurghada.html"
+  ],
+  [
+   "Quad Makadi solnedgång",
+   "https://pyramidenreisen.eu/sv/quad-makadi-bay-solnedgang.html"
+  ]
+ ],
+ "links": {
+  "/wuestensafaris-hurghada.html": "/sv/okensafari-hurghada.html",
+  "/quad-makadi-nachmittag.html": "/sv/quad-makadi-bay-eftermiddag.html",
+  "/bootstouren-inseln-hurghada.html": "/sv/alla-utflykter.html",
+  "/stornierung.html": "/sv/avbokning.html"
+ },
+ "attrs": {
+  "Quads in der Wüste bei Sonnenuntergang nahe Makadi Bay": "Quadar i öknen vid solnedgång nära Makadi Bay",
+  "Hotel in Hurghada, Marsa Alam oder Abholort": "Hotell i Hurghada, Marsa Alam eller upphämtningsplats",
+  "WhatsApp Kontakt": "WhatsApp-kontakt",
+  "Per WhatsApp anfragen": "Fråga via WhatsApp"
+ },
+ "map": {}
+}
