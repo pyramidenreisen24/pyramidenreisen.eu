@@ -95,6 +95,10 @@
 "ro": "/ro/3-zile-cairo-desertul-alb-camping.html",
 "sv": "/sv/3-dagar-kairo-vita-oknen-camping.html"
 },
+"/6-inseln-schnellboot-hurghada.html": {
+"de": "/6-inseln-schnellboot-hurghada.html",
+"en": "/en/6-islands-speedboat-hurghada.html"
+},
 "/7-tage-aegypten-kairo-nilkreuzfahrt.html": {
 "de": "/7-tage-aegypten-kairo-nilkreuzfahrt.html",
 "en": "/en/7-day-egypt-cairo-nile-cruise.html",
@@ -268,10 +272,17 @@
 "en": "/en/trips-from-baron-palace-sahl-hasheesh.html",
 "ro": "/ro/excursii-de-la-baron-palace-sahl-hasheesh.html"
 },
+"/beduine-fuer-einen-tag-hurghada.html": {
+"de": "/beduine-fuer-einen-tag-hurghada.html",
+"en": "/en/bedouin-for-a-day-hurghada.html"
+},
 "/bootstouren-inseln-hurghada.html": {
 "de": "/bootstouren-inseln-hurghada.html",
 "en": "/en/boat-trips-hurghada.html",
 "fr": "/fr/iles-et-bateaux-hurghada.html",
+"hu": "/hu/hajos-turak-hurghada.html",
+"nl": "/nl/boottochten-hurghada.html",
+"pl": "/pl/rejsy-lodzia-hurghada.html",
 "ro": "/ro/insule-si-excursii-cu-barca.html",
 "sv": "/sv/batutflykter-hurghada.html"
 },
@@ -2015,6 +2026,10 @@
 "ro": "/ro/excursie-cairo-doua-zile.html",
 "sv": "/sv/kairo-tva-dagar.html"
 },
+"/kamelritt-hurghada.html": {
+"de": "/kamelritt-hurghada.html",
+"en": "/en/camel-ride-hurghada.html"
+},
 "/kamelritt-marsa-alam.html": {
 "de": "/kamelritt-marsa-alam.html",
 "en": "/en/camel-ride-marsa-alam.html",
@@ -2299,6 +2314,10 @@
 "/mykerinos-pyramide.html": {
 "de": "/mykerinos-pyramide.html"
 },
+"/nefertari-bootsfahrt-hurghada.html": {
+"de": "/nefertari-bootsfahrt-hurghada.html",
+"en": "/en/nefertari-boat-trip-hurghada.html"
+},
 "/nefertari-seascope-marsa-alam.html": {
 "de": "/nefertari-seascope-marsa-alam.html",
 "en": "/en/nefertari-seascope-marsa-alam.html",
@@ -2575,6 +2594,10 @@
 "/quad-buggy-makadi-bay.html": {
 "de": "/quad-buggy-makadi-bay.html",
 "ro": "/ro/tur-atv-si-buggy-makadi-bay.html"
+},
+"/quad-el-gouna.html": {
+"de": "/quad-el-gouna.html",
+"en": "/en/quad-el-gouna.html"
 },
 "/quad-makadi-bay-sunset-oder-vormittag-vergleich.html": {
 "de": "/quad-makadi-bay-sunset-oder-vormittag-vergleich.html"
@@ -3022,6 +3045,10 @@
 "ro": "/ro/eclipsa-solara-2027-luxor.html",
 "sv": "/sv/solformorkelse-2027-luxor.html"
 },
+"/sonnenuntergang-yachtfahrt-hurghada.html": {
+"de": "/sonnenuntergang-yachtfahrt-hurghada.html",
+"en": "/en/sunset-yacht-cruise-hurghada.html"
+},
 "/speedboot-tour-hurghada.html": {
 "de": "/speedboot-tour-hurghada.html",
 "en": "/en/speedboat-tour-hurghada.html",
@@ -3193,6 +3220,9 @@
 "de": "/utopia-island-hurghada.html",
 "en": "/en/utopia-island-hurghada.html",
 "fr": "/fr/utopia-island-hurghada.html",
+"hu": "/hu/utopia-sziget-hurgada.html",
+"nl": "/nl/utopia-eiland-hurghada.html",
+"pl": "/pl/wyspa-utopia-hurghada.html",
 "ro": "/ro/excursie-insula-utopia-hurghada.html"
 },
 "/vergleiche.html": {
@@ -3224,6 +3254,10 @@
 "en": "/en/watersports-hurghada.html",
 "fr": "/fr/sports-nautiques-hurghada.html",
 "sv": "/sv/vattensport-hurghada.html"
+},
+"/wassersport-twister-hurghada.html": {
+"de": "/wassersport-twister-hurghada.html",
+"en": "/en/water-sports-twister-hurghada.html"
 },
 "/waves-island-hurghada.html": {
 "de": "/waves-island-hurghada.html",

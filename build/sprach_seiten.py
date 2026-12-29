@@ -48,6 +48,29 @@ def groups():
 
 
 SP, URL2GROUP = groups()
+def read(path):
+    with open(os.path.join(ROOT, path), encoding="utf-8") as f:
+        return f.read()
+
+
+def write(path, text):
+    with open(os.path.join(ROOT, path), "w", encoding="utf-8") as f:
+        f.write(text)
+
+
+def groups():
+    sp = json.load(open(os.path.join(ROOT, "build/sprachgruppen.json"), encoding="utf-8"))
+    idx = {}
+    for key, grp in sp.items():
+        members = dict(grp)
+        if "/" + key.lstrip("/") not in members.values():
+            members.setdefault("de", "/" + key.lstrip("/"))
+        for url in list(members.values()) + ["/" + key.lstrip("/")]:
+            idx.setdefault(url, members)
+    return sp, idx
+
+
+SP, URL2GROUP = groups()
 _EXTRA = os.path.join(ROOT, "build/sprach-links.json")
 if os.path.exists(_EXTRA):
     for de, grp in json.load(open(_EXTRA, encoding="utf-8")).items():
