@@ -46,6 +46,24 @@ BILD = {
  '6-inseln-schnellboot-hurghada': ('white-island-hurghada', 'white-island-sandbank-spit-1600',
    'White Island bei Hurghada: der weiße Sandrücken mit türkisfarbenem Wasser auf beiden Seiten',
    'White Island near Hurghada: the white sandbank with turquoise water on both sides'),
+ 'sonnenuntergang-yachtfahrt-hurghada': ('katamaran-el-gouna', 'hero',
+   'Yacht auf dem Roten Meer vor Hurghada am Nachmittag',
+   'A yacht on the Red Sea off Hurghada in the afternoon'),
+ 'nefertari-bootsfahrt-hurghada': ('glasbodenboot-hurghada', 'glasbodenboot-hurghada-fenster-gaeste-hero',
+   'Gäste an Bord eines Ausflugsbootes in Hurghada, Blick auf das Riff',
+   'Guests on board an excursion boat in Hurghada, looking at the reef'),
+ 'quad-el-gouna': ('quad-safari-hurghada', 'quad-gaeste-wueste-weitshot',
+   'Quadfahrer in der Wüste bei Hurghada, weite Strecke',
+   'Quad riders in the desert near Hurghada, a wide track'),
+ 'kamelritt-hurghada': ('kamelritt-marsa-alam', 'kamel-tour-hurghada-kamelreiter-strand-hero',
+   'Kamelreiter am Strand bei Hurghada',
+   'A camel rider on the beach near Hurghada'),
+ 'beduine-fuer-einen-tag-hurghada': ('wuestensafaris-hurghada', 'gaeste-beduinentuch-wueste',
+   'Gäste mit Beduinentuch in der Wüste bei Hurghada',
+   'Guests with a Bedouin scarf in the desert near Hurghada'),
+ 'wassersport-twister-hurghada': ('speedboot-tour-hurghada', 'speedboot-hurghada-yacht-tuerkises-wasser',
+   'Bug eines Speedboots über türkisfarbenem Wasser vor Hurghada',
+   'The bow of a speedboat over turquoise water off Hurghada'),
 }
 
 # Deutsche Zielseite -> englische Entsprechung (Slugs weichen ab)
@@ -74,14 +92,31 @@ def linktext(ziel, lang):
     return re.sub(r'\s+', ' ', txt).strip()
 
 
+def masse(pfad):
+    try:
+        from PIL import Image
+        with Image.open(pfad.lstrip('/')) as im:
+            return im.size
+    except Exception:
+        return (1600, 640)
+
+
 def hero(slug, lang):
     o, d, alt_de, alt_en = BILD[slug]
     b = '/images/%s/%s' % (o, d)
-    src = ', '.join('%s-%d.webp %dw' % (b, w, w) for w in (480, 720, 960)) + ', %s.webp 1600w' % b
+    da = [w for w in (480, 720, 960) if os.path.exists(('%s-%d.webp' % (b, w)).lstrip('/'))]
+    teile = ['%s-%d.webp %dw' % (b, w, w) for w in da] + ['%s.webp 1600w' % b]
+    src = ', '.join(teile)
     alt = alt_de if lang == 'de' else alt_en
+    bw, bh = masse('%s.webp' % b)
     return ('<div class="card hero"><picture><source srcset="%s" type="image/webp" sizes="100vw">'
-            '<img srcset="%s" sizes="100vw" src="%s.webp" width="1600" height="640" '
-            'fetchpriority="high" decoding="async" alt="%s"></picture></div>') % (src, src, b, alt)
+            '<img srcset="%s" sizes="100vw" src="%s.webp" width="%d" height="%d" '
+            'fetchpriority="high" decoding="async" alt="%s"></picture></div>') % (src, src, b, bw, bh, alt)
+
+try:
+    TEXTE.update(json.load(open('build/gyg_texte.json', encoding='utf-8')))
+except OSError:
+    pass
 
 LABEL = {
  'de': {'enthalten': 'Im Preis enthalten', 'nicht': 'Nicht enthalten', 'ablauf': 'So läuft der Tag',
@@ -125,7 +160,7 @@ def baue(eintrag, lang):
     einheit = preis.get('einheit') or lab['person']
     if lang == 'en':
         einheit = {'pro Person': 'per person', 'pro Boot': 'per boat', 'pro Fahrzeug': 'per vehicle'}.get(einheit, einheit)
-    preis_text = ('%s %d \u20ac %s' % (lab['ab'], betrag, einheit)) if betrag else (eintrag.get('preis_text') or lab['anfrage_auf'])
+    preis_text = ('%s %d \u20ac %s' % (lab['ab'], betrag, einheit)) if betrag else (t.get('preis_text') or eintrag.get('preis_text') or lab['anfrage_auf'])
     dauer = t.get('dauer') or eintrag['dauer']
     abholung = t.get('abholung') or eintrag.get('abholung')
     titel = t.get('title') or eintrag['title'].replace('Wuesten', 'Wüsten').replace('Rueck', 'Rück').replace(' fuer ', ' für ')
@@ -186,7 +221,7 @@ def baue(eintrag, lang):
         '' if lang == 'de' else 'en/', ('bootstouren-inseln-hurghada.html' if lang == 'de' else 'boat-trips-hurghada.html'),
         ('Bootstouren' if lang == 'de' else 'Boat trips'), h1)
 
-    main = ['<main class="tour container">', styles, krumen, '<h1>%s</h1>' % h1, hero(eintrag['slug_de'], lang), '<p>%s</p>' % t['intro'],
+    main = ['<main class="tour container">', styles, krumen, '<h1>%s</h1>' % h1, hero(eintrag['slug_de'], lang), '<p>%s</p>' % t.get('intro', eintrag.get('intro', '')),
             '<div class="facts"><div class="fact"><b>%s</b>%s</div><div class="fact"><b>%s</b>%s</div>%s</div>' % (
                 preis_text, lab['preis'], dauer, lab['dauer'],
                 ('<div class="fact"><b>%s</b>%s</div>' % (abholung, lab['abholung'])) if abholung else ''),

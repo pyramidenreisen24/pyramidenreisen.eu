@@ -1,0 +1,449 @@
+{
+ "sonnenuntergang-yachtfahrt-hurghada": {
+  "de": {
+   "enthalten": [
+    "Hotelabholung und Rücktransfer",
+    "Yachtfahrt über das Rote Meer",
+    "Schnorchelstopp am Riff, Ausrüstung mit Maske, Schnorchel, Flossen und Weste",
+    "Fish and Chips mit Calamari",
+    "Tee, Kaffee, Softdrinks und Wasser ohne Limit",
+    "Handtücher",
+    "Guide an Bord, eigener Guide für Nichtschwimmer"
+   ],
+   "nicht": [
+    "Persönliche Ausgaben und Trinkgeld"
+   ],
+   "ablauf": [
+    "Abholung am Hotel",
+    "Fahrt entlang der Küste in Richtung Giftun",
+    "Schnorchelstopp am Riff",
+    "Weiterfahrt in die untergehende Sonne, Essen wird serviert",
+    "Rückfahrt zum Hafen und Transfer zum Hotel"
+   ],
+   "faq": [
+    [
+     "Wie lange ist der Schnorchelstopp?",
+     "Etwa eine halbe Stunde. Wer nicht ins Wasser will, bleibt an Deck."
+    ],
+    [
+     "Gibt es etwas zu essen?",
+     "Ja, Fish and Chips mit Calamari. Getränke sind ohne Limit inbegriffen."
+    ]
+   ],
+   "intro": "Wenn der Tag in Hurghada zu kurz war, passt diese Tour noch hinein. Drei Stunden Yacht am späten Nachmittag, ein Schnorchelstopp am Riff, Fish and Chips an Bord und Getränke ohne Limit, während die Sonne über dem Roten Meer untergeht. Wer nicht schwimmen will, bleibt an Deck; ein eigener Guide kümmert sich um Nichtschwimmer."
+  },
+  "en": {
+   "h1": "Sunset yacht cruise Hurghada",
+   "title": "Sunset yacht cruise in Hurghada with snorkelling, 3 hours",
+   "meta": "Three hours on a yacht in the evening: a snorkelling stop at the reef, fish and chips on board and the sunset over the Red Sea. From 24 EUR per person, pickup included.",
+   "intro": "If the day in Hurghada was too short, this tour still fits. Three hours on a yacht in the late afternoon, a snorkelling stop at the reef, fish and chips on board and unlimited drinks while the sun sets over the Red Sea. If you would rather not swim, you stay on deck; a dedicated guide looks after non-swimmers.",
+   "dauer": "3 hours",
+   "abholung": "Hotel pickup and return transfer included",
+   "enthalten": [
+    "Hotel pickup and return transfer",
+    "Yacht cruise on the Red Sea",
+    "Snorkelling stop at the reef, equipment with mask, snorkel, fins and vest",
+    "Fish and chips with calamari",
+    "Tea, coffee, soft drinks and water without limit",
+    "Towels",
+    "Guide on board, a dedicated guide for non-swimmers"
+   ],
+   "nicht": [
+    "Personal expenses and tips"
+   ],
+   "ablauf": [
+    "Pickup at your hotel",
+    "Cruise along the coast towards Giftun",
+    "Snorkelling stop at the reef",
+    "On into the setting sun while dinner is served",
+    "Back to the harbour and transfer to your hotel"
+   ],
+   "faq": [
+    [
+     "How long is the snorkelling stop?",
+     "About half an hour. If you would rather stay dry, you stay on deck."
+    ],
+    [
+     "Is there anything to eat?",
+     "Yes, fish and chips with calamari. Drinks are included without limit."
+    ]
+   ]
+  }
+ },
+ "nefertari-bootsfahrt-hurghada": {
+  "de": {
+   "intro": "Die Nefertari ist ein Boot, das von außen wie das Grab der Königin Nofretete aussieht und innen ein Fenster unter die Wasserlinie hat. Sie fahren vom Jachthafen zur Schnorchelstelle Al Fanos, schauen vom Unterwasserdeck auf das Riff und gehen mit einem Guide ins Wasser. Dazu gibt es ein Drei-Gänge-Menü mit Meeresfrüchten oder Hähnchen. Es gibt zwei Abfahrten am Tag, morgens und am Abend.",
+   "enthalten": [
+    "Hotelabholung und Rücktransfer",
+    "Fahrt durch den Jachthafen und zur Schnorchelstelle Al Fanos",
+    "Zugang zum Unterwasser-Aussichtsdeck",
+    "Geführter Schnorchelstopp",
+    "3-Gänge-Menü mit Meeresfrüchten oder Hähnchen",
+    "Fotostopp in ägyptischem Kostüm"
+   ],
+   "nicht": [
+    "Leihgabe der Schnorchelausrüstung vor Ort",
+    "Trinkgeld und persönliche Ausgaben"
+   ],
+   "ablauf": [
+    "Abholung am Hotel und Transfer zum Jachthafen",
+    "Fahrt zur Schnorchelstelle Al Fanos",
+    "Riff vom Unterwasserdeck aus ansehen",
+    "Schnorcheln mit Guide",
+    "Essen an Bord, Fotostopp im Kostüm",
+    "Rückfahrt und Transfer zum Hotel"
+   ],
+   "faq": [
+    [
+     "Wann fährt das Boot?",
+     "Zweimal am Tag, morgens und am Abend. Die genaue Zeit bestätigen wir bei der Buchung."
+    ],
+    [
+     "Ist das Boot für Rollstuhlfahrer geeignet?",
+     "Ja, der Zugang ist rollstuhlgerecht."
+    ],
+    [
+     "Brauche ich eigene Schnorchelausrüstung?",
+     "Nein, Sie können sie vor Ort leihen. Wer eigene hat, bringt sie mit."
+    ]
+   ]
+  },
+  "en": {
+   "h1": "Nefertari boat trip Hurghada",
+   "title": "Nefertari boat trip Hurghada: snorkelling, glass bottom and a three-course menu",
+   "meta": "On the Nefertari, a floating replica of Nefertiti's tomb, out to the reef: underwater deck, guided snorkelling and a three-course menu. From 75 EUR per person.",
+   "intro": "The Nefertari is a boat that looks like the tomb of Queen Nefertiti from the outside and has a window below the waterline inside. You go from the marina to the Al Fanos snorkelling site, watch the reef from the underwater deck and get into the water with a guide. A three-course menu with seafood or chicken is served on board. There are two departures a day, in the morning and in the evening.",
+   "dauer": "4 to 5 hours",
+   "abholung": "Hotel pickup and return transfer included",
+   "enthalten": [
+    "Hotel pickup and return transfer",
+    "Cruise through the marina to the Al Fanos snorkelling site",
+    "Access to the underwater viewing deck",
+    "Guided snorkelling stop",
+    "Three-course menu with seafood or chicken",
+    "Photo stop in Egyptian costume"
+   ],
+   "nicht": [
+    "Snorkelling equipment rental on site",
+    "Tips and personal expenses"
+   ],
+   "ablauf": [
+    "Pickup at your hotel and transfer to the marina",
+    "Cruise to the Al Fanos snorkelling site",
+    "Watch the reef from the underwater deck",
+    "Snorkelling with a guide",
+    "Meal on board, photo stop in costume",
+    "Back to the harbour and transfer to your hotel"
+   ],
+   "faq": [
+    [
+     "When does the boat leave?",
+     "Twice a day, in the morning and in the evening. We confirm the exact time at booking."
+    ],
+    [
+     "Is the boat suitable for wheelchair users?",
+     "Yes, the access is wheelchair-friendly."
+    ],
+    [
+     "Do I need my own snorkelling equipment?",
+     "No, you can rent it on site. If you have your own, bring it."
+    ]
+   ]
+  }
+ },
+ "quad-el-gouna": {
+  "de": {
+   "title": "Quad und MX Bike El Gouna: Wüstenstrecke mit Meerblick | Pyramiden Reisen EU",
+   "meta": "Quad oder Motocross in El Gouna: eigene Strecken für Anfänger und Profis, Schutzkleidung inklusive, Abholung ab Hurghada. Ab 120 EUR pro Person.",
+   "intro": "In El Gouna liegt eine eigene Offroad-Strecke, auf der Sie Quad oder Motocross fahren können. Das Gelände war vor Jahrmillionen Meeresboden, heute fahren Sie durch einen Canyon und finden dort Muscheln und Korallenreste. Der Club hat mehrere Runden, von der einfachen Anfängerstrecke bis zur Bergstrecke mit Meerblick. Sie entscheiden am Tag selbst, nachdem Sie die Strecken gesehen haben.",
+   "dauer": "1 bis 2 Stunden",
+   "abholung": "Hotelabholung und Rücktransfer ab Hurghada inklusive",
+   "enthalten": [
+    "Abholung und Rücktransfer ab Hurghada",
+    "Einweisung in Fahrzeug und Sicherheit",
+    "Quad oder MX-Bike",
+    "Handschuhe, Helm und Overall",
+    "Fahrt nach Können: Dünen, Canyon oder Bergstrecke"
+   ],
+   "nicht": [
+    "Persönliche Ausgaben"
+   ],
+   "ablauf": [
+    "Abholung am Hotel",
+    "Transfer zum Bike-Club in El Gouna",
+    "Einweisung und Ausgabe der Schutzkleidung",
+    "Fahrt auf der gewählten Strecke",
+    "Rücktransfer zum Hotel"
+   ],
+   "faq": [
+    [
+     "Brauche ich Vorkenntnisse?",
+     "Nein. Die Fahrzeuge sind leicht zu bedienen, es gibt eine Einweisung und eine einfache Runde zum Anfangen."
+    ],
+    [
+     "Kann ich zwischen Quad und Motocross wählen?",
+     "Ja, beides ist an derselben Station möglich. Sagen Sie uns bei der Buchung, was Sie fahren wollen."
+    ]
+   ]
+  },
+  "en": {
+   "h1": "Quad and MX bike El Gouna",
+   "title": "Quad and MX bike El Gouna: desert track with sea view",
+   "meta": "Quad or motocross in El Gouna: dedicated tracks for beginners and experienced riders, protective clothing included, pickup from Hurghada. From 120 EUR per person.",
+   "intro": "In El Gouna there is a dedicated off-road track where you can ride a quad or a motocross bike. The ground was seabed millions of years ago; today you ride through a canyon and find shells and coral remains there. The club has several circuits, from the easy beginners' track to the mountain track with a sea view. You decide on the day itself, once you have seen the tracks.",
+   "dauer": "1 to 2 hours",
+   "abholung": "Hotel pickup and return transfer from Hurghada included",
+   "enthalten": [
+    "Pickup and return transfer from Hurghada",
+    "Briefing on the vehicle and on safety",
+    "Quad or MX bike",
+    "Gloves, helmet and overall",
+    "Ride to your level: dunes, canyon or mountain track"
+   ],
+   "nicht": [
+    "Personal expenses"
+   ],
+   "ablauf": [
+    "Pickup at your hotel",
+    "Transfer to the bike club in El Gouna",
+    "Briefing and handing out the protective clothing",
+    "Ride on the track you chose",
+    "Return transfer to your hotel"
+   ],
+   "faq": [
+    [
+     "Do I need previous experience?",
+     "No. The vehicles are easy to handle, there is a briefing and an easy loop to start with."
+    ],
+    [
+     "Can I choose between quad and motocross?",
+     "Yes, both are possible at the same station. Tell us at booking what you want to ride."
+    ]
+   ]
+  }
+ },
+ "kamelritt-hurghada": {
+  "de": {
+   "title": "Kamelritt Hurghada: eine Stunde Wüste und Strand | Pyramiden Reisen EU",
+   "meta": "Eine Stunde auf dem Kamel durch die Wüste und am Strand von Hurghada, mit Abholung am Hotel. Ab 24 EUR pro Person, auch für Familien mit Kindern.",
+   "intro": "Eine Stunde auf einem Kamel, erst durch die Wüste, dann am Strand entlang. Die Tiere sind ruhig und an Gäste gewöhnt, Vorkenntnisse braucht niemand. Der Guide macht auf Wunsch Fotos mit Ihrem Handy. Mit Abholung und Rückfahrt sind es rund zwei Stunden.",
+   "dauer": "1 Stunde Ritt, mit Transfer etwa 2 Stunden",
+   "abholung": "Hotelabholung und Rücktransfer in Hurghada inklusive",
+   "enthalten": [
+    "Hotelabholung und Rücktransfer",
+    "Kamelritt durch Wüste und am Strand",
+    "Guide",
+    "Fotos mit Ihrem eigenen Handy",
+    "Flasche Wasser",
+    "Helme für Kinder"
+   ],
+   "nicht": [
+    "Persönliche Ausgaben"
+   ],
+   "ablauf": [
+    "Abholung am Hotel, etwa 30 Minuten Fahrt zur Station",
+    "Begrüßung und Aufsitzen",
+    "Eine Stunde Ritt durch die Wüste und am Strand",
+    "Rückfahrt zum Hotel"
+   ],
+   "faq": [
+    [
+     "Ist der Ritt für Kinder geeignet?",
+     "Ja, Familien sind die häufigste Gruppe. Kinderhelme sind vor Ort."
+    ],
+    [
+     "Gibt es eine Gewichtsgrenze?",
+     "Ja, bis 136 kg."
+    ]
+   ]
+  },
+  "en": {
+   "h1": "Camel ride Hurghada",
+   "title": "Camel ride Hurghada: an hour of desert and beach",
+   "meta": "An hour on a camel through the desert and along the beach in Hurghada, with hotel pickup. From 24 EUR per person, also for families with children.",
+   "intro": "An hour on a camel, first through the desert, then along the beach. The animals are calm and used to guests, and nobody needs previous experience. The guide takes photos with your phone if you like. With the pickup and the drive back it is about two hours.",
+   "dauer": "1 hour ride, about 2 hours with transfer",
+   "abholung": "Hotel pickup and return transfer in Hurghada included",
+   "enthalten": [
+    "Hotel pickup and return transfer",
+    "Camel ride through the desert and along the beach",
+    "Guide",
+    "Photos with your own phone",
+    "A bottle of water",
+    "Helmets for children"
+   ],
+   "nicht": [
+    "Personal expenses"
+   ],
+   "ablauf": [
+    "Pickup at your hotel, about 30 minutes' drive to the station",
+    "Welcome and getting on",
+    "An hour's ride through the desert and along the beach",
+    "Drive back to your hotel"
+   ],
+   "faq": [
+    [
+     "Is the ride suitable for children?",
+     "Yes, families are the most common group. Children's helmets are available on site."
+    ],
+    [
+     "Is there a weight limit?",
+     "Yes, up to 136 kg."
+    ]
+   ]
+  }
+ },
+ "beduine-fuer-einen-tag-hurghada": {
+  "de": {
+   "title": "Beduine für einen Tag: Handwerk, Henna und Sterne | Pyramiden Reisen EU",
+   "meta": "Einen Tag im Beduinenlager: Kaffee mit Datteln, Brotbacken, Handwerk, Henna, Beduinenkleidung und Sternbeobachtung mit Teleskopen. Ab 30 EUR pro Person.",
+   "intro": "Mit dem Geländewagen geht es in die Wüste zu einem Beduinenlager. Dort lernen Sie den Alltag der Familien kennen, die seit Generationen hier leben: Kaffee mit Datteln, Brotbacken, Handwerk der Frauen, Henna, und zum Sonnenuntergang die traditionelle Kleidung für Fotos. Am Ende steht die Sternbeobachtung mit Teleskopen und einem Führer, der den Nachthimmel erklärt.",
+   "enthalten": [
+    "Fahrt im Geländewagen",
+    "Besuch des Beduinenlagers",
+    "Arabischer Kaffee mit Datteln",
+    "Vorführung des Handwerks und Brotbacken",
+    "Beduinenkleidung für Fotos",
+    "Hennamalerei",
+    "Bio-Tee",
+    "Sternbeobachtung mit Teleskopen und Astronomie-Guide"
+   ],
+   "nicht": [
+    "Persönliche Ausgaben"
+   ],
+   "ablauf": [
+    "Abholung und Fahrt mit dem Geländewagen in die Wüste",
+    "Ankunft im Lager, Kaffee und Datteln",
+    "Handwerk, Brotbacken und Tee",
+    "Umkleiden und Henna, Fotos",
+    "Sonnenuntergang in der Wüste",
+    "Sternbeobachtung mit Teleskopen",
+    "Rückfahrt"
+   ],
+   "faq": [
+    [
+     "In welcher Sprache wird geführt?",
+     "Arabisch, Englisch und Deutsch."
+    ],
+    [
+     "Für wen ist die Tour nicht geeignet?",
+     "Menschen mit Herzproblemen sollten vorher mit ihrem Arzt sprechen."
+    ]
+   ]
+  },
+  "en": {
+   "h1": "Bedouin for a day",
+   "title": "Bedouin for a day: crafts, henna and stars",
+   "meta": "A day in the Bedouin camp: coffee with dates, bread baking, crafts, henna, Bedouin clothing and stargazing with telescopes. From 30 EUR per person.",
+   "intro": "A four-wheel drive takes you into the desert to a Bedouin camp. There you get to know the everyday life of the families who have lived here for generations: coffee with dates, bread baking, the women's crafts, henna, and traditional clothing for photos at sunset. The day ends with stargazing through telescopes and a guide who explains the night sky.",
+   "dauer": "5.5 hours",
+   "enthalten": [
+    "Drive in a four-wheel drive",
+    "Visit to the Bedouin camp",
+    "Arabic coffee with dates",
+    "Craft demonstration and bread baking",
+    "Bedouin clothing for photos",
+    "Henna painting",
+    "Organic tea",
+    "Stargazing with telescopes and an astronomy guide"
+   ],
+   "nicht": [
+    "Personal expenses"
+   ],
+   "ablauf": [
+    "Pickup and drive into the desert by four-wheel drive",
+    "Arrival at the camp, coffee and dates",
+    "Crafts, bread baking and tea",
+    "Changing into Bedouin clothing, henna, photos",
+    "Sunset in the desert",
+    "Stargazing through telescopes",
+    "Drive back"
+   ],
+   "faq": [
+    [
+     "What language is the tour in?",
+     "Arabic, English and German."
+    ],
+    [
+     "Who should not join this tour?",
+     "People with heart problems should speak to their doctor first."
+    ]
+   ]
+  }
+ },
+ "wassersport-twister-hurghada": {
+  "de": {
+   "title": "Wassersport Hurghada: Banane, Tubing, Twister und Schnellboot | Pyramiden Reisen EU",
+   "meta": "Bananenboot, Tubing, Twister oder Schnellboot mit Schnorchelstopp am Roten Meer. Einzelne Fahrten oder Kombination, Dauer 30 Minuten bis 3,5 Stunden.",
+   "h1": "Wassersport Hurghada: Banane, Tubing, Twister",
+   "intro": "Kurze Fahrten für den Adrenalinrest des Tages: zehn Minuten Bananenboot, zehn Minuten Tubing, zehn Minuten Twister, oder alles zusammen. Wer mehr will, nimmt die einstündige Schnellbootfahrt mit Schnorchelstopp dazu. Sie buchen die einzelne Fahrt oder die Kombination, die zu Ihrer Zeit passt.",
+   "dauer": "30 Minuten bis 3,5 Stunden, je nach Option",
+   "enthalten": [
+    "Bananenboot, 10 Minuten",
+    "Tubing, 10 Minuten",
+    "Twister Aqua, 10 Minuten, je nach gewählter Option",
+    "Rettungswesten",
+    "Kapitän und Crew",
+    "Musikanlage an Bord"
+   ],
+   "nicht": [
+    "Schnellbootfahrt mit Schnorchelstopp, nur als Option",
+    "Privattransfer, nur als Extra",
+    "Handtuch und Sonnenschutz"
+   ],
+   "ablauf": [
+    "Treffpunkt am Strand des Sea Star Beau Rivage Hotel",
+    "Einweisung und Rettungswesten",
+    "Fahrten nach gewählter Option",
+    "Bei der großen Option Schnorchelstopp vom Schnellboot"
+   ],
+   "faq": [
+    [
+     "Kann ich mehrere Fahrten kombinieren?",
+     "Ja. Es gibt die Kombination aus Banane, Tubing und Twister und die große Variante mit Schnellboot und Schnorchelstopp."
+    ],
+    [
+     "Was kostet der Spaß?",
+     "Der Preis hängt von der gewählten Option ab. Wir nennen ihn Ihnen auf Anfrage, bevor Sie buchen."
+    ]
+   ]
+  },
+  "en": {
+   "h1": "Water sports Hurghada: banana boat, tubing, twister",
+   "title": "Water sports Hurghada: banana boat, tubing, twister and speedboat",
+   "meta": "Banana boat, tubing, twister or a speedboat with a snorkelling stop on the Red Sea. Single rides or a combination, 30 minutes to 3.5 hours.",
+   "intro": "Short rides for the rest of the day's adrenaline: ten minutes on the banana boat, ten minutes of tubing, ten minutes on the twister, or all of it together. If you want more, add the one-hour speedboat ride with a snorkelling stop. You book the single ride or the combination that fits your time.",
+   "dauer": "30 minutes to 3.5 hours, depending on the option",
+   "preis_text": "Price on request",
+   "enthalten": [
+    "Banana boat, 10 minutes",
+    "Tubing, 10 minutes",
+    "Twister Aqua, 10 minutes, depending on the option chosen",
+    "Life jackets",
+    "Skipper and crew",
+    "Music system on board"
+   ],
+   "nicht": [
+    "Speedboat ride with snorkelling stop, only as an option",
+    "Private transfer, only as an extra",
+    "Towel and sun cream"
+   ],
+   "ablauf": [
+    "Meeting point on the beach of the Sea Star Beau Rivage Hotel",
+    "Briefing and life jackets",
+    "Rides according to the option chosen",
+    "On the big option, a snorkelling stop from the speedboat"
+   ],
+   "faq": [
+    [
+     "Can I combine several rides?",
+     "Yes. There is the combination of banana boat, tubing and twister, and the big version with speedboat and snorkelling stop."
+    ],
+    [
+     "What does it cost?",
+     "The price depends on the option you choose. We tell you on request before you book."
+    ]
+   ]
+  }
+ }
+}
