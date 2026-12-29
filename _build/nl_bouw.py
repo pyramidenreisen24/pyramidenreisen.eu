@@ -37,7 +37,11 @@ def build(cfg_path):
         idx += 1
     if tr is not None and idx != len(tr):
         print(f"  !! segmente DE {idx} vs lijst {len(tr)}")
-    if missing: print("  !! ontbrekend:", missing[:8])
+    if missing:
+        # Eine fehlende Uebersetzung ist kein Warnhinweis: der deutsche Text
+        # landet sonst Wort fuer Wort in der niederlaendischen Seite.
+        raise SystemExit("NIEDERLAENDISCHE FASSUNG FEHLT (%d):\n  " % len(missing)
+                         + "\n  ".join(str(m) for m in missing[:20]))
     main = re.search(r'<main[^>]*>', de).group(0) + "".join(out) + "</main>"
     pre = donor[:donor.find('<main')]; suf = donor[donor.find('</main>')+len('</main>'):]
     title, desc, url, img = cfg['title'], cfg['desc'], cfg['url'], cfg['img']

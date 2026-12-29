@@ -107,6 +107,22 @@ def split_main(main):
     return out
 
 
+
+# Deutsch-Erkennung fuer Texte, die in eine fremdsprachige Seite wandern.
+# Nur Woerter, die es in den Zielsprachen nicht gibt; "Hotel", "Transfer",
+# "Ticket" und "inklusive" fehlen absichtlich, die sind auch niederlaendisch,
+# schwedisch oder englisch.
+DEUTSCH = re.compile(
+    r"(?<![\wÄÖÜäöüß])("
+    r"und|für|nicht|oder|auch|wird|werden|sind|Sie|Ihre|Ihnen|Abholung|Abholzeit|"
+    r"Abfahrt|Dauer|Preis|Preise|Kinder|Erwachsene|zum|zur|vom|beim|über|ohne|"
+    r"können|müssen|sowie|zwischen|während|ganzjährig|täglich|morgens|abends|"
+    r"Buchung|Anfrage|persönlich|Rückfahrt|Hinweise|Wichtig|Stunde|Stunden|Wüste|"
+    r"Fahrt|Bootsfahrt|Abenteuer|Inseln|Hafen|Tage|Dünen|Schnorchelstopp|"
+    r"Schnorchelgänge|Buchten|Mittagessen|Frühstück|Abendessen|Übungen|Theorie"
+    r")(?![\wÄÖÜäöüß])")
+
+
 def translate_main(main, spec):
     nodes = split_main(main)
     tmap = spec["text"]
@@ -404,6 +420,9 @@ def build_head(de_html, donor_html, spec):
     for k, t in split_main(re.search(r"<main[^>]*>(.*)</main>", de_html, re.S).group(1)):
         if k == "text":
             de_strings.add(t.strip())
+    # Jede Zeichenkette im JSON-LD, die deutsch ist, ist ein Fehler - unabhaengig
+    # von der Laenge. Kurze Funde wie "Rueckfahrt zum Hotel" sind vorher durch die
+    # 40-Zeichen-Schwelle geschluepft und standen dann in 54 fremdsprachigen Seiten.
     leftovers = []
     for blk in out:
         try:
@@ -413,14 +432,16 @@ def build_head(de_html, donor_html, spec):
         vals = set()
         _collect_strings(data, vals)
         for v in vals:
-            if v in de_strings and len(v) > 40 and not v.startswith("http"):
+            if v.startswith("http") or ".html" in v:
+                continue
+            if DEUTSCH.search(v):
                 leftovers.append(v)
     if leftovers:
         uniq = []
         for m in leftovers:
             if m not in uniq:
                 uniq.append(m)
-        raise SystemExit("DEUTSCHE SAETZE IM JSON-LD (%d):\n  " % len(uniq) + "\n  ".join(uniq))
+        raise SystemExit("DEUTSCHE TEXTE IM JSON-LD (%d):\n  " % len(uniq) + "\n  ".join(uniq))
     return head
 
 
