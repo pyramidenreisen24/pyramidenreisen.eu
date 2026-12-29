@@ -80,7 +80,7 @@ def build(cfg_path):
     trip = {"@context": "https://schema.org", "@type": "TouristTrip", "name": cfg['trip_name'],
             "description": cfg['trip_desc'], "url": url, "inLanguage": cfg.get("lang", "nl"),
             "touristType": cfg['trip_type'],
-            "provider": {"@type": "Organization", "name": "Pyramiden Reisen EU", "url": "https://pyramidenreisen.eu/", "telephone": "+201281758065"},
+            "provider": {"@id": "https://pyramidenreisen.eu/#organization"},
             "offers": {"@type": "Offer", "price": cfg['price'], "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": url, "priceValidUntil": "2027-12-31"},
             "image": img}
     pre = pre.replace("</head>", f'<script type="application/ld+json">{json.dumps(trip, ensure_ascii=False)}</script>\n</head>')

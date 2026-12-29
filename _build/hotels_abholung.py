@@ -243,7 +243,7 @@ def page(h, lang):
       {"@type": "WebPage", "@id": canon + '#page', "url": canon, "name": title, "description": re.sub('<[^>]+>','',desc),
        "inLanguage": inlang,
        "isPartOf": {"@type": "WebSite", "name": "Pyramiden Reisen EU", "url": BASE + '/'},
-       "publisher": {"@type": "Organization", "name": "Pyramiden Reisen EU", "url": BASE + '/'}},
+       "publisher": {"@id": "https://pyramidenreisen.eu/#organization"}},
       {"@type": "FAQPage", "@id": canon + '#faq',
        "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]},
       {"@type": "BreadcrumbList", "@id": canon + '#breadcrumb',

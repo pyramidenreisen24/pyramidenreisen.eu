@@ -45,7 +45,7 @@ def build(pg):
     trip = {"@context": "https://schema.org", "@graph": [
         {"@type": "TouristTrip", "@id": url + "#trip", "name": pg['title'], "description": pg['desc'],
          "url": url, "inLanguage": "nl", "touristType": "Toeristen in Hurghada",
-         "provider": {"@type": "Organization", "name": "Pyramiden Reisen24", "url": "https://pyramidenreisen.eu/"},
+         "provider": {"@id": "https://pyramidenreisen.eu/#organization"},
          "offers": {"@type": "Offer", "price": str(price), "priceCurrency": "EUR",
                     "availability": "https://schema.org/InStock", "url": url}},
         {"@type": "BreadcrumbList", "itemListElement": [
