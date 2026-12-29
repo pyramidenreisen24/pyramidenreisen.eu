@@ -90,7 +90,7 @@ _fn = SKEL.find('<div class="card', _fi)
 FORM = SKEL[_fs:_fn]
 FORM = FORM.replace("Tyskspråkigt stöd", "Svensktalande stöd").replace("Tysktalande support", "Svensktalande support").replace("Tysktalande guidning", "Svensktalande guidning").replace("tyska", "svenska")
 
-LINKS = ('<link rel="stylesheet" href="/brand.css?v=20261227-trust5">\n'
+LINKS = ('<link rel="stylesheet" href="/brand.css?v=20261229-css1">\n'
  '<link rel="icon" href="/favicon.ico" sizes="any">\n'
  '<link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png">\n'
  '<link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">\n'
