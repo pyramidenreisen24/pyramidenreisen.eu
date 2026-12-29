@@ -106,7 +106,7 @@ body:not(:has(.tr-bar)):has(.whatsapp-button){padding-bottom:84px}
 
 /* Mit Buchungsleiste kein zweiter Knopf: der schwebende ist dann aus */
 body:has(.tr-bar) .whatsapp-button:not(.tr-bar-wa){display:none}
-.tr-tablewrap{overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch}
+table{display:block;overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch}
 @media(max-width:400px){body .tr-bar .tr-bar-b{white-space:normal}body .tour-list span{white-space:normal}}
 
 /* css9: Basis-Layout */
