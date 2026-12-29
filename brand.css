@@ -103,3 +103,6 @@ body:not(:has(.tr-bar)):has(.whatsapp-button){padding-bottom:84px}
 .tr-langbar-in a:hover{color:#0f5c86;text-decoration:underline}
 .tr-langbar-in a[aria-current]{color:#0f5c86;font-weight:700;background:#e8f3fa}
 @media(max-width:640px){.tr-langbar-in a{display:inline-flex;align-items:center;min-height:44px;padding:0 8px}}
+
+/* Mit Buchungsleiste kein zweiter Knopf: der schwebende ist dann aus */
+body:has(.tr-bar) .whatsapp-button:not(.tr-bar-wa){display:none}
