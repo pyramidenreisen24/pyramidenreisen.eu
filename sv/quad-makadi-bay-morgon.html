@@ -557,12 +557,15 @@ footer.links{
 
 <div class="card">
 <h2>Priser</h2>
-<ul>
-<li>Vuxen, per person: från 25 €</li>
-<li>Barn 0-5 år: gratis</li>
-<li>Barn 6-11 år: halva priset</li><li>Barn från 12 år: fullt pris</li>
-<li>Familj eller grupp: specialpris på förfrågan</li>
-</ul>
+<!-- preistabelle:v2 -->
+<table class="preis"><tr><th>Vad</th><th>Pris</th></tr>
+<tr><td>Vuxen, per person</td><td>från 25 €</td></tr>
+<tr><td>Barn 0-5 år</td><td>gratis</td></tr>
+<tr><td>Barn 6-11 år</td><td>halva priset</td></tr>
+<tr><td>Barn från 12 år</td><td>fullt pris</td></tr>
+<tr><td>Familj eller grupp</td><td>specialpris på förfrågan; beloppet beror på gruppens storlek</td></tr>
+<tr><td>Eget fordon för gruppen</td><td>på förfrågan, vi bekräftar före bokningen</td></tr>
+</table>
 <p>Priset är slutgiltigt: hotelltransfer, genomgång och säkerhetsutrustning ingår, du betalar kontant vid upphämtningen. Ingen förskottsbetalning.</p>
 </div>
 <div class="card">
@@ -649,6 +652,9 @@ document.addEventListener('click',function(e){var a=e.target.closest('.yt-facade
 
 
 
+.booking-request .preis-live{margin:2px 0 0;font-weight:600;font-size:14px;color:#0b3a5a}
+.preis{border-collapse:collapse;max-width:560px;width:100%}
+.preis th,.preis td{border-bottom:1px solid #e3ecf5;padding:8px 6px;text-align:left;font-size:.97rem;color:#12324f}
 </style>
 </body>
 </html>
