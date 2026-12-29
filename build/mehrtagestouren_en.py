@@ -84,7 +84,7 @@ def eur(n):
     return f"{n:,.0f}".replace(",", ".")
 
 def wa(txt):
-    return "https://wa.me/201026134719?text=" + quote(f'Hello, I am interested in "{txt}".', safe="")
+    return "https://wa.me/201281758065?text=" + quote(f'Hello, I am interested in "{txt}".', safe="")
 
 def render(rid):
     r = next(x for x in ROUTES if x["id"] == rid)
