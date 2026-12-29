@@ -78,3 +78,12 @@ Uebersetzungsspeicher: `nl-common.json` neu angelegt, `pl-common.json` und
   (deutsch). Betrifft alle Seiten, nicht nur die neuen.
 - Der Boots-Hub fehlte in `sprachgruppen.json` fuer nl/pl/hu; ersatzweise in
   `_build/sprach-links.json` eingetragen. Besser dort korrigieren.
+
+## Preise: der Generator nimmt immer den deutschen Preis
+
+`sprach_seiten.py` setzt den Preis aus der deutschen Seite (Offer-Knoten, Rueckfall
+Preisleiste) und bricht ab, wenn die Spec etwas anderes angibt. Fuer Rumaenisch gilt
+aber 5 % weniger. Deshalb: Seite bauen, danach den Preis nachziehen - `data-preis`,
+`"price"` im TouristTrip, Preisleiste, Titel und Beschreibung. Die Uebersetzungen
+muessen den rumaenischen Preis von Anfang an nennen. Beispiel: Bianca Island 75 €
+deutsch, 71 € rumaenisch (Dez 29).
