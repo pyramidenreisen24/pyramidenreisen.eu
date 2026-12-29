@@ -77,3 +77,11 @@ img.btn-wa-ico{width:1.05em !important;height:1.05em !important;aspect-ratio:aut
 .breadcrumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0}
 .breadcrumbs li{list-style:none}
 .breadcrumbs li:not(:last-child)::after{content:" › ";color:#9db4c2}
+
+/* Feste Buchungsleiste und schwebender WhatsApp-Knopf: einzige Quelle */
+@media(max-width:640px){
+.tr-bar{flex-wrap:nowrap}
+.tr-bar .whatsapp-button{position:static!important;right:auto!important;bottom:auto!important;width:44px;height:44px;flex:0 0 auto;box-shadow:none}
+.tr-bar .whatsapp-button svg{width:24px;height:24px}
+body:not(:has(.tr-bar)):has(.whatsapp-button){padding-bottom:84px}
+}
