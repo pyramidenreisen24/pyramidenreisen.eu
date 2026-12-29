@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Prueft alle Sprachseiten aus _build/sprach/ auf Vollstaendigkeit.
 
-Aufruf:  python3 build/sprach_pruefen.py
+Aufruf:  python3 _build/sprach_pruefen.py
 
 Je Seite: existiert die Datei, steht sie in der Hub-Tabelle ihrer Sprache,
 steht sie in der Sitemap ihrer Sprache, wie viele hreflang-Fassungen hat sie,
@@ -20,8 +20,13 @@ MIN_HREFLANG = 5
 
 def main():
     problems = []
+    specs = sorted(glob.glob(os.path.join(ROOT, "_build/sprach/*.json")))
+    if not specs:
+        print("FEHLER: keine Spezifikation unter _build/sprach/ gefunden. "
+              "Eine Pruefung ohne gepruefte Datei ist ein Fehlschlag, kein Ergebnis.")
+        return 2
     print("%-42s %-4s %-8s %-4s %s" % ("Seite", "Hub", "Sitemap", "hl", "Generator"))
-    for path in sorted(glob.glob(os.path.join(ROOT, "__build/sprach/*.json"))):
+    for path in specs:
         spec = json.load(open(path, encoding="utf-8"))
         out, lang = spec["out"], spec["lang"]
         full = os.path.join(ROOT, out)
@@ -40,7 +45,7 @@ def main():
         gen = "ok" if "Pruefungen: in Ordnung" in run.stdout else "FEHLER"
         css = (re.search(r'brand\.css\?v=([^"&]*)', page) or [None, "-"])[1]
         con = (re.search(r'consent\.js\?v=([^"&]*)', page) or [None, "-"])[1]
-        wa = 'whatsapp-button' in page
+        wa = re.search(r'class="whatsapp-button', page) is not None
         print("%-40s hub=%-4s sm=%-4s hl=%-2d css=%-8s consent=%-11s wa=%-3s %s"
               % (out, "ja" if in_hub else "NEIN", "ja" if in_sm else "NEIN", hl,
                  css, con, "ja" if wa else "NEIN", gen))
@@ -60,7 +65,7 @@ def main():
         for p in problems:
             print("  -", p)
         return 1
-    print("Alles vollstaendig.")
+    print("geprueft: %d Seiten, davon in Ordnung: %d" % (len(specs), len(specs)))
     return 0
 
 
