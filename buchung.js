@@ -28,7 +28,9 @@ boat: function (p) { return 'Preis: ab ' + p + ' pro Boot, unabhängig von der P
       kid: function (p) { return ', Kinder ' + p + ' pro Kind'; }, kidAsk: ', Kinder auf Anfrage',
       hello: 'Hallo, ich möchte diese Tour anfragen: ', date: 'Datum', adults: 'Erwachsene', children: 'Kinder', hotel: 'Hotel',
       abholort: 'Abholort', kinderalter: 'Alter der Kinder', nachricht: 'Nachricht',
-      kidAlter: function (zahlt, frei, p) { var t = []; if (zahlt) t.push(zahlt + (zahlt === 1 ? ' Kind' : ' Kinder') + ' ab 5 Jahren zum halben Preis (' + p + ')'); if (frei) t.push(frei + (frei === 1 ? ' Kind' : ' Kinder') + ' bis 4 Jahre frei'); return ', ' + t.join(', '); },
+      kidAlter: function (frei, halb, voll, p) { var t = []; if (frei) t.push(frei + (frei === 1 ? ' Kind' : ' Kinder') + ' 0–5 frei'); if (halb) t.push(halb + (halb === 1 ? ' Kind' : ' Kinder') + ' 6–11 zum halben Preis (' + p + ')'); if (voll) t.push(voll + (voll === 1 ? ' Kind' : ' Kinder') + ' ab 12 voll'); return ', ' + t.join(', '); },
+            kidFehlt: ', Kinder noch nicht eingerechnet – bitte Alter angeben',
+stufe: 'Kinder: 0–5 Jahre frei, 6–11 Jahre halber Preis, ab 12 Jahren voller Preis.',
       name: 'Name', phone: 'Telefon oder WhatsApp', mail: 'E-Mail', send: 'Anfrage senden', oder: 'oder',
       groupYes: 'Gruppe ab 6 Personen: ja', confirm: 'Bitte bestätigen Sie mir Abholzeit, Preis und eventuelle Rabatte für mein Datum.',
       chat: 'Preis und eventuelle Rabatte für Ihr Datum bestätigen wir im Chat – je nach Tag und Verfügbarkeit.',
@@ -49,7 +51,10 @@ boat: function (p) { return 'Preis: ab ' + p + ' pro Boot, unabhängig von der P
 boat: function (p) { return 'Price: from ' + p + ' per boat, whatever the number of guests.'; },
       grp: function (p) { return 'Price: from ' + p + ' per group, whatever the number of guests.'; },
       est: function (sum, e, k, kt) { return 'Estimated price: ' + sum + ' for ' + e + (e === 1 ? ' adult' : ' adults') + (k > 0 ? ' and ' + k + (k === 1 ? ' child' : ' children') : '') + kt + '. You pay on site after the trip, nothing is charged now.'; },
-      kid: function (p) { return ', children ' + p + ' each'; }, kidAsk: ', children on request',
+            kidAlter: function (frei, halb, voll, p) { var t = []; if (frei) t.push(frei + (frei === 1 ? ' child' : ' children') + ' 0–5 free'); if (halb) t.push(halb + (halb === 1 ? ' child' : ' children') + ' 6–11 half price (' + p + ')'); if (voll) t.push(voll + (voll === 1 ? ' child' : ' children') + ' from 12 full'); return ', ' + t.join(', '); },
+            kidFehlt: ', children not included yet – please give their ages',
+stufe: 'Children: 0–5 free, 6–11 half price, from 12 full price.',
+kid: function (p) { return ', children ' + p + ' each'; }, kidAsk: ', children on request',
       hello: 'Hello, I would like to request this tour: ', date: 'Date', adults: 'Adults', children: 'Children', abholort: 'Pickup', hotel: 'Hotel',
       name: 'Name', phone: 'Phone or WhatsApp', mail: 'Email', send: 'Send request', oder: 'or',
       groupYes: 'Group of 6 or more: yes', confirm: 'Please confirm the pickup time, the price and any discount for my date.',
@@ -71,7 +76,10 @@ boat: function (p) { return 'Price: from ' + p + ' per boat, whatever the number
 boat: function (p) { return 'Preț: de la ' + p + ' pe barcă, indiferent de numărul de persoane.'; },
       grp: function (p) { return 'Preț: de la ' + p + ' pe grup, indiferent de numărul de persoane.'; },
       est: function (sum, e, k, kt) { return 'Preț estimativ: ' + sum + ' pentru ' + e + (e === 1 ? ' adult' : ' adulți') + (k > 0 ? ' și ' + k + (k === 1 ? ' copil' : ' copii') : '') + kt + '. Plata se face la fața locului, acum nu se percepe nimic.'; },
-      kid: function (p) { return ', copii ' + p + ' de copil'; }, kidAsk: ', copii la cerere',
+            kidAlter: function (frei, halb, voll, p) { var t = []; if (frei) t.push(frei + (frei === 1 ? ' copil' : ' copii') + ' 0–5 gratuit'); if (halb) t.push(halb + (halb === 1 ? ' copil' : ' copii') + ' 6–11 jumătate de preț (' + p + ')'); if (voll) t.push(voll + (voll === 1 ? ' copil' : ' copii') + ' de la 12 preț întreg'); return ', ' + t.join(', '); },
+            kidFehlt: ', copiii nu sunt încă incluși – vă rugăm să indicați vârsta',
+stufe: 'Copii: 0–5 ani gratuit, 6–11 ani jumătate de preț, de la 12 ani preț întreg.',
+kid: function (p) { return ', copii ' + p + ' de copil'; }, kidAsk: ', copii la cerere',
       hello: 'Bună ziua, aș dori să solicit această excursie: ', date: 'Data', adults: 'Adulți', children: 'Copii', abholort: 'Loc de preluare', hotel: 'Hotel',
       name: 'Nume', phone: 'Telefon sau WhatsApp', mail: 'E-mail', send: 'Trimiteți cererea', oder: 'sau',
       groupYes: 'Grup de la 6 persoane: da', confirm: 'Vă rog să-mi confirmați ora de preluare, prețul și eventualele reduceri pentru data mea.',
@@ -93,7 +101,10 @@ boat: function (p) { return 'Preț: de la ' + p + ' pe barcă, indiferent de num
 boat: function (p) { return 'Prix : à partir de ' + p + ' par bateau, quel que soit le nombre de personnes.'; },
       grp: function (p) { return 'Prix : à partir de ' + p + ' par groupe, quel que soit le nombre de personnes.'; },
       est: function (sum, e, k, kt) { return 'Prix estimé : ' + sum + ' pour ' + e + (e === 1 ? ' adulte' : ' adultes') + (k > 0 ? ' et ' + k + (k === 1 ? ' enfant' : ' enfants') : '') + kt + '. Le paiement se fait sur place, rien n\u2019est débité maintenant.'; },
-      kid: function (p) { return ', enfants ' + p + ' par enfant'; }, kidAsk: ', enfants sur demande',
+            kidAlter: function (frei, halb, voll, p) { var t = []; if (frei) t.push(frei + (frei === 1 ? ' enfant' : ' enfants') + ' 0–5 gratuit'); if (halb) t.push(halb + (halb === 1 ? ' enfant' : ' enfants') + ' 6–11 demi-tarif (' + p + ')'); if (voll) t.push(voll + (voll === 1 ? ' enfant' : ' enfants') + ' à partir de 12 plein tarif'); return ', ' + t.join(', '); },
+            kidFehlt: ', enfants pas encore inclus – merci d’indiquer leur âge',
+stufe: 'Enfants : 0–5 ans gratuit, 6–11 ans demi-tarif, à partir de 12 ans plein tarif.',
+kid: function (p) { return ', enfants ' + p + ' par enfant'; }, kidAsk: ', enfants sur demande',
       hello: 'Bonjour, je souhaite demander cette excursion : ', date: 'Date', adults: 'Adultes', children: 'Enfants', abholort: 'Prise en charge', hotel: 'Hôtel',
       name: 'Nom', phone: 'Téléphone ou WhatsApp', mail: 'E-mail', send: 'Envoyer la demande', oder: 'ou',
       groupYes: 'Groupe de 6 personnes ou plus : oui', confirm: 'Merci de me confirmer l\u2019heure de prise en charge, le prix et les réductions éventuelles pour ma date.',
@@ -115,7 +126,10 @@ boat: function (p) { return 'Prix : à partir de ' + p + ' par bateau, quel que 
 boat: function (p) { return 'Ár: ' + p + '-tól hajónként, a létszámtól függetlenül.'; },
       grp: function (p) { return 'Ár: ' + p + '-tól csoportonként, a létszámtól függetlenül.'; },
       est: function (sum, e, k, kt) { return 'Becsült ár: ' + sum + ' összesen ' + e + ' felnőtt' + (k > 0 ? ' és ' + k + ' gyerek' : '') + kt + '. Fizetés a helyszínen, most nem terhelünk semmit.'; },
-      kid: function (p) { return ', gyerek ' + p + ' gyerekenként'; }, kidAsk: ', gyerekek kérésre',
+            kidAlter: function (frei, halb, voll, p) { var t = []; if (frei) t.push(frei + ' gyerek 0–5 ingyenes'); if (halb) t.push(halb + ' gyerek 6–11 fél ár (' + p + ')'); if (voll) t.push(voll + ' gyerek 12 évtől teljes ár'); return ', ' + t.join(', '); },
+            kidFehlt: ', a gyerekek még nincsenek beszámítva – kérjük, adja meg az életkorukat',
+stufe: 'Gyerekek: 0–5 év ingyenes, 6–11 év fél ár, 12 évtől teljes ár.',
+kid: function (p) { return ', gyerek ' + p + ' gyerekenként'; }, kidAsk: ', gyerekek kérésre',
       hello: 'Jó napot, szeretném megkérdezni ezt a túrát: ', date: 'Dátum', adults: 'Felnőttek', children: 'Gyerekek', abholort: 'Felvételi hely', hotel: 'Szálloda',
       name: 'Név', phone: 'Telefon vagy WhatsApp', mail: 'E-mail', send: 'Kérés elküldése', oder: 'vagy',
       groupYes: '6 fős vagy nagyobb csoport: igen', confirm: 'Kérem, erősítse meg a felvétel idejét, az árat és az esetleges kedvezményt a dátumomra.',
@@ -137,7 +151,10 @@ boat: function (p) { return 'Ár: ' + p + '-tól hajónként, a létszámtól f�
 boat: function (p) { return 'Pris: från ' + p + ' per båt, oavsett antal personer.'; },
       grp: function (p) { return 'Pris: från ' + p + ' per grupp, oavsett antal personer.'; },
       est: function (sum, e, k, kt) { return 'Beräknat pris: ' + sum + ' för ' + e + ' vuxna' + (k > 0 ? ' och ' + k + ' barn' : '') + kt + '. Betalning på plats, inget debiteras nu.'; },
-      kid: function (p) { return ', barn ' + p + ' per barn'; }, kidAsk: ', barn på förfrågan',
+            kidAlter: function (frei, halb, voll, p) { var t = []; if (frei) t.push(frei + ' barn 0–5 gratis'); if (halb) t.push(halb + ' barn 6–11 halva priset (' + p + ')'); if (voll) t.push(voll + ' barn från 12 fullt pris'); return ', ' + t.join(', '); },
+            kidFehlt: ', barnen är inte inräknade än – ange deras ålder',
+stufe: 'Barn: 0–5 år gratis, 6–11 år halva priset, från 12 år fullt pris.',
+kid: function (p) { return ', barn ' + p + ' per barn'; }, kidAsk: ', barn på förfrågan',
       hello: 'Hej, jag vill fråga om den här turen: ', date: 'Datum', adults: 'Vuxna', children: 'Barn', abholort: 'Upphämtning', hotel: 'Hotell',
       name: 'Namn', phone: 'Telefon eller WhatsApp', mail: 'E-post', send: 'Skicka förfrågan', oder: 'eller',
       groupYes: 'Grupp från 6 personer: ja', confirm: 'Bekräfta gärna upphämtningstid, pris och eventuell rabatt för mitt datum.',
@@ -159,7 +176,10 @@ boat: function (p) { return 'Pris: från ' + p + ' per båt, oavsett antal perso
 boat: function (p) { return 'Prijs: vanaf ' + p + ' per boot, ongeacht het aantal personen.'; },
       grp: function (p) { return 'Prijs: vanaf ' + p + ' per groep, ongeacht het aantal personen.'; },
       est: function (sum, e, k, kt) { return 'Verwachte prijs: ' + sum + ' voor ' + e + ' volwassenen' + (k > 0 ? ' en ' + k + ' kinderen' : '') + kt + '. Betalen ter plaatse, nu wordt niets afgeschreven.'; },
-      kid: function (p) { return ', kinderen ' + p + ' per kind'; }, kidAsk: ', kinderen op aanvraag',
+            kidAlter: function (frei, halb, voll, p) { var t = []; if (frei) t.push(frei + (frei === 1 ? ' kind' : ' kinderen') + ' 0–5 gratis'); if (halb) t.push(halb + (halb === 1 ? ' kind' : ' kinderen') + ' 6–11 halve prijs (' + p + ')'); if (voll) t.push(voll + (voll === 1 ? ' kind' : ' kinderen') + ' vanaf 12 volle prijs'); return ', ' + t.join(', '); },
+            kidFehlt: ', kinderen nog niet meegerekend – geef hun leeftijd op',
+stufe: 'Kinderen: 0–5 jaar gratis, 6–11 jaar halve prijs, vanaf 12 jaar volle prijs.',
+kid: function (p) { return ', kinderen ' + p + ' per kind'; }, kidAsk: ', kinderen op aanvraag',
       hello: 'Hallo, ik wil deze tour aanvragen: ', date: 'Datum', adults: 'Volwassenen', children: 'Kinderen', abholort: 'Ophaalplaats', hotel: 'Hotel',
       name: 'Naam', phone: 'Telefoon of WhatsApp', mail: 'E-mail', send: 'Aanvraag versturen', oder: 'of',
       groupYes: 'Groep vanaf 6 personen: ja', confirm: 'Bevestig graag de ophaaltijd, de prijs en eventuele korting voor mijn datum.',
@@ -181,7 +201,10 @@ boat: function (p) { return 'Prijs: vanaf ' + p + ' per boot, ongeacht het aanta
 boat: function (p) { return 'Cena: od ' + p + ' za łódź, niezależnie od liczby osób.'; },
       grp: function (p) { return 'Cena: od ' + p + ' za grupę, niezależnie od liczby osób.'; },
       est: function (sum, e, k, kt) { return 'Szacowana cena: ' + sum + ' za ' + e + ' dorosłych' + (k > 0 ? ' i ' + k + ' dzieci' : '') + kt + '. Płatność na miejscu, teraz nic nie pobieramy.'; },
-      kid: function (p) { return ', dzieci ' + p + ' za dziecko'; }, kidAsk: ', dzieci na zapytanie',
+            kidAlter: function (frei, halb, voll, p) { var t = []; if (frei) t.push(frei + (frei === 1 ? ' dziecko' : ' dzieci') + ' 0–5 bezpłatnie'); if (halb) t.push(halb + (halb === 1 ? ' dziecko' : ' dzieci') + ' 6–11 pół ceny (' + p + ')'); if (voll) t.push(voll + (voll === 1 ? ' dziecko' : ' dzieci') + ' od 12 pełna cena'); return ', ' + t.join(', '); },
+            kidFehlt: ', dzieci jeszcze nie wliczone – proszę podać wiek',
+stufe: 'Dzieci: 0–5 lat bezpłatnie, 6–11 lat pół ceny, od 12 lat pełna cena.',
+kid: function (p) { return ', dzieci ' + p + ' za dziecko'; }, kidAsk: ', dzieci na zapytanie',
       hello: 'Dzień dobry, chcę zapytać o tę wycieczkę: ', date: 'Data', adults: 'Dorośli', children: 'Dzieci', abholort: 'Miejsce odbioru', hotel: 'Hotel',
       name: 'Imię i nazwisko', phone: 'Telefon lub WhatsApp', mail: 'E-mail', send: 'Wyślij zapytanie', oder: 'lub',
       groupYes: 'Grupa od 6 osób: tak', confirm: 'Proszę o potwierdzenie godziny odbioru, ceny i ewentualnych rabatów na moją datę.',
@@ -410,23 +433,34 @@ boat: function (p) { return 'Cena: od ' + p + ' za łódź, niezależnie od licz
         txt = form.fahrzeuge ? L.fzgEst(euro(fz * preis), fz) : L.fzgFlat(euro(preis));
       }
       else {
-        var summe = e * preis, kinderText = '';
+        var summe = e * preis, kinderText = '', kOhneAlter = false;
         if (k > 0) {
           var halb = isFinite(kindPreis) ? kindPreis : preis / 2;
           var alter = ((form.kinderalter && form.kinderalter.value) || '').match(/\d{1,2}/g) || [];
           if (L.kidAlter && alter.length === k) {
-            var zahlt = 0, ai;
-            for (ai = 0; ai < alter.length; ai++) { if (parseInt(alter[ai], 10) >= 5) { zahlt++; } }
-            summe += zahlt * halb;
-            kinderText = L.kidAlter(zahlt, k - zahlt, euro(halb));
-          } else if (isFinite(kindPreis)) { summe += k * kindPreis; kinderText = L.kid(euro(kindPreis)); }
-          else { kinderText = L.kidAsk; }
+            var frei = 0, halbZ = 0, voll = 0, ai, aj;
+            for (ai = 0; ai < alter.length; ai++) {
+              aj = parseInt(alter[ai], 10);
+              if (aj <= 5) { frei++; } else if (aj <= 11) { halbZ++; } else { voll++; }
+            }
+            summe += halbZ * halb + voll * preis;
+            kinderText = L.kidAlter(frei, halbZ, voll, euro(halb));
+          } else { kinderText = L.kidFehlt || ''; kOhneAlter = true; }
         }
-        txt = L.est(euro(summe), e, k, kinderText);
+        txt = L.est(euro(summe), e, kOhneAlter ? 0 : k, kinderText);
       }
       out.textContent = txt;
       return txt;
     }
+    if (L.stufe && form.parentNode && !form.parentNode.querySelector('.br-stufe')) {
+      var stufeEl = el('p', 'br-stufe', L.stufe);
+      stufeEl.style.cssText = 'margin:6px 0 0;font-size:13px;line-height:1.5;color:#33566f';
+      var kasten = form.parentNode.querySelector('.br-preis');
+      if (kasten && kasten.parentNode) { kasten.parentNode.insertBefore(stufeEl, kasten.nextSibling); }
+      else if (out && out.parentNode) { out.parentNode.insertBefore(stufeEl, out.nextSibling); }
+    }
+    var kindZeile = form.parentNode && form.parentNode.querySelector('.br-kind');
+    if (kindZeile) { kindZeile.style.display = 'none'; }
     if (out && out.parentNode && L.chat && !form.querySelector('.preis-chat')) {
       var chatEl = el('p', 'preis-chat', L.chat);
       chatEl.style.cssText = 'font-size:13px;line-height:1.5;color:#33566f;margin:6px 0 0';

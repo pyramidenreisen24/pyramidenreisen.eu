@@ -34,6 +34,7 @@ L = {
    msg='Nachricht (optional)', btn='Anfrage senden',
    trust=['Zahlung vor Ort, keine Vorauszahlung', 'Kostenlose Stornierung bis 48 Stunden vorher', 'Deutschsprachige Betreuung'],
    datum_hint='Datum noch offen? Lassen Sie das Feld leer, den Termin stimmen wir mit der Bestätigung ab.',
+   stufe='Kinder: 0–5 Jahre frei, 6–11 Jahre halber Preis, ab 12 Jahren voller Preis.',
    unit={'person': 'pro Person', 'boot': 'pro Boot', 'gruppe': 'pro Gruppe'},
    ds='Ihre Angaben verwenden wir nur für diese Anfrage.', ds_link='Datenschutz', ds_href='/datenschutz.html'),
  'en': dict(h2='Booking request', datum='Date', erw='Adults', kind='Children',
@@ -42,6 +43,7 @@ L = {
    msg='Message (optional)', btn='Send request',
    trust=['Payment on site, no prepayment', 'Free cancellation up to 48 hours before', 'Language confirmed at booking'],
    datum_hint='Date still open? Leave the field empty, we agree the date with the confirmation.',
+   stufe='Children: 0–5 free, 6–11 half price, from 12 full price.',
    unit={'person': 'per person', 'boot': 'per boat', 'gruppe': 'per group'},
    ds='We use your details only for this request.', ds_link='Privacy', ds_href='/en/privacy.html'),
  'ro': dict(h2='Cerere de rezervare', datum='Data', erw='Adulți', kind='Copii',
@@ -50,6 +52,7 @@ L = {
    msg='Mesaj (opțional)', btn='Trimiteți cererea',
    trust=['Plata la fața locului, fără avans', 'Anulare gratuită până la 48 de ore înainte', 'Limba confirmată la rezervare'],
    datum_hint='Data încă nedecisă? Lăsați câmpul gol, stabilim data odată cu confirmarea.',
+   stufe='Copii: 0–5 ani gratuit, 6–11 ani jumătate de preț, de la 12 ani preț întreg.',
    unit={'person': 'pe persoană', 'boot': 'pe barcă', 'gruppe': 'pe grup'},
    ds='Folosim datele dumneavoastră doar pentru această cerere.', ds_link='Confidențialitate', ds_href='/datenschutz.html'),
  'fr': dict(h2='Demande de réservation', datum='Date', erw='Adultes', kind='Enfants',
@@ -58,6 +61,7 @@ L = {
    msg='Message (facultatif)', btn='Envoyer la demande',
    trust=['Paiement sur place, sans acompte', 'Annulation gratuite jusqu\'à 48 heures avant', 'Langue confirmée à la réservation'],
    datum_hint='Date encore ouverte ? Laissez le champ vide, nous fixons la date avec la confirmation.',
+   stufe='Enfants : 0–5 ans gratuit, 6–11 ans demi-tarif, à partir de 12 ans plein tarif.',
    unit={'person': 'par personne', 'boot': 'par bateau', 'gruppe': 'par groupe'},
    ds='Nous utilisons vos données uniquement pour cette demande.', ds_link='Confidentialité', ds_href='/datenschutz.html'),
  'hu': dict(h2='Foglalási kérés', datum='Dátum', erw='Felnőttek', kind='Gyerekek',
@@ -66,6 +70,7 @@ L = {
    msg='Üzenet (nem kötelező)', btn='Kérés elküldése',
    trust=['Fizetés a helyszínen, előleg nélkül', 'Ingyenes lemondás 48 óráig', 'A nyelv a foglaláskor megerősítve'],
    datum_hint='Még nincs dátum? A mező üresen is maradhat, a dátumot a visszaigazolással egyeztetjük.',
+   stufe='Gyerekek: 0–5 év ingyenes, 6–11 év fél ár, 12 évtől teljes ár.',
    unit={'person': 'személyenként', 'boot': 'hajónként', 'gruppe': 'csoportonként'},
    ds='Adatait csak erre a kérésre használjuk.', ds_link='Adatvédelem', ds_href='/datenschutz.html'),
  'sv': dict(h2='Bokningsförfrågan', datum='Datum', erw='Vuxna', kind='Barn',
@@ -74,6 +79,7 @@ L = {
    msg='Meddelande (valfritt)', btn='Skicka förfrågan',
    trust=['Betalning på plats, ingen förskottsbetalning', 'Gratis avbokning upp till 48 timmar innan', 'Språk bekräftas vid bokning'],
    datum_hint='Datum inte klart? Lämna fältet tomt, vi kommer överens om datumet i bekräftelsen.',
+   stufe='Barn: 0–5 år gratis, 6–11 år halva priset, från 12 år fullt pris.',
    unit={'person': 'per person', 'boot': 'per båt', 'gruppe': 'per grupp'},
    ds='Vi använder era uppgifter endast för denna förfrågan.', ds_link='Dataskydd', ds_href='/datenschutz.html'),
  'nl': dict(h2='Boekingsaanvraag', datum='Datum', erw='Volwassenen', kind='Kinderen',
@@ -82,6 +88,7 @@ L = {
    msg='Bericht (optioneel)', btn='Aanvraag versturen',
    trust=['Betaling ter plaatse, geen vooruitbetaling', 'Gratis annuleren tot 48 uur vooraf', 'Taal bij boeking bevestigd'],
    datum_hint='Datum nog niet bekend? Laat het veld leeg, we stemmen de datum af bij de bevestiging.',
+   stufe='Kinderen: 0–5 jaar gratis, 6–11 jaar halve prijs, vanaf 12 jaar volle prijs.',
    unit={'person': 'per persoon', 'boot': 'per boot', 'gruppe': 'per groep'},
    ds='We gebruiken uw gegevens alleen voor deze aanvraag.', ds_link='Privacy', ds_href='/datenschutz.html'),
  'pl': dict(h2='Zapytanie o rezerwację', datum='Data', erw='Dorośli', kind='Dzieci',
@@ -90,6 +97,7 @@ L = {
    msg='Wiadomość (opcjonalnie)', btn='Wyślij zapytanie',
    trust=['Płatność na miejscu, bez zaliczki', 'Bezpłatna anulacja do 48 godzin wcześniej', 'Język potwierdzany przy rezerwacji'],
    datum_hint='Termin jeszcze nieustalony? Proszę zostawić pole puste, datę ustalimy przy potwierdzeniu.',
+   stufe='Dzieci: 0–5 lat bezpłatnie, 6–11 lat pół ceny, od 12 lat pełna cena.',
    unit={'person': 'za osobę', 'boot': 'za łódź', 'gruppe': 'za grupę'},
    ds='Używamy Twoich danych tylko do tego zapytania.', ds_link='Prywatność', ds_href='/datenschutz.html'),
 }
@@ -230,7 +238,7 @@ def baue(h, lang='de'):
         attrs += ' data-kind="%g"' % kind
     attrs += ' data-tour="%s"' % tour.replace('"', '')
 
-    kind_zeile = '<p class="br-kind">%s %s</p>\n' % (lb['kind'], euro(kind)) if kind else ''
+    kind_zeile = '<p class="br-stufe">%s</p>\n' % lb.get('stufe', '') if lb.get('stufe') else ''
     opts = '\n'.join('<option value="%s">%s</option>' % (o, o) for o in ABHOLORTE)
     trust = '\n'.join('<li>%s</li>' % t for t in lb['trust'])
 
