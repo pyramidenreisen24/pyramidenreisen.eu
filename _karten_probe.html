@@ -1,0 +1,468 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>.tr-langbar{background:#f7fbfd;border-bottom:1px solid #e2edf3}.tr-langbar-in{max-width:1100px;margin:0 auto;padding:5px 14px;display:flex;flex-wrap:wrap;gap:2px 10px;font-size:.76rem;line-height:1.5}.tr-langbar-in a{color:#4a6b80;text-decoration:none;padding:1px 3px;border-radius:4px}.tr-langbar-in a:hover{color:#0f5c86;text-decoration:underline}.tr-langbar-in a[aria-current]{color:#0f5c86;font-weight:700;background:#e8f3fa}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f4fbff;
+ color:#222;
+ line-height:1.7;
+}
+
+.topbar{
+ background:#ffb703;
+ text-align:center;
+ padding:12px;
+ font-weight:bold;
+}
+
+.container{
+ max-width:900px;
+ margin:auto;
+ padding:20px;
+}
+
+h1{
+ text-align:center;
+ color:#023e8a;
+ font-size:32px;
+ line-height:1.3;
+}
+
+h2{
+ color:#0077b6;
+ margin-top:0;
+}
+
+h3{
+ color:#023e8a;
+ margin-bottom:4px;
+}
+
+.card{
+ background:#fff;
+ padding:20px;
+ margin-top:18px;
+ border-radius:12px;
+ box-shadow:0 3px 10px rgba(0,0,0,0.08);
+}
+
+a{
+ color:#0077b6;
+ text-decoration:none;
+}
+
+a:hover{
+ text-decoration:underline;
+}
+
+.button{
+ display:inline-block;
+ margin-top:15px;
+ padding:12px 18px;
+ background:#ffb703;
+ color:#000;
+ font-weight:bold;
+ border-radius:8px;
+}
+
+.button:hover{
+ background:#faa307;
+ text-decoration:none;
+}
+
+ul{
+ padding-left:18px;
+}
+
+ul.clean{
+ list-style:none;
+ padding-left:0;
+}
+
+li{
+ margin-bottom:6px;
+}
+
+/* HERO */
+
+.hero img{
+ width:100%;
+ height:340px;
+ object-fit:cover;
+ object-position:center 50%;
+ display:block;
+ border-radius:12px;
+}
+
+.facts{
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:10px;
+ margin-top:16px;
+ text-align:center;
+}
+
+.fact{
+ background:#e8f4fb;
+ border-radius:10px;
+ padding:10px 8px;
+ font-size:14px;
+ line-height:1.35;
+}
+
+.fact b{
+ display:block;
+ color:#023e8a;
+ font-size:16px;
+}
+
+.cta-box{
+ text-align:center;
+ margin-top:16px;
+}
+
+.cta-wa{
+ display:inline-block;
+ background:#25D366;
+ color:#fff;
+ font-weight:bold;
+ padding:15px 26px;
+ border-radius:10px;
+ font-size:17px;
+}
+
+.cta-wa:hover{
+ background:#1ebe5a;
+ text-decoration:none;
+}
+
+.cta-mail{
+ display:inline-block;
+ margin-top:10px;
+ color:#0077b6;
+ font-size:15px;
+}
+
+/* PREIS */
+
+.price-box{
+ text-align:center;
+ background:#e8f9f1;
+ color:#0a7f5a;
+ border-radius:10px;
+ padding:16px;
+ font-weight:bold;
+ font-size:18px;
+}
+
+.price-box span{
+ font-size:26px;
+ color:#023e8a;
+}
+
+/* GALERIE */
+
+.gallery{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:12px;
+ margin-top:16px;
+}
+
+.gallery figure{
+ margin:0;
+}
+
+.gallery img{
+ width:100%;
+ aspect-ratio:4/3;
+ object-fit:cover;
+ height:auto;
+ display:block;
+ border-radius:10px;
+}
+
+.gallery figcaption{
+ font-size:13px;
+ color:#555;
+ padding-top:6px;
+}
+
+/* FAQ */
+
+.faq p{
+ margin:0 0 16px;
+}
+
+/* WHATSAPP BUTTON */
+
+.whatsapp-button{
+ position:fixed;
+ right:20px;
+ bottom:25px;
+ width:62px;
+ height:62px;
+ background:#25D366;
+ border-radius:50%;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ z-index:9999;
+ box-shadow:0 4px 15px rgba(0,0,0,0.3);
+ transition:transform 0.3s ease;
+ animation:whatsappFloat 2.2s infinite ease-in-out;
+}
+
+.whatsapp-button:hover{
+ transform:scale(1.12);
+ text-decoration:none;
+}
+
+.whatsapp-button svg{
+ width:34px;
+ height:34px;
+ fill:#fff;
+}
+
+@keyframes whatsappFloat{
+ 0%,100%{transform:translateY(0);}
+ 50%{transform:translateY(-7px);}
+}
+
+.whatsapp-button::after{
+ content:;
+ position:absolute;
+ width:100%;
+ height:100%;
+ border-radius:50%;
+ border:3px solid #25D366;
+ animation:whatsappPulse 2s infinite;
+ box-sizing:border-box;
+}
+
+@keyframes whatsappPulse{
+ 0%{transform:scale(1);opacity:.7;}
+ 70%{transform:scale(1.35);opacity:0;}
+ 100%{transform:scale(1.35);opacity:0;}
+}
+
+/* FOOTER */
+
+footer{
+ text-align:center;
+ padding:25px 15px;
+ background:#023e8a;
+ color:white;
+ margin-top:20px;
+ font-size:14px;
+}
+
+footer.links{
+ margin-top:10px;
+ font-size:12px;
+ opacity:.75;
+}
+
+footer a{
+ color:white;
+}
+
+/* Mobile */
+@media(max-width:600px){
+
+.container{
+ padding:15px;
+ }
+
+ h1{
+ font-size:25px;
+ }
+
+.facts{
+ grid-template-columns:repeat(2,1fr);
+ }
+
+.hero img{
+ height:240px;
+ }
+
+.gallery{
+ grid-template-columns:1fr;
+ }
+
+.whatsapp-button{
+ width:58px;
+ height:58px;
+ right:15px;
+ bottom:20px;
+ }
+
+.whatsapp-button svg{
+ width:31px;
+ height:31px;
+ }
+}
+.hero picture,.gallery picture{display:block}</style><style>
+.breadcrumbs{font-size:13px;color:#5a7a8c;padding:14px 0 0}
+.breadcrumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.breadcrumbs li+li::before{content:"›";margin-right:6px;color:#9db4c2}
+</style><style>
+.tcard.tcard-plain{align-self:start}
+.tcard.tcard-plain .tcard-b{padding:18px 16px}
+.tcard.tcard-plain::before{content:;display:block;height:0}
+</style><style>
+.tcard-wrap{display:flex;flex-direction:column;height:100%}
+.tcard-wa{display:inline-block;margin:10px 0 0;padding:9px 14px;border-radius:9px;background:#25D366;color:#fff!important;font-weight:bold;font-size:14px;text-decoration:none;text-align:center}
+.tcard-wa:hover{background:#1eb457}
+</style><style>@media(max-width:640px){.whatsapp-button{display:none}}</style><style></style><style>
+.kurzgesagt{padding:18px 0 2px}
+.kurzgesagt h2{font-size:1.15rem;color:#023e8a;margin:0 0 8px}
+.kurzgesagt p{font-size:1rem;line-height:1.7;color:#12324f;margin:0;max-width:72ch}
+.vergleich{padding:18px 0 2px}
+.vergleich h2{font-size:1.15rem;color:#023e8a;margin:0 0 10px}
+.vergleich table{width:100%;border-collapse:collapse;font-size:.92rem}
+.vergleich th,.vergleich td{text-align:left;padding:8px 10px;border-bottom:1px solid #e3ecf5;vertical-align:top}
+.vergleich th{background:#f2f8fc;color:#0b3a5a;font-weight:700;white-space:nowrap}
+.vergleich a{color:#0077b6;text-decoration:none;font-weight:600}
+.vergleich a:hover{text-decoration:underline}
+.vergleich .tabnote{font-size:.85rem;color:#4a6b88;margin:10px 0 0;line-height:1.6}
+@media(max-width:640px){
+.vergleich{overflow:visible}
+.vergleich table{min-width:0}
+.vergleich thead{display:none}
+.vergleich tbody tr{display:block;border-bottom:1px solid #e3ecf5;padding:10px 0}
+.vergleich td{display:block;border:0;padding:1px 0}
+.vergleich td:first-child{padding-bottom:5px;font-size:1rem}
+.vergleich td:not(:first-child)::before{content:attr(data-label) ": ";color:#4a6b88;font-weight:600;font-size:.82rem}
+}
+</style><style>
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin:20px 0;align-items:stretch}
+.tcard{display:flex;flex-direction:column;height:100%;border:1px solid #e3ecf5;border-radius:14px;overflow:hidden;background:#fff;text-decoration:none;color:#12324f;transition:box-shadow .15s}
+.tcard:hover{box-shadow:0 6px 18px rgba(20,60,100,.12)}
+.tcard img{width:100%;height:150px;object-fit:cover;display:block}
+.tcard-b{padding:12px 14px;flex:1 1 auto}
+.tcard-b h3{font-size:1rem;margin:0 0 6px;line-height:1.3}
+.tcard-b p{margin:0;color:#4a6b88;font-size:.9rem}
+.tcard-badge{display:inline-block;background:#e8f4fb;color:#023e8a;border-radius:999px;padding:2px 9px;font-size:11px;font-weight:700;letter-spacing:.02em;margin:0 0 7px}
+.tcard-hl{list-style:none;margin:7px 0 0;padding:0}
+.tcard-hl li{position:relative;padding-left:14px;font-size:.82rem;color:#33566f;line-height:1.35;margin:3px 0}
+.tcard-plain .tcard-b{display:flex;flex-direction:column;justify-content:center}
+.tcard-hl li::before{content:;position:absolute;left:0;top:.52em;width:5px;height:5px;border-radius:50%;background:#0b6aa2}
+
+.tcard-plain{background:#f4f8fc;border-style:dashed;min-height:270px;justify-content:center}
+.tcard-plain .tcard-b{padding:18px 16px}
+.faq{margin-top:22px}
+.faq h2{margin-bottom:8px}
+.faq details{border-top:1px solid #e3ecf5;padding:12px 0}
+.faq summary{font-weight:600;cursor:pointer;color:#12324f}
+.faq p{margin:8px 0 0;color:#33566f}
+.more-tours{margin:6px 0 0;line-height:1.9;color:#33566f}
+.more-tours a{color:#0b6aa2;text-decoration:none}
+
+@media(max-width:600px){
+ .whatsapp-button{right:12px;bottom:12px;width:50px;height:50px;box-shadow:0 3px 10px rgba(0,0,0,0.25)}
+ .whatsapp-button svg{width:26px;height:26px}
+ body{padding-bottom:78px}
+}
+</style><style>
+.familie .fam-ladder{list-style:none;padding:0;margin:14px 0 10px;display:grid;gap:0;max-width:460px}
+.familie .fam-ladder li{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid #e3ecf5;padding:8px 0;font-size:.98rem;color:#12324f}
+.familie .fam-ladder b{color:#0b3a5a;white-space:nowrap}
+.familie p.fam-more{font-size:.92rem;color:#4a6b88;margin:6px 0 0}
+@media(max-width:640px){.gallery{grid-template-columns:1fr}}
+/* Mobil: Buchung erreichbar und bedienbar */
+@media(max-width:640px){
+.tr-langbar-in a{display:inline-flex;align-items:center;min-height:44px;padding:0 8px}
+.booking-request input,.booking-request select,.booking-request textarea,
+.tr-form input,.tr-form select,.tr-form textarea,
+input[type=date],input[type=text],input[type=email],input[type=tel],select,textarea{font-size:16px!important}
+.whatsapp-button{display:flex!important;align-items:center;justify-content:center}
+}
+</style><style>
+/* Mobil: WhatsApp-Knopf in der Leiste, kein Ueberdecken von Text */
+@media(max-width:640px){
+.tr-bar{flex-wrap:nowrap}
+.tr-bar .whatsapp-button{position:static!important;right:auto!important;bottom:auto!important;width:44px;height:44px;flex:0 0 auto;box-shadow:none;margin-right:2px}
+.tr-bar .whatsapp-button svg{width:24px;height:24px}
+body:not(:has(.tr-bar)):has(.whatsapp-button){padding-bottom:84px}
+</style><style>body{font-family:system-ui,sans-serif;padding:12px;background:#f7fbff}.tcard-wrap{display:block;margin:0 0 18px}</style></head><body><div class="tcard-wrap"><a class="tcard" href="/6-inseln-schnellboot-hurghada.html">
+<picture><source srcset="/images/white-island-hurghada/white-island-sandbank-spit-1600-480.webp 480w, /images/white-island-hurghada/white-island-sandbank-spit-1600-720.webp 720w, /images/white-island-hurghada/white-island-sandbank-spit-1600-960.webp 960w, /images/white-island-hurghada/white-island-sandbank-spit-1600.webp 1200w" type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img srcset="/images/white-island-hurghada/white-island-sandbank-spit-1600-480.webp 480w, /images/white-island-hurghada/white-island-sandbank-spit-1600-720.webp 720w, /images/white-island-hurghada/white-island-sandbank-spit-1600-960.webp 960w, /images/white-island-hurghada/white-island-sandbank-spit-1600.webp 1200w" sizes="(max-width: 700px) 340px, 480px" src="/images/white-island-hurghada/white-island-sandbank-spit-1600.webp" alt="6 Inseln Hurghada mit dem Schnellboot" loading="lazy" width="1600" height="640" decoding="async"></picture>
+<div class="tcard-b"><span class="tcard-badge">Hoteltransfer</span><h3>6 Inseln Hurghada mit dem Schnellboot</h3><p>ab 40 € pro Person · 8 Std</p><ul class="tcard-hl"><li>Drei Schnorchelstopps am Riff</li><li>Sechs Inseln an einem Tag</li></ul></div>
+</a><a class="tcard-wa" href="https://wa.me/201026134719?text=Hallo%20T%C3%BCnnes%20Reisen%2C%20ich%20interessiere%20mich%20f%C3%BCr%3A%206%20Inseln%20Hurghada%20mit%20dem%20Schnellboot" target="_blank" rel="nofollow noopener"><img decoding="async" loading="lazy" class="btn-wa-ico" src="/icons/whatsapp-btn.svg" alt="" width="18" height="18">Unverbindlich anfragen</a></div>
+<div class="tcard-wrap"><a class="tcard" href="/sonnenuntergang-yachtfahrt-hurghada.html">
+<picture><source srcset="/images/katamaran-el-gouna/hero-480.webp 480w, /images/katamaran-el-gouna/hero-720.webp 720w, /images/katamaran-el-gouna/hero-960.webp 960w, /images/katamaran-el-gouna/hero.webp 1200w" type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img srcset="/images/katamaran-el-gouna/hero-480.webp 480w, /images/katamaran-el-gouna/hero-720.webp 720w, /images/katamaran-el-gouna/hero-960.webp 960w, /images/katamaran-el-gouna/hero.webp 1200w" sizes="(max-width: 700px) 340px, 480px" src="/images/katamaran-el-gouna/hero.webp" alt="Sonnenuntergangs-Yachtfahrt Hurghada" loading="lazy" width="1200" height="480" decoding="async"></picture>
+<div class="tcard-b"><span class="tcard-badge">Hoteltransfer</span><h3>Sonnenuntergangs-Yachtfahrt Hurghada</h3><p>ab 24 € pro Person · 3 Std</p><ul class="tcard-hl"><li>Schnorchelstopp am Riff</li><li>Fish and Chips an Bord</li></ul></div>
+</a><a class="tcard-wa" href="https://wa.me/201026134719?text=Hallo%20T%C3%BCnnes%20Reisen%2C%20ich%20interessiere%20mich%20f%C3%BCr%3A%20Sonnenuntergangs-Yachtfahrt%20Hurghada" target="_blank" rel="nofollow noopener"><img decoding="async" loading="lazy" class="btn-wa-ico" src="/icons/whatsapp-btn.svg" alt="" width="18" height="18">Unverbindlich anfragen</a></div>
+<div class="tcard-wrap"><a class="tcard" href="/nefertari-bootsfahrt-hurghada.html">
+<picture><source srcset="/images/glasbodenboot-hurghada/glasbodenboot-hurghada-fenster-gaeste-hero-720.webp 720w, /images/glasbodenboot-hurghada/glasbodenboot-hurghada-fenster-gaeste-hero.webp 1200w" type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img srcset="/images/glasbodenboot-hurghada/glasbodenboot-hurghada-fenster-gaeste-hero-720.webp 720w, /images/glasbodenboot-hurghada/glasbodenboot-hurghada-fenster-gaeste-hero.webp 1200w" sizes="(max-width: 700px) 340px, 480px" src="/images/glasbodenboot-hurghada/glasbodenboot-hurghada-fenster-gaeste-hero.webp" alt="Nefertari Bootsfahrt Hurghada" loading="lazy" width="1200" height="675" decoding="async"></picture>
+<div class="tcard-b"><span class="tcard-badge">Hoteltransfer</span><h3>Nefertari Bootsfahrt Hurghada</h3><p>ab 75 € pro Person · 4 bis 5 Std</p><ul class="tcard-hl"><li>Unterwasserdeck am Riff</li><li>3-Gänge-Menü an Bord</li></ul></div>
+</a><a class="tcard-wa" href="https://wa.me/201026134719?text=Hallo%20T%C3%BCnnes%20Reisen%2C%20ich%20interessiere%20mich%20f%C3%BCr%3A%20Nefertari%20Bootsfahrt%20Hurghada" target="_blank" rel="nofollow noopener"><img decoding="async" loading="lazy" class="btn-wa-ico" src="/icons/whatsapp-btn.svg" alt="" width="18" height="18">Unverbindlich anfragen</a></div>
+<div class="tcard-wrap"><a class="tcard" href="/quad-el-gouna.html">
+<picture><source srcset="/images/quad-safari-hurghada/quad-gaeste-wueste-weitshot-480.webp 480w, /images/quad-safari-hurghada/quad-gaeste-wueste-weitshot-720.webp 720w, /images/quad-safari-hurghada/quad-gaeste-wueste-weitshot.webp 1200w" type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img srcset="/images/quad-safari-hurghada/quad-gaeste-wueste-weitshot-480.webp 480w, /images/quad-safari-hurghada/quad-gaeste-wueste-weitshot-720.webp 720w, /images/quad-safari-hurghada/quad-gaeste-wueste-weitshot.webp 1200w" sizes="(max-width: 700px) 340px, 480px" src="/images/quad-safari-hurghada/quad-gaeste-wueste-weitshot.webp" alt="Quad und MX Bike El Gouna" loading="lazy" width="760" height="570" decoding="async"></picture>
+<div class="tcard-b"><span class="tcard-badge">Hoteltransfer</span><h3>Quad und MX Bike El Gouna</h3><p>ab 120 € pro Person · 1 bis 2 Std</p><ul class="tcard-hl"><li>Eigene Offroad-Strecke</li><li>Strecken für Anfänger und Profis</li></ul></div>
+</a><a class="tcard-wa" href="https://wa.me/201026134719?text=Hallo%20T%C3%BCnnes%20Reisen%2C%20ich%20interessiere%20mich%20f%C3%BCr%3A%20Quad%20und%20MX%20Bike%20El%20Gouna" target="_blank" rel="nofollow noopener"><img decoding="async" loading="lazy" class="btn-wa-ico" src="/icons/whatsapp-btn.svg" alt="" width="18" height="18">Unverbindlich anfragen</a></div>
+<div class="tcard-wrap"><a class="tcard" href="/kamelritt-hurghada.html">
+<picture><source srcset="/images/kamelritt-marsa-alam/kamel-tour-hurghada-kamelreiter-strand-hero-480.webp 480w, /images/kamelritt-marsa-alam/kamel-tour-hurghada-kamelreiter-strand-hero-720.webp 720w, /images/kamelritt-marsa-alam/kamel-tour-hurghada-kamelreiter-strand-hero-960.webp 960w, /images/kamelritt-marsa-alam/kamel-tour-hurghada-kamelreiter-strand-hero.webp 1200w" type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img srcset="/images/kamelritt-marsa-alam/kamel-tour-hurghada-kamelreiter-strand-hero-480.webp 480w, /images/kamelritt-marsa-alam/kamel-tour-hurghada-kamelreiter-strand-hero-720.webp 720w, /images/kamelritt-marsa-alam/kamel-tour-hurghada-kamelreiter-strand-hero-960.webp 960w, /images/kamelritt-marsa-alam/kamel-tour-hurghada-kamelreiter-strand-hero.webp 1200w" sizes="(max-width: 700px) 340px, 480px" src="/images/kamelritt-marsa-alam/kamel-tour-hurghada-kamelreiter-strand-hero.webp" alt="Kamelritt Hurghada" loading="lazy" width="1200" height="675" decoding="async"></picture>
+<div class="tcard-b"><span class="tcard-badge">Hoteltransfer</span><h3>Kamelritt Hurghada</h3><p>ab 24 € pro Person · ca. 2 Std</p><ul class="tcard-hl"><li>Eine Stunde durch Wüste und Strand</li><li>Auch für Kinder geeignet</li></ul></div>
+</a><a class="tcard-wa" href="https://wa.me/201026134719?text=Hallo%20T%C3%BCnnes%20Reisen%2C%20ich%20interessiere%20mich%20f%C3%BCr%3A%20Kamelritt%20Hurghada" target="_blank" rel="nofollow noopener"><img decoding="async" loading="lazy" class="btn-wa-ico" src="/icons/whatsapp-btn.svg" alt="" width="18" height="18">Unverbindlich anfragen</a></div>
+<div class="tcard-wrap"><a class="tcard" href="/beduine-fuer-einen-tag-hurghada.html">
+<picture><source srcset="/images/wuestensafaris-hurghada/gaeste-beduinentuch-wueste-480.webp 480w, /images/wuestensafaris-hurghada/gaeste-beduinentuch-wueste-720.webp 720w, /images/wuestensafaris-hurghada/gaeste-beduinentuch-wueste-960.webp 960w, /images/wuestensafaris-hurghada/gaeste-beduinentuch-wueste.webp 1200w" type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img srcset="/images/wuestensafaris-hurghada/gaeste-beduinentuch-wueste-480.webp 480w, /images/wuestensafaris-hurghada/gaeste-beduinentuch-wueste-720.webp 720w, /images/wuestensafaris-hurghada/gaeste-beduinentuch-wueste-960.webp 960w, /images/wuestensafaris-hurghada/gaeste-beduinentuch-wueste.webp 1200w" sizes="(max-width: 700px) 340px, 480px" src="/images/wuestensafaris-hurghada/gaeste-beduinentuch-wueste.webp" alt="Beduine für einen Tag" loading="lazy" width="900" height="674" decoding="async"></picture>
+<div class="tcard-b"><span class="tcard-badge">Hoteltransfer</span><h3>Beduine für einen Tag</h3><p>ab 30 € pro Person · 5,5 Std</p><ul class="tcard-hl"><li>Handwerk, Henna und Brotbacken</li><li>Sternbeobachtung mit Teleskopen</li></ul></div>
+</a><a class="tcard-wa" href="https://wa.me/201026134719?text=Hallo%20T%C3%BCnnes%20Reisen%2C%20ich%20interessiere%20mich%20f%C3%BCr%3A%20Beduine%20f%C3%BCr%20einen%20Tag" target="_blank" rel="nofollow noopener"><img decoding="async" loading="lazy" class="btn-wa-ico" src="/icons/whatsapp-btn.svg" alt="" width="18" height="18">Unverbindlich anfragen</a></div>
+<div class="tcard-wrap"><a class="tcard" href="/wassersport-twister-hurghada.html">
+<picture><source srcset="/images/speedboot-tour-hurghada/speedboot-hurghada-yacht-tuerkises-wasser-480.webp 480w, /images/speedboot-tour-hurghada/speedboot-hurghada-yacht-tuerkises-wasser-720.webp 720w, /images/speedboot-tour-hurghada/speedboot-hurghada-yacht-tuerkises-wasser-960.webp 960w, /images/speedboot-tour-hurghada/speedboot-hurghada-yacht-tuerkises-wasser.webp 1200w" type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img srcset="/images/speedboot-tour-hurghada/speedboot-hurghada-yacht-tuerkises-wasser-480.webp 480w, /images/speedboot-tour-hurghada/speedboot-hurghada-yacht-tuerkises-wasser-720.webp 720w, /images/speedboot-tour-hurghada/speedboot-hurghada-yacht-tuerkises-wasser-960.webp 960w, /images/speedboot-tour-hurghada/speedboot-hurghada-yacht-tuerkises-wasser.webp 1200w" sizes="(max-width: 700px) 340px, 480px" src="/images/speedboot-tour-hurghada/speedboot-hurghada-yacht-tuerkises-wasser.webp" alt="Wassersport Hurghada: Banane, Tubing, Twister" loading="lazy" width="1200" height="900" decoding="async"></picture>
+<div class="tcard-b"><span class="tcard-badge">Treffpunkt Strand</span><h3>Wassersport Hurghada: Banane, Tubing, Twister</h3><p>Preis auf Anfrage · 30 Min bis 3,5 Std</p><ul class="tcard-hl"><li>Bananenboot, Tubing und Twister</li><li>Kombination mit Schnellboot möglich</li></ul></div>
+</a><a class="tcard-wa" href="https://wa.me/201026134719?text=Hallo%20T%C3%BCnnes%20Reisen%2C%20ich%20interessiere%20mich%20f%C3%BCr%3A%20Wassersport%20Hurghada%3A%20Banane%2C%20Tubing%2C%20Twister" target="_blank" rel="nofollow noopener"><img decoding="async" loading="lazy" class="btn-wa-ico" src="/icons/whatsapp-btn.svg" alt="" width="18" height="18">Unverbindlich anfragen</a></div>
+
+</div><p><b>Zum Nachlesen:</b> <a href="/ratgeber/white-island-abu-mingar-gezeiten.html">White Island und Abu Mingar: die Sandbank, die die Flut wegnimmt</a></p><p class="more-tours"><b>Weitere Touren:</b> <a href="/delfin-speedboot-hurghada.html">Delfin Speedboot Hurghada</a> &middot; <a href="/delfin-tour.html">Delfin Tour Hurghada</a> &middot; <a href="/mahmya-insel-hurghada.html">Mahmya Insel ab Hurghada</a> &middot; <a href="/white-island-hurghada.html">White Island Hurghada</a> &middot; <a href="/orange-bay-hurghada.html">Orange Bay Hurghada Ausflug</a> &middot; <a href="/bootstouren-inseln-hurghada.html">Bootstouren und Inseln in Hurghada</a></p>
+<p class="more-guides"><b>Ratgeber:</b> <a href="/speedboot-tour-hurghada.html">Speedboot Hurghada Tipps</a></p><p style="margin-top:18px">Diese Kategorie als vollständige Liste: <a href="/touren-hurghada.html">Alle Touren ab Hurghada</a>.</p><h2>Speedboot statt Gruppenboot</h2>
+<p>Ein privates Speedboot ist die schnellste Art, mehrere Inseln an einem Tag zu sehen, und lässt Ihnen mehr Freiheit als ein großes Ausflugsboot. Für Action und Schnorcheln ist Orange Bay die übliche Wahl, für Ruhe und den langen Sandstrand Mahmya. Die Preise stehen auf den beiden Seiten: <a href="/private-speedboot-4-stunden-hurghada.html">privates Speedboot nach Orange Bay</a> und <a href="/mahmya-insel-hurghada.html">Mahmya</a>.</p>
+<div class="faq"><h2>Häufige Fragen</h2><details><summary>Welche Bootstour ist für Kinder geeignet?</summary><p>Kurz und ohne Seekrankheit ist das Glasbodenboot mit zwei Stunden Fahrt. Für einen ganzen Tag am Strand sind Paradise Island, Waves Island und Magawish die ruhigsten Ziele, weil das Boot dort direkt am Sand anlegt. Zum Schnorcheln für Anfänger eignet sich Sharm El Naga, weil das Riff flach beginnt.</p></details><details><summary>Was kostet ein privates Speedboot in Hurghada?</summary><p>Ein privates Speedboot startet bei 25 Euro pro Person, die Dauer ist nach Wunsch. Ein ganzer Tag mit eigenem Boot liegt bei 340 Euro pro Boot. Darin sind Kapitän, Treibstoff und Hoteltransfer enthalten.</p></details><details><summary>Wie lange dauern die Bootstouren?</summary><p>Von zwei Stunden beim Glasbodenboot bis zu einem ganzen Tag mit acht Stunden bei Paradise Island, Utopia, Eden Island und Abu Dabbab. Die Inseltouren starten morgens zwischen acht und neun und sind am späten Nachmittag zurück.</p></details><details><summary>Was kostet eine Bootstour in Hurghada?</summary><p>Von 20 € pro Person für das Glasbodenboot bis 340 € pro Boot für einen ganzen Tag mit eigenem Boot und Crew. Die Inseltouren als Gruppe liegen zwischen 25 € und 70 € pro Person, ein privates Speedboot bei 25 € pro Person, Dauer nach Wunsch. Alle Preise stehen in der Tabelle oben, jeder mit dem Link auf seine Tourseite.</p></details><details><summary>Was ist im Preis enthalten?</summary><p>Bei jeder Tour die Bootsfahrt. Die Abholung am Hotel steht in der Spalte der Tabelle: bei den meisten inklusive, bei Mahmya privat auf Anfrage, und bei drei Touren steht sie auf der Tourseite nicht. Bei den Inseltouren kommt die Schnorchelausrüstung dazu, und bei vierzehn von ihnen das Mittagessen, wie die Spalte zeigt. Getränke an Bord sind bei mehreren inklusive, Getränke auf den Inseln kosten extra.</p></details><details><summary>Gibt es Kinderpreise?</summary><p>Ja, aber nicht bei jeder Tour gleich. Orange Bay kostet für Kinder 12,50 €, Mahmya 40 € pro Kind. Bei den übrigen Touren steht der Kinderpreis auf der Tourseite; sagen Sie uns bei der Anfrage das Alter, dann bestätigen wir ihn vor der Buchung.</p></details><details><summary>Wann und wie bezahle ich?</summary><p>Erst vor Ort nach dem Ausflug, in Euro oder US-Dollar. Es gibt keine Vorauszahlung und keine Anzahlung, auch nicht bei den privaten Booten.</p></details><details><summary>Was passiert, wenn das Wetter nicht mitspielt?</summary><p>Dann verschieben wir den Termin oder Sie zahlen nichts, weil ohnehin erst vor Ort bezahlt wird. Die Bedingungen stehen vollständig auf der Seite Stornierung.</p></details><details><summary>Muss ich schwimmen können?</summary><p>Nein. Auf dem Glasbodenboot und im U-Boot bleiben Sie trocken, an der White Island stehen Sie im flachen Wasser, und an den Riffen ist die Schwimmweste Teil der Ausrüstung. Sagen Sie beim Buchen, wer nicht schwimmt, dann richtet der Guide den Tag danach.</p></details></div>
+</div>
+</div>
+<div class="wrap"><div class="card tr-country" id="at-ch">
+<h2>Für Gäste aus Österreich und der Schweiz</h2>
+<p>Aus Wien, Salzburg, Zürich und Basel gibt es Direktflüge nach Hurghada, Sie sind also ohne Umsteigen da:</p>
+<ul>
+<li><b>Wien – Hurghada:</b> direkt mit Air Cairo, etwa 4 Stunden 20.</li>
+<li><b>Salzburg – Hurghada:</b> direkt mit Eurowings, etwa 4 Stunden 35.</li>
+<li><b>Zürich – Hurghada:</b> direkt, unter anderem mit Edelweiss und SWISS, etwa 4 Stunden 40.</li>
+<li><b>Basel – Hurghada:</b> direkt mit mehreren Airlines, etwa 4 Stunden 35.</li>
+</ul>
+<p>Der Flughafen liegt am Rand von Hurghada, die Hotels der Stadt sind in wenigen Minuten erreichbar. Alle Preise auf dieser Seite sind in Euro, und bezahlt wird erst vor Ort in Euro, Sie brauchen also kein ägyptisches Pfund und keine Vorauszahlung.</p>
+<p>Für Gäste aus Österreich und der Schweiz ändert sich am Ablauf nichts: gebucht wird per WhatsApp, die Abholung am Hotel ist im Preis, und die Rechnung bekommen Sie in Euro.</p>
+<p>Welche Tour wirklich am Riff hält, steht im Ratgeber <a href="/ratgeber/schnorchelstopps-inseltour-2027.html">Schnorcheln beim Inseltag</a>.</p>
+
+</div>
+</div>
+<div class="card familie">
+<h2>Gruppen und Familien</h2>
+<p>Für größere Gruppen und Familien rechnen wir einen Gruppenpreis aus. Sagen Sie uns bei der Anfrage, wie viele Personen mitkommen, dann nennen wir Ihnen den Preis für Ihre Gruppe.</p>
+</div>
+<style>
+.familie .fam-ladder{list-style:none;padding:0;margin:14px 0 10px;display:grid;gap:0;max-width:460px}
+.familie .fam-ladder li{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid #e3ecf5;padding:8px 0;font-size:.98rem;color:#12324f}
+.familie .fam-ladder b{color:#0b3a5a;white-space:nowrap}
+.familie p.fam-more{font-size:.92rem;color:#4a6b88;margin:6px 0 0}
+@media(max-width:640px){.gallery{grid-template-columns:1fr}}
+/* Mobil: Buchung erreichbar und bedienbar */
+@media(max-width:640px){
+.tr-langbar-in a{display:inline-flex;align-items:center;min-height:44px;padding:0 8px}
+.booking-request input,.booking-request select,.booking-request textarea,
+.tr-form input,.tr-form select,.tr-form textarea,
+input[type=date],input[type=text],input[type=email],input[type=tel],select,textarea{font-size:16px!important}
+.whatsapp-button{display:flex!important;align-items:center;justify-content:center}
+}
+</style>
+
+<section class="tr-video" style="max-width:860px;margin:28px auto;padding:0 16px">
+<h2 style="font-size:1.25rem;margin:0 0 12px">Hurghada von oben: Tauchboot am Riff</h2>
+<div style="position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:14px;overflow:hidden"><iframe src="https://www.youtube-nocookie.com/embed/KaqIi7gWwuY" title="Hurghada von oben: Tauchboot am Riff" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute;top:0;left:0;width:100%;height:100%;border:0"></iframe><div class="card">
+<h2>Wellness und Massage</h2>
+<p>Als Ruhetag zwischen den Touren: <a href="/hammam-massage-und-spa/">Hammam, Massage und Spa in Hurghada</a>, vier Programme ab 25 € pro Person, mit Abholung am Hotel und Zahlung erst vor Ort.</p>
+<ul>
+<li><a href="/hammam-massage-und-spa/ganzkoerpermassage-sauna-dampfbad/">Ganzk&ouml;rpermassage mit Sauna und Dampfbad</a></li>
+<li><a href="/hammam-massage-und-spa/cleopatra-plus-massage/">Cleopatra PLUS: Hammam, Peeling und Massage</a></li>
+<li><a href="/hammam-massage-und-spa/vip-komplettpaket-wellness-spa/">VIP-Komplettpaket in eigenen R&auml;umen</a></li>
+<li><a href="/hammam-massage-und-spa/kindermassage/">Massage f&uuml;r Kinder bis 12 Jahre</a></li>
+</ul>
+</body></html>

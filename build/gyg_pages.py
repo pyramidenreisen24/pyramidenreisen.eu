@@ -101,13 +101,14 @@ def masse(pfad):
         return (1600, 640)
 
 
-def hero(slug, lang):
+def hero(slug, lang, kurz='', preis_text=''):
     o, d, alt_de, alt_en = BILD[slug]
     b = '/images/%s/%s' % (o, d)
     da = [w for w in (480, 720, 960) if os.path.exists(('%s-%d.webp' % (b, w)).lstrip('/'))]
     teile = ['%s-%d.webp %dw' % (b, w, w) for w in da] + ['%s.webp 1600w' % b]
     src = ', '.join(teile)
-    alt = alt_de if lang == 'de' else alt_en
+    motiv = alt_de if lang == 'de' else alt_en
+    alt = ('%s: %s \u00b7 %s' % (kurz, preis_text, motiv)) if kurz else motiv
     bw, bh = masse('%s.webp' % b)
     return ('<div class="card hero"><picture><source srcset="%s" type="image/webp" sizes="100vw">'
             '<img srcset="%s" sizes="100vw" src="%s.webp" width="%d" height="%d" '
@@ -186,6 +187,14 @@ def baue(eintrag, lang):
     ogbild = 'https://pyramidenreisen.eu/images/%s/%s.webp' % (o, d)
     kopf = re.sub(r'<meta property="og:image" content="[^"]*">', '<meta property="og:image" content="%s">' % ogbild, kopf, count=1)
     kopf = re.sub(r'(<meta name="twitter:image" content=")[^"]*(">)', r'\g<1>%s\g<2>' % ogbild, kopf, count=1)
+    # og:image:alt und twitter:image:alt sind produktspezifisch: Produktname plus der Preis dieser Seite
+    kurz = h1 if lang == 'de' else h1
+    trenner = ' \u2013 ' if preis_text.lower().startswith(('preis auf', 'price on')) else ': '
+    og_alt = '%s%s%s' % (kurz, trenner, preis_text)
+    kopf = re.sub(r'<meta property="og:image:alt" content="[^"]*">',
+                  '<meta property="og:image:alt" content="%s">' % og_alt.replace('"', ''), kopf, count=1)
+    kopf = re.sub(r'<meta name="twitter:image:alt" content="[^"]*">',
+                  '<meta name="twitter:image:alt" content="%s">' % og_alt.replace('"', ''), kopf, count=1)
     kopf = re.sub(r'<link rel="preload" as="image" href="[^"]*"', '<link rel="preload" as="image" href="/images/%s/%s.webp"' % (o, d), kopf, count=1)
     kopf = re.sub(r'<link rel="alternate" hreflang="[a-z-]+" href="[^"]*">\n?', '', kopf)
     alt = ('<link rel="alternate" hreflang="de" href="%s">\n<link rel="alternate" hreflang="en" href="%s">\n'
@@ -221,7 +230,7 @@ def baue(eintrag, lang):
         '' if lang == 'de' else 'en/', ('bootstouren-inseln-hurghada.html' if lang == 'de' else 'boat-trips-hurghada.html'),
         ('Bootstouren' if lang == 'de' else 'Boat trips'), h1)
 
-    main = ['<main class="tour container">', styles, krumen, '<h1>%s</h1>' % h1, hero(eintrag['slug_de'], lang), '<p>%s</p>' % t.get('intro', eintrag.get('intro', '')),
+    main = ['<main class="tour container">', styles, krumen, '<h1>%s</h1>' % h1, hero(eintrag['slug_de'], lang, h1, preis_text), '<p>%s</p>' % t.get('intro', eintrag.get('intro', '')),
             '<div class="facts"><div class="fact"><b>%s</b>%s</div><div class="fact"><b>%s</b>%s</div>%s</div>' % (
                 preis_text, lab['preis'], dauer, lab['dauer'],
                 ('<div class="fact"><b>%s</b>%s</div>' % (abholung, lab['abholung'])) if abholung else ''),
