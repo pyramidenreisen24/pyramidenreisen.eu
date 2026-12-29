@@ -169,7 +169,7 @@ footer .links{
 @media(max-width:600px){.booking-request form.tr-form{grid-template-columns:1fr}.booking-request label{width:100%}.booking-request input,.booking-request button{width:100%;box-sizing:border-box}}
 </style>
 <style>
-.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0}
 .fact{background:#eef7fc;border-radius:10px;padding:10px;text-align:center;font-size:.85rem;color:#33566f}
 .fact b{display:block;color:#023e8a;font-size:1rem}
 .pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin:20px 0}
@@ -180,7 +180,7 @@ footer .links{
 .pcard-b p{margin:0 0 8px;color:#4a6b88;font-size:.9rem}
 .pcard-b b{color:#0b3a5a;font-size:.95rem}
 .smallnote{font-size:.85rem;color:#5a7a8c;line-height:1.6;margin:10px 0 0}
-@media(max-width:640px){.facts{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}

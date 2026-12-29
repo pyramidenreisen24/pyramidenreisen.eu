@@ -27,11 +27,17 @@ def pruefe(pfad):
          'reisen24': bool(re.search(r'Pyramiden Reisen ?24', h))}
     return d
 
+STANDARD = ['index.html', 'en/index.html', 'fr/index.html', 'nl/index.html',
+            'pl/index.html', 'hu/index.html', 'ro/index.html', 'sv/index.html',
+            'preise.html', 'impressum.html', 'agb.html', 'datenschutz.html',
+            'en/terms.html', 'pl/regulamin.html', 'touren-hurghada.html']
+
 def main():
-    pfade = sys.argv[1:] or ['index.html']
+    pfade = [a for a in sys.argv[1:] if a != '--json'] or STANDARD
     erg = [pruefe(p) for p in pfade]
-    if '--json' in pfade:
-        print(json.dumps(erg, ensure_ascii=False, indent=1)); return
+    if '--json' in sys.argv[1:]:
+        print(json.dumps(erg, ensure_ascii=False, indent=1))
+        sys.exit(0 if len([e for e in erg if 'fehler' not in e]) >= 10 else 1)
     print('%-34s %-38s %-6s %-5s %-5s %-6s' % ('Seite', 'og:site_name', 'Marke', '2466', '4952', 'Reis24'))
     for e in erg:
         if 'fehler' in e:
@@ -42,6 +48,11 @@ def main():
             'ja' if e['lizenz_2466'] else '-',
             'JA' if e['lizenz_4952'] else '-',
             'JA' if e['reisen24'] else '-'))
+    geprueft = len([e for e in erg if 'fehler' not in e])
+    print('\n%d Seiten geprueft.' % geprueft)
+    if geprueft < 10:
+        print('HALT: weniger als zehn Seiten geprueft, das ist kein Website-Befund.')
+        sys.exit(1)
 
 if __name__ == '__main__':
     main()
