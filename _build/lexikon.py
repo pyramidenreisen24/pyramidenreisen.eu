@@ -60,7 +60,11 @@ WA = ('https://wa.me/201026134719?text=Hallo%2C%20ich%20habe%20eine%20Frage%20zu
 def schale():
     h = open(VORLAGE, encoding='utf-8').read()
     kopf = h[:h.index('<body>')]
-    nav = h[h.index('<div class="tr-brandbar">'):h.index('<main')]
+    # Der Skip-Link steht zwischen <body> und der Markenzeile; er gehoert zur Huelle.
+    nav_start = h.find('<a class="skip-link"', h.index('<body>'))
+    if nav_start == -1:
+        nav_start = h.index('<div class="tr-brandbar">')
+    nav = h[nav_start:h.index('<main')]
     nav = re.sub(r'(?s)<nav class="tr-langbar".*?</nav>\s*', '', nav)
     start = open('index.html', encoding='utf-8').read()
     nav = re.sub(r'(?s)<nav class="tr-nav">.*?</nav>',
@@ -171,12 +175,14 @@ def eintrag_seite(e):
         '<a href="%s"><b>%s</b><span>%s</span></a>' % (pfad, name, satz)
         for pfad, name, satz in e['touren'])
     nach_slug = {x['slug']: x for x in EINTRAEGE}
+    alle = ' &middot; '.join(
+        '<a href="/%s/%s.html">%s</a>' % (ORDNER, x['slug'], x['titel']) for x in EINTRAEGE)
     verwandt = '\n'.join(
         '<a href="/%s/%s.html"><b>%s</b><span>%s</span></a>'
         % (ORDNER, s, nach_slug[s]['titel'], nach_slug[s]['teaser'])
         for s in e['verwandt'])
 
-    main = f'''<main class="container">
+    main = f'''<main id="main" class="container">
 
 <nav class="breadcrumbs" aria-label="Breadcrumb">
 <ol>
@@ -188,7 +194,7 @@ def eintrag_seite(e):
 
 <h1>{e['titel']}</h1>
 
-<p class="article-meta">Ägypten-Lexikon &middot; Aktualisiert im Dezember 2026 &middot; Lesezeit etwa {e['lesezeit']} Minuten</p>
+<p class="article-meta">Ägypten-Lexikon &middot; Aktualisiert im Dezember 2026 &middot; Lesezeit: etwa {e['lesezeit']} Minuten</p>
 
 <div class="card">
 {intro}
@@ -208,10 +214,6 @@ def eintrag_seite(e):
 <div class="readnext">
 {touren}
 </div>
-<div class="facts"><div class="fact"><b>Hotelabholung</b>inklusive</div><div class="fact"><b>Keine Anzahlung</b>Zahlung erst vor Ort</div><div class="fact"><b>Deutschsprachige Betreuung</b>Sprache bei der Buchung bestätigt</div></div>
-<div class="cta-box" style="margin-top:18px">
-<a class="cta-wa" href="{WA}" target="_blank" rel="noopener noreferrer">Frage per WhatsApp</a>
-</div>
 </div>
 
 <div class="card">
@@ -219,7 +221,11 @@ def eintrag_seite(e):
 <div class="readnext">
 {verwandt}
 </div>
-<p class="smallnote">Zurück zur Übersicht: <a href="/aegypten-lexikon.html">Ägypten-Lexikon</a></p>
+</div>
+
+<div class="card">
+<h2>Alle Einträge im Lexikon</h2>
+<p class="more-tours">{alle}</p>
 </div>
 
 </main>
@@ -245,8 +251,8 @@ def eintrag_seite(e):
 def hub_seite():
     url = BASE + '/aegypten-lexikon.html'
     titel = 'Ägypten-Lexikon: Land, Geschichte und Meer'
-    desc = ('Das Ägypten-Lexikon: zehn Einträge zu Rotem Meer, Korallenriff, Wüste, Beduinen, Nil, '
-            'Hieroglyphen und Göttern, dazu %d Begriffe von A bis Z.' % len(BEGRIFFE))
+    desc = ('Das Ägypten-Lexikon: %d Einträge zu Rotem Meer, Korallenriff, Wüste, Beduinen, Nil, '
+            'Hieroglyphen und Göttern, dazu %d Begriffe von A bis Z.' % (len(EINTRAEGE), len(BEGRIFFE)))
     kopf0, nav, rest = schale()
     kopf = kopf_anpassen(kopf0, titel, desc, url, og_typ='website')
 
@@ -285,7 +291,8 @@ def hub_seite():
     buchstaben = sorted({schluessel(b[0]) for b in BEGRIFFE if b[0].isalpha()})
     az = ''.join('<a href="#%s">%s</a>' % (b, b) for b in buchstaben)
 
-    main = f'''<main class="container">
+    anzahl = len(EINTRAEGE)
+    main = f'''<main id="main" class="container">
 
 <nav class="breadcrumbs" aria-label="Breadcrumb">
 <ol>
@@ -298,7 +305,7 @@ def hub_seite():
 
 <div class="card">
 <p>Wer nach Hurghada oder Marsa Alam fliegt, sieht mehr als Hotel und Strand: eine Wüste, die bis ans Meer reicht, ein Riff direkt vor der Küste, Städte, die in wenigen Jahrzehnten gewachsen sind, und eine Geschichte, die über drei Jahrtausende zurückreicht. Dieses Lexikon erklärt die Begriffe und Zusammenhänge, die auf unseren Touren vorkommen.</p>
-<p>Auf dieser Seite stehen zehn Einträge in vier Themen: Land und Leute, Geschichte, Meer und Küste, Wüste und Fluss. Jeder Eintrag hat eine eigene Seite, weil ein Thema mehr Platz braucht als zwei Sätze. Darunter folgen {len(BEGRIFFE)} Begriffe von A bis Z, kurz erklärt: die kleinen Wörter, die unterwegs fallen, von Bakschisch bis Wadi.</p>
+<p>Auf dieser Seite stehen {anzahl} Einträge in vier Themen: Land und Leute, Geschichte, Meer und Küste, Wüste und Fluss. Jeder Eintrag hat eine eigene Seite, weil ein Thema mehr Platz braucht als zwei Sätze. Darunter folgen {len(BEGRIFFE)} Begriffe von A bis Z, kurz erklärt: die kleinen Wörter, die unterwegs fallen, von Bakschisch bis Wadi.</p>
 <p class="lexkopf">Zu den Themen:</p>
 <div class="lexaz">{nav_themen}</div>
 </div>

@@ -53,10 +53,21 @@ BEGRIFFE = [
 
 # Begriffe, zu denen es einen ausfuehrlichen Eintrag gibt: Begriff -> Eintrags-Slug
 BEGRIFF_EINTRAAG = {
+    'Ägyptologe': 'epochen-altes-aegypten',
+    'Bakschisch': 'bakschisch',
+    'Basar': 'basar-und-feilschen',
     'Beduine': 'beduinen',
     'Feluke': 'nil',
+    'Galabeya': 'kleidung-in-aegypten',
     'Hieroglyphen': 'hieroglyphen',
     'Hurghada': 'hurghada-stadtteile',
+    'Khan el-Khalili': 'basar-und-feilschen',
+    'Kopten': 'kopten-und-kloester',
+    'Küstenwache': 'kuestenwache',
+    'Dugong': 'dugong-und-schildkroeten',
+    'Maschinenraum': 'rotes-meer',
+    'Minarett': 'moscheen-und-gebetsruf',
+    'Muezzin': 'moscheen-und-gebetsruf',
     'Nilometer': 'nil',
     'Oase': 'wueste-und-wadi',
     'Riff': 'korallenriff',
@@ -108,6 +119,7 @@ EINTRAEGE = [
             ('Was das für einen Tag auf dem Boot bedeutet', [
                 'Weil das Riff nah liegt, sind die Wege kurz. Ein Schnorchelstopp ist in wenigen Minuten erreicht, und die Rückfahrt dauert selten lange. Was den Tag trotzdem verschieben kann, ist der Wind: Bei starkem Wind und hohen Wellen entscheidet die Küstenwache, ob ein Boot auslaufen darf. Fällt die Fahrt aus, verschieben wir sie oder Sie bekommen Ihr Geld zurück.',
                 'Nehmen Sie Wasser mit, dazu ein Handtuch und etwas gegen die Sonne. Wer empfindlich ist, schwimmt mit Weste; auf unseren Booten ist sie an Bord.',
+                'Unter Deck liegt der Maschinenraum, in dem der Motor steht. Für Gäste ist er gesperrt: Dort ist es eng und laut, und die Crew hört von dort, ob alles läuft. Was Sie vom Boot sehen sollen, liegt oben.',
             ]),
             ('Woher der Name kommt', [
                 'Für den Namen gibt es mehrere Erklärungen. Eine führt ihn auf rötliche Berge und Sande am Westufer zurück, eine andere auf rote Algen, die zeitweise im Wasser treiben. Gesichert ist keine davon, und keine der Erklärungen ändert etwas am Wasser.',
@@ -380,6 +392,10 @@ EINTRAEGE += [
                 'Die Einteilung in Altes, Mittleres und Neues Reich stammt von Gelehrten des 19. Jahrhunderts, nicht von den Ägyptern selbst. Sie ist eine Krücke, aber eine nützliche: Sie ordnet drei Jahrtausende in drei Abschnitte.',
                 'Wer die Königsnamen hört, kann sie meist an einem Bauwerk festmachen: Ramses II. steht in Abu Simbel, Hatschepsut in Deir el-Bahari, Thutmosis III. in Karnak.',
             ]),
+            ('Wer das heute erforscht und wer führt', [
+                'Was wir über das alte Ägypten wissen, steht in Grabungen, Tempeltexten und Papyri. Wer daran arbeitet, ist Ägyptologe: Er hat das Fach studiert und liest die Quellen in Hieroglyphen, Demotisch oder Griechisch. Ausgrabungen im Land werden von der Altertümerverwaltung genehmigt und begleitet.',
+                'Führen ist etwas anderes. In Ägypten führt nur, wer eine Lizenz des Tourismusministeriums hat; die Sprache der Betreuung wird bei der Buchung bestätigt. Ein Ägyptologe ohne Lizenz ist kein Reiseleiter, und ein Reiseleiter ohne Studium ist kein Ägyptologe.',
+            ]),
             ('Was nach den Pharaonen kam', [
                 'Mit Kleopatra endet 30 vor Christus die letzte Dynastie, Ägypten wird römische Provinz. Im 7. Jahrhundert erobern arabische Heere das Land, Kairo wird Hauptstadt, und die islamische Zeit beginnt.',
                 'Aus ihr stammen die Moscheen und die Altstadt von Kairo, die heute neben den Pyramiden stehen. Beides gehört zu einer Reise nach Ägypten, auch wenn es Jahrtausende auseinanderliegt.',
@@ -537,5 +553,364 @@ EINTRAEGE += [
             ('/assuan-und-abu-simbel-von-hurghada.html', 'Assuan und Abu Simbel', 'Bis zum Nassersee'),
         ],
         'verwandt': ['epochen-altes-aegypten', 'wueste-und-wadi', 'hurghada-stadtteile'],
+    },
+]
+
+EINTRAEGE += [
+    # ---------------------------------------------------------------- Land und Leute (Fortsetzung)
+    {
+        'slug': 'bakschisch',
+        'thema': 'land-leute',
+        'titel': 'Bakschisch',
+        'seitentitel': 'Bakschisch: Trinkgeld in Ägypten, wann und wie',
+        'desc': 'Bakschisch ist das Trinkgeld in Ägypten. Wer es bekommt, wann es erwartet wird, wie man es gibt und wo es nicht nötig ist.',
+        'teaser': 'Das Trinkgeld in Ägypten: wer es bekommt, wann es erwartet wird und wie man es gibt.',
+        'lesezeit': 4,
+        'intro': [
+            'Bakschisch ist das Wort für Trinkgeld. In Ägypten bekommt es, wer eine Handreichung gemacht hat: der Bootsmann, der beim Einsteigen hilft, der Fahrer, der den Koffer trägt, der Wärter an der Toilette. Es ist keine Gebühr und kein Preis, sondern eine Anerkennung, die man direkt und freiwillig gibt.',
+            'Für Gäste ist die Frage selten, ob man Trinkgeld gibt, sondern wann und wie. Hier steht, in welchen Situationen es üblich ist und wie man es gibt, ohne Unsicherheit.',
+        ],
+        'fakten': [
+            ('Was es ist', 'Trinkgeld für eine Handreichung, freiwillig und direkt'),
+            ('Wer es bekommt', 'Bootscrew, Fahrer, Reiseleiter, Personal im Service'),
+            ('Währung', 'Euro oder ägyptische Pfund, beides ist üblich'),
+            ('Kein Preis', 'Trinkgeld ist keine Summe, über die man feilscht'),
+        ],
+        'abschnitte': [
+            ('Woher das Wort kommt', [
+                'Bakschisch stammt aus dem Persischen und bedeutete dort ursprünglich etwas wie Geschenk. In Ägypten ist daraus das alltägliche Wort für Trinkgeld geworden. Es beschreibt keine feste Summe, sondern eine Geste.',
+            ]),
+            ('Wer etwas bekommt', [
+                'Auf dem Boot bekommt es die Crew, meist am Ende der Fahrt und für alle zusammen. Beim Transfer gibt man es dem Fahrer, nach der Tour dem Reiseleiter. Im Hotel sind es die Mitarbeiter, die das Zimmer machen, und wer das Gepäck trägt. Am WC liegt ein kleiner Betrag bereit.',
+                'Wer auf einer Tour mehrere Stationen hat, gibt nicht nach jeder Handreichung etwas, sondern am Ende. So bleibt es eine Geste und wird kein Ritual.',
+            ]),
+            ('Wie man es gibt', [
+                'Direkt in die Hand, mit einem kurzen Dank. Nicht auf den Tisch gelegt und nicht wortlos zugesteckt. Wer unsicher ist, fragt den Reiseleiter, was an diesem Ort üblich ist; er kennt die Erwartungen und sagt es.',
+                'Es gibt keine Summe, die für alle Situationen passt. Üblich ist ein Betrag, der zur Leistung passt: eine Kleinigkeit für eine Handreichung, mehr für einen ganzen Tag mit Fahrer oder Guide. Wer mehr geben will, gibt mehr.',
+            ]),
+            ('Wann es nicht nötig ist', [
+                'Viele Restaurants rechnen eine Servicegebühr auf die Rechnung; dann ist ein zusätzliches Trinkgeld freiwillig. Steht der Betrag nicht auf der Rechnung, ist Trinkgeld üblich.',
+                'Niemand muss geben. Wer nichts gibt, wird nicht beschimpft; wer gibt, bekommt meist ein Lächeln. Das ist der ganze Unterschied.',
+            ]),
+        ],
+        'touren': [
+            ('/bootstouren-inseln-hurghada.html', 'Bootstouren und Inseln', 'Crew an Bord, Trinkgeld am Ende der Fahrt'),
+            ('/um-dalfa-jeep-safari.html', 'Jeep-Safari nach Om Dalfa', 'Fahrer und Guide für einen ganzen Tag'),
+            ('/stadtrundfahrt-hurghada-privat.html', 'Stadtrundfahrt Hurghada privat', 'Fahrer für die Runde durch die Stadt'),
+        ],
+        'verwandt': ['kleidung-in-aegypten', 'essen-in-aegypten', 'hurghada-stadtteile'],
+    },
+    {
+        'slug': 'kleidung-in-aegypten',
+        'thema': 'land-leute',
+        'titel': 'Kleidung in Ägypten',
+        'seitentitel': 'Kleidung in Ägypten: was Sie anziehen und was besser nicht',
+        'desc': 'Was man in Ägypten trägt: leichte Stoffe, Schultern und Knie in der Stadt, Badekleidung am Strand, feste Schuhe für die Wüste.',
+        'teaser': 'Leichte Stoffe, Schultern und Knie in der Stadt, Badesachen am Strand: was hier passt.',
+        'lesezeit': 5,
+        'intro': [
+            'Im Hotel und am Strand kleiden sich Gäste so, wie sie es aus anderen Badeorten kennen. In der Stadt, auf dem Markt und in einer Moschee ändert sich das Bild: Dort tragen Ägypter lange Hosen, lange Ärmel, und viele Frauen ein Kopftuch.',
+            'Eine Kleiderordnung, die kontrolliert wird, gibt es für Besucher nicht. Es gibt Erwartungen, und wer sie kennt, wird seltener angesprochen und fühlt sich wohler.',
+        ],
+        'fakten': [
+            ('Stoffe', 'Baumwolle und Leinen, hell und weit geschnitten'),
+            ('Stadt und Markt', 'Schultern und Knie bedeckt, für Frauen längere Kleidung'),
+            ('Moschee', 'Schuhe aus, Schultern und Knie bedeckt, für Frauen ein Tuch'),
+            ('Wüste', 'geschlossene Schuhe statt Sandalen'),
+            ('Strand', 'Badekleidung am Strand und am Pool, nicht in der Stadt'),
+        ],
+        'abschnitte': [
+            ('Warum Baumwolle', [
+                'Die Hitze ist trocken, der Schweiß verdunstet schnell. Baumwolle und Leinen nehmen ihn auf und liegen nicht auf der Haut. Weite Schnitte lassen Luft an den Körper, helle Farben heizen sich weniger auf als dunkle.',
+                'Ein leichtes Tuch für Kopf und Nacken hilft mehr als eine Kappe, weil es auch die Schultern schützt. Für die Wüste gilt dasselbe, nur mit langen Ärmeln.',
+            ]),
+            ('Stadt und Strand sind zwei verschiedene Orte', [
+                'Am Strand und am Pool ist Badekleidung normal. Wer das Hotel verlässt, zieht etwas darüber: ein T-Shirt, ein Kleid, eine kurze Hose, die die Knie bedeckt. In Sekalla und Dahar fällt auf, wer nur mit Badeanzug und Handtuch unterwegs ist, und es wird angesprochen.',
+                'Das ist keine Vorschrift, sondern der Unterschied zwischen einem Hotel und einer Stadt, in der Menschen arbeiten und einkaufen.',
+            ]),
+            ('Moscheen', [
+                'In einer Moschee zieht man die Schuhe aus, das gilt für alle. Schultern und Knie sind bedeckt, Frauen bedecken zusätzlich die Haare. Vor dem Eingang liegen oft Tücher bereit; wer eines mitnimmt, ist unabhängig davon.',
+                'Viele Moscheen sind für Besucher außerhalb der Gebetszeiten offen. Am Eingang fragt man kurz, ob es gerade passt; während des Gebets bleibt man hinten und still.',
+            ]),
+            ('Wüste und Tagesausflüge', [
+                'In der Wüste sind geschlossene Schuhe Pflicht, nicht Kür: Sand wird heiß, Geröll ist scharf, und auf dem Quad braucht man Halt. Für den frühen Morgen gehört im Winter eine Jacke dazu, weil es vor Sonnenaufgang kühl ist.',
+                'Was Sie zu Hause lassen können: teuren Schmuck, hohe Absätze und Kleidung, die nur am Pool funktioniert.',
+            ]),
+            ('Das Kopftuch', [
+                'Keine Besucherin muss in Ägypten Kopftuch tragen. Ausnahmen sind Moscheen, und auch dort reicht ein großes Tuch über den Haaren. Wer eines dabei hat, hat es für diesen Fall; kaufen kann man es überall.',
+            ]),
+        ],
+        'touren': [
+            ('/stadtfuehrung-hurghada.html', 'Stadtführung Hurghada', 'Zu Fuß durch Sekalla und Dahar'),
+            ('/wuestensafaris-hurghada.html', 'Wüstensafaris ab Hurghada', 'Feste Schuhe und lange Ärmel für den Tag'),
+        ],
+        'verwandt': ['moscheen-und-gebetsruf', 'bakschisch', 'hurghada-stadtteile'],
+    },
+    {
+        'slug': 'moscheen-und-gebetsruf',
+        'thema': 'land-leute',
+        'titel': 'Moscheen und der Ruf zum Gebet',
+        'seitentitel': 'Moscheen in Ägypten: Minarett, Muezzin und der Ruf zum Gebet',
+        'desc': 'Warum in Hurghada fünfmal am Tag der Ruf zum Gebet zu hören ist, was ein Minarett ist, was der Muezzin ruft und wie Besucher eine Moschee betreten.',
+        'teaser': 'Fünfmal am Tag ruft der Muezzin, vom Minarett über Lautsprecher. Was dahintersteckt und wie man eine Moschee betritt.',
+        'lesezeit': 5,
+        'intro': [
+            'In Hurghada hört man den Ruf zum Gebet fünfmal am Tag, am frühesten kurz vor Sonnenaufgang. Er kommt vom Minarett, dem Turm der Moschee, und wird heute fast überall über Lautsprecher übertragen.',
+            'Der Rufer heißt Muezzin. Sein Ruf enthält keine Predigt, sondern die Aufforderung zum Gebet; es ist dieselbe Formel, die seit Jahrhunderten gerufen wird.',
+        ],
+        'fakten': [
+            ('Minarett', 'der Turm der Moschee, von dem der Ruf kommt'),
+            ('Muezzin', 'der Rufer, heute meist über Lautsprecher'),
+            ('Fünf Gebete', 'über den Tag verteilt, die Zeiten richten sich nach der Sonne'),
+            ('Freitag', 'Hauptgebet am Mittag, danach ist die Stadt voller'),
+            ('Besuch', 'Schuhe aus, Schultern und Knie bedeckt, Frauen mit Tuch'),
+        ],
+        'abschnitte': [
+            ('Was der Ruf sagt', [
+                'Der Ruf beginnt mit den Worten, dass Gott groß ist, und wiederholt das Glaubensbekenntnis. Dann kommt die Aufforderung, zum Gebet und zum Heil zu kommen. Am Morgen fügt der Muezzin den Satz hinzu, dass das Gebet besser sei als der Schlaf.',
+                'Wer den Ruf hört, muss nichts tun. Er ist eine Einladung an die Muslime, keine Aufforderung an die Gäste.',
+            ]),
+            ('Warum die Zeiten wandern', [
+                'Die fünf Gebete richten sich nach dem Stand der Sonne, nicht nach der Uhr. Deshalb verschieben sich die Zeiten über das Jahr: Im Sommer liegt das erste Gebet sehr früh, im Winter später. In den Sommermonaten kann der Ruf mitten in der Nacht zu hören sein.',
+            ]),
+            ('Minarett und Moschee', [
+                'Das Minarett ist der Turm, von dem der Muezzin ruft; früher stieg er hinauf, heute genügt ein Lautsprecher. Im Gebetsraum gibt es keine Bilder von Menschen, dafür Teppiche, eine Gebetsnische, die die Richtung nach Mekka zeigt, und eine Kanzel für die Predigt.',
+                'Frauen beten in einem eigenen Bereich, oft hinter einer Trennwand oder auf einer Empore. Das ist kein Ausschluss, sondern die übliche Ordnung.',
+            ]),
+            ('Als Gast in einer Moschee', [
+                'Schuhe aus, Schultern und Knie bedeckt, für Frauen ein Tuch über den Haaren. Man geht ruhig, fotografiert keine Betenden und bleibt während des Gebets hinten stehen. Wer unsicher ist, fragt am Eingang; meist zeigt jemand den Weg.',
+                'In Kairo lohnt die Zitadelle mit der Mohammed-Ali-Moschee: Sie ist für Besucher geöffnet, und man sieht auf einen Blick, wie eine große Moschee aufgebaut ist.',
+            ]),
+            ('Warum es früh laut wird', [
+                'Hotels in der Nähe einer Moschee hören den ersten Ruf deutlich. Wer empfindlich schläft, nimmt Ohrstöpsel mit oder bittet im Hotel um ein Zimmer auf der anderen Seite. Nach ein paar Tagen gehört der Ruf meist zum Bild der Stadt.',
+            ]),
+        ],
+        'touren': [
+            ('/stadtfuehrung-hurghada.html', 'Stadtführung Hurghada', 'Moscheen und Märkte im alten Kern'),
+            ('/stadtrundfahrt-hurghada-privat.html', 'Stadtrundfahrt Hurghada privat', 'Mit Fahrer zu den Vierteln der Stadt'),
+            ('/zitadelle-kairo.html', 'Zitadelle Kairo', 'Die Mohammed-Ali-Moschee und der Blick über die Stadt'),
+        ],
+        'verwandt': ['kleidung-in-aegypten', 'hurghada-stadtteile', 'essen-in-aegypten'],
+    },
+    # ---------------------------------------------------------------- Meer (Fortsetzung)
+    {
+        'slug': 'kuestenwache',
+        'thema': 'meer',
+        'titel': 'Küstenwache',
+        'seitentitel': 'Küstenwache in Ägypten: wer entscheidet, ob ein Boot fährt',
+        'desc': 'Wenn der Wind zu stark ist, entscheidet die Küstenwache, ob Boote auslaufen. Warum das am Strand oft nicht zu sehen ist und was bei einer Absage gilt.',
+        'teaser': 'Wer entscheidet, ob ein Boot ausläuft, warum das am Strand oft nicht zu sehen ist und was bei einer Absage gilt.',
+        'lesezeit': 4,
+        'intro': [
+            'Die Küstenwache entscheidet, ob der Hafen bei Wind und Wellen offen ist. Ihre Anweisung gilt für alle: für große Ausflugsboote, für Speedboote und für private Skipper. Wenn sie den Hafen schließt, fährt niemand. Ob ein einzelnes Boot tatsächlich ausläuft, entscheidet danach der Kapitän; er kann auch bei offenem Hafen absagen.',
+            'Für Gäste ist das der Grund, warum eine Tour manchmal am Morgen abgesagt wird, obwohl das Meer vom Strand aus ruhig aussieht.',
+        ],
+        'fakten': [
+            ('Wer entscheidet', 'die Küstenwache, nicht der Veranstalter'),
+            ('Warum', 'Wind, Wellen und Sicht, also Sicherheit auf See'),
+            ('Am Strand', 'geschützte Bucht, draußen oft deutlich mehr Wind'),
+            ('Bei Absage', 'Umbuchung oder Rückerstattung'),
+        ],
+        'abschnitte': [
+            ('Warum die Bucht täuscht', [
+                'Am Strand liegt man im Windschatten, und das Riff bricht die Wellen. Draußen, an der Sandbank oder am Außenriff, steht der Wind ungehindert, und die Wellen sind höher. Deshalb sieht der Gast vom Liegestuhl aus ruhiges Wasser, während der Hafen geschlossen ist.',
+                'Wer selbst segelt, kennt den Unterschied zwischen Bucht und offener See. Wer nicht, dem fehlt der Maßstab, und genau dort entsteht der Eindruck, die Absage sei übertrieben.',
+            ]),
+            ('Was geprüft wird', [
+                'Windstärke, Wellenhöhe und Sicht. Die Regeln gelten für alle Anbieter gleich; kein Veranstalter kann eine Ausnahme durchsetzen, und keiner fährt auf eigenes Risiko hinaus.',
+            ]),
+            ('Was bei einer Absage gilt', [
+                'Bei uns haben Sie dann die Wahl: kostenlose Umbuchung auf einen anderen Tag oder vollständige Rückerstattung von allem, was bereits gezahlt wurde. Weil bei uns erst vor Ort bezahlt wird, ist in der Regel nichts zu erstatten.',
+                'Sie erfahren es so früh wie möglich, am Vorabend oder am Morgen, damit Sie den Tag anders planen können.',
+            ]),
+            ('Wann es häufiger passiert', [
+                'In den Wintermonaten weht der Wind öfter kräftig als im Sommer. Wer in dieser Zeit eine Bootstour plant, sollte einen zweiten möglichen Tag im Urlaub frei halten.',
+            ]),
+        ],
+        'touren': [
+            ('/bootstouren-inseln-hurghada.html', 'Bootstouren und Inseln', 'Alle Bootstouren mit Zielen und Ablauf'),
+            ('/schnorchelausfluege-hurghada.html', 'Schnorchelausflüge ab Hurghada', 'Riffstopps mit Boot und Ausrüstung'),
+        ],
+        'verwandt': ['rotes-meer', 'korallenriff', 'hurghada-stadtteile'],
+    },
+]
+
+EINTRAEGE += [
+    # ---------------------------------------------------------------- Land und Leute (Fortsetzung 2)
+    {
+        'slug': 'basar-und-feilschen',
+        'thema': 'land-leute',
+        'titel': 'Basar und Feilschen',
+        'seitentitel': 'Basar in Ägypten: wie Feilschen funktioniert',
+        'desc': 'Wie ein Basar in Ägypten funktioniert: Anfangspreis, Feilschen, wann Preise fest sind und wie man freundlich ablehnt.',
+        'teaser': 'Wie ein Basar funktioniert, wann man feilscht und wann der Preis fest ist.',
+        'lesezeit': 5,
+        'intro': [
+            'Ein Basar ist ein Markt, auf dem viele kleine Läden an einer Gasse liegen. In Kairo ist der Khan el-Khalili der bekannteste, in Hurghada sind es die Straßen rund um Sekalla. Wer hineingeht, wird angesprochen, bekommt Tee angeboten und hört einen Preis, der nicht der letzte ist.',
+            'Feilschen ist dort kein Streit, sondern der übliche Weg, einen Preis zu finden. Wer die Regeln kennt, kommt mit einem guten Preis und ohne Ärger heraus.',
+        ],
+        'fakten': [
+            ('Basar', 'Markt mit vielen kleinen Läden in Gassen'),
+            ('Feilschen', 'üblich auf Basaren und in Touristengeschäften'),
+            ('Feste Preise', 'Supermarkt, Apotheke, Ketten und Markenläden'),
+            ('Anfangspreis', 'liegt über dem Zielpreis, oft deutlich'),
+            ('Regel', 'freundlich bleiben, auch wenn man nicht kauft'),
+        ],
+        'abschnitte': [
+            ('Was ein Basar ist', [
+                'Das Wort Khan bezeichnete ursprünglich eine Herberge für Karawanen, in der Händler übernachteten und ihre Waren lagerten. Aus solchen Anlagen wurden im Lauf der Jahrhunderte Gassen mit Läden. Der Khan el-Khalili in Kairo ist nach einem Emir benannt und geht auf das Mittelalter zurück.',
+                'In Hurghada gibt es keinen solchen historischen Basar. Die Straßen um Sekalla sind das, was am nächsten herankommt: viele kleine Geschäfte, Straßenstände und Werkstätten.',
+            ]),
+            ('Wo gefeilscht wird und wo nicht', [
+                'Gefeilscht wird auf Basaren, in Touristengeschäften und bei Straßenhändlern. Im Supermarkt, in der Apotheke, in Ketten und Markenläden steht der Preis fest; dort zu feilschen gilt als unhöflich.',
+                'Beim Taxi klärt man den Preis vor der Fahrt. Wer nach der Fahrt verhandelt, hat den längeren Atem gegen sich.',
+            ]),
+            ('Wie es abläuft', [
+                'Man fragt nach dem Preis, nennt einen niedrigeren, und dann arbeitet man sich zusammen in die Mitte. Wer nach dem ersten Angebot sofort kauft, zahlt zu viel; wer gar nicht handelt, lässt Geld liegen. Ein Angebot anzunehmen und dann weiterzufeilschen gilt als unfein.',
+                'Weggehen ist erlaubt und wird oft mit einem neuen Preis beantwortet. Man muss nichts kaufen, nur weil man gefragt hat. Ein freundliches Nein, ein Lächeln und ein Weitergehen reichen.',
+            ]),
+            ('Was Sie nicht tun sollten', [
+                'Nicht über Kleingeld streiten, wenn der Preis schon ausgehandelt ist. Nicht mit dem Finger auf Waren zeigen und dann nichts kaufen wollen. Und nicht glauben, dass ein Preis nur für Sie gilt: Der erste Preis ist ein Angebot, mehr nicht.',
+                'Bei Schmuck, Parfüm und Papyrus lohnt ein Blick auf die Qualität, nicht nur auf den Preis. Vieles ist Replik, und das ist in Ordnung, solange niemand es als Antike verkauft.',
+            ]),
+        ],
+        'touren': [
+            ('/khan-el-khalili.html', 'Khan el-Khalili in Kairo', 'Der bekannteste Basar des Landes'),
+            ('/stadtfuehrung-hurghada.html', 'Stadtführung Hurghada', 'Zu Fuß durch Sekalla und Dahar'),
+            ('/el-quseir-stadtrundfahrt-marsa-alam.html', 'El Quseir', 'Die alte Hafenstadt mit ihrem Basar'),
+        ],
+        'verwandt': ['bakschisch', 'hurghada-stadtteile', 'essen-in-aegypten'],
+    },
+    {
+        'slug': 'kopten-und-kloester',
+        'thema': 'land-leute',
+        'titel': 'Kopten und Klöster',
+        'seitentitel': 'Kopten in Ägypten: die christliche Kirche und ihre Klöster',
+        'desc': 'Wer die Kopten sind, warum ihre Kirche einen eigenen Papst hat und was die Klöster des heiligen Antonius und des Paulus bei Hurghada zeigen.',
+        'teaser': 'Die christliche Kirche Ägyptens, ihr Papst und die Klöster in der Wüste bei Hurghada.',
+        'lesezeit': 5,
+        'intro': [
+            'Die Kopten sind die christlichen Ägypter. Ihre Kirche ist die Koptisch-Orthodoxe Kirche, eine der ältesten christlichen Gemeinschaften der Welt; sie hat einen eigenen Papst und ihren Sitz in Kairo. Nach offiziellen Zahlen sind es mehrere Millionen Menschen, Schätzungen schwanken.',
+            'Für Gäste sind die Kopten vor allem an zwei Orten sichtbar: in den Klöstern des heiligen Antonius und des Paulus in der Wüste bei Hurghada und im koptischen Viertel von Kairo.',
+        ],
+        'fakten': [
+            ('Kopten', 'die christlichen Ägypter'),
+            ('Kirche', 'Koptisch-Orthodoxe Kirche mit eigenem Papst'),
+            ('Sprache', 'Koptisch, in der Liturgie bis heute'),
+            ('Klöster', 'Antonius und Paulus in der Wüste bei Hurghada'),
+            ('Kairo', 'das koptische Viertel mit den alten Kirchen'),
+        ],
+        'abschnitte': [
+            ('Woher der Name kommt', [
+                'Koptisch geht auf das griechische Wort für Ägypter zurück. Nach der arabischen Eroberung wurde daraus die Bezeichnung für die einheimische Bevölkerung und später für die, die am christlichen Glauben festhielten.',
+                'Die koptische Sprache ist der letzte Nachfahre des Altägyptischen. Im Alltag wird Arabisch gesprochen; in der Liturgie ist Koptisch bis heute zu hören.',
+            ]),
+            ('Die Kirche', [
+                'Die Koptisch-Orthodoxe Kirche hat einen eigenen Papst, der in Kairo sitzt. Sie feiert nach dem koptischen Kalender, und Weihnachten liegt auf dem 7. Januar. Vor Ostern fasten viele Kopten mehrere Wochen vegan, das prägt in dieser Zeit auch das Essen in manchen Restaurants.',
+                'Die Kirche ist nicht mit der römisch-katholischen oder der orthodoxen Kirche Griechenlands verbunden. Sie gehört zu den orientalischen Kirchen, die die Beschlüsse des Konzils von Chalcedon nicht angenommen haben.',
+            ]),
+            ('Die Klöster bei Hurghada', [
+                'Südlich von Hurghada liegen in der Wüste zwei Klöster: das Antoniuskloster und das Pauluskloster. Der heilige Antonius gilt als Begründer des Mönchtums; er zog sich im 3. Jahrhundert in die Wüste zurück, und um seine Zelle wuchs eine Gemeinschaft.',
+                'Beide Klöster sind noch bewohnt. Besucher sehen Kirchen, alte Handschriften und die Quelle, aus der Antonius getrunken haben soll. Die Fahrt dauert mehrere Stunden und führt durch die Wüste; für Frauen gilt ein Tuch über den Haaren, für alle bedeckte Schultern und Knie.',
+            ]),
+            ('Das koptische Viertel in Kairo', [
+                'In Kairo liegen mehrere alte Kirchen dicht beieinander: die Hängende Kirche, die Kirche des heiligen Sergius und die Kirche der heiligen Barbara. In der Nähe steht auch die Ben-Ezra-Synagoge, eine der ältesten Synagogen Ägyptens.',
+                'Wer die Kirchen besucht, geht ruhig, fotografiert nicht während des Gottesdienstes und fragt am Eingang, ob ein Besuch gerade passt.',
+            ]),
+        ],
+        'touren': [
+            ('/kloester-antonius-paulus-hurghada.html', 'Klöster St. Antonius und St. Paulus', 'Der Tagesausflug in die Wüste'),
+            ('/koptisches-viertel.html', 'Das koptische Viertel in Kairo', 'Die alten Kirchen der Hauptstadt'),
+            ('/kairo-sehenswuerdigkeiten.html', 'Sehenswürdigkeiten in Kairo', 'Moscheen, Kirchen und Basare'),
+        ],
+        'verwandt': ['moscheen-und-gebetsruf', 'kleidung-in-aegypten', 'epochen-altes-aegypten'],
+    },
+    # ---------------------------------------------------------------- Meer (Fortsetzung 2)
+    {
+        'slug': 'dugong-und-schildkroeten',
+        'thema': 'meer',
+        'titel': 'Dugong und Schildkröten',
+        'seitentitel': 'Dugong und Schildkröten im Roten Meer: wo sie leben',
+        'desc': 'Dugongs fressen Seegras vor Abu Dabbab, Schildkröten leben an den Riffen. Wo man sie trifft, warum eine Sichtung Glück ist und was man nicht tun sollte.',
+        'teaser': 'Seegras fressende Dugongs und Schildkröten am Riff: wo sie leben und warum eine Sichtung Glück ist.',
+        'lesezeit': 5,
+        'intro': [
+            'Zwei Tiere stehen auf fast jeder Wunschliste für das Rote Meer: der Dugong, eine Seekuh, und die Schildkröte. Beide leben hier, aber nicht überall und nicht zu jeder Stunde. Wer sie sehen will, braucht den richtigen Ort und Geduld.',
+            'Vor Abu Dabbab bei Marsa Alam liegen Seegraswiesen, auf denen Dugongs fressen. An den Riffen vor Hurghada und Makadi leben Schildkröten, die zum Atmen an die Oberfläche kommen.',
+        ],
+        'fakten': [
+            ('Dugong', 'eine Seekuh, meist rund drei Meter lang und 400 Kilo schwer'),
+            ('Nahrung', 'Seegras, das er in flachen Buchten abweidet'),
+            ('Schildkröten', 'Suppenschildkröte und Echte Karettschildkröte'),
+            ('Sichtung', 'möglich, aber nicht garantierbar'),
+            ('Regel', 'nicht jagen, nicht anfassen, nicht füttern'),
+        ],
+        'abschnitte': [
+            ('Ein Verwandter des Elefanten', [
+                'Der Dugong ist die einzige noch lebende Art seiner Familie. Seine nächsten Verwandten unter den heutigen Tieren sind die Elefanten, auch wenn das auf den ersten Blick nicht zu glauben ist. Er wird meist rund drei Meter lang und etwa 400 Kilo schwer; große Tiere erreichen vier Meter und bis zu 900 Kilo.',
+                'Er lebt im Meer, kommt aber zum Atmen an die Oberfläche. Wer einen Dugong sieht, sieht oft nur den Rücken und kurz die Nase.',
+            ]),
+            ('Warum Seegras', [
+                'Dugongs fressen Seegras, keine Fische. Solche Wiesen wachsen nur in flachen, ruhigen Buchten mit viel Licht. Vor Abu Dabbab gibt es eine, und deshalb ist die Bucht einer der wenigen Orte am Roten Meer, an denen Dugongs regelmäßig leben.',
+                'Sie fressen langsam und lange; ein Dugong verbringt einen großen Teil des Tages mit Fressen. Deshalb ist die Chance am größten, wenn man ruhig über die Wiese schwimmt und wartet, statt zu suchen.',
+            ]),
+            ('Schildkröten am Riff', [
+                'Im Roten Meer leben vor allem zwei Arten: die Suppenschildkröte, die sich von Seegras und Algen ernährt, und die Echte Karettschildkröte, die Schwämme frisst. Beide kommen zum Atmen nach oben und legen ihre Eier an Stränden ab.',
+                'An den Riffen vor Makadi und in der Bucht von Sharm El Naga werden Schildkröten oft gesichtet. Auch dort gilt: Sie entscheiden, ob sie bleiben, nicht der Gast.',
+            ]),
+            ('Warum niemand eine Sichtung versprechen kann', [
+                'Es sind wilde Tiere. Sie wandern, sie tauchen weg, und an manchen Tagen ist das Wasser trüb. Wer eine Sichtung zusagt, verspricht etwas, das er nicht in der Hand hat.',
+                'Was Sie tun können: früh am Morgen ins Wasser, ruhig schwimmen, Abstand halten, nicht hinterherjagen. Wer ein Tier bedrängt, sieht es einmal kurz und dann nie wieder.',
+            ]),
+        ],
+        'touren': [
+            ('/abu-dabbab-ab-marsa-alam.html', 'Abu Dabbab ab Marsa Alam', 'Die Bucht mit den Seegraswiesen'),
+            ('/schnorchelausfluege-hurghada.html', 'Schnorchelausflüge ab Hurghada', 'Riffstopps mit Maske und Flosse'),
+            ('/makadi-bay-ausfluege.html', 'Ausflüge ab Makadi Bay', 'Riffe direkt vor den Hotels'),
+        ],
+        'verwandt': ['korallenriff', 'rotes-meer', 'kuestenwache'],
+    },
+    # ---------------------------------------------------------------- Wueste und Fluss (Fortsetzung)
+    {
+        'slug': 'khamsin',
+        'thema': 'wueste-fluss',
+        'titel': 'Khamsin',
+        'seitentitel': 'Khamsin: der heiße Wüstenwind im Frühjahr',
+        'desc': 'Der Khamsin ist ein heißer, trockener Wüstenwind, der im Frühjahr über Ägypten weht. Warum der Himmel gelb wird und was das für Touren bedeutet.',
+        'teaser': 'Ein heißer, trockener Wüstenwind im Frühjahr: warum der Himmel gelb wird und was das für Touren bedeutet.',
+        'lesezeit': 4,
+        'intro': [
+            'Der Khamsin ist ein sehr heißer, trockener Wind aus der Wüste. Er weht im Frühjahr über Ägypten, meist Mitte April bis Anfang Mai, in seltenen Fällen schon im März. Er bringt Hitze, Staub und einen Himmel, der gelb wird.',
+            'Für Gäste ist er selten gefährlich, aber er verändert einen Tag: Die Sicht verschwindet, die Luft wird schwer, und Ausflüge in die Wüste sind dann keine gute Idee.',
+        ],
+        'fakten': [
+            ('Name', 'von arabisch khamsin, fünfzig'),
+            ('Zeitraum', 'Frühjahr, meist Mitte April bis Anfang Mai'),
+            ('Dauer', 'durchschnittlich drei bis vier Tage'),
+            ('Wirkung', 'Hitze, Staub, schlechte Sicht'),
+            ('Herkunft', 'heiße, trockene Luft aus der Wüste'),
+        ],
+        'abschnitte': [
+            ('Woher der Name kommt', [
+                'Der Name geht auf das arabische Wort für fünfzig zurück. Gemeint ist ein Zeitraum von fünfzig Tagen nach der Tagundnachtgleiche, in dem diese Winde auftreten; ein einzelner Khamsin weht durchschnittlich drei bis vier Tage.',
+                'Die alten Ägypter nannten ihn die Südwinde. Das beschreibt schon, woher er kommt.',
+            ]),
+            ('Was er mitbringt', [
+                'Die Temperatur steigt schnell, die Luft wird trocken, und feiner Sand legt sich auf alles. Der Himmel färbt sich gelb bis orange, die Sonne steht als blasse Scheibe, und die Sicht über das Meer wird schlecht.',
+                'In den Hotels bleiben Fenster und Türen geschlossen; wer empfindlich auf Staub reagiert, bleibt an so einem Tag besser drinnen.',
+            ]),
+            ('Was das für Touren bedeutet', [
+                'Wüstentouren, Quadfahrten und Jeep-Safaris verlieren an so einem Tag genau das, wofür man sie bucht: die Sicht und die Weite. Wer flexibel ist, verschiebt sie um ein paar Tage.',
+                'Auf dem Meer entscheiden Küstenwache und Kapitän, ob gefahren wird. Wie es gerade aussieht, steht auf der Seite <a href="/bootswetter-heute.html">Bootswetter</a>, die täglich Wind und Wellen für Hurghada zeigt.',
+            ]),
+            ('Wann er vorbei ist', [
+                'Nach einigen Tagen dreht der Wind, die Luft wird klar, und das Meer liegt wieder blau da. Wer im Frühjahr reist, sollte für einen Wüstentag einen zweiten Termin im Kopf haben.',
+            ]),
+        ],
+        'touren': [
+            ('/wuestensafaris-hurghada.html', 'Wüstensafaris ab Hurghada', 'Quad, Buggy, Jeep und Kamel im Vergleich'),
+            ('/bootstouren-inseln-hurghada.html', 'Bootstouren und Inseln', 'Was an einem windigen Tag gilt'),
+        ],
+        'verwandt': ['wueste-und-wadi', 'kuestenwache', 'rotes-meer'],
     },
 ]
