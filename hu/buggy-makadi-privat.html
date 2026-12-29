@@ -194,18 +194,19 @@ footer.links{
 </div>
 <div class="card booking-request" id="buchungsanfrage">
 <h2>Foglalási kérés</h2>
-<p class="br-preis"><span class="br-ab">-tól</span><strong>195 €</strong><span class="br-einheit">pro Fahrzeug</span></p>
+<p class="br-preis"><span class="br-ab">-tól</span><strong>195 €</strong><span class="br-einheit">járművenként</span></p>
 <ul class="br-vertrauen">
 <li>Fizetés a helyszínen, előleg nélkül</li>
 <li>Ingyenes lemondás 48 órával előtte</li>
 <li>Német nyelvű kíséret</li>
 </ul>
-<form class="tr-form" id="buchung" style="scroll-margin-top:96px" data-preis="195" data-einheit="gruppe" data-tour="Buggy Makadi privat">
+<form class="tr-form" id="buchung" style="scroll-margin-top:96px" data-preis="195" data-einheit="fahrzeug" data-tour="Buggy Makadi privat">
 <label>Dátum<input type="date" name="datum"><span class="datum-hinweis">Még nincs dátum? A mező üresen is maradhat, a dátumot a visszaigazolással egyeztetjük.</span></label>
 <div class="br-zwei">
 <label>Felnőttek<input type="number" name="erwachsene" min="1" max="20" value="2"></label>
 <label>Gyerekek<input type="number" name="kinder" min="0" max="10" value="0"></label>
 </div>
+<label>Járművek<input type="number" name="fahrzeuge" min="1" max="10" value="1"></label>
 <label class="kinderalter-feld" hidden>A gyerekek életkora<input type="text" name="kinderalter" placeholder="pl. 4 és 7" inputmode="numeric"></label>
 <label>Felvételi hely<select name="abholort"><option value="">Válasszon</option>
 <option value="Hurghada">Hurghada</option><option value="El Gouna">El Gouna</option><option value="Makadi Bay">Makadi Bay</option><option value="Sahl Hasheesh">Sahl Hasheesh</option><option value="Soma Bay">Soma Bay</option><option value="Safaga">Safaga</option><option value="El Quseir">El Quseir</option><option value="Marsa Alam">Marsa Alam</option><option value="Port Ghalib">Port Ghalib</option><option value="Luxor">Luxor</option><option value="Cairo">Cairo</option>
@@ -295,6 +296,6 @@ footer.links{
 
 
 </style>
-<script src="/buchung.js?v=20261229b" defer></script>
+<script src="/buchung.js?v=20261229e" defer></script>
 </body>
 </html>

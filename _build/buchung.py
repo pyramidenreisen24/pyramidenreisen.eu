@@ -33,6 +33,7 @@ L = {
    hotel='Hotel', hotel_ph='Hotelname', name='Name', tel='Telefon', mail='E-Mail',
    msg='Nachricht (optional)', btn='Anfrage senden',
    trust=['Zahlung vor Ort, keine Vorauszahlung', 'Kostenlose Stornierung bis 48 Stunden vorher', 'Deutschsprachige Betreuung'],
+   datum_hint='Datum noch offen? Lassen Sie das Feld leer, den Termin stimmen wir mit der Bestätigung ab.',
    unit={'person': 'pro Person', 'boot': 'pro Boot', 'gruppe': 'pro Gruppe'},
    ds='Ihre Angaben verwenden wir nur für diese Anfrage.', ds_link='Datenschutz', ds_href='/datenschutz.html'),
  'en': dict(h2='Booking request', datum='Date', erw='Adults', kind='Children',
@@ -40,6 +41,7 @@ L = {
    hotel='Hotel', hotel_ph='Hotel name', name='Name', tel='Phone', mail='Email',
    msg='Message (optional)', btn='Send request',
    trust=['Payment on site, no prepayment', 'Free cancellation up to 48 hours before', 'Language confirmed at booking'],
+   datum_hint='Date still open? Leave the field empty, we agree the date with the confirmation.',
    unit={'person': 'per person', 'boot': 'per boat', 'gruppe': 'per group'},
    ds='We use your details only for this request.', ds_link='Privacy', ds_href='/en/privacy.html'),
  'ro': dict(h2='Cerere de rezervare', datum='Data', erw='Adulți', kind='Copii',
@@ -47,6 +49,7 @@ L = {
    hotel='Hotel', hotel_ph='Numele hotelului', name='Nume', tel='Telefon', mail='E-mail',
    msg='Mesaj (opțional)', btn='Trimiteți cererea',
    trust=['Plata la fața locului, fără avans', 'Anulare gratuită până la 48 de ore înainte', 'Limba confirmată la rezervare'],
+   datum_hint='Data încă nedecisă? Lăsați câmpul gol, stabilim data odată cu confirmarea.',
    unit={'person': 'pe persoană', 'boot': 'pe barcă', 'gruppe': 'pe grup'},
    ds='Folosim datele dumneavoastră doar pentru această cerere.', ds_link='Confidențialitate', ds_href='/datenschutz.html'),
  'fr': dict(h2='Demande de réservation', datum='Date', erw='Adultes', kind='Enfants',
@@ -54,6 +57,7 @@ L = {
    hotel='Hôtel', hotel_ph="Nom de l'hôtel", name='Nom', tel='Téléphone', mail='E-mail',
    msg='Message (facultatif)', btn='Envoyer la demande',
    trust=['Paiement sur place, sans acompte', 'Annulation gratuite jusqu\'à 48 heures avant', 'Langue confirmée à la réservation'],
+   datum_hint='Date encore ouverte ? Laissez le champ vide, nous fixons la date avec la confirmation.',
    unit={'person': 'par personne', 'boot': 'par bateau', 'gruppe': 'par groupe'},
    ds='Nous utilisons vos données uniquement pour cette demande.', ds_link='Confidentialité', ds_href='/datenschutz.html'),
  'hu': dict(h2='Foglalási kérés', datum='Dátum', erw='Felnőttek', kind='Gyerekek',
@@ -61,6 +65,7 @@ L = {
    hotel='Szálloda', hotel_ph='Szálloda neve', name='Név', tel='Telefon', mail='E-mail',
    msg='Üzenet (nem kötelező)', btn='Kérés elküldése',
    trust=['Fizetés a helyszínen, előleg nélkül', 'Ingyenes lemondás 48 óráig', 'A nyelv a foglaláskor megerősítve'],
+   datum_hint='Még nincs dátum? A mező üresen is maradhat, a dátumot a visszaigazolással egyeztetjük.',
    unit={'person': 'személyenként', 'boot': 'hajónként', 'gruppe': 'csoportonként'},
    ds='Adatait csak erre a kérésre használjuk.', ds_link='Adatvédelem', ds_href='/datenschutz.html'),
  'sv': dict(h2='Bokningsförfrågan', datum='Datum', erw='Vuxna', kind='Barn',
@@ -68,6 +73,7 @@ L = {
    hotel='Hotell', hotel_ph='Hotellets namn', name='Namn', tel='Telefon', mail='E-post',
    msg='Meddelande (valfritt)', btn='Skicka förfrågan',
    trust=['Betalning på plats, ingen förskottsbetalning', 'Gratis avbokning upp till 48 timmar innan', 'Språk bekräftas vid bokning'],
+   datum_hint='Datum inte klart? Lämna fältet tomt, vi kommer överens om datumet i bekräftelsen.',
    unit={'person': 'per person', 'boot': 'per båt', 'gruppe': 'per grupp'},
    ds='Vi använder era uppgifter endast för denna förfrågan.', ds_link='Dataskydd', ds_href='/datenschutz.html'),
  'nl': dict(h2='Boekingsaanvraag', datum='Datum', erw='Volwassenen', kind='Kinderen',
@@ -75,6 +81,7 @@ L = {
    hotel='Hotel', hotel_ph='Naam van het hotel', name='Naam', tel='Telefoon', mail='E-mail',
    msg='Bericht (optioneel)', btn='Aanvraag versturen',
    trust=['Betaling ter plaatse, geen vooruitbetaling', 'Gratis annuleren tot 48 uur vooraf', 'Taal bij boeking bevestigd'],
+   datum_hint='Datum nog niet bekend? Laat het veld leeg, we stemmen de datum af bij de bevestiging.',
    unit={'person': 'per persoon', 'boot': 'per boot', 'gruppe': 'per groep'},
    ds='We gebruiken uw gegevens alleen voor deze aanvraag.', ds_link='Privacy', ds_href='/datenschutz.html'),
  'pl': dict(h2='Zapytanie o rezerwację', datum='Data', erw='Dorośli', kind='Dzieci',
@@ -82,6 +89,7 @@ L = {
    hotel='Hotel', hotel_ph='Nazwa hotelu', name='Imię', tel='Telefon', mail='E-mail',
    msg='Wiadomość (opcjonalnie)', btn='Wyślij zapytanie',
    trust=['Płatność na miejscu, bez zaliczki', 'Bezpłatna anulacja do 48 godzin wcześniej', 'Język potwierdzany przy rezerwacji'],
+   datum_hint='Termin jeszcze nieustalony? Proszę zostawić pole puste, datę ustalimy przy potwierdzeniu.',
    unit={'person': 'za osobę', 'boot': 'za łódź', 'gruppe': 'za grupę'},
    ds='Używamy Twoich danych tylko do tego zapytania.', ds_link='Prywatność', ds_href='/datenschutz.html'),
 }
@@ -234,7 +242,7 @@ def baue(h, lang='de'):
 %(trust)s
 </ul>
 <form class="tr-form" id="buchung" style="scroll-margin-top:96px" %(attrs)s>
-<label>%(datum)s<input type="date" name="datum" required></label>
+<label>%(datum)s<input type="date" name="datum"><span class="datum-hinweis">%(datum_hint)s</span></label>
 <div class="br-zwei">
 <label>%(erw)s<input type="number" name="erwachsene" min="1" max="20" value="2" required></label>
 <label>%(kind_l)s<input type="number" name="kinder" min="0" max="10" value="0"></label>
@@ -260,7 +268,8 @@ def baue(h, lang='de'):
        'alter': lb['alter'], 'alter_ph': lb['alter_ph'], 'ort': lb['ort'], 'ort_ph': lb['ort_ph'],
        'opts': opts, 'hotel': lb['hotel'], 'hotel_ph': lb['hotel_ph'], 'name': lb['name'],
        'tel': lb['tel'], 'mail': lb['mail'], 'msg': lb['msg'], 'btn': lb['btn'],
-       'ds': lb['ds'], 'ds_link': lb['ds_link'], 'ds_href': lb['ds_href']}
+       'ds': lb['ds'], 'ds_link': lb['ds_link'], 'ds_href': lb['ds_href'],
+       'ab_span': lb['ab_span'], 'ab_suffix': lb['ab_suffix'], 'datum_hint': lb.get('datum_hint', '')}
     return block + STYLE
 
 

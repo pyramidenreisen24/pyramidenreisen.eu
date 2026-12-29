@@ -19,14 +19,17 @@
   var T = {
     de: { wa: '201026134719', dec: ',', priv: '/datenschutz.html',
       ask: 'Preis auf Anfrage.', group: 'Gruppe ab 6 Personen: Preis auf Anfrage, wir nennen ihn mit der Bestätigung.',
-      boat: function (p) { return 'Preis: ab ' + p + ' pro Boot, unabhängig von der Personenzahl.'; },
+            fzg: 'Fahrzeuge',
+      fzgEst: function (sum, n) { return 'Voraussichtlicher Preis: ' + sum + ' für ' + n + (n === 1 ? ' Fahrzeug' : ' Fahrzeuge') + '. Gezahlt wird vor Ort, jetzt wird nichts berechnet.'; },
+      fzgFlat: function (p) { return 'Preis: ab ' + p + ' pro Fahrzeug, unabhängig von der Personenzahl.'; },
+boat: function (p) { return 'Preis: ab ' + p + ' pro Boot, unabhängig von der Personenzahl.'; },
       grp: function (p) { return 'Preis: ab ' + p + ' pro Gruppe, unabhängig von der Personenzahl.'; },
       est: function (sum, e, k, kt) { return 'Voraussichtlicher Preis: ' + sum + ' für ' + e + (e === 1 ? ' Erwachsenen' : ' Erwachsene') + (k > 0 ? ' und ' + k + (k === 1 ? ' Kind' : ' Kinder') : '') + kt + '. Gezahlt wird vor Ort, jetzt wird nichts berechnet.'; },
       kid: function (p) { return ', Kinder ' + p + ' pro Kind'; }, kidAsk: ', Kinder auf Anfrage',
       hello: 'Hallo, ich möchte diese Tour anfragen: ', date: 'Datum', adults: 'Erwachsene', children: 'Kinder', hotel: 'Hotel',
       abholort: 'Abholort', kinderalter: 'Alter der Kinder', nachricht: 'Nachricht',
       kidAlter: function (zahlt, frei, p) { var t = []; if (zahlt) t.push(zahlt + (zahlt === 1 ? ' Kind' : ' Kinder') + ' ab 5 Jahren zum halben Preis (' + p + ')'); if (frei) t.push(frei + (frei === 1 ? ' Kind' : ' Kinder') + ' bis 4 Jahre frei'); return ', ' + t.join(', '); },
-      name: 'Name', phone: 'Telefon oder WhatsApp', mail: 'E-Mail', send: 'Anfrage senden',
+      name: 'Name', phone: 'Telefon oder WhatsApp', mail: 'E-Mail', send: 'Anfrage senden', oder: 'oder',
       groupYes: 'Gruppe ab 6 Personen: ja', confirm: 'Bitte bestätigen Sie mir Abholzeit, Preis und eventuelle Rabatte für mein Datum.',
       chat: 'Preis und eventuelle Rabatte für Ihr Datum bestätigen wir im Chat – je nach Tag und Verfügbarkeit.',
       okTitleSent: 'Ihre Anfrage ist eingegangen', okSent: 'Ihre Anfrage ist bei uns eingegangen. Wir antworten per E-Mail oder WhatsApp.', zusage: 'Wir bestätigen per WhatsApp innerhalb von {h} Stunden, täglich von {v} bis {b} Uhr.', zusageNacht: 'Wir bestätigen per WhatsApp bis {n} Uhr morgens.', okNotSent: 'Die Anfrage wurde nicht automatisch gesendet. Bitte senden Sie sie mit einem der beiden Wege ab.',
@@ -40,12 +43,15 @@
       dateOpen: 'noch offen – wird bei der Bestätigung abgestimmt', phoneBeispiel: '+49 170 1234567', phoneNote: 'Bitte mit Ländervorwahl. Wir bestätigen per WhatsApp, keine Vorauszahlung.', phoneFehlt: 'Bitte geben Sie eine Telefonnummer mit Ländervorwahl an.', subject: 'Buchungsanfrage ' },
     en: { wa: '201281758065', dec: '.', priv: '/en/privacy.html',
       ask: 'Price on request.', group: 'Group of 6 or more: price on request, we will quote it with the confirmation.',
-      boat: function (p) { return 'Price: from ' + p + ' per boat, whatever the number of guests.'; },
+            fzg: 'Vehicles',
+      fzgEst: function (sum, n) { return 'Estimated price: ' + sum + ' for ' + n + (n === 1 ? ' vehicle' : 'vehicles') + '. You pay on site after the trip, nothing is charged now.'; },
+      fzgFlat: function (p) { return 'Price: from ' + p + ' per vehicle, whatever the number of guests.'; },
+boat: function (p) { return 'Price: from ' + p + ' per boat, whatever the number of guests.'; },
       grp: function (p) { return 'Price: from ' + p + ' per group, whatever the number of guests.'; },
       est: function (sum, e, k, kt) { return 'Estimated price: ' + sum + ' for ' + e + (e === 1 ? ' adult' : ' adults') + (k > 0 ? ' and ' + k + (k === 1 ? ' child' : ' children') : '') + kt + '. You pay on site after the trip, nothing is charged now.'; },
       kid: function (p) { return ', children ' + p + ' each'; }, kidAsk: ', children on request',
       hello: 'Hello, I would like to request this tour: ', date: 'Date', adults: 'Adults', children: 'Children', abholort: 'Pickup', hotel: 'Hotel',
-      name: 'Name', phone: 'Phone or WhatsApp', mail: 'Email', send: 'Send request',
+      name: 'Name', phone: 'Phone or WhatsApp', mail: 'Email', send: 'Send request', oder: 'or',
       groupYes: 'Group of 6 or more: yes', confirm: 'Please confirm the pickup time, the price and any discount for my date.',
       chat: 'We confirm the price and any discount for your date in the chat – it depends on the day and on availability.',
       okTitleSent: 'Your request has arrived', okSent: 'Your request has reached us. We reply by email or WhatsApp.', zusage: 'We confirm by WhatsApp within {h} hours, daily from {v} am to {b} pm.', zusageNacht: 'We confirm by WhatsApp by {n} am.', okNotSent: 'The request was not sent automatically. Please send it one of these two ways.',
@@ -59,12 +65,15 @@
       dateOpen: 'still open – agreed with the confirmation', phoneBeispiel: '+44 7700 900123', phoneNote: 'Please include the country code. We confirm by WhatsApp, no prepayment.', phoneFehlt: 'Please enter a phone number with country code.', subject: 'Booking request ' },
     ro: { wa: '201281758065', dec: ',', priv: '/en/privacy.html',
       ask: 'Preț la cerere.', group: 'Grup de la 6 persoane: preț la cerere, îl comunicăm odată cu confirmarea.',
-      boat: function (p) { return 'Preț: de la ' + p + ' pe barcă, indiferent de numărul de persoane.'; },
+            fzg: 'Vehicule',
+      fzgEst: function (sum, n) { return 'Preț estimativ: ' + sum + ' pentru ' + n + (n === 1 ? ' vehicul' : ' vehicule') + '. Plata se face la fața locului, acum nu se percepe nimic.'; },
+      fzgFlat: function (p) { return 'Preț: de la ' + p + ' pe vehicul, indiferent de numărul de persoane.'; },
+boat: function (p) { return 'Preț: de la ' + p + ' pe barcă, indiferent de numărul de persoane.'; },
       grp: function (p) { return 'Preț: de la ' + p + ' pe grup, indiferent de numărul de persoane.'; },
       est: function (sum, e, k, kt) { return 'Preț estimativ: ' + sum + ' pentru ' + e + (e === 1 ? ' adult' : ' adulți') + (k > 0 ? ' și ' + k + (k === 1 ? ' copil' : ' copii') : '') + kt + '. Plata se face la fața locului, acum nu se percepe nimic.'; },
       kid: function (p) { return ', copii ' + p + ' de copil'; }, kidAsk: ', copii la cerere',
       hello: 'Bună ziua, aș dori să solicit această excursie: ', date: 'Data', adults: 'Adulți', children: 'Copii', abholort: 'Loc de preluare', hotel: 'Hotel',
-      name: 'Nume', phone: 'Telefon sau WhatsApp', mail: 'E-mail', send: 'Trimiteți cererea',
+      name: 'Nume', phone: 'Telefon sau WhatsApp', mail: 'E-mail', send: 'Trimiteți cererea', oder: 'sau',
       groupYes: 'Grup de la 6 persoane: da', confirm: 'Vă rog să-mi confirmați ora de preluare, prețul și eventualele reduceri pentru data mea.',
       chat: 'Prețul și eventualele reduceri pentru data dumneavoastră le confirmăm în chat – în funcție de zi și de disponibilitate.',
       okTitleSent: 'Cererea dumneavoastră a ajuns', okSent: 'Cererea dumneavoastră a ajuns la noi. Vă răspundem prin e-mail sau WhatsApp.', zusage: 'Confirmăm pe WhatsApp în termen de {h} ore, zilnic între {v} și {b}.', zusageNacht: 'Confirmăm pe WhatsApp până la ora {n} dimineața.', okNotSent: 'Cererea nu a fost trimisă automat. Vă rugăm să o trimiteți pe una dintre cele două căi.',
@@ -78,12 +87,15 @@
       dateOpen: 'încă nedecisă – se stabilește la confirmare', phoneBeispiel: '+40 712 345 678', phoneNote: 'Vă rugăm cu prefix. Confirmăm prin WhatsApp, fără avans.', phoneFehlt: 'Vă rugăm să introduceți un număr cu prefix.', subject: 'Cerere de rezervare ' },
     fr: { wa: '201281758065', dec: ',', priv: '/en/privacy.html',
       ask: 'Prix sur demande.', group: 'Groupe de 6 personnes ou plus : prix sur demande, nous le communiquons avec la confirmation.',
-      boat: function (p) { return 'Prix : à partir de ' + p + ' par bateau, quel que soit le nombre de personnes.'; },
+            fzg: 'Véhicules',
+      fzgEst: function (sum, n) { return 'Prix estimé : ' + sum + ' pour ' + n + (n === 1 ? ' véhicule' : ' véhicules') + '. Le paiement se fait sur place, rien n’est débité maintenant.'; },
+      fzgFlat: function (p) { return 'Prix : à partir de ' + p + ' par véhicule, quel que soit le nombre de personnes.'; },
+boat: function (p) { return 'Prix : à partir de ' + p + ' par bateau, quel que soit le nombre de personnes.'; },
       grp: function (p) { return 'Prix : à partir de ' + p + ' par groupe, quel que soit le nombre de personnes.'; },
       est: function (sum, e, k, kt) { return 'Prix estimé : ' + sum + ' pour ' + e + (e === 1 ? ' adulte' : ' adultes') + (k > 0 ? ' et ' + k + (k === 1 ? ' enfant' : ' enfants') : '') + kt + '. Le paiement se fait sur place, rien n\u2019est débité maintenant.'; },
       kid: function (p) { return ', enfants ' + p + ' par enfant'; }, kidAsk: ', enfants sur demande',
       hello: 'Bonjour, je souhaite demander cette excursion : ', date: 'Date', adults: 'Adultes', children: 'Enfants', abholort: 'Prise en charge', hotel: 'Hôtel',
-      name: 'Nom', phone: 'Téléphone ou WhatsApp', mail: 'E-mail', send: 'Envoyer la demande',
+      name: 'Nom', phone: 'Téléphone ou WhatsApp', mail: 'E-mail', send: 'Envoyer la demande', oder: 'ou',
       groupYes: 'Groupe de 6 personnes ou plus : oui', confirm: 'Merci de me confirmer l\u2019heure de prise en charge, le prix et les réductions éventuelles pour ma date.',
       chat: 'Nous confirmons le prix et les réductions éventuelles pour votre date dans la conversation – selon le jour et les disponibilités.',
       okTitleSent: 'Votre demande est arrivée', okSent: 'Votre demande nous est parvenue. Nous répondons par e-mail ou WhatsApp.', zusage: 'Nous confirmons par WhatsApp dans les {h} heures, tous les jours de {v} h à {b} h.', zusageNacht: 'Nous confirmons par WhatsApp avant {n} h du matin.', okNotSent: 'La demande n\u2019a pas été envoyée automatiquement. Merci de l\u2019envoyer par l\u2019un de ces deux moyens.',
@@ -97,12 +109,15 @@
       dateOpen: 'encore ouverte – fixée avec la confirmation', phoneBeispiel: '+33 6 12 34 56 78', phoneNote: 'Merci d’indiquer l’indicatif. Nous confirmons par WhatsApp, aucun acompte.', phoneFehlt: 'Merci d’indiquer un numéro avec indicatif.', subject: 'Demande de réservation ' },
     hu: { wa: '201281758065', dec: ',', priv: '/en/privacy.html',
       ask: 'Ár kérésre.', group: '6 fős vagy nagyobb csoport: ár kérésre, a visszaigazolással együtt küldjük.',
-      boat: function (p) { return 'Ár: ' + p + '-tól hajónként, a létszámtól függetlenül.'; },
+            fzg: 'Járművek',
+      fzgEst: function (sum, n) { return 'Becsült ár: ' + sum + ' összesen ' + n + ' járműre. Fizetés a helyszínen, most nem terhelünk semmit.'; },
+      fzgFlat: function (p) { return 'Ár: ' + p + '-tól járművenként, a létszámtól függetlenül.'; },
+boat: function (p) { return 'Ár: ' + p + '-tól hajónként, a létszámtól függetlenül.'; },
       grp: function (p) { return 'Ár: ' + p + '-tól csoportonként, a létszámtól függetlenül.'; },
       est: function (sum, e, k, kt) { return 'Becsült ár: ' + sum + ' összesen ' + e + ' felnőtt' + (k > 0 ? ' és ' + k + ' gyerek' : '') + kt + '. Fizetés a helyszínen, most nem terhelünk semmit.'; },
       kid: function (p) { return ', gyerek ' + p + ' gyerekenként'; }, kidAsk: ', gyerekek kérésre',
       hello: 'Jó napot, szeretném megkérdezni ezt a túrát: ', date: 'Dátum', adults: 'Felnőttek', children: 'Gyerekek', abholort: 'Felvételi hely', hotel: 'Szálloda',
-      name: 'Név', phone: 'Telefon vagy WhatsApp', mail: 'E-mail', send: 'Kérés elküldése',
+      name: 'Név', phone: 'Telefon vagy WhatsApp', mail: 'E-mail', send: 'Kérés elküldése', oder: 'vagy',
       groupYes: '6 fős vagy nagyobb csoport: igen', confirm: 'Kérem, erősítse meg a felvétel idejét, az árat és az esetleges kedvezményt a dátumomra.',
       chat: 'Az árat és az esetleges kedvezményt a dátumára a chatben erősítjük meg – a nap és a szabad helyek függvényében.',
       okTitleSent: 'Kérése megérkezett', okSent: 'Kérése megérkezett hozzánk. E-mailben vagy WhatsAppon válaszolunk.', zusage: 'WhatsAppon {h} órán belül visszaigazoljuk, naponta {v} és {b} óra között.', zusageNacht: 'WhatsAppon reggel {n} óráig visszaigazoljuk.', okNotSent: 'A kérés nem ment el automatikusan. Kérjük, küldje el a két mód valamelyikén.',
@@ -116,12 +131,15 @@
       dateOpen: 'még nincs – a visszaigazolással egyeztetjük', phoneBeispiel: '+36 30 123 4567', phoneNote: 'Kérjük országhívószámmal. WhatsAppon visszaigazoljuk, előleg nélkül.', phoneFehlt: 'Kérjük, adjon meg egy telefonszámot országhívószámmal.', subject: 'Foglalási kérés ' },
     sv: { wa: '201281758065', dec: ',', priv: '/en/privacy.html',
       ask: 'Pris på förfrågan.', group: 'Grupp från 6 personer: pris på förfrågan, vi anger det med bekräftelsen.',
-      boat: function (p) { return 'Pris: från ' + p + ' per båt, oavsett antal personer.'; },
+            fzg: 'Fordon',
+      fzgEst: function (sum, n) { return 'Beräknat pris: ' + sum + ' för ' + n + ' fordon. Du betalar på plats, inget debiteras nu.'; },
+      fzgFlat: function (p) { return 'Pris: från ' + p + ' per fordon, oavsett antal personer.'; },
+boat: function (p) { return 'Pris: från ' + p + ' per båt, oavsett antal personer.'; },
       grp: function (p) { return 'Pris: från ' + p + ' per grupp, oavsett antal personer.'; },
       est: function (sum, e, k, kt) { return 'Beräknat pris: ' + sum + ' för ' + e + ' vuxna' + (k > 0 ? ' och ' + k + ' barn' : '') + kt + '. Betalning på plats, inget debiteras nu.'; },
       kid: function (p) { return ', barn ' + p + ' per barn'; }, kidAsk: ', barn på förfrågan',
       hello: 'Hej, jag vill fråga om den här turen: ', date: 'Datum', adults: 'Vuxna', children: 'Barn', abholort: 'Upphämtning', hotel: 'Hotell',
-      name: 'Namn', phone: 'Telefon eller WhatsApp', mail: 'E-post', send: 'Skicka förfrågan',
+      name: 'Namn', phone: 'Telefon eller WhatsApp', mail: 'E-post', send: 'Skicka förfrågan', oder: 'eller',
       groupYes: 'Grupp från 6 personer: ja', confirm: 'Bekräfta gärna upphämtningstid, pris och eventuell rabatt för mitt datum.',
       chat: 'Priset och eventuell rabatt för ert datum bekräftar vi i chatten – beroende på dag och tillgänglighet.',
       okTitleSent: 'Er förfrågan har kommit in', okSent: 'Er förfrågan har kommit in till oss. Vi svarar via e-post eller WhatsApp.', zusage: 'Vi bekräftar via WhatsApp inom {h} timmar, dagligen {v}–{b}.', zusageNacht: 'Vi bekräftar via WhatsApp före klockan {n} på morgonen.', okNotSent: 'Förfrågan skickades inte automatiskt. Skicka den på något av de två sätten.',
@@ -135,12 +153,15 @@
       dateOpen: 'inte klart – kommer överens i bekräftelsen', phoneBeispiel: '+46 70 123 45 67', phoneNote: 'Ange landskod. Vi bekräftar via WhatsApp, ingen förskottsbetalning.', phoneFehlt: 'Ange ett telefonnummer med landskod.', subject: 'Bokningsförfrågan ' },
     nl: { wa: '201281758065', dec: ',', priv: '/nl/privacy.html',
       ask: 'Prijs op aanvraag.', group: 'Groep vanaf 6 personen: prijs op aanvraag, we noemen die bij de bevestiging.',
-      boat: function (p) { return 'Prijs: vanaf ' + p + ' per boot, ongeacht het aantal personen.'; },
+            fzg: 'Voertuigen',
+      fzgEst: function (sum, n) { return 'Verwachte prijs: ' + sum + ' voor ' + n + (n === 1 ? ' voertuig' : ' voertuigen') + '. U betaalt ter plaatse, er wordt nu niets afgeschreven.'; },
+      fzgFlat: function (p) { return 'Prijs: vanaf ' + p + ' per voertuig, ongeacht het aantal personen.'; },
+boat: function (p) { return 'Prijs: vanaf ' + p + ' per boot, ongeacht het aantal personen.'; },
       grp: function (p) { return 'Prijs: vanaf ' + p + ' per groep, ongeacht het aantal personen.'; },
       est: function (sum, e, k, kt) { return 'Verwachte prijs: ' + sum + ' voor ' + e + ' volwassenen' + (k > 0 ? ' en ' + k + ' kinderen' : '') + kt + '. Betalen ter plaatse, nu wordt niets afgeschreven.'; },
       kid: function (p) { return ', kinderen ' + p + ' per kind'; }, kidAsk: ', kinderen op aanvraag',
       hello: 'Hallo, ik wil deze tour aanvragen: ', date: 'Datum', adults: 'Volwassenen', children: 'Kinderen', abholort: 'Ophaalplaats', hotel: 'Hotel',
-      name: 'Naam', phone: 'Telefoon of WhatsApp', mail: 'E-mail', send: 'Aanvraag versturen',
+      name: 'Naam', phone: 'Telefoon of WhatsApp', mail: 'E-mail', send: 'Aanvraag versturen', oder: 'of',
       groupYes: 'Groep vanaf 6 personen: ja', confirm: 'Bevestig graag de ophaaltijd, de prijs en eventuele korting voor mijn datum.',
       chat: 'De prijs en eventuele korting voor uw datum bevestigen we in de chat – afhankelijk van de dag en de beschikbaarheid.',
       okTitleSent: 'Uw aanvraag is ontvangen', okSent: 'Uw aanvraag is bij ons ontvangen. We antwoorden per e-mail of WhatsApp.', zusage: 'Wij bevestigen via WhatsApp binnen {h} uur, dagelijks van {v} tot {b} uur.', zusageNacht: 'Wij bevestigen via WhatsApp voor {n} uur ’s ochtends.', okNotSent: 'De aanvraag is niet automatisch verstuurd. Verstuur hem via een van deze twee wegen.',
@@ -154,12 +175,15 @@
       dateOpen: 'nog open – stemmen we af bij de bevestiging', phoneBeispiel: '+31 6 12345678', phoneNote: 'Graag met landcode. We bevestigen via WhatsApp, geen vooruitbetaling.', phoneFehlt: 'Vul een telefoonnummer met landcode in.', subject: 'Boekingsaanvraag ' },
     pl: { wa: '201281758065', dec: ',', priv: '/en/privacy.html',
       ask: 'Cena na zapytanie.', group: 'Grupa od 6 osób: cena na zapytanie, podamy ją przy potwierdzeniu.',
-      boat: function (p) { return 'Cena: od ' + p + ' za łódź, niezależnie od liczby osób.'; },
+            fzg: 'Pojazdy',
+      fzgEst: function (sum, n) { return 'Przewidywana cena: ' + sum + ' za ' + n + (n === 1 ? ' pojazd' : ' pojazdy') + '. Płatność na miejscu, teraz nic nie jest pobierane.'; },
+      fzgFlat: function (p) { return 'Cena: od ' + p + ' za pojazd, niezależnie od liczby osób.'; },
+boat: function (p) { return 'Cena: od ' + p + ' za łódź, niezależnie od liczby osób.'; },
       grp: function (p) { return 'Cena: od ' + p + ' za grupę, niezależnie od liczby osób.'; },
       est: function (sum, e, k, kt) { return 'Szacowana cena: ' + sum + ' za ' + e + ' dorosłych' + (k > 0 ? ' i ' + k + ' dzieci' : '') + kt + '. Płatność na miejscu, teraz nic nie pobieramy.'; },
       kid: function (p) { return ', dzieci ' + p + ' za dziecko'; }, kidAsk: ', dzieci na zapytanie',
       hello: 'Dzień dobry, chcę zapytać o tę wycieczkę: ', date: 'Data', adults: 'Dorośli', children: 'Dzieci', abholort: 'Miejsce odbioru', hotel: 'Hotel',
-      name: 'Imię i nazwisko', phone: 'Telefon lub WhatsApp', mail: 'E-mail', send: 'Wyślij zapytanie',
+      name: 'Imię i nazwisko', phone: 'Telefon lub WhatsApp', mail: 'E-mail', send: 'Wyślij zapytanie', oder: 'lub',
       groupYes: 'Grupa od 6 osób: tak', confirm: 'Proszę o potwierdzenie godziny odbioru, ceny i ewentualnych rabatów na moją datę.',
       chat: 'Cenę i ewentualne rabaty dla Państwa daty potwierdzamy na czacie – w zależności od dnia i dostępności.',
       okTitleSent: 'Państwa zapytanie dotarło', okSent: 'Państwa zapytanie dotarło do nas. Odpowiadamy e-mailem lub przez WhatsApp.', zusage: 'Potwierdzamy na WhatsAppie w ciągu {h} godzin, codziennie od {v} do {b}.', zusageNacht: 'Potwierdzamy na WhatsAppie do godziny {n} rano.', okNotSent: 'Zapytanie nie zostało wysłane automatycznie. Prosimy wysłać je jedną z tych dwóch dróg.',
@@ -381,6 +405,10 @@
       else if (g && einheit !== 'boot' && einheit !== 'gruppe') { txt = L.group; }
       else if (einheit === 'gruppe') { txt = L.grp(euro(preis)); }
       else if (einheit === 'boot') { var bw = bootWahl(); txt = L.boat(euro(bw && isFinite(bw.preis) ? bw.preis : preis)); }
+      else if (einheit === 'fahrzeug') {
+        var fz = form.fahrzeuge ? (parseInt(form.fahrzeuge.value, 10) || 0) : 0;
+        txt = form.fahrzeuge ? L.fzgEst(euro(fz * preis), fz) : L.fzgFlat(euro(preis));
+      }
       else {
         var summe = e * preis, kinderText = '';
         if (k > 0) {
@@ -405,7 +433,7 @@
       out.parentNode.insertBefore(chatEl, out.nextSibling);
     }
     if (tourSel) { tourSel.addEventListener('change', syncTour); syncTour(); }
-    ['erwachsene', 'kinder'].forEach(function (n) { if (form[n]) form[n].addEventListener('input', kalk); });
+    ['erwachsene', 'kinder', 'fahrzeuge'].forEach(function (n) { if (form[n]) form[n].addEventListener('input', kalk); });
     if (form.kinderalter) form.kinderalter.addEventListener('input', kalk);
     if (gruppe) gruppe.addEventListener('change', kalk);
     if (bootSel) bootSel.addEventListener('change', kalk);
@@ -425,19 +453,43 @@
     addField('email', 'email', L.mail, 'email');
     trTelefonZuerst(form);
     trPflichtNurTelefon(form);
-    if (btn) btn.textContent = L.send;
+    if (btn) btn.textContent = L.sendMail;
 
+    /* Zwei Wege, beide sichtbar: der Knopf sendet die Anfrage per E-Mail (ohne
+       Mailprogramm), der Link daneben oeffnet WhatsApp mit derselben Anfrage. */
+    if (btn && BOOKING_CONFIG.whatsapp) {
+      var wege = el('p', 'br-wege');
+      wege.style.cssText = 'margin:8px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13px;color:#5a7288';
+      wege.appendChild(el('span', null, L.oder || 'oder'));
+      var waLink = el('a', 'br-wa-link', L.sendWa);
+      waLink.target = '_blank';
+      waLink.rel = 'noopener';
+      waLink.style.cssText = 'display:inline-flex;align-items:center;gap:6px;background:#fff;color:#0b6b3a;border:1px solid #25d366;padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:600;font-size:15px';
+      wege.appendChild(waLink);
+      btn.parentNode.insertBefore(wege, btn.nextSibling);
+      var waStand = function () {
+        try { waLink.href = 'https://wa.me/' + L.wa + '?text=' + encodeURIComponent(nachricht(daten())); }
+        catch (e) { waLink.href = 'https://wa.me/' + L.wa; }
+      };
+      ['datum', 'erwachsene', 'kinder', 'kinderalter', 'abholort', 'hotel', 'nachricht', 'boot', 'tour'].forEach(function (n) {
+        if (form[n]) { form[n].addEventListener('input', waStand); form[n].addEventListener('change', waStand); }
+      });
+      waStand();
+    }
+
+    var refFix = '';
     function daten() {
       var d = form.datum ? form.datum.value : '';
       var p = d.split('-');
       return {
-        ref: ref(),
+        ref: (refFix || (refFix = ref())),
         tour: (((document.querySelector('h1') ? document.querySelector('h1').textContent : '') || form.getAttribute('data-tour') || document.title).trim()
                + (tourSel && tourSel.options[tourSel.selectedIndex] ? ' – ' + tourSel.options[tourSel.selectedIndex].textContent.trim() : '')),
         datum: d,
         datum_anzeige: p.length === 3 ? p[2] + '.' + p[1] + '.' + p[0] : (d ? d : L.dateOpen),
         erwachsene: form.erwachsene ? form.erwachsene.value : '',
         kinder: hatKinder && form.kinder ? form.kinder.value : '0',
+        fahrzeuge: form.fahrzeuge ? form.fahrzeuge.value : '',
         kinderalter: form.kinderalter ? form.kinderalter.value.trim() : '',
         abholort: form.abholort ? form.abholort.value : '',
         nachricht: form.nachricht ? form.nachricht.value.trim() : '',
@@ -459,6 +511,7 @@
       z.push(L.phone + ': ' + d.telefon);
       if (d.erwachsene) z.push(L.adults + ': ' + d.erwachsene);
       if (d.kinder && parseInt(d.kinder, 10) > 0) z.push(L.children + ': ' + d.kinder + (d.kinderalter ? ' (' + d.kinderalter + ')' : ''));
+      if (d.fahrzeuge) z.push((L.fzg || 'Fahrzeuge') + ': ' + d.fahrzeuge);
       if (d.abholort) z.push((L.abholort || 'Abholort') + ': ' + d.abholort);
       if (d.hotel) z.push(L.hotel + ': ' + d.hotel);
       if (d.email) z.push(L.mail + ': ' + d.email);
@@ -575,7 +628,7 @@
       if (!BOOKING_CONFIG.endpoint) { zeigeBestaetigung(d); return; }
       if (btn) { btn.disabled = true; }
       var payload = {
-        reference: d.ref, trip: d.tour, date: d.datum, adults: d.erwachsene, children: d.kinder,
+        reference: d.ref, trip: d.tour, date: d.datum, adults: d.erwachsene, children: d.kinder, vehicles: d.fahrzeuge,
         children_ages: d.kinderalter, pickup: d.abholort, message: d.nachricht,
         hotel: d.hotel, name: d.name, phone: d.telefon, email: d.email, price: d.preis,
         page: d.seite, language: d.sprache
