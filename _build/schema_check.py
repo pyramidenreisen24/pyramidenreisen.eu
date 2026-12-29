@@ -17,7 +17,7 @@ import glob, json, re, sys
 DEUTSCH = re.compile(
     r"(?<![\wÄÖÜäöüß])("
     r"und|für|nicht|oder|auch|wird|werden|sind|Sie|Ihre|Ihnen|Abholung|Abholzeit|"
-    r"Abfahrt|Dauer|Preis|Preise|Kinder|Erwachsene|zum|zur|vom|beim|über|ohne|"
+    r"Abfahrt|Dauer|Preis|Preise|Kinder|Erwachsene|zum|zur|beim|über|ohne|"
     r"können|müssen|sowie|zwischen|während|ganzjährig|täglich|morgens|abends|"
     r"Buchung|Anfrage|persönlich|Rückfahrt|Hinweise|Wichtig|Stunde|Stunden|Wüste|"
     r"Fahrt|Bootsfahrt|Abenteuer|Inseln|Hafen|Tage|Dünen|Schnorchelstopp|"
