@@ -95,3 +95,11 @@ body:not(:has(.tr-bar)):has(.whatsapp-button){padding-bottom:84px}
 @keyframes whatsappFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
 @keyframes whatsappPulse{0%{transform:scale(1);opacity:.7}70%{transform:scale(1.35);opacity:0}100%{transform:scale(1.35);opacity:0}}
 @media(max-width:600px){.whatsapp-button{width:58px;height:58px;right:15px;bottom:20px}.whatsapp-button svg{width:31px;height:31px}}
+
+/* Sprachleiste: einzige Quelle */
+.tr-langbar{background:#f7fbfd;border-bottom:1px solid #e2edf3}
+.tr-langbar-in{max-width:1100px;margin:0 auto;padding:5px 14px;display:flex;flex-wrap:wrap;gap:2px 10px;font-size:.76rem;line-height:1.4}
+.tr-langbar-in a{color:#4a6b80;text-decoration:none;padding:1px 3px;border-radius:4px}
+.tr-langbar-in a:hover{color:#0f5c86;text-decoration:underline}
+.tr-langbar-in a[aria-current]{color:#0f5c86;font-weight:700;background:#e8f3fa}
+@media(max-width:640px){.tr-langbar-in a{display:inline-flex;align-items:center;min-height:44px;padding:0 8px}}
