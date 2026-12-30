@@ -288,6 +288,37 @@ kid: function (p) { return ', dzieci ' + p + ' za dziecko'; }, kidAsk: ', dzieci
   };
   var X = EXTRA[lang] || EXTRA.en;
 
+  /* Texte und Muster fuer Schnellweg, FAQ-Block und Ereignisse */
+  var FORM = {
+    de: {telPh: 'Mit Vorwahl', quick: 'Schnell anfragen: Datum, Personen, Hotel, Telefon', send: 'Anfrage senden', faq: 'Häufige Fragen',
+         pat: ['kost|preis|zahl|bezahl', 'abhol|hotel', 'storn|absag|kündig']},
+    en: {telPh: 'With code', quick: 'Quick request: date, guests, hotel, phone', send: 'Send request', faq: 'Common questions',
+         pat: ['cost|price|pay', 'pick.?up|hotel', 'cancel']},
+    ro: {telPh: 'Cu prefix', quick: 'Cerere rapidă: data, persoane, hotel, telefon', send: 'Trimite cererea', faq: 'Întrebări frecvente',
+         pat: ['cost|preț|pret|plat', 'preluare|hotel', 'anul']},
+    fr: {telPh: 'Avec indicatif', quick: 'Demande rapide : date, personnes, hôtel, téléphone', send: 'Envoyer la demande', faq: 'Questions fréquentes',
+         pat: ['coût|cout|prix|pay', 'prise en charge|hôtel|hotel', 'annul']},
+    hu: {telPh: 'Körzetszámmal', quick: 'Gyors kérés: dátum, létszám, hotel, telefon', send: 'Kérés küldése', faq: 'Gyakori kérdések',
+         pat: ['ár|fizet', 'átvétel|hotel', 'lemond']},
+    sv: {telPh: 'Med riktnummer', quick: 'Snabb förfrågan: datum, antal personer, hotell, telefon', send: 'Skicka förfrågan', faq: 'Vanliga frågor',
+         pat: ['pris|kost|betal', 'hämt|hotell', 'avbok']},
+    nl: {telPh: 'Met kengetal', quick: 'Snel aanvragen: datum, personen, hotel, telefoon', send: 'Aanvraag versturen', faq: 'Veelgestelde vragen',
+         pat: ['prijs|kost|betaal', 'ophal|hotel', 'annul']},
+    pl: {telPh: 'Z numerem', quick: 'Szybkie zapytanie: data, osoby, hotel, telefon', send: 'Wyślij zapytanie', faq: 'Częste pytania',
+         pat: ['cen|koszt|płat', 'odbiór|hotel', 'anul']}
+  };
+  var F = FORM[lang] || FORM.en;
+
+  /* Ereignisse nur nach Zustimmung. Ohne gtag.js passiert nichts. */
+  function trEvent(name, params) {
+    try {
+      var ok = false;
+      try { ok = window.localStorage.getItem('tr_consent_v1') === 'granted'; } catch (e) {}
+      if (!ok || !window.__trGaLoaded || typeof window.gtag !== 'function') { return; }
+      window.gtag('event', name, params || {});
+    } catch (e) {}
+  }
+
   function euro(n) {
     var s = (Math.round(n * 100) / 100).toFixed(n % 1 ? 2 : 0);
     if (L.dec === ',') { s = s.replace('.', ','); }
@@ -677,6 +708,95 @@ kid: function (p) { return ', dzieci ' + p + ' za dziecko'; }, kidAsk: ', dzieci
       form.appendChild(p);
     }
 
+
+    /* ---- Schnellweg oben: vier Felder, ein Knopf, gleicher Absender ---- */
+    if (!form.querySelector('.schnellweg')) {
+      var schnell = el('div', 'schnellweg');
+      schnell.appendChild(el('p', 'schnell-titel', F.quick));
+      var schnellGrid = el('div', 'schnell-grid');
+      ['datum', 'erwachsene', 'hotel', 'telefon'].forEach(function (n) {
+        var feld = form[n];
+        if (!feld) { return; }
+        if (n === 'telefon') { feld.setAttribute('placeholder', F.telPh); }
+        var lab = feld.closest ? feld.closest('label') : null;
+        if (lab && lab.parentNode) { schnellGrid.appendChild(lab); }
+      });
+      schnell.appendChild(schnellGrid);
+      ['.datum-hinweis', '.telefon-hinweis'].forEach(function (sel) {
+        var h = schnellGrid.querySelector(sel);
+        if (!h) { return; }
+        h.style.display = 'none';
+        var notiz = el('p', 'schnell-notiz', String(h.textContent || '').trim());
+        notiz.style.cssText = 'margin:6px 0 0;font-size:12.5px;line-height:1.45;color:#33566f';
+        schnell.appendChild(notiz);
+      });
+      var schnellBtn = document.createElement('button');
+      schnellBtn.type = 'button';
+      schnellBtn.className = 'schnell-btn';
+      schnellBtn.textContent = F.send;
+      schnellBtn.addEventListener('click', function () {
+        if (form.requestSubmit) { form.requestSubmit(btn || undefined); }
+        else { form.dispatchEvent(new window.Event('submit', { cancelable: true })); }
+      });
+      schnell.appendChild(schnellBtn);
+      form.insertBefore(schnell, form.firstChild);
+      if (!document.getElementById('tr-schnell-css')) {
+        var st = document.createElement('style');
+        st.id = 'tr-schnell-css';
+        st.textContent = '.schnellweg{margin:0 0 16px;padding:12px 12px 2px;border:1px solid #cfe6d8;border-radius:12px;background:#f4fbf7}' +
+          '.schnellweg .schnell-titel{margin:0 0 8px;font-weight:700;font-size:14.5px;color:#0b3a5a}' +
+          '.schnell-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}' +
+          '.schnell-grid label{font-size:13.5px}' +
+          '.schnell-btn{width:100%;margin:10px 0 10px;padding:12px 16px;border:0;border-radius:10px;background:#0b3a5a;color:#fff;font-weight:700;font-size:15px;cursor:pointer}' +
+          '.form-faq{margin:14px 0 0;padding:10px 12px;border:1px solid #e3ecf5;border-radius:10px;background:#fbfdff}' +
+          '.form-faq .form-faq-titel{margin:0 0 4px;font-weight:700;font-size:14px;color:#023e8a}' +
+          '.form-faq details{border-top:1px solid #e9f1f8;padding:6px 0}' +
+          '.form-faq summary{cursor:pointer;font-size:13.5px;font-weight:600;color:#0b3a5a}' +
+          '.form-faq p,.form-faq ul{margin:6px 0 0;font-size:13px;line-height:1.5;color:#33566f}';
+        document.head.appendChild(st);
+      }
+    }
+
+    /* ---- Drei haeufige Fragen direkt ueber dem Absende-Knopf ---- */
+    if (!form.querySelector('.form-faq')) {
+      var faqQuelle = document.querySelector('.card.faq') || document.querySelector('.faq');
+      var faqAlle = faqQuelle ? faqQuelle.querySelectorAll('details') : [];
+      var faqWahl = [];
+      for (var fi = 0; fi < F.pat.length; fi++) {
+        var re = new RegExp(F.pat[fi], 'i');
+        for (var fj = 0; fj < faqAlle.length; fj++) {
+          if (faqWahl.indexOf(faqAlle[fj]) > -1) { continue; }
+          var fs = faqAlle[fj].querySelector('summary');
+          if (fs && re.test(fs.textContent || '')) { faqWahl.push(faqAlle[fj]); break; }
+        }
+      }
+      if (faqWahl.length && btn && btn.parentNode) {
+        var faqBox = el('div', 'form-faq');
+        faqBox.appendChild(el('p', 'form-faq-titel', F.faq));
+        faqWahl.forEach(function (src) {
+          var det = document.createElement('details');
+          var sm = document.createElement('summary');
+          sm.textContent = src.querySelector('summary').textContent;
+          det.appendChild(sm);
+          var inhalt = src.querySelectorAll('p, ul');
+          for (var ik = 0; ik < inhalt.length; ik++) { det.appendChild(inhalt[ik].cloneNode(true)); }
+          faqBox.appendChild(det);
+        });
+        btn.parentNode.insertBefore(faqBox, btn);
+      }
+    }
+
+    /* ---- Ereignis: erster Feldkontakt ---- */
+    var formBegonnen = false;
+    function formStart() {
+      if (formBegonnen) { return; }
+      formBegonnen = true;
+      trEvent('formular_begonnen', { sprache: lang, tour: String(form.getAttribute('data-tour') || '').slice(0, 90), seite: window.location.pathname });
+    }
+    ['datum', 'erwachsene', 'kinder', 'kinderalter', 'abholort', 'hotel', 'name', 'telefon', 'email', 'nachricht', 'fahrzeuge'].forEach(function (n) {
+      if (form[n]) { form[n].addEventListener('focus', formStart); form[n].addEventListener('input', formStart); }
+    });
+
     form.addEventListener('submit', function (ev) {
       ev.preventDefault();
       var ziffern = String((form.telefon && form.telefon.value) || '').replace(/\D/g, '');
@@ -703,6 +823,7 @@ kid: function (p) { return ', dzieci ' + p + ' za dziecko'; }, kidAsk: ', dzieci
         return r.json().catch(function () { return {}; });
       }).then(function (res) {
         if (res && res.reference) { d.ref = String(res.reference); }
+        trEvent('anfrage_gesendet', { sprache: lang, tour: String(form.getAttribute('data-tour') || '').slice(0, 90), seite: window.location.pathname, preis: String(preis), einheit: String(einheit || '') });
         zeigeBestaetigung(d, true);
       }).catch(function () {
         if (btn) { btn.disabled = false; }
