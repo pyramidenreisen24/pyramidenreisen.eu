@@ -105,6 +105,7 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <script src="/assets/consent.js?v=20261230a" defer></script>
 <style>@media(max-width:640px){}</style>
 <style>/* Helios: Datum optional, Storno in der Leiste */.datum-hinweis{display:block;font-size:12px;line-height:1.45;color:#33566f;margin-top:2px;font-weight:400}.tr-bar-info{display:flex;flex-direction:column;gap:1px;min-width:0;flex:1 1 auto}.tr-bar-s{font-size:11px;line-height:1.25;font-weight:600;color:#0b7a3b}</style><style>.skip-link{position:absolute;left:-9999px;top:0;z-index:1000;background:#0b3c5d;color:#fff;padding:10px 16px;border-radius:0 0 8px 0;font-weight:600}.skip-link:focus{left:0;outline:3px solid #ffd166}</style><script type="application/ld+json">{"@type": "Organization", "@id": "https://pyramidenreisen.eu/#organization", "name": "Tünnes Reisen by Pyramiden Reisen EU", "alternateName": "Pyramiden Reisen EU", "legalName": "Pyramiden Reisen EU", "url": "https://pyramidenreisen.eu/", "logo": {"@type": "ImageObject", "url": "https://pyramidenreisen.eu/images/brand/og-card.png"}, "telephone": "+201026134719", "address": {"@type": "PostalAddress", "streetAddress": "Redcon building, Sheraton Street", "addressLocality": "Hurghada", "addressRegion": "Red Sea Governorate", "postalCode": "84511", "addressCountry": "EG"}, "identifier": {"@type": "PropertyValue", "propertyID": "Tourism licence no.", "value": "2466"}, "sameAs": ["https://www.youtube.com/@Hurghada.Marsa.Alam.Touren", "https://www.facebook.com/Hurghada.Marsa.Alam.Touren", "https://www.instagram.com/visit___egypt"]}</script>
+<link rel="stylesheet" href="/assets/trip-map.css?v=20261227a">
 </head>
 
 <body><a class="skip-link" href="#main">Zum Inhalt springen</a>
@@ -272,6 +273,24 @@ function trAnfrage(f){
 <p class="value-line" style="margin:10px 0 12px;font-weight:600;color:#0b3a5a">Was Sie hier buchen, ist das, was Sie bekommen: Abholung inklusive, Betreuung auf Deutsch, bezahlt wird erst vor Ort bei der Abholung. Was zusätzlich kostet, steht auf dieser Seite unter „Nicht im Preis“.</p>
 <ul><li>Offiziell lizenziert: Tourismuslizenz Nr. 2466 des ägyptischen Tourismusministeriums. Nachweis im <a href="/impressum.html">Impressum</a>.</li><li>Keine versteckten Kosten: was zusätzlich kostet, steht auf dieser Seite unter „Nicht im Preis“.</li><li>Stornierung: mehr als 48 Stunden vor der Abholung kostenlos, danach 48 bis 24 Stunden 50 %, unter 24 Stunden 100 % des Tourpreises. Die Staffel steht unter <a href="/stornierung.html">Stornierung und Rücktritt</a>.</li></ul><div class="trust-badges" style="display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 2px"><span style="display:inline-flex;align-items:center;gap:6px;background:#eef7f1;border:1px solid #cfe6d8;border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600;color:#0b3a5a">&#10003; <a href="/impressum.html" style="color:#0b3a5a;text-decoration:none">Offiziell lizenziert</a></span><span style="display:inline-flex;align-items:center;gap:6px;background:#eef7f1;border:1px solid #cfe6d8;border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600;color:#0b3a5a">&#10003; Zahlung erst vor Ort</span><span style="display:inline-flex;align-items:center;gap:6px;background:#eef7f1;border:1px solid #cfe6d8;border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600;color:#0b3a5a">&#10003; Abholung am Hotel inklusive</span><span style="display:inline-flex;align-items:center;gap:6px;background:#eef7f1;border:1px solid #cfe6d8;border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600;color:#0b3a5a">&#10003; Deutschsprachige Betreuung</span><span style="display:inline-flex;align-items:center;gap:6px;background:#eef7f1;border:1px solid #cfe6d8;border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600;color:#0b3a5a">&#10003; Keine versteckten Kosten</span></div>
 </div>
+
+<!-- tr-map:start -->
+<div class="card tripmap" id="route">
+<h2>Route: von Marsa Alam nach El Quseir</h2>
+<p>Von Marsa Alam führt die Fahrt nach Norden in die Altstadt von El Quseir. Die Karte zeigt Start, Ziel und Rückweg. Die Linie führt am Ende zum Ausgangspunkt zurück.</p>
+<div class="tr-map" role="region" aria-label="Karte der Route" data-map="{&quot;stops&quot;:[{&quot;name&quot;:&quot;Abholung am Hotel in Marsa Alam&quot;,&quot;lat&quot;:25.06999,&quot;lon&quot;:34.89382},{&quot;name&quot;:&quot;El Quseir&quot;,&quot;lat&quot;:26.10484,&quot;lon&quot;:34.27976,&quot;note&quot;:&quot;Altstadt mit osmanischer Zitadelle&quot;}],&quot;line&quot;:[[25.06999,34.89382],[26.10484,34.27976],[25.06999,34.89382]]}">
+<div class="tr-map-fallback">
+<p>Die Karte lädt erst auf Klick, weil sie Kartenkacheln von OpenStreetMap abruft. Bis dahin, und ohne JavaScript, stehen alle Stationen als Liste unter der Karte.</p>
+<button type="button" class="tr-map-load">Karte laden</button>
+</div>
+</div>
+<ol class="tr-map-stops">
+<li><b>Abholung am Hotel in Marsa Alam</b></li>
+<li><b>El Quseir</b> <span>Altstadt mit osmanischer Zitadelle</span></li>
+</ol>
+<p class="tr-map-note">Schematische Route, keine exakte Boots- oder Fahrstrecke. Kartendaten: &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>-Mitwirkende.</p>
+</div>
+<!-- tr-map:end -->
 <div class="card faq">
 <h2>Häufige Fragen</h2>
 <details><summary>Was kostet die Fahrt nach El Quseir?</summary><p>22 € pro Person für 5 Stunden, inklusive privatem Fahrzeug, Reiseleiter und Eintritten.</p></details>
@@ -356,5 +375,6 @@ function trAnfrage(f){
 <a class="tr-bar-b tr-bar-ask" href="#buchung"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 3h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm3 6h10v1.8H7V9zm0-3.2h10v1.8H7V5.8z"/></svg>Anfragen</a>
 </nav>
 <!-- /tr-mobibar -->
+<script src="/assets/trip-map.js?v=20261227a" defer></script>
 </body>
 </html>

@@ -254,6 +254,7 @@ footer .links{
 .familie p.fam-more{font-size:.92rem;color:#4a6b88;margin:6px 0 0}
 </style>
 <style>.skip-link{position:absolute;left:-9999px;top:0;z-index:1000;background:#0b3c5d;color:#fff;padding:10px 16px;border-radius:0 0 8px 0;font-weight:600}.skip-link:focus{left:0;outline:3px solid #ffd166}</style><script type="application/ld+json">{"@type": "Organization", "@id": "https://pyramidenreisen.eu/#organization", "name": "Tünnes Reisen by Pyramiden Reisen EU", "alternateName": "Pyramiden Reisen EU", "legalName": "Pyramiden Reisen EU", "url": "https://pyramidenreisen.eu/", "logo": {"@type": "ImageObject", "url": "https://pyramidenreisen.eu/images/brand/og-card.png"}, "telephone": "+201026134719", "address": {"@type": "PostalAddress", "streetAddress": "Redcon building, Sheraton Street", "addressLocality": "Hurghada", "addressRegion": "Red Sea Governorate", "postalCode": "84511", "addressCountry": "EG"}, "identifier": {"@type": "PropertyValue", "propertyID": "Tourism licence no.", "value": "2466"}, "sameAs": ["https://www.youtube.com/@Hurghada.Marsa.Alam.Touren", "https://www.facebook.com/Hurghada.Marsa.Alam.Touren", "https://www.instagram.com/visit___egypt"]}</script>
+<link rel="stylesheet" href="/assets/trip-map.css?v=20261227a">
 </head>
 <body><a class="skip-link" href="#main">Zum Inhalt springen</a>
 <div class="tr-brandbar"><a class="tr-brandbar-in" href="/"><img class="tr-brandbar-logo" src="/images/brand/tuennes-reisen-lockup-1332.webp" alt="Tünnes Reisen by Pyramiden Reisen EU" width="414" height="120" loading="eager"></a></div>
@@ -391,6 +392,25 @@ footer .links{
 <p class="muted">Eigene Aufnahmen aus dem Grand Egyptian Museum in Gizeh.</p>
 </div>
 
+
+<!-- tr-map:start -->
+<div class="card tripmap" id="route">
+<h2>Route: von Hurghada nach Gizeh zum Grand Egyptian Museum</h2>
+<p>Die Fahrt geht von Hurghada nach Gizeh, wo das Grand Egyptian Museum neben den Pyramiden steht. Die Karte zeigt die Punkte in der Reihenfolge des Tages. Die Linie führt am Ende zum Ausgangspunkt zurück.</p>
+<div class="tr-map" role="region" aria-label="Karte der Route" data-map="{&quot;stops&quot;:[{&quot;name&quot;:&quot;Abholung am Hotel in Hurghada&quot;,&quot;lat&quot;:27.22256,&quot;lon&quot;:33.83071},{&quot;name&quot;:&quot;Pyramiden von Gizeh&quot;,&quot;lat&quot;:29.97916,&quot;lon&quot;:31.13421},{&quot;name&quot;:&quot;Grand Egyptian Museum&quot;,&quot;lat&quot;:29.99458,&quot;lon&quot;:31.11907,&quot;note&quot;:&quot;Ziel des Tages&quot;}],&quot;line&quot;:[[27.22256,33.83071],[29.97916,31.13421],[29.99458,31.11907],[27.22256,33.83071]]}">
+<div class="tr-map-fallback">
+<p>Die Karte lädt erst auf Klick, weil sie Kartenkacheln von OpenStreetMap abruft. Bis dahin, und ohne JavaScript, stehen alle Stationen als Liste unter der Karte.</p>
+<button type="button" class="tr-map-load">Karte laden</button>
+</div>
+</div>
+<ol class="tr-map-stops">
+<li><b>Abholung am Hotel in Hurghada</b></li>
+<li><b>Pyramiden von Gizeh</b></li>
+<li><b>Grand Egyptian Museum</b> <span>Ziel des Tages</span></li>
+</ol>
+<p class="tr-map-note">Schematische Route, keine exakte Boots- oder Fahrstrecke. Kartendaten: &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>-Mitwirkende.</p>
+</div>
+<!-- tr-map:end -->
 <div class="card faq">
 <h2>Häufige Fragen</h2>
 <details><summary>Was kostet der Eintritt ins Grand Egyptian Museum?</summary><p>1.830 EGP für Erwachsene über 24 Jahre, 920 EGP für Kinder von 6 bis 12 Jahren und für Studenten von 13 bis 24 Jahren mit Ausweis. Stand 20. Dezember 2026, laut der offiziellen Ticketseite tickets.gem.eg. Das sind die Preise des Museums, nicht unsere.</p></details>
@@ -525,5 +545,6 @@ document.addEventListener('click',function(e){var a=e.target.closest('.yt-facade
 <a class="tr-bar-b tr-bar-ask" href="#buchung"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 3h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm3 6h10v1.8H7V9zm0-3.2h10v1.8H7V5.8z"/></svg>Anfragen</a>
 </nav>
 <!-- /tr-mobibar -->
+<script src="/assets/trip-map.js?v=20261227a" defer></script>
 </body>
 </html>

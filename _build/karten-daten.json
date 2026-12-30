@@ -224,6 +224,31 @@
    "lat": 26.83537,
    "lon": 33.94206,
    "name": "Soma Bay"
+  },
+  "abusimbel": {
+   "lat": 22.33712,
+   "lon": 31.6258,
+   "name": "Abu Simbel"
+  },
+  "samadai": {
+   "lat": 24.97889,
+   "lon": 34.99424,
+   "name": "Shaab Samadai (Dolphin House)"
+  },
+  "elquseir": {
+   "lat": 26.10484,
+   "lon": 34.27976,
+   "name": "El Quseir"
+  },
+  "hrghadairport": {
+   "lat": 27.18,
+   "lon": 33.7884,
+   "name": "Flughafen Hurghada"
+  },
+  "marsaalamairport": {
+   "lat": 25.55673,
+   "lon": 34.58623,
+   "name": "Flughafen Marsa Alam"
   }
  },
  "pages": {
@@ -1007,6 +1032,220 @@
     "hurghada",
     "somabay",
     "utopia",
+    "hurghada"
+   ]
+  },
+  "abu-dabbab-ab-marsa-alam.html": {
+   "h2": "Route: von Marsa Alam nach Abu Dabbab",
+   "lead": "Von Marsa Alam führt die Fahrt nach Norden zur Bucht von Abu Dabbab mit ihren Seegraswiesen. Die Karte zeigt Start, Ziel und Rückweg.",
+   "stops": [
+    {
+     "name": "Abholung am Hotel in Marsa Alam",
+     "p": "marsaalam"
+    },
+    {
+     "name": "Abu Dabbab",
+     "p": "abudabbab",
+     "note": "Bucht mit Seegraswiesen, Schildkröten und Dugong"
+    }
+   ],
+   "line": [
+    "marsaalam",
+    "abudabbab",
+    "marsaalam"
+   ]
+  },
+  "edfu-kom-ombo-marsa-alam.html": {
+   "h2": "Route: von Marsa Alam über Kom Ombo nach Edfu",
+   "lead": "Die Fahrt geht von der Küste ins Niltal, zuerst nach Kom Ombo, dann weiter nach Edfu. Die Karte zeigt die Reihenfolge der beiden Tempel.",
+   "stops": [
+    {
+     "name": "Abholung am Hotel in Marsa Alam",
+     "p": "marsaalam"
+    },
+    {
+     "name": "Kom Ombo",
+     "p": "komombo",
+     "note": "Doppeltempel am Nil"
+    },
+    {
+     "name": "Edfu",
+     "p": "edfu",
+     "note": "Horus-Tempel"
+    }
+   ],
+   "line": [
+    "marsaalam",
+    "komombo",
+    "edfu",
+    "marsaalam"
+   ]
+  },
+  "assuan-tagesausflug-marsa-alam.html": {
+   "h2": "Route: von Marsa Alam nach Assuan",
+   "lead": "Von Marsa Alam führt die Fahrt ins Niltal nach Assuan. Die Karte zeigt Start, Ziel und Rückweg.",
+   "stops": [
+    {
+     "name": "Abholung am Hotel in Marsa Alam",
+     "p": "marsaalam"
+    },
+    {
+     "name": "Assuan",
+     "p": "aswan",
+     "note": "Staudamm, Philae und Nubisches Museum"
+    }
+   ],
+   "line": [
+    "marsaalam",
+    "aswan",
+    "marsaalam"
+   ]
+  },
+  "assuan-abu-simbel-marsa-alam.html": {
+   "h2": "Route: Marsa Alam, Assuan und Abu Simbel",
+   "lead": "Von der Küste ins Niltal nach Assuan und weiter zum Tempel von Abu Simbel am Nassersee. Die Karte zeigt die drei Punkte.",
+   "stops": [
+    {
+     "name": "Abholung am Hotel in Marsa Alam",
+     "p": "marsaalam"
+    },
+    {
+     "name": "Assuan",
+     "p": "aswan",
+     "note": "Zwischenstopp am Nil"
+    },
+    {
+     "name": "Abu Simbel",
+     "p": "abusimbel",
+     "note": "Tempel Ramses II. am Nassersee"
+    }
+   ],
+   "line": [
+    "marsaalam",
+    "aswan",
+    "abusimbel",
+    "marsaalam"
+   ]
+  },
+  "drei-tage-assuan-abu-simbel-edfu-marsa-alam.html": {
+   "h2": "Route: Assuan, Abu Simbel, Kom Ombo und Edfu",
+   "lead": "Drei Tage zwischen Küste und Niltal: Assuan, Abu Simbel, dann nilabwärts über Kom Ombo nach Edfu. Die Karte zeigt die Reihenfolge.",
+   "stops": [
+    {
+     "name": "Abholung am Hotel in Marsa Alam",
+     "p": "marsaalam"
+    },
+    {
+     "name": "Assuan",
+     "p": "aswan",
+     "note": "Tag 1"
+    },
+    {
+     "name": "Abu Simbel",
+     "p": "abusimbel",
+     "note": "Tag 2, früh am Morgen"
+    },
+    {
+     "name": "Kom Ombo",
+     "p": "komombo",
+     "note": "Tag 3, nilabwärts"
+    },
+    {
+     "name": "Edfu",
+     "p": "edfu",
+     "note": "Tag 3, Horus-Tempel"
+    }
+   ],
+   "line": [
+    "marsaalam",
+    "aswan",
+    "abusimbel",
+    "komombo",
+    "edfu",
+    "marsaalam"
+   ]
+  },
+  "dolphin-house-marsa-alam.html": {
+   "h2": "Route: von Marsa Alam zum Shaab Samadai",
+   "lead": "Das Shaab Samadai liegt vor der Küste von Marsa Alam und ist als Dolphin House bekannt. Die Karte zeigt Hotel, Hafen und Riff.",
+   "stops": [
+    {
+     "name": "Abholung am Hotel in Marsa Alam",
+     "p": "marsaalam"
+    },
+    {
+     "name": "Shaab Samadai",
+     "p": "samadai",
+     "note": "Dolphin House, Riff mit Lagune"
+    }
+   ],
+   "line": [
+    "marsaalam",
+    "samadai",
+    "marsaalam"
+   ]
+  },
+  "el-quseir-stadtrundfahrt-marsa-alam.html": {
+   "h2": "Route: von Marsa Alam nach El Quseir",
+   "lead": "Von Marsa Alam führt die Fahrt nach Norden in die Altstadt von El Quseir. Die Karte zeigt Start, Ziel und Rückweg.",
+   "stops": [
+    {
+     "name": "Abholung am Hotel in Marsa Alam",
+     "p": "marsaalam"
+    },
+    {
+     "name": "El Quseir",
+     "p": "elquseir",
+     "note": "Altstadt mit osmanischer Zitadelle"
+    }
+   ],
+   "line": [
+    "marsaalam",
+    "elquseir",
+    "marsaalam"
+   ]
+  },
+  "dasgrandegyptianmuseum.html": {
+   "h2": "Route: von Hurghada nach Gizeh zum Grand Egyptian Museum",
+   "lead": "Die Fahrt geht von Hurghada nach Gizeh, wo das Grand Egyptian Museum neben den Pyramiden steht. Die Karte zeigt die Punkte in der Reihenfolge des Tages.",
+   "stops": [
+    {
+     "name": "Abholung am Hotel in Hurghada",
+     "p": "hurghada"
+    },
+    {
+     "name": "Pyramiden von Gizeh",
+     "p": "giza"
+    },
+    {
+     "name": "Grand Egyptian Museum",
+     "p": "gem",
+     "note": "Ziel des Tages"
+    }
+   ],
+   "line": [
+    "hurghada",
+    "giza",
+    "gem",
+    "hurghada"
+   ]
+  },
+  "flughafentransfer.html": {
+   "h2": "Lage: Flughafen Hurghada und die Hotelorte",
+   "lead": "Der Flughafen liegt nördlich der Stadt, die Hotelzone zieht sich südlich davon an der Küste entlang. Die Karte zeigt beide Punkte.",
+   "stops": [
+    {
+     "name": "Flughafen Hurghada",
+     "p": "hrghadairport",
+     "note": "Ankunft und Abflug"
+    },
+    {
+     "name": "Hurghada, Stadt und Hotelzone",
+     "p": "hurghada"
+    }
+   ],
+   "line": [
+    "hrghadairport",
     "hurghada"
    ]
   }
