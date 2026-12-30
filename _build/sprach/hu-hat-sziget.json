@@ -1,0 +1,83 @@
+{
+ "lang": "hu",
+ "de": "6-inseln-schnellboot-hurghada.html",
+ "common": "_build/hu-common.json",
+ "donor": "hu/feher-sziget-hurgada.html",
+ "out": "hu/hat-sziget-speedboat-hurgada.html",
+ "de_url": "https://pyramidenreisen.eu/6-inseln-schnellboot-hurghada.html",
+ "url": "https://pyramidenreisen.eu/hu/hat-sziget-speedboat-hurgada.html",
+ "title": "6 sziget Hurghada speedboattal: delfinek, zátonyok és homokpad",
+ "desc": "Hat sziget egy nap alatt Hurghadából: Orange Bay, Giftun Nemzeti Park, Abu Minqar, nagy és kis Magawish, valamint a homokpad. 8 óra, {preis} €-tól személyenként.",
+ "og_alt": "6 sziget Hurghada speedboattal: {preis} €-tól személyenként",
+ "price": "40",
+ "trip_name": "6 sziget Hurghada speedboattal",
+ "trip_desc": "Speedboat túra hat sziget és homokpad érintésével Hurghadából, három snorkelezési megállóval, kapitánnyal, idegenvezetővel és italokkal a fedélzeten.",
+ "trip_type": "Családok, snorkelezők, delfinrajongók",
+ "langbar_label": "Nyelv",
+ "bar_p": "{preis} €-tól személyenként",
+ "bar_s": "Ingyenes lemondás 48 órával előre",
+ "wa_text": "Szia, érdekel a 6 szigetes speedboat túra Hurghadából: három snorkelezési megálló, 40 eurótól személyenként.",
+ "crumbs": [
+  [
+   "Főoldal",
+   "https://pyramidenreisen.eu/hu/"
+  ],
+  [
+   "Hajós túrák és szigetek",
+   "https://pyramidenreisen.eu/hu/hajos-turak-hurghada.html"
+  ],
+  [
+   "6 sziget speedboattal",
+   "https://pyramidenreisen.eu/hu/hat-sziget-speedboat-hurgada.html"
+  ]
+ ],
+ "attrs": {
+  "6 Inseln Hurghada mit dem Schnellboot": "6 sziget Hurghada speedboattal",
+  "Breadcrumb": "Morzsamenü",
+  "Hotelname": "Szálloda neve",
+  "Ihre Nummer mit Ländervorwahl": "Telefonszámod országkóddal",
+  "White Island bei Hurghada: weißer Sandrücken mit türkisfarbenem Wasser auf beiden Seiten": "White Island Hurghada mellett: fehér homokgerinc türkiz vízzel mindkét oldalon",
+  "z. B. 4 und 7": "pl. 4 és 7"
+ },
+ "text": {
+  "Bootstouren": "Hajós túrák",
+  "6 Inseln Hurghada mit dem Schnellboot": "6 sziget Hurghada speedboattal",
+  "Sechs Inseln an einem Tag, und dazwischen drei Stopps zum Schnorcheln. Die Tour beginnt morgens mit der Abholung am Hotel und bringt Sie mit dem Schnellboot zuerst in den Giftun-Nationalpark, wo wir nach Delfinen Ausschau halten. Danach folgen Orange Bay, die Sandbank von Abu Minqar, die große und die kleine Magawish-Insel und zum Schluss die White-Island-Sandbank. An Bord gibt es Wasser, Erfrischungsgetränke und saisonales Obst, Schattenplätze sind vorhanden.": "Hat sziget egy nap alatt, közben három megálló snorkelezéshez. A túra reggel a szállodai felvétellel indul, és a speedboat először a Giftun Nemzeti Parkba visz, ahol delfineket figyelünk. Utána következik Orange Bay, az Abu Minqar homokpad, a nagy és a kis Magawish-sziget, végül a White Island homokpad. A fedélzeten víz, üdítők és szezonális gyümölcs van, árnyékos helyek is vannak.",
+  "8 Stunden": "8 óra",
+  "Hotelabholung in Hurghada inklusive": "Szállodai felvétel Hurghadában, az árban",
+  "Im Preis enthalten": "Az árban benne van",
+  "Schnellbootfahrt mit Kapitän und Guide": "Speedboat túra kapitánnyal és idegenvezetővel",
+  "Drei Schnorchelstopps, Maske und Flossen werden gestellt": "Három snorkelezési megálló, maszkot és uszonyokat biztosítunk",
+  "Eintritte Orange Bay, Giftun-Nationalpark, Magawish und Abu Minqar": "Belépők: Orange Bay, Giftun Nemzeti Park, Magawish és Abu Minqar",
+  "Besuch der White-Island-Sandbank": "Látogatás a White Island homokpadnál",
+  "Wasser, Erfrischungsgetränke und saisonales Obst": "Víz, üdítők és szezonális gyümölcs",
+  "Schattenplatz an Bord": "Árnyékos hely a fedélzeten",
+  "Schwimmwesten": "Mentőmellények",
+  "Nicht enthalten": "Nincs az árban",
+  "Mittagessen auf der Insel, als Extra buchbar": "Ebéd a szigeten, felárral kérhető",
+  "Handtuch, Sonnenschutz und Bargeld für persönliche Ausgaben": "Törölköző, naptej és készpénz a saját kiadásokra",
+  "So läuft der Tag": "Így telik a nap",
+  "Abholung am Hotel in Hurghada, Transfer zum Jachthafen": "Felvétel a hurghadai szállodából, transzfer a jachtkikötőbe",
+  "Kurze Einweisung und Ausgabe der Schnorchelausrüstung": "Rövid eligazítás és a snorkelezőfelszerelés kiosztása",
+  "Giftun-Nationalpark: zwei Schnorchelstopps, Delfinsuche während der Fahrt": "Giftun Nemzeti Park: két snorkelezési megálló, delfinkeresés menet közben",
+  "Orange Bay, eine Stunde Strandzeit": "Orange Bay, egy óra strand",
+  "Abu Minqar: Spaziergang auf der Sandbank": "Abu Minqar: séta a homokpadon",
+  "Große Magawish, eine Stunde Strand und Schnorcheln": "Nagy Magawish, egy óra strand és snorkelezés",
+  "Kleine Magawish und White-Island-Sandbank": "Kis Magawish és a White Island homokpad",
+  "Rückfahrt zum Hafen und Transfer zum Hotel": "Vissza a kikötőbe, majd transzfer a szállodába",
+  "Wie viele Inseln sehen wir wirklich?": "Hány szigetet látunk valójában?",
+  "Sechs Stopps: Giftun, Orange Bay, Abu Minqar, große Magawish, kleine Magawish und die White-Island-Sandbank. Die Reihenfolge kann je nach Wind und Andrang am Tag wechseln.": "Hat megálló: Giftun, Orange Bay, Abu Minqar, nagy Magawish, kis Magawish és a White Island homokpad. A sorrend a széltől és a forgalomtól függően naponta változhat.",
+  "Muss ich schwimmen können?": "Tudnom kell úszni?",
+  "Nein. Schwimmwesten sind an Bord, ein Guide begleitet die Schnorchelstopps.": "Nem. A fedélzeten mentőmellények vannak, és idegenvezető kíséri a snorkelezési megállókat.",
+  "Ist das Mittagessen im Preis?": "Az ebéd benne van az árban?",
+  "Nein, das Mittagessen auf der Insel buchen Sie als Extra. Getränke und Obst sind enthalten.": "Nem, az ebédet a szigeten felárral kérheted. Az italok és a gyümölcs benne vannak.",
+  "Passt dazu": "Ehhez illik",
+  "Bootstouren und Inseln in Hurghada": "Hajós túrák és szigetek Hurghadában",
+  "Inselausflüge ab Hurghada: Privates Speedboot – Inselhopping mit dem eigenen Boot": "Szigetkirándulások Hurghadából: privát speedboat – szigetek saját hajóval",
+  "Inselausflüge ab Hurghada: Orange Bay Ausflug 2027": "Szigetkirándulások Hurghadából: Orange Bay túra 2027",
+  "White Island Hurghada – Ausflug zur weißen Sandbank im Roten Meer": "White Island Hurghada – kirándulás a fehér homokpadra a Vörös-tengeren",
+  "Inselausflüge ab Hurghada: Delfin Tour 2027": "Szigetkirándulások Hurghadából: delfintúra 2027",
+  "Kann man heute zur Insel? Das Bootswetter in Hurghada": "Lehet ma a szigetre menni? Hajóidőjárás Hurghadában",
+  "Delfin Speedboot": "Delfin speedboat"
+ }
+}

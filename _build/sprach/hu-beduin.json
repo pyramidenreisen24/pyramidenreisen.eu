@@ -1,0 +1,74 @@
+{
+ "lang": "hu",
+ "de": "beduine-fuer-einen-tag-hurghada.html",
+ "common": "_build/hu-common.json",
+ "donor": "hu/quad-szafari-hurgada.html",
+ "out": "hu/beduin-egy-napra-hurgada.html",
+ "de_url": "https://pyramidenreisen.eu/beduine-fuer-einen-tag-hurghada.html",
+ "url": "https://pyramidenreisen.eu/hu/beduin-egy-napra-hurgada.html",
+ "title": "Egy nap beduin: kézművesség, henna és csillagok | Pyramiden Reisen EU",
+ "desc": "Egy nap a beduin táborban Hurghada mellett: kávé datolyával, kenyérsütés, kézművesség, henna, beduin öltözék és csillagmegfigyelés távcsövekkel. {preis} EUR-tól személyenként.",
+ "og_alt": "Egy nap beduin: {preis} €-tól személyenként · vendégek beduin kendőben a hurghadai sivatagban",
+ "price": "30",
+ "trip_name": "Egy nap beduin Hurghada mellett",
+ "trip_desc": "Nap a beduin táborban Hurghada mellett: kávé datolyával, kenyérsütés, kézművesség, henna, öltözék a fotókhoz és csillagmegfigyelés távcsövekkel.",
+ "trip_type": "Családok, kultúra iránt érdeklődők, fotósok",
+ "langbar_label": "Nyelv",
+ "bar_p": "{preis} €-tól személyenként",
+ "bar_s": "Ingyenes lemondás 48 órával előre",
+ "wa_text": "Szia, érdekel az egy nap a beduinoknál Hurghada mellett: tábor, henna és csillagmegfigyelés, 30 eurótól személyenként.",
+ "crumbs": [
+  [
+   "Főoldal",
+   "https://pyramidenreisen.eu/hu/"
+  ],
+  [
+   "Sivatagi szafarik",
+   "https://pyramidenreisen.eu/hu/wuestensafaris-hurgada.html"
+  ],
+  [
+   "Egy nap beduin",
+   "https://pyramidenreisen.eu/hu/beduin-egy-napra-hurgada.html"
+  ]
+ ],
+ "attrs": {
+  "Beduine für einen Tag: ab 30 € pro Person · Gäste mit Beduinentuch in der Wüste bei Hurghada": "Egy nap beduin: 30 €-tól személyenként · vendégek beduin kendőben a hurghadai sivatagban",
+  "Breadcrumb": "Morzsamenü",
+  "Hotelname": "Szálloda neve",
+  "Ihre Nummer mit Ländervorwahl": "Telefonszámod országkóddal",
+  "z. B. 4 und 7": "pl. 4 és 7"
+ },
+ "text": {
+  "Bootstouren": "Hajós túrák",
+  "Mit dem Geländewagen geht es in die Wüste zu einem Beduinenlager. Dort lernen Sie den Alltag der Familien kennen, die seit Generationen hier leben: Kaffee mit Datteln, Brotbacken, Handwerk der Frauen, Henna, und zum Sonnenuntergang die traditionelle Kleidung für Fotos. Am Ende steht die Sternbeobachtung mit Teleskopen und einem Führer, der den Nachthimmel erklärt.": "Terepjáróval mész a sivatagba egy beduin táborba. Ott megismered az itt generációk óta élő családok mindennapjait: kávé datolyával, kenyérsütés, a nők kézművessége, henna, naplementekor pedig a hagyományos öltözék a fotókhoz. A végén csillagmegfigyelés távcsövekkel, egy vezetővel, aki az éjszakai eget magyarázza.",
+  "5,5 Stunden": "5,5 óra",
+  "30 €": "30 €",
+  "Im Preis enthalten": "Az árban benne van",
+  "Fahrt im Geländewagen": "Utazás terepjáróval",
+  "Besuch des Beduinenlagers": "Látogatás a beduin táborban",
+  "Arabischer Kaffee mit Datteln": "Arab kávé datolyával",
+  "Vorführung des Handwerks und Brotbacken": "Kézműves bemutató és kenyérsütés",
+  "Beduinenkleidung für Fotos": "Beduin öltözék a fotókhoz",
+  "Hennamalerei": "Hennarajzolás",
+  "Bio-Tee": "Bio tea",
+  "Sternbeobachtung mit Teleskopen und Astronomie-Guide": "Csillagmegfigyelés távcsövekkel, csillagászati vezetővel",
+  "Nicht enthalten": "Nincs az árban",
+  "So läuft der Tag": "Így telik a nap",
+  "Abholung und Fahrt mit dem Geländewagen in die Wüste": "Felvétel és utazás terepjáróval a sivatagba",
+  "Ankunft im Lager, Kaffee und Datteln": "Megérkezés a táborba, kávé és datolya",
+  "Handwerk, Brotbacken und Tee": "Kézművesség, kenyérsütés és tea",
+  "Umkleiden und Henna, Fotos": "Átöltözés és henna, fotók",
+  "Sonnenuntergang in der Wüste": "Naplemente a sivatagban",
+  "Sternbeobachtung mit Teleskopen": "Csillagmegfigyelés távcsövekkel",
+  "In welcher Sprache wird geführt?": "Milyen nyelven vezetik a túrát?",
+  "Arabisch, Englisch und Deutsch.": "Arab, angol és német.",
+  "Für wen ist die Tour nicht geeignet?": "Kinek nem ajánlott a túra?",
+  "Menschen mit Herzproblemen sollten vorher mit ihrem Arzt sprechen.": "Szívproblémákkal élőknek érdemes előbb az orvosukkal beszélni.",
+  "Passt dazu": "Ehhez illik",
+  "Jeep-Safari nach Om Dalfa – Wüste, Kamele und Abendessen": "Dzsipp-szafari Om Dalfába – sivatag, tevék és vacsora",
+  "Jeep-Safaris ab Hurghada": "Dzsipp-szafarik Hurghadából",
+  "Umm Al Huwaytat – eine verlassene Stadt in der Wüste": "Umm Al Huwaytat – elhagyott város a sivatagban",
+  "Kann man heute zur Insel? Das Bootswetter in Hurghada": "Lehet ma a szigetre menni? Hajóidőjárás Hurghadában",
+  "Delfin Speedboot": "Delfin speedboat"
+ }
+}

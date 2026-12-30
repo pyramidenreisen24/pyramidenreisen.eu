@@ -334,6 +334,11 @@ def build_head(de_html, donor_html, spec):
         except ValueError:
             continue
         knoten = d.get("@graph", []) if isinstance(d, dict) else []
+        # Aeltere deutsche Seiten fuehren den Anbieter als eigenen Block, nicht im
+        # Graphen. Beides ist derselbe Knoten, also beides akzeptieren.
+        if isinstance(d, dict) and d.get("@type") == "Organization":
+            anbieter_de = d
+            break
         for k in knoten:
             if isinstance(k, dict) and k.get("@type") == "Organization":
                 anbieter_de = k
@@ -497,6 +502,53 @@ def build_head(de_html, donor_html, spec):
     return head
 
 
+def translate_body_jsonld(main, spec):
+    """Die deutsche Seite fuehrt einen Teil ihrer strukturierten Daten im Rumpf
+    (TouristTrip, FAQPage). Der Kopf bekommt seinen eigenen TouristTrip, der
+    deutsche faellt raus; alle anderen Bloecke werden uebersetzt, damit keine
+    deutschen Saetze in der fremdsprachigen Seite stehen."""
+    missing = []
+
+    def uebersetze(obj):
+        """Wie _tr_value, aber Schluessel mit @ sind Schema-Bezeichner, kein Text."""
+        if isinstance(obj, dict):
+            return {k: (v if k.startswith("@") else uebersetze(v)) for k, v in obj.items()}
+        if isinstance(obj, list):
+            return [uebersetze(x) for x in obj]
+        if isinstance(obj, str):
+            if obj in spec["text"]:
+                return spec["text"][obj]
+            if len(obj) > 12 and re.search(r"[a-zäöüß]{3}", obj) and not obj.startswith("http"):
+                missing.append(obj)
+            return obj
+        return obj
+
+    def one(m):
+        try:
+            data = json.loads(m.group(1))
+        except ValueError:
+            return m.group(0)
+        if isinstance(data, dict) and data.get("@type") in ("TouristTrip", "BreadcrumbList"):
+            return ""
+        # BreadcrumbList auch dann fallen lassen, wenn sie in einem @graph steckt:
+        # die sichtbare Spur und ihr Datensatz entstehen oben neu, in der Zielsprache.
+        if isinstance(data, dict) and isinstance(data.get("@graph"), list) and all(
+                isinstance(k, dict) and k.get("@type") in ("BreadcrumbList",) for k in data["@graph"]):
+            return ""
+        data = uebersetze(data)
+        return '<script type="application/ld+json">%s</script>' % json.dumps(data, ensure_ascii=False)
+
+    main = re.sub(r'<script type="application/ld\+json">(.*?)</script>', one, main, flags=re.S)
+    if missing:
+        uniq = []
+        for m in missing:
+            if m not in uniq:
+                uniq.append(m)
+        raise SystemExit("FEHLENDE UEBERSETZUNGEN IM JSON-LD (%d):\n  " % len(uniq)
+                         + "\n  ".join(uniq[:60]))
+    return main
+
+
 def fix_crumb_css(head):
     """Breadcrumb-Formatierung gehoert in brand.css. Sobald brand.css sie enthaelt,
     fliegt der Block aus der Spenderseite raus. Solange sie dort fehlt, bleibt der
@@ -583,6 +635,10 @@ def baum_werte(de_html, spec):
     if "preis" not in werte:
         m = re.search(r'<span class="tr-bar-p">([^<]*)</span>', head) or \
             re.search(r'<span class="tr-bar-p">([^<]*)</span>', de_html)
+        if not m:
+            # Die Mobil-Leiste traegt seit dem 30.12. keinen Preis mehr; das
+            # Buchungsformular fuehrt ihn in data-preis. Gleiche Quelle, anderer Ort.
+            m = re.search(r'data-preis="(\d+(?:[.,]\d+)?)"', de_html)
         if m:
             z = re.search(r'\d+(?:[.,]\d+)?', m.group(1))
             if z:
@@ -643,6 +699,7 @@ def build(spec):
     # deutschem Browser die niederlaendische Seite liest, sieht zwei Formate
     # uebereinander. Der Hinweis faellt deshalb raus, das Feld zeigt sein Format selbst.
     main = re.sub(r'<span class="date-hint">[^<]*</span>', "", main)
+    main = translate_body_jsonld(main, spec)
     main = translate_main(main, spec)
     main, unlinked = remap_links(main, spec)
     for a, b in spec.get("raw", {}).items():
@@ -691,12 +748,12 @@ def build(spec):
 
 
 def checks(page, spec, donor_html=""):
+    problems = []
     for asset in ("brand.css?v=", "buchung.js?v="):
         want = re.search(re.escape(asset) + r'([^"&]*)', donor_html or "")
         have = re.search(re.escape(asset) + r'([^"&]*)', page)
         if want and have and want.group(1) != have.group(1):
             problems.append("Cache-Parameter %s%s statt %s" % (asset, have.group(1), want.group(1)))
-    problems = []
     lang = spec["lang"]
     if '<html lang="%s">' % lang not in page:
         problems.append("html lang falsch")
@@ -711,7 +768,7 @@ def checks(page, spec, donor_html=""):
         problems.append("WhatsApp-Nummern: %s" % nums)
     if 'data-preis="%s"' % spec["price"] not in page:
         problems.append("data-preis fehlt")
-    if spec["bar_p"].replace("&", "&amp;") not in page and spec["bar_p"] not in page:
+    if 'class="tr-bar-p"' in page and spec["bar_p"].replace("&", "&amp;") not in page and spec["bar_p"] not in page:
         problems.append("Preis in der Leiste fehlt")
     body = re.search(r"<main[^>]*>(.*)</main>", page, re.S).group(1)
     text = re.sub(r"<(script|style)\b.*?</\1>", "", body, flags=re.S)

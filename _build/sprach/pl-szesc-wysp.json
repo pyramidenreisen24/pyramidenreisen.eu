@@ -1,0 +1,81 @@
+{
+ "lang": "pl",
+ "de": "6-inseln-schnellboot-hurghada.html",
+ "common": "_build/pl-common.json",
+ "donor": "pl/biala-wyspa-hurghada.html",
+ "out": "pl/szesc-wysp-motorowka-hurghada.html",
+ "de_url": "https://pyramidenreisen.eu/6-inseln-schnellboot-hurghada.html",
+ "url": "https://pyramidenreisen.eu/pl/szesc-wysp-motorowka-hurghada.html",
+ "title": "6 wysp Hurghada speedbootem: delfiny, rafy i piaszczysta ławica",
+ "desc": "Sześć wysp w jeden dzień z Hurghady: Orange Bay, Park Narodowy Giftun, Abu Minqar, duża i mała Magawish oraz piaszczysta ławica. 8 godzin, od {preis} EUR za osobę.",
+ "og_alt": "6 wysp Hurghada speedbootem: od {preis} € za osobę",
+ "price": "40",
+ "trip_name": "6 wysp Hurghada speedbootem",
+ "trip_desc": "Rejs speedbootem po sześciu wyspach i piaszczystych ławicach pod Hurghadą, z trzema przystankami do snorkelingu, kapitanem, przewodnikiem i napojami na pokładzie.",
+ "trip_type": "Rodziny, snorkeling, miłośnicy delfinów",
+ "langbar_label": "Język",
+ "bar_p": "Od {preis} € za osobę",
+ "bar_s": "Bezpłatne anulowanie do 48 godzin wcześniej",
+ "wa_text": "Dzień dobry, interesuje mnie rejs speedbootem na 6 wysp z Hurghady: trzy przystanki do snorkelingu, od 40 euro za osobę.",
+ "crumbs": [
+  [
+   "Strona główna",
+   "https://pyramidenreisen.eu/pl/"
+  ],
+  [
+   "Rejsy łodzią i wyspy",
+   "https://pyramidenreisen.eu/pl/rejsy-lodzia-hurghada.html"
+  ],
+  [
+   "6 wysp speedbootem",
+   "https://pyramidenreisen.eu/pl/szesc-wysp-motorowka-hurghada.html"
+  ]
+ ],
+ "attrs": {
+  "6 Inseln Hurghada mit dem Schnellboot": "6 wysp Hurghada speedbootem",
+  "Breadcrumb": "Ścieżka",
+  "Hotelname": "Nazwa hotelu",
+  "Ihre Nummer mit Ländervorwahl": "Twój numer z kierunkowym",
+  "White Island bei Hurghada: weißer Sandrücken mit türkisfarbenem Wasser auf beiden Seiten": "White Island pod Hurghadą: biała piaszczysta ławica z turkusową wodą po obu stronach",
+  "z. B. 4 und 7": "np. 4 i 7"
+ },
+ "text": {
+  "Bootstouren": "Rejsy łodzią",
+  "6 Inseln Hurghada mit dem Schnellboot": "6 wysp Hurghada speedbootem",
+  "Sechs Inseln an einem Tag, und dazwischen drei Stopps zum Schnorcheln. Die Tour beginnt morgens mit der Abholung am Hotel und bringt Sie mit dem Schnellboot zuerst in den Giftun-Nationalpark, wo wir nach Delfinen Ausschau halten. Danach folgen Orange Bay, die Sandbank von Abu Minqar, die große und die kleine Magawish-Insel und zum Schluss die White-Island-Sandbank. An Bord gibt es Wasser, Erfrischungsgetränke und saisonales Obst, Schattenplätze sind vorhanden.": "Sześć wysp w ciągu jednego dnia, a pomiędzy nimi trzy przystanki do snorkelingu. Rejs zaczyna się rano odbiorem z hotelu i zabiera cię speedbootem najpierw do Parku Narodowego Giftun, gdzie wypatrujemy delfinów. Potem Orange Bay, piaszczysta ławica Abu Minqar, duża i mała wyspa Magawish, a na koniec ławica White Island. Na pokładzie jest woda, napoje i owoce sezonowe, miejsca w cieniu są zapewnione.",
+  "8 Stunden": "8 godzin",
+  "Hotelabholung in Hurghada inklusive": "Odbiór z hotelu w Hurghadzie w cenie",
+  "Im Preis enthalten": "W cenie",
+  "Schnellbootfahrt mit Kapitän und Guide": "Rejs speedbootem z kapitanem i przewodnikiem",
+  "Drei Schnorchelstopps, Maske und Flossen werden gestellt": "Trzy przystanki do snorkelingu, maska i płetwy zapewnione",
+  "Eintritte Orange Bay, Giftun-Nationalpark, Magawish und Abu Minqar": "Wstępy: Orange Bay, Park Narodowy Giftun, Magawish i Abu Minqar",
+  "Besuch der White-Island-Sandbank": "Wizyta na ławicy White Island",
+  "Wasser, Erfrischungsgetränke und saisonales Obst": "Woda, napoje i owoce sezonowe",
+  "Schattenplatz an Bord": "Miejsce w cieniu na pokładzie",
+  "Schwimmwesten": "Kamizelki ratunkowe",
+  "Nicht enthalten": "Nie jest w cenie",
+  "Mittagessen auf der Insel, als Extra buchbar": "Obiad na wyspie, do zamówienia jako dodatek",
+  "Handtuch, Sonnenschutz und Bargeld für persönliche Ausgaben": "Ręcznik, krem z filtrem i gotówka na własne wydatki",
+  "So läuft der Tag": "Jak wygląda dzień",
+  "Abholung am Hotel in Hurghada, Transfer zum Jachthafen": "Odbiór z hotelu w Hurghadzie, transfer do mariny",
+  "Kurze Einweisung und Ausgabe der Schnorchelausrüstung": "Krótka instrukcja i wydanie sprzętu do snorkelingu",
+  "Giftun-Nationalpark: zwei Schnorchelstopps, Delfinsuche während der Fahrt": "Park Narodowy Giftun: dwa przystanki do snorkelingu, wypatrywanie delfinów w drodze",
+  "Orange Bay, eine Stunde Strandzeit": "Orange Bay, godzina na plaży",
+  "Abu Minqar: Spaziergang auf der Sandbank": "Abu Minqar: spacer po piaszczystej ławicy",
+  "Große Magawish, eine Stunde Strand und Schnorcheln": "Duża Magawish, godzina plaży i snorkelingu",
+  "Kleine Magawish und White-Island-Sandbank": "Mała Magawish i ławica White Island",
+  "Rückfahrt zum Hafen und Transfer zum Hotel": "Powrót do portu i transfer do hotelu",
+  "Wie viele Inseln sehen wir wirklich?": "Ile wysp naprawdę zobaczymy?",
+  "Sechs Stopps: Giftun, Orange Bay, Abu Minqar, große Magawish, kleine Magawish und die White-Island-Sandbank. Die Reihenfolge kann je nach Wind und Andrang am Tag wechseln.": "Sześć przystanków: Giftun, Orange Bay, Abu Minqar, duża Magawish, mała Magawish i ławica White Island. Kolejność może się zmieniać w zależności od wiatru i tłoku.",
+  "Muss ich schwimmen können?": "Czy muszę umieć pływać?",
+  "Nein. Schwimmwesten sind an Bord, ein Guide begleitet die Schnorchelstopps.": "Nie. Na pokładzie są kamizelki ratunkowe, a przewodnik towarzyszy przy przystankach do snorkelingu.",
+  "Ist das Mittagessen im Preis?": "Czy obiad jest w cenie?",
+  "Nein, das Mittagessen auf der Insel buchen Sie als Extra. Getränke und Obst sind enthalten.": "Nie, obiad na wyspie zamawiasz jako dodatek. Napoje i owoce są w cenie.",
+  "Passt dazu": "Pasuje do tego",
+  "Bootstouren und Inseln in Hurghada": "Rejsy łodzią i wyspy w Hurghadzie",
+  "Inselausflüge ab Hurghada: Privates Speedboot – Inselhopping mit dem eigenen Boot": "Wycieczki na wyspy z Hurghady: prywatny speedboat – wyspy na własnej łodzi",
+  "Inselausflüge ab Hurghada: Delfin Tour 2027": "Wycieczki na wyspy z Hurghady: wycieczka do delfinów 2027",
+  "Kann man heute zur Insel? Das Bootswetter in Hurghada": "Czy dziś można na wyspę? Pogoda na rejs w Hurghadzie",
+  "Delfin Speedboot": "Delfiny speedboat"
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "lang": "pl",
+ "de": "beduine-fuer-einen-tag-hurghada.html",
+ "common": "_build/pl-common.json",
+ "donor": "pl/safari-quad-hurghada.html",
+ "out": "pl/beduin-na-jeden-dzien-hurghada.html",
+ "de_url": "https://pyramidenreisen.eu/beduine-fuer-einen-tag-hurghada.html",
+ "url": "https://pyramidenreisen.eu/pl/beduin-na-jeden-dzien-hurghada.html",
+ "title": "Beduin na jeden dzień: rękodzieło, henna i gwiazdy | Pyramiden Reisen EU",
+ "desc": "Dzień w obozie beduińskim pod Hurghadą: kawa z daktylami, pieczenie chleba, rękodzieło, henna, beduińskie stroje i obserwacja gwiazd przez teleskopy. Od {preis} EUR za osobę.",
+ "og_alt": "Beduin na jeden dzień: od {preis} € za osobę · goście z beduińską chustą na pustyni pod Hurghadą",
+ "price": "30",
+ "trip_name": "Beduin na jeden dzień pod Hurghadą",
+ "trip_desc": "Dzień w obozie beduińskim pod Hurghadą: kawa z daktylami, pieczenie chleba, rękodzieło, henna, stroje do zdjęć i obserwacja gwiazd przez teleskopy.",
+ "trip_type": "Rodziny, miłośnicy kultury, osoby fotografujące",
+ "langbar_label": "Język",
+ "bar_p": "Od {preis} € za osobę",
+ "bar_s": "Bezpłatne anulowanie do 48 godzin wcześniej",
+ "wa_text": "Dzień dobry, interesuje mnie dzień u beduinów pod Hurghadą: obóz, henna i obserwacja gwiazd, od 30 euro za osobę.",
+ "crumbs": [
+  [
+   "Strona główna",
+   "https://pyramidenreisen.eu/pl/"
+  ],
+  [
+   "Wszystkie wycieczki",
+   "https://pyramidenreisen.eu/pl/wszystkie-wycieczki.html"
+  ],
+  [
+   "Beduin na jeden dzień",
+   "https://pyramidenreisen.eu/pl/beduin-na-jeden-dzien-hurghada.html"
+  ]
+ ],
+ "attrs": {
+  "Beduine für einen Tag: ab 30 € pro Person · Gäste mit Beduinentuch in der Wüste bei Hurghada": "Beduin na jeden dzień: od 30 € za osobę · goście z beduińską chustą na pustyni pod Hurghadą",
+  "Breadcrumb": "Ścieżka",
+  "Hotelname": "Nazwa hotelu",
+  "Ihre Nummer mit Ländervorwahl": "Twój numer z kierunkowym",
+  "z. B. 4 und 7": "np. 4 i 7"
+ },
+ "text": {
+  "Bootstouren": "Rejsy łodzią",
+  "Mit dem Geländewagen geht es in die Wüste zu einem Beduinenlager. Dort lernen Sie den Alltag der Familien kennen, die seit Generationen hier leben: Kaffee mit Datteln, Brotbacken, Handwerk der Frauen, Henna, und zum Sonnenuntergang die traditionelle Kleidung für Fotos. Am Ende steht die Sternbeobachtung mit Teleskopen und einem Führer, der den Nachthimmel erklärt.": "Terenówką jedziesz na pustynię do obozu beduińskiego. Tam poznajesz codzienność rodzin, które mieszkają tu od pokoleń: kawa z daktylami, pieczenie chleba, rękodzieło kobiet, henna, a o zachodzie słońca tradycyjne stroje do zdjęć. Na koniec obserwacja gwiazd przez teleskopy i przewodnik, który opowiada o nocnym niebie.",
+  "5,5 Stunden": "5,5 godziny",
+  "30 €": "30 €",
+  "Im Preis enthalten": "W cenie",
+  "Fahrt im Geländewagen": "Przejazd terenówką",
+  "Besuch des Beduinenlagers": "Wizyta w obozie beduińskim",
+  "Arabischer Kaffee mit Datteln": "Arabska kawa z daktylami",
+  "Vorführung des Handwerks und Brotbacken": "Pokaz rękodzieła i pieczenie chleba",
+  "Beduinenkleidung für Fotos": "Beduińskie stroje do zdjęć",
+  "Hennamalerei": "Malowanie henną",
+  "Bio-Tee": "Herbata organiczna",
+  "Sternbeobachtung mit Teleskopen und Astronomie-Guide": "Obserwacja gwiazd przez teleskopy z przewodnikiem astronomicznym",
+  "Nicht enthalten": "Nie jest w cenie",
+  "So läuft der Tag": "Jak wygląda dzień",
+  "Abholung und Fahrt mit dem Geländewagen in die Wüste": "Odbiór i przejazd terenówką na pustynię",
+  "Ankunft im Lager, Kaffee und Datteln": "Przyjazd do obozu, kawa i daktyle",
+  "Handwerk, Brotbacken und Tee": "Rękodzieło, pieczenie chleba i herbata",
+  "Umkleiden und Henna, Fotos": "Przebieranie i henna, zdjęcia",
+  "Sonnenuntergang in der Wüste": "Zachód słońca na pustyni",
+  "Sternbeobachtung mit Teleskopen": "Obserwacja gwiazd przez teleskopy",
+  "In welcher Sprache wird geführt?": "W jakim języku jest oprowadzanie?",
+  "Arabisch, Englisch und Deutsch.": "Arabski, angielski i niemiecki.",
+  "Für wen ist die Tour nicht geeignet?": "Dla kogo wycieczka nie jest odpowiednia?",
+  "Menschen mit Herzproblemen sollten vorher mit ihrem Arzt sprechen.": "Osoby z problemami serca powinny najpierw porozmawiać z lekarzem.",
+  "Passt dazu": "Pasuje do tego",
+  "Wüstensafaris ab Hurghada": "Safari po pustyni z Hurghady",
+  "Jeep-Safari nach Om Dalfa – Wüste, Kamele und Abendessen": "Jeep safari do Om Dalfa – pustynia, wielbłądy i kolacja",
+  "Jeep-Safaris ab Hurghada": "Jeep safari z Hurghady",
+  "Umm Al Huwaytat – eine verlassene Stadt in der Wüste": "Umm Al Huwaytat – opuszczone miasto na pustyni",
+  "Kann man heute zur Insel? Das Bootswetter in Hurghada": "Czy dziś można na wyspę? Pogoda na rejs w Hurghadzie",
+  "Delfin Speedboot": "Delfiny speedboat"
+ }
+}

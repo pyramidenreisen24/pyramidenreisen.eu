@@ -97,7 +97,10 @@
  },
  "/6-inseln-schnellboot-hurghada.html": {
   "de": "/6-inseln-schnellboot-hurghada.html",
-  "en": "/en/6-islands-speedboat-hurghada.html"
+  "en": "/en/6-islands-speedboat-hurghada.html",
+  "hu": "/hu/hat-sziget-speedboat-hurgada.html",
+  "nl": "/nl/zes-eilanden-speedboot-hurghada.html",
+  "pl": "/pl/szesc-wysp-motorowka-hurghada.html"
  },
  "/7-tage-aegypten-kairo-nilkreuzfahrt.html": {
   "de": "/7-tage-aegypten-kairo-nilkreuzfahrt.html",
@@ -156,16 +159,28 @@
  "/abu-dabbab-ab-marsa-alam.html": {
   "de": "/abu-dabbab-ab-marsa-alam.html",
   "en": "/en/abu-dabbab-marsa-alam.html",
-  "ro": "/ro/abu-dabbab-marsa-alam.html"
+  "fr": "/fr/abu-dabbab-marsa-alam.html",
+  "hu": "/hu/abu-dabbab-marsa-alambol.html",
+  "nl": "/nl/abu-dabbab-marsa-alam.html",
+  "pl": "/pl/abu-dabbab-z-marsa-alam.html",
+  "ro": "/ro/abu-dabbab-marsa-alam.html",
+  "sv": "/sv/abu-dabbab-marsa-alam.html"
  },
  "/abu-dabbab-hurghada.html": {
   "de": "/abu-dabbab-hurghada.html",
   "en": "/en/abu-dabbab-hurghada.html",
+  "hu": "/hu/abu-dabbab-hurgada.html",
+  "nl": "/nl/abu-dabbab-hurghada.html",
   "pl": "/pl/abu-dabbab-hurghada.html",
   "ro": "/ro/excursie-abu-dabbab-hurghada.html"
  },
  "/abu-dabbab.html": {
   "de": "/abu-dabbab.html"
+ },
+ "/abu-simbel.html": {
+  "de": "/abu-simbel.html",
+  "en": "/en/abu-simbel.html",
+  "ro": "/ro/abu-simbel.html"
  },
  "/abydos-tempel.html": {
   "de": "/abydos-tempel.html"
@@ -197,6 +212,9 @@
  "/agypten-highlights-von-hurghada.html": {
   "de": "/agypten-highlights-von-hurghada.html",
   "en": "/en/egypt-highlights-hurghada.html",
+  "hu": "/hu/egyptom-latnivaloi-hurgadabol.html",
+  "nl": "/nl/egypte-hoogtepunten-hurghada.html",
+  "pl": "/pl/atrakcje-egiptu-z-hurghady.html",
   "ro": "/ro/highlights-egipt-hurghada.html"
  },
  "/al-muizz-strasse-kairo.html": {
@@ -208,6 +226,10 @@
   "de": "/alexandria-ausflug-hurghada.html",
   "en": "/en/alexandria-trip-hurghada.html",
   "ro": "/ro/excursie-alexandria-hurghada.html"
+ },
+ "/alexandria.html": {
+  "de": "/alexandria.html",
+  "en": "/en/alexandria.html"
  },
  "/alle-seiten.html": {
   "de": "/alle-seiten.html",
@@ -252,6 +274,11 @@
   "en": "/en/aswan-and-abu-simbel-from-hurghada.html",
   "ro": "/ro/assuan-abu-simbel-din-hurghada.html"
  },
+ "/assuan.html": {
+  "de": "/assuan.html",
+  "en": "/en/aswan.html",
+  "ro": "/ro/asuan.html"
+ },
  "/ausfluege-ab-hotels.html": {
   "de": "/ausfluege-ab-hotels.html",
   "en": "/en/trips-from-hotels.html"
@@ -272,9 +299,25 @@
   "en": "/en/trips-from-baron-palace-sahl-hasheesh.html",
   "ro": "/ro/excursii-de-la-baron-palace-sahl-hasheesh.html"
  },
+ "/barrierefreiheit.html": {
+  "de": "/barrierefreiheit.html",
+  "en": "/en/accessibility.html"
+ },
  "/beduine-fuer-einen-tag-hurghada.html": {
   "de": "/beduine-fuer-einen-tag-hurghada.html",
-  "en": "/en/bedouin-for-a-day-hurghada.html"
+  "en": "/en/bedouin-for-a-day-hurghada.html",
+  "hu": "/hu/beduin-egy-napra-hurgada.html",
+  "nl": "/nl/bedoeienen-voor-een-dag-hurghada.html",
+  "pl": "/pl/beduin-na-jeden-dzien-hurghada.html"
+ },
+ "/bianca-island-hurghada.html": {
+  "de": "/bianca-island-hurghada.html",
+  "en": "/en/bianca-island-hurghada.html",
+  "fr": "/fr/ile-bianca-hurghada.html",
+  "hu": "/hu/bianca-sziget-hurgada.html",
+  "nl": "/nl/bianca-eiland-hurghada.html",
+  "pl": "/pl/wyspa-bianca-hurghada.html",
+  "ro": "/ro/excursie-insula-bianca-hurghada.html"
  },
  "/bootstouren-inseln-hurghada.html": {
   "de": "/bootstouren-inseln-hurghada.html",
@@ -391,12 +434,22 @@
  "/dolphin-house-marsa-alam.html": {
   "de": "/dolphin-house-marsa-alam.html",
   "en": "/en/dolphin-house-marsa-alam.html",
-  "ro": "/ro/dolphin-house-marsa-alam.html"
+  "fr": "/fr/dolphin-house-marsa-alam.html",
+  "hu": "/hu/dolphin-house-marsa-alambol.html",
+  "nl": "/nl/dolphin-house-marsa-alam.html",
+  "pl": "/pl/dolphin-house-z-marsa-alam.html",
+  "ro": "/ro/dolphin-house-marsa-alam.html",
+  "sv": "/sv/dolphin-house-marsa-alam.html"
  },
  "/drei-inseln-marsa-alam.html": {
   "de": "/drei-inseln-marsa-alam.html",
   "en": "/en/three-islands-marsa-alam.html",
-  "ro": "/ro/trei-insule-marsa-alam.html"
+  "fr": "/fr/trois-iles-marsa-alam.html",
+  "hu": "/hu/harom-sziget-marsa-alambol.html",
+  "nl": "/nl/drie-eilanden-marsa-alam.html",
+  "pl": "/pl/trzy-wyspy-z-marsa-alam.html",
+  "ro": "/ro/trei-insule-marsa-alam.html",
+  "sv": "/sv/tre-oar-marsa-alam.html"
  },
  "/drei-tage-assuan-abu-simbel-edfu-marsa-alam.html": {
   "de": "/drei-tage-assuan-abu-simbel-edfu-marsa-alam.html",
@@ -459,6 +512,10 @@
   "ro": "/ro/excursie-el-gouna-oras.html",
   "sv": "/sv/el-gouna-stadsrundtur.html"
  },
+ "/el-gouna.html": {
+  "de": "/el-gouna.html",
+  "en": "/en/el-gouna.html"
+ },
  "/el-quseir-ausfluege.html": {
   "de": "/el-quseir-ausfluege.html",
   "en": "/en/el-quseir-trips.html"
@@ -467,6 +524,10 @@
   "de": "/el-quseir-stadtrundfahrt-marsa-alam.html",
   "en": "/en/el-quseir-city-tour-marsa-alam.html",
   "ro": "/ro/el-quseir-excursie-marsa-alam.html"
+ },
+ "/el-quseir.html": {
+  "de": "/el-quseir.html",
+  "en": "/en/el-quseir.html"
  },
  "/en/hurghada-from-england.html": {
   "en": "/en/hurghada-from-england.html"
@@ -510,7 +571,14 @@
   "sv": "/sv/flyg-till-egypten.html"
  },
  "/flughafentransfer.html": {
-  "de": "/flughafentransfer.html"
+  "de": "/flughafentransfer.html",
+  "en": "/en/airport-transfer-hurghada.html",
+  "fr": "/fr/transfert-aeroport-hurghada.html",
+  "hu": "/hu/repuloteri-transzfer-hurgada.html",
+  "nl": "/nl/luchthavenvervoer-hurghada.html",
+  "pl": "/pl/transfer-lotnisko-hurghada.html",
+  "ro": "/ro/transfer-aeroport-hurghada.html",
+  "sv": "/sv/flygplatstransfer-hurghada.html"
  },
  "/fr/hurghada-depuis-la-belgique.html": {
   "fr": "/fr/hurghada-depuis-la-belgique.html"
@@ -571,7 +639,14 @@
   "ro": "/ro/mormintele-nobililor.html"
  },
  "/haeufige-fragen.html": {
-  "de": "/haeufige-fragen.html"
+  "de": "/haeufige-fragen.html",
+  "en": "/en/faq.html",
+  "fr": "/fr/questions-frequentes.html",
+  "hu": "/hu/gyakori-kerdesek.html",
+  "nl": "/nl/veelgestelde-vragen.html",
+  "pl": "/pl/najczesciej-zadawane-pytania.html",
+  "ro": "/ro/intrebari-frecvente.html",
+  "sv": "/sv/vanliga-fragor.html"
  },
  "/halb-u-boot-marsa-alam.html": {
   "de": "/halb-u-boot-marsa-alam.html",
@@ -581,7 +656,12 @@
  "/hamata-inseln-marsa-alam.html": {
   "de": "/hamata-inseln-marsa-alam.html",
   "en": "/en/hamata-islands-marsa-alam.html",
-  "ro": "/ro/insulele-hamata-marsa-alam.html"
+  "fr": "/fr/hamata-iles-marsa-alam.html",
+  "hu": "/hu/hamata-szigetek-marsa-alambol.html",
+  "nl": "/nl/hamata-eilanden-marsa-alam.html",
+  "pl": "/pl/wyspy-hamata-z-marsa-alam.html",
+  "ro": "/ro/insulele-hamata-marsa-alam.html",
+  "sv": "/sv/hamata-oarna-marsa-alam.html"
  },
  "/hammam-massage-und-spa/": {
   "de": "/hammam-massage-und-spa/index.html",
@@ -621,7 +701,12 @@
  "/hochseeangeln-marsa-alam.html": {
   "de": "/hochseeangeln-marsa-alam.html",
   "en": "/en/deep-sea-fishing-marsa-alam.html",
-  "ro": "/ro/pescuit-pe-mare-marsa-alam.html"
+  "fr": "/fr/peche-au-large-marsa-alam.html",
+  "hu": "/hu/tengeri-horgaszat-marsa-alambol.html",
+  "nl": "/nl/hoogzeevissen-marsa-alam.html",
+  "pl": "/pl/wedkarstwo-morskie-z-marsa-alam.html",
+  "ro": "/ro/pescuit-pe-mare-marsa-alam.html",
+  "sv": "/sv/havsfiske-marsa-alam.html"
  },
  "/hotels/": {
   "de": "/hotels/index.html",
@@ -1901,6 +1986,16 @@
   "en": "/en/hurghada-surroundings.html",
   "fr": "/fr/hurghada-et-alentours.html"
  },
+ "/hurghada.html": {
+  "de": "/hurghada.html",
+  "en": "/en/hurghada.html",
+  "fr": "/fr/hurghada.html",
+  "hu": "/hu/hurghada.html",
+  "nl": "/nl/hurghada.html",
+  "pl": "/pl/hurghada.html",
+  "ro": "/ro/hurghada.html",
+  "sv": "/sv/hurghada.html"
+ },
  "/ibn-tulun-moschee.html": {
   "de": "/ibn-tulun-moschee.html"
  },
@@ -2027,6 +2122,16 @@
   "pl": "/pl/kair-dwa-dni.html",
   "ro": "/ro/excursie-cairo-doua-zile.html",
   "sv": "/sv/kairo-tva-dagar.html"
+ },
+ "/kairo.html": {
+  "de": "/kairo.html",
+  "en": "/en/cairo.html",
+  "fr": "/fr/le-caire.html",
+  "hu": "/hu/kairo.html",
+  "nl": "/nl/kairo.html",
+  "pl": "/pl/kair.html",
+  "ro": "/ro/cairo.html",
+  "sv": "/sv/kairo.html"
  },
  "/kamelritt-hurghada.html": {
   "de": "/kamelritt-hurghada.html",
@@ -2170,7 +2275,12 @@
  "/luxor-tagesausflug-marsa-alam.html": {
   "de": "/luxor-tagesausflug-marsa-alam.html",
   "en": "/en/luxor-day-trip-marsa-alam.html",
-  "ro": "/ro/excursie-o-zi-luxor-marsa-alam.html"
+  "fr": "/fr/louxor-depuis-marsa-alam.html",
+  "hu": "/hu/luxor-marsa-alambol.html",
+  "nl": "/nl/luxor-dagtocht-marsa-alam.html",
+  "pl": "/pl/luksor-z-marsa-alam.html",
+  "ro": "/ro/excursie-o-zi-luxor-marsa-alam.html",
+  "sv": "/sv/luxor-fran-marsa-alam.html"
  },
  "/luxor-tempel.html": {
   "de": "/luxor-tempel.html",
@@ -2207,6 +2317,16 @@
   "en": "/en/luxor-zwei-tage.html",
   "ro": "/ro/excursie-luxor-doua-zile.html"
  },
+ "/luxor.html": {
+  "de": "/luxor.html",
+  "en": "/en/luxor.html",
+  "fr": "/fr/louxor.html",
+  "hu": "/hu/luxor.html",
+  "nl": "/nl/luxor.html",
+  "pl": "/pl/luksor.html",
+  "ro": "/ro/luxor.html",
+  "sv": "/sv/luxor.html"
+ },
  "/magawish-island-hurghada.html": {
   "de": "/magawish-island-hurghada.html",
   "en": "/en/magawish-island-hurghada.html",
@@ -2232,6 +2352,16 @@
  },
  "/mahmya-privates-speedboot.html": {
   "de": "/mahmya-privates-speedboot.html"
+ },
+ "/mahmya-white-island-vergleich.html": {
+  "de": "/mahmya-white-island-vergleich.html",
+  "en": "/en/mahmya-white-island-comparison.html",
+  "fr": "/fr/mahmya-white-island-comparaison.html",
+  "hu": "/hu/mahmya-white-island-osszehasonlitas.html",
+  "nl": "/nl/mahmya-white-island-vergelijking.html",
+  "pl": "/pl/mahmya-white-island-porownanie.html",
+  "ro": "/ro/mahmya-white-island-comparatie.html",
+  "sv": "/sv/mahmya-white-island-jamforelse.html"
  },
  "/mahmya.html": {
   "de": "/mahmya.html"
@@ -2405,6 +2535,16 @@
   "ro": "/ro/excursie-orange-bay-hurghada.html",
   "sv": "/sv/orange-bay-hurghada.html"
  },
+ "/orange-bay-mahmya-paradise-vergleich.html": {
+  "de": "/orange-bay-mahmya-paradise-vergleich.html",
+  "en": "/en/orange-bay-mahmya-paradise-comparison.html",
+  "fr": "/fr/orange-bay-mahmya-paradise-comparaison.html",
+  "hu": "/hu/orange-bay-mahmya-paradise-osszehasonlitas.html",
+  "nl": "/nl/orange-bay-mahmya-paradise-vergelijking.html",
+  "pl": "/pl/orange-bay-mahmya-paradise-porownanie.html",
+  "ro": "/ro/orange-bay-mahmya-paradise-comparatie.html",
+  "sv": "/sv/orange-bay-mahmya-paradise-jamforelse.html"
+ },
  "/ozirea-island-hurghada.html": {
   "de": "/ozirea-island-hurghada.html",
   "en": "/en/ozirea-island-hurghada.html",
@@ -2435,7 +2575,12 @@
  "/padi-open-water-marsa-alam.html": {
   "de": "/padi-open-water-marsa-alam.html",
   "en": "/en/padi-open-water-marsa-alam.html",
-  "ro": "/ro/padi-open-water-marsa-alam.html"
+  "fr": "/fr/padi-open-water-marsa-alam.html",
+  "hu": "/hu/padi-open-water-marsa-alambol.html",
+  "nl": "/nl/padi-open-water-marsa-alam.html",
+  "pl": "/pl/padi-open-water-z-marsa-alam.html",
+  "ro": "/ro/padi-open-water-marsa-alam.html",
+  "sv": "/sv/padi-open-water-marsa-alam.html"
  },
  "/paket-drei-inseln-pass.html": {
   "de": "/paket-drei-inseln-pass.html",
@@ -2633,7 +2778,12 @@
  "/quad-safari-marsa-alam.html": {
   "de": "/quad-safari-marsa-alam.html",
   "en": "/en/quad-safari-marsa-alam.html",
-  "ro": "/ro/safari-cu-quad-marsa-alam.html"
+  "fr": "/fr/quad-safari-marsa-alam.html",
+  "hu": "/hu/quad-szafari-marsa-alambol.html",
+  "nl": "/nl/quad-safari-marsa-alam.html",
+  "pl": "/pl/quad-safari-z-marsa-alam.html",
+  "ro": "/ro/safari-cu-quad-marsa-alam.html",
+  "sv": "/sv/quad-safari-marsa-alam.html"
  },
  "/ramesseum.html": {
   "de": "/ramesseum.html",
@@ -2775,6 +2925,7 @@
   "fr": "/fr/guides/ramadan-en-egypte-2027.html",
   "hu": "/hu/utmutatok/ramazan-egyiptomban-2027.html",
   "nl": "/nl/ramadan-in-egypte-2027.html",
+  "pl": "/pl/poradniki/ramadan-w-egipcie-2027.html",
   "ro": "/ro/ghiduri/ramadan-in-egipt-2027.html",
   "sv": "/sv/guider/ramadan-i-egypten-2027.html"
  },
@@ -2929,6 +3080,10 @@
   "de": "/safaga-hafen-schnorcheln-orange-bay.html",
   "en": "/en/safaga-port-snorkelling-orange-bay.html"
  },
+ "/safaga.html": {
+  "de": "/safaga.html",
+  "en": "/en/safaga.html"
+ },
  "/sahl-hasheesh-ausfluege.html": {
   "de": "/sahl-hasheesh-ausfluege.html",
   "en": "/en/sahl-hasheesh-trips.html",
@@ -2959,7 +3114,12 @@
  "/sataya-delfinriff-marsa-alam.html": {
   "de": "/sataya-delfinriff-marsa-alam.html",
   "en": "/en/sataya-dolphin-reef-marsa-alam.html",
-  "ro": "/ro/reciful-cu-delfini-sataya-marsa-alam.html"
+  "fr": "/fr/sataya-recif-dauphins-marsa-alam.html",
+  "hu": "/hu/sataya-delfin-zatony-marsa-alambol.html",
+  "nl": "/nl/sataya-dolfijnenrif-marsa-alam.html",
+  "pl": "/pl/rafa-sataya-z-marsa-alam.html",
+  "ro": "/ro/reciful-cu-delfini-sataya-marsa-alam.html",
+  "sv": "/sv/sataya-delfinrev-marsa-alam.html"
  },
  "/sataya-nachttauchfahrt-marsa-alam.html": {
   "de": "/sataya-nachttauchfahrt-marsa-alam.html",
@@ -2993,7 +3153,12 @@
  "/schnuppertauchen-marsa-alam.html": {
   "de": "/schnuppertauchen-marsa-alam.html",
   "en": "/en/try-diving-marsa-alam.html",
-  "ro": "/ro/scufundare-de-initiere-marsa-alam.html"
+  "fr": "/fr/bapteme-plongee-marsa-alam.html",
+  "hu": "/hu/probabuvar-marsa-alambol.html",
+  "nl": "/nl/proefduiken-marsa-alam.html",
+  "pl": "/pl/probne-nurkowanie-z-marsa-alam.html",
+  "ro": "/ro/scufundare-de-initiere-marsa-alam.html",
+  "sv": "/sv/provdykning-marsa-alam.html"
  },
  "/seereisen-hurghada.html": {
   "de": "/seereisen-hurghada.html",
@@ -3006,7 +3171,12 @@
  "/sharm-el-luli-marsa-alam.html": {
   "de": "/sharm-el-luli-marsa-alam.html",
   "en": "/en/sharm-el-luli-marsa-alam.html",
-  "ro": "/ro/sharm-el-luli-marsa-alam.html"
+  "fr": "/fr/sharm-el-luli-marsa-alam.html",
+  "hu": "/hu/sharm-el-luli-marsa-alambol.html",
+  "nl": "/nl/sharm-el-luli-marsa-alam.html",
+  "pl": "/pl/sharm-el-luli-z-marsa-alam.html",
+  "ro": "/ro/sharm-el-luli-marsa-alam.html",
+  "sv": "/sv/sharm-el-luli-marsa-alam.html"
  },
  "/sharm-el-luli-wadi-el-qulaan-marsa-alam.html": {
   "de": "/sharm-el-luli-wadi-el-qulaan-marsa-alam.html",
@@ -3036,6 +3206,10 @@
   "fr": "/fr/excursions-soma-bay.html",
   "ro": "/ro/excursii-din-soma-bay.html"
  },
+ "/soma-bay.html": {
+  "de": "/soma-bay.html",
+  "en": "/en/soma-bay.html"
+ },
  "/sonnenfinsternis-2027-luxor-erklaert.html": {
   "de": "/sonnenfinsternis-2027-luxor-erklaert.html",
   "en": "/en/solar-eclipse-2027-luxor-guide.html",
@@ -3045,6 +3219,16 @@
   "pl": "/pl/zacmienie-2027-luksor-wyjasnienie.html",
   "ro": "/ro/eclipsa-solara-2027-luxor-ghid.html",
   "sv": "/sv/solformorkelse-2027-luxor-guide.html"
+ },
+ "/sonnenfinsternis-2027-luxor-reiseablauf.html": {
+  "de": "/sonnenfinsternis-2027-luxor-reiseablauf.html",
+  "en": "/en/solar-eclipse-2027-luxor-trip-plan.html",
+  "fr": "/fr/eclipse-solaire-2027-louxor-sejour.html",
+  "hu": "/hu/napfogyatkozas-2027-luxor-utazas.html",
+  "nl": "/nl/zonsverduistering-2027-luxor-reisplan.html",
+  "pl": "/pl/zacmienie-2027-luksor-plan-podrozy.html",
+  "ro": "/ro/eclipsa-solara-2027-luxor-calatorie.html",
+  "sv": "/sv/solformorkelse-2027-luxor-resplan.html"
  },
  "/sonnenfinsternis-2027-luxor.html": {
   "de": "/sonnenfinsternis-2027-luxor.html",
@@ -3142,6 +3326,7 @@
   "fr": "/fr/plongee-marsa-alam.html",
   "hu": "/hu/buvarozas-marsa-alambol.html",
   "nl": "/nl/duiken-marsa-alam.html",
+  "pl": "/pl/nurkowanie-dzien-z-marsa-alam.html",
   "ro": "/ro/scufundari-marsa-alam-o-zi.html",
   "sv": "/sv/dykning-marsa-alam.html"
  },
@@ -3294,6 +3479,16 @@
   "ro": "/ro/excursie-insula-white-hurghada.html",
   "sv": "/sv/white-island-hurghada.html"
  },
+ "/white-island-orange-bay-vergleich.html": {
+  "de": "/white-island-orange-bay-vergleich.html",
+  "en": "/en/white-island-orange-bay-comparison.html",
+  "fr": "/fr/white-island-orange-bay-comparaison.html",
+  "hu": "/hu/white-island-orange-bay-osszehasonlitas.html",
+  "nl": "/nl/white-island-orange-bay-vergelijking.html",
+  "pl": "/pl/white-island-orange-bay-porownanie.html",
+  "ro": "/ro/white-island-orange-bay-comparatie.html",
+  "sv": "/sv/white-island-orange-bay-jamforelse.html"
+ },
  "/widerrufsbelehrung.html": {
   "de": "/widerrufsbelehrung.html"
  },
@@ -3325,14 +3520,5 @@
   "de": "/zwei-tage-luxor-marsa-alam.html",
   "en": "/en/luxor-two-days-marsa-alam.html",
   "ro": "/ro/luxor-doua-zile-marsa-alam.html"
- },
- "/bianca-island-hurghada.html": {
-  "de": "/bianca-island-hurghada.html",
-  "en": "/en/bianca-island-hurghada.html",
-  "fr": "/fr/ile-bianca-hurghada.html",
-  "hu": "/hu/bianca-sziget-hurgada.html",
-  "nl": "/nl/bianca-eiland-hurghada.html",
-  "pl": "/pl/wyspa-bianca-hurghada.html",
-  "ro": "/ro/excursie-insula-bianca-hurghada.html"
  }
 }
