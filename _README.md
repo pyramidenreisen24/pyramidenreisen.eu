@@ -22,6 +22,7 @@ Website: https://pyramidenreisen.eu
 
 - Statische Seiten, eine Sprache pro Seite, jede Sprachfassung als eigene Datei; verbunden über Canonical und hreflang.
 - `brand.css` und die Seiten unter `assets/` liefern Layout, Navigation und die Buchungsanfrage.
+- `_build/luxor_niveau.py` ordnet den Kopf der Tourseiten (Ablauf hinter das Kopfbild, Preiszeile in die Preiskarte, CTA vor die Galerie); Probelauf ohne `--apply`, idempotent.
 - Als letzter Schritt nach diesen Generatoren läuft `_build/bildnachweise_entfernen.py --apply`: es entfernt die Herkunftszeilen unter Bildern („Fotos von Gästen“, figcaption-Präfixe). Ohne `--apply` ist es ein Probelauf.
 - `_build/` enthält die Generatoren: `sitemap.py` (Sitemap-Index mit einer Datei je Sprache), `reiseplaner.py` (Reiseplaner), `saison2027.py` (Saison-Seite), `qualifier.py` (die beiden Listen-Seiten), `ziele.py` und `kategorien.py` (Zählungen auf der Startseite und den Kategorie-Seiten).
 - `_internal/` enthält Prüfskripte, darunter `seo/family_discount_all.py`.
