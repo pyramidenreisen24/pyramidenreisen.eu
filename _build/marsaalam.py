@@ -89,7 +89,7 @@ def hub_bauen(seiten):
                  'die übrigen folgen.')
     krumen = [['Anreise nach Marsa Alam', None]]
     seite = {
-        'slug': HUB,
+        'slug': HUB[:-5],   # ohne .html, sonst baut head_bauen eine doppelte Endung
         'title': 'Marsa Alam ab Flughäfen: Direktflüge, Transfer und Ferien',
         'description': 'Welche Flughäfen in Deutschland, Österreich und der Schweiz Marsa Alam '
                        'direkt anfliegen, mit Flugzeit, Fahrzeiten ab RMF und den Ferienterminen je Region.',
