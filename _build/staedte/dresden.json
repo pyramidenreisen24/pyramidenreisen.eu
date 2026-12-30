@@ -1,0 +1,107 @@
+{
+  "slug": "hurghada-ab-dresden",
+  "stadt": "Dresden",
+  "land": "Deutschland",
+  "region": "Sachsen",
+  "iata": "DRS",
+  "title": "Hurghada ab Dresden: Flug, Transfer und Reisezeit 2027",
+  "description": "Direktflüge ab Dresden nach Hurghada: Corendon montags und freitags, Flugplan bis März 2027, Transfer vom Flughafen Hurghada und die Ferien in Sachsen.",
+  "h1": "Hurghada ab Dresden: Flug, Transfer und beste Reisezeit",
+  "meta_zeile": "Stadtseite · Stand 30. Dezember 2026 · Lesezeit etwa 4 Minuten",
+  "krumen": [["Anreise aus Deutschland, Österreich und der Schweiz", "/hurghada-ab-flughaefen.html"], ["Hurghada ab Dresden", null]],
+  "kurz": "montags und freitags, eine Airline",
+  "intro": [
+    "Ab Dresden fliegt eine Airline nach Hurghada, und sie fliegt zweimal pro Woche: Corendon montags und freitags. Der Winterflugplan des Flughafens reicht bis zum 27. März 2027.",
+    "Wer ab Dresden fliegt, legt den Flugtag zuerst fest. Die Seite nennt die Flugtage, die Entfernung, den Weg vom Hauptbahnhof zum Flughafen, die Fahrzeiten in Hurghada und die sächsischen Ferientermine."
+  ],
+  "flug": {
+    "titel": "Der Flug ab Dresden",
+    "tabelle": [
+      ["Flughafen", "Dresden (DRS)"],
+      ["Entfernung", "rund 3.150 km Luftlinie"],
+      ["Flugzeit", "veröffentlicht der Flughafen nicht"],
+      ["Flugtage im Winter", "Montag und Freitag"],
+      ["Zeitraum", "Winterflugplan bis 27.03.2027"],
+      ["Airlines", "eine: Corendon Airlines"]
+    ],
+    "airlines_zeile": "Im Winterflugplan 2026/27 fliegt eine Airline ab Dresden direkt nach Hurghada:",
+    "airlines": ["Corendon Airlines, montags und freitags"],
+    "absaetze": [
+      "Zwei Flugtage pro Woche heißt: Montag oder Freitag, eine andere Wahl gibt es ab Dresden nicht. Wer flexibel ist, findet damit einen kurzen oder einen langen Aufenthalt, je nach Rückflugtag.",
+      "Die Angaben stammen aus dem Flugplan des Flughafens vom 20. Dezember 2026 (PDF-Stand 6. November 2026). Prüfen Sie Ihren Termin bei der Airline."
+    ],
+    "monate_zeile": "",
+    "monate": [],
+    "quelle": "Quelle: Flugplan des Flughafens Dresden (PDF, Stand 6. November 2026), geprüft am 20. Dezember 2026 (über direktab.de, Direktflug Dresden–Hurghada, zwei Flugtage pro Woche bis 27.03.2027)."
+  },
+  "transfer": {
+    "titel": "Vom Flughafen Hurghada zum Hotel",
+    "absaetze": [
+      "In Hurghada sind es fünfzehn Minuten in die Stadt und bis zu einer Stunde in die Resortgebiete im Süden. Die Tabelle nennt die Fahrzeiten, die auf unserer Transfer-Seite mit den Preisen stehen.",
+      "Die Abholung am Hotel ist bei unseren Touren im Preis; bezahlt wird erst am Tag der Tour."
+    ],
+    "ziele": [
+      ["Hurghada Stadt, Sakkala, El Kawther, Mamsha", "15 Minuten"],
+      ["Sahl Hasheesh", "25 Minuten"],
+      ["Makadi Bay", "30 Minuten"],
+      ["El Gouna", "35 Minuten"],
+      ["Soma Bay", "45 Minuten"],
+      ["Safaga", "60 Minuten"]
+    ],
+    "fussnote": "Fahrzeiten und Preise: <a href=\"/flughafentransfer.html\">Flughafentransfer ab Hurghada</a>."
+  },
+  "reisezeit": {
+    "titel": "Beste Reisemonate für Gäste aus Sachsen",
+    "absaetze": [
+      "Weil ab Dresden nur montags und freitags geflogen wird, ist der Monat zweitrangig und der Wochentag entscheidend. In den sächsischen Sommerferien vom 10. Juli bis 20. August sind beide Tage schnell ausgebucht.",
+      "Ruhiger ist der September. Im Februar haben sächsische Familien eine Woche Winterferien, die für vier Nächte am Roten Meer reicht."
+    ],
+    "ferien_zeile": "Ferientermine in Sachsen:",
+    "ferien": [
+      ["Weihnachtsferien 2026/27", "23.12.2026 bis 02.01.2027"],
+      ["Winterferien 2027", "08.02. bis 19.02.2027"],
+      ["Osterferien 2027", "26.03. bis 02.04.2027"],
+      ["Pfingstferien 2027", "07.05.2027, dazu 15.05. bis 18.05.2027"],
+      ["Sommerferien 2027", "10.07. bis 20.08.2027"],
+      ["Herbstferien 2027", "11.10. bis 23.10.2027"],
+      ["Weihnachtsferien 2027/28", "23.12.2027 bis 01.01.2028"]
+    ],
+    "ferien_hinweis": "Die Termine sind die der Kultusministerkonferenz. Sachsen hat bewegliche Ferientage, die die Schule festlegt; verbindlich ist der Ferienkalender der Schule.",
+    "ferien_quelle": "Quelle: Kultusministerkonferenz, Ferien im Schuljahr 2026/2027 und 2027/2028, Stand 1. Dezember 2026 (kmk.org, Ferienregelung)."
+  },
+  "anreise": {
+    "titel": "So kommen Sie zum Flughafen Dresden",
+    "absaetze": [
+      "Die S-Bahn-Linie S2 fährt im Halbstundentakt zum Flughafen. Zum Dresdner Hauptbahnhof dauert die Fahrt 21 Minuten, zum Bahnhof Dresden-Neustadt 14. Die Station liegt im Untergeschoss des Terminals.",
+      "Mit dem Bus geht es ebenfalls: Die Linien 77 und 80 halten direkt vor dem Terminaleingang."
+    ],
+    "quelle": "Quelle: Mitteldeutsche Flughafen AG, An- und Abreise mit Bahn und Bus, abgerufen am 30. Dezember 2026 (mdf-ag.com)."
+  },
+  "touren_titel": "Welche Touren ab Dresden passen",
+  "touren_text": "Bei zwei Flugtagen pro Woche planen Sie die Touren am besten um den Rückflug herum. Diese vier passen:",
+  "touren": [
+    ["/orange-bay-hurghada.html", "Orange Bay", "Inseltag ab 25 € pro Person"],
+    ["/white-island-hurghada.html", "White Island", "Sandbank im flachen Wasser, ab 25 €"],
+    ["/2-stunden-quadtour.html", "Quad, zwei Stunden", "Kurz genug für den Nachmittag"],
+    ["/luxor-ausflug-tal-der-koenige-karnak.html", "Luxor", "Ein ganzer Tag, rund vier Stunden Fahrt"]
+  ],
+  "faq": [
+    ["An welchen Tagen fliegt man ab Dresden nach Hurghada?", "Im Winterflugplan 2026/27 montags und freitags, mit Corendon Airlines."],
+    ["Welche Airline fliegt ab Dresden nach Hurghada?", "Corendon Airlines. Eine zweite Airline ist im Winterflugplan nicht eingetragen."],
+    ["Wie weit ist Hurghada von Dresden entfernt?", "Rund 3.150 Kilometer Luftlinie."],
+    ["Wie komme ich vom Dresdner Hauptbahnhof zum Flughafen?", "Mit der S2 im Halbstundentakt in 21 Minuten, ab Dresden-Neustadt in 14 Minuten. Die Station liegt im Terminal."],
+    ["Wann sind 2027 in Sachsen Sommerferien?", "Vom 10. Juli bis 20. August 2027, nach dem Ferienkalender der Kultusministerkonferenz."]
+  ],
+  "weiter": [
+    ["/hurghada-aus-deutschland.html", "Gäste aus Deutschland", "Flug, Visum, Ankunft mit Quellen"],
+    ["/hurghada-ab-flughaefen.html", "Alle Flughäfen", "Deutschland, Österreich, Schweiz"],
+    ["/fluege-aegypten.html", "Flüge suchen", "Abflughafen wählen, Preise bei Skyscanner"],
+    ["/flughafentransfer.html", "Flughafentransfer", "Elf Ziele, Festpreis pro Fahrzeug"]
+  ],
+  "quellen": [
+    "Flug: Flugplan des Flughafens Dresden (PDF, Stand 06.11.2026), geprüft 20.12.2026, zwei Flugtage pro Woche bis 27.03.2027 (direktab.de).",
+    "Ferien: Kultusministerkonferenz, Ferien im Schuljahr 2026/2027 und 2027/2028, Stand 01.12.2026.",
+    "Anreise: mdf-ag.com, An- und Abreise Bahn und Bus, abgerufen 30.12.2026.",
+    "Transferzeiten: eigene Seite flughafentransfer.html."
+  ]
+}

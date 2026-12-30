@@ -1,0 +1,107 @@
+{
+  "slug": "hurghada-ab-erfurt",
+  "stadt": "Erfurt",
+  "land": "Deutschland",
+  "region": "Thüringen",
+  "iata": "ERF",
+  "title": "Hurghada ab Erfurt: Flug, Transfer und Reisezeit 2027",
+  "description": "Direktflüge ab Erfurt-Weimar nach Hurghada: Air Cairo montags, mittwochs und samstags, bis Mitte November und dann Dezember bis Januar. Transfer und Ferien in Thüringen.",
+  "h1": "Hurghada ab Erfurt: Flug, Transfer und beste Reisezeit",
+  "meta_zeile": "Stadtseite · Stand 30. Dezember 2026 · Lesezeit etwa 4 Minuten",
+  "krumen": [["Anreise aus Deutschland, Österreich und der Schweiz", "/hurghada-ab-flughaefen.html"], ["Hurghada ab Erfurt", null]],
+  "kurz": "saisonal, Air Cairo, bis Januar",
+  "intro": [
+    "Erfurt-Weimar ist der kleinste Abflughafen in dieser Reihe, und er hat das kürzeste Programm: Air Cairo fliegt montags, mittwochs und samstags nach Hurghada, bis Mitte November und dann wieder von Dezember bis Januar. Danach gibt es ab Erfurt keinen Direktflug mehr.",
+    "Wer in diesem Fenster fliegt, kommt ohne Umsteigen ans Rote Meer. Die Seite nennt die Flugtage, den Weg von der Innenstadt zum Flughafen, die Fahrzeiten in Hurghada und die Ferientermine in Thüringen."
+  ],
+  "flug": {
+    "titel": "Der Flug ab Erfurt-Weimar",
+    "tabelle": [
+      ["Flughafen", "Erfurt-Weimar (ERF)"],
+      ["Flugtage im Winter", "Montag, Mittwoch, Samstag"],
+      ["Zeitraum", "bis Mitte November, dann Dezember bis Januar"],
+      ["Flugzeit", "veröffentlicht der Flughafen nicht"],
+      ["Entfernung", "veröffentlicht der Flughafen nicht"],
+      ["Airlines", "eine: Air Cairo"]
+    ],
+    "airlines_zeile": "Im Winterflugplan 2026/27 fliegt eine Airline ab Erfurt-Weimar direkt nach Hurghada:",
+    "airlines": ["Air Cairo, montags, mittwochs und samstags"],
+    "absaetze": [
+      "Das Fenster ist eng: Nach dem Winterflugplan des Flughafens endet die Verbindung Mitte November und läuft von Dezember bis Januar. Für Weihnachten und Silvester ist Erfurt damit ein direkter Abflug, für Ostern nicht.",
+      "Die Angaben stammen aus dem Winterflugplan 2026/27 des Flughafens Erfurt-Weimar. Prüfen Sie Ihren Termin bei der Airline, weil einzelne Flugtage innerhalb des Fensters wegfallen können."
+    ],
+    "monate_zeile": "",
+    "monate": [],
+    "quelle": "Quelle: Flughafen Erfurt-Weimar, Flugplan Winter 2026/27, abgerufen am 30. Dezember 2026 (flughafen-erfurt-weimar.de)."
+  },
+  "transfer": {
+    "titel": "Vom Flughafen Hurghada zum Hotel",
+    "absaetze": [
+      "In Hurghada sind es fünfzehn Minuten in die Stadt und bis zu einer Stunde in die Resortgebiete im Süden. Die Tabelle nennt die Fahrzeiten, die auf unserer Transfer-Seite mit den Preisen stehen.",
+      "Die Abholung am Hotel ist bei unseren Touren im Preis; bezahlt wird erst am Tag der Tour."
+    ],
+    "ziele": [
+      ["Hurghada Stadt, Sakkala, El Kawther, Mamsha", "15 Minuten"],
+      ["Sahl Hasheesh", "25 Minuten"],
+      ["Makadi Bay", "30 Minuten"],
+      ["El Gouna", "35 Minuten"],
+      ["Soma Bay", "45 Minuten"],
+      ["Safaga", "60 Minuten"]
+    ],
+    "fussnote": "Fahrzeiten und Preise: <a href=\"/flughafentransfer.html\">Flughafentransfer ab Hurghada</a>."
+  },
+  "reisezeit": {
+    "titel": "Beste Reisemonate für Gäste aus Thüringen",
+    "absaetze": [
+      "Für Erfurt entscheidet nicht der Monat, sondern das Fenster: Von Dezember bis Januar ist der Flughafen direkt angebunden, dazwischen nicht. Wer über Weihnachten fliegen will, bucht früh, weil es nur drei Flugtage pro Woche gibt.",
+      "Thüringen hat im Februar eine Woche Winterferien und im Sommer vom 10. Juli bis 20. August frei. In beiden Zeiten gibt es ab Erfurt keine Direktflüge; dann führt der Weg über Leipzig/Halle, das täglich fliegt."
+    ],
+    "ferien_zeile": "Ferientermine in Thüringen:",
+    "ferien": [
+      ["Weihnachtsferien 2026/27", "23.12.2026 bis 02.01.2027"],
+      ["Winterferien 2027", "01.02. bis 06.02.2027"],
+      ["Osterferien 2027", "22.03. bis 03.04.2027"],
+      ["Himmelfahrt 2027", "07.05.2027"],
+      ["Sommerferien 2027", "10.07. bis 20.08.2027"],
+      ["Herbstferien 2027", "09.10. bis 23.10.2027"],
+      ["Weihnachtsferien 2027/28", "23.12. bis 31.12.2027"]
+    ],
+    "ferien_hinweis": "Die Termine sind die der Kultusministerkonferenz. Thüringen hat bewegliche Ferientage, die die Schule festlegt; verbindlich ist der Ferienkalender der Schule.",
+    "ferien_quelle": "Quelle: Kultusministerkonferenz, Ferien im Schuljahr 2026/2027 und 2027/2028, Stand 1. Dezember 2026 (kmk.org, Ferienregelung)."
+  },
+  "anreise": {
+    "titel": "So kommen Sie zum Flughafen Erfurt-Weimar",
+    "absaetze": [
+      "Die Stadtbahnlinie 4 fährt vom Erfurter Hauptbahnhof und aus der Innenstadt in rund 20 Minuten zum Flughafen. Die Haltestelle „Flughafen“ liegt direkt vor dem Terminal.",
+      "Damit ist der Flughafen auch ohne Auto erreichbar, was bei einem der kleinsten Verkehrsflughäfen Deutschlands nicht selbstverständlich ist."
+    ],
+    "quelle": "Quelle: erfurt.de, Anreise mit dem Flugzeug, abgerufen am 30. Dezember 2026."
+  },
+  "touren_titel": "Welche Touren ab Erfurt passen",
+  "touren_text": "In einem kurzen Fenster von vier bis fünf Nächten passen diese vier Touren:",
+  "touren": [
+    ["/orange-bay-hurghada.html", "Orange Bay", "Inseltag ab 25 € pro Person"],
+    ["/white-island-hurghada.html", "White Island", "Sandbank im flachen Wasser, ab 25 €"],
+    ["/2-stunden-quadtour.html", "Quad, zwei Stunden", "Kurz genug für den Nachmittag"],
+    ["/luxor-ausflug-tal-der-koenige-karnak.html", "Luxor", "Ein ganzer Tag, rund vier Stunden Fahrt"]
+  ],
+  "faq": [
+    ["Wann fliegt Air Cairo ab Erfurt nach Hurghada?", "Montags, mittwochs und samstags. Die Verbindung läuft bis Mitte November und dann von Dezember bis Januar."],
+    ["Gibt es ab Erfurt ganzjährig Direktflüge nach Hurghada?", "Nein. Nach dem Winterflugplan endet die Verbindung im Januar. Im Februar und im Sommer führt der Weg über einen anderen Flughafen, zum Beispiel Leipzig/Halle."],
+    ["Welche Airline fliegt ab Erfurt nach Hurghada?", "Air Cairo."],
+    ["Wie komme ich vom Erfurter Hauptbahnhof zum Flughafen?", "Mit der Stadtbahnlinie 4 in rund 20 Minuten bis zur Haltestelle Flughafen, direkt vor dem Terminal."],
+    ["Wann sind 2027 in Thüringen Sommerferien?", "Vom 10. Juli bis 20. August 2027, nach dem Ferienkalender der Kultusministerkonferenz."]
+  ],
+  "weiter": [
+    ["/hurghada-aus-deutschland.html", "Gäste aus Deutschland", "Flug, Visum, Ankunft mit Quellen"],
+    ["/hurghada-ab-flughaefen.html", "Alle Flughäfen", "Deutschland, Österreich, Schweiz"],
+    ["/fluege-aegypten.html", "Flüge suchen", "Abflughafen wählen, Preise bei Skyscanner"],
+    ["/flughafentransfer.html", "Flughafentransfer", "Elf Ziele, Festpreis pro Fahrzeug"]
+  ],
+  "quellen": [
+    "Flug: Flughafen Erfurt-Weimar, Flugplan Winter 2026/27, abgerufen 30.12.2026. Air Cairo, Mo/Mi/Sa, bis Mitte November und Dezember bis Januar.",
+    "Ferien: Kultusministerkonferenz, Ferien im Schuljahr 2026/2027 und 2027/2028, Stand 01.12.2026.",
+    "Anreise: erfurt.de, Anreise Flughafen, abgerufen 30.12.2026.",
+    "Transferzeiten: eigene Seite flughafentransfer.html."
+  ]
+}

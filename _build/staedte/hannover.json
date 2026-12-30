@@ -1,0 +1,107 @@
+{
+  "slug": "hurghada-ab-hannover",
+  "stadt": "Hannover",
+  "land": "Deutschland",
+  "region": "Niedersachsen",
+  "iata": "HAJ",
+  "title": "Hurghada ab Hannover: Flug, Transfer und Reisezeit 2027",
+  "description": "Direktflüge ab Hannover nach Hurghada: Air Cairo samstags und dienstags, 4 Std. 40 Min., gültig bis Anfang Januar 2027. Außerhalb dieses Fensters über Frankfurt oder München.",
+  "h1": "Hurghada ab Hannover: Flug, Transfer und beste Reisezeit",
+  "meta_zeile": "Stadtseite · Stand 30. Dezember 2026 · Lesezeit etwa 4 Minuten",
+  "krumen": [["Anreise aus Deutschland, Österreich und der Schweiz", "/hurghada-ab-flughaefen.html"], ["Hurghada ab Hannover", null]],
+  "kurz": "Air Cairo, samstags und dienstags, bis Anfang Januar",
+  "intro": [
+    "Hannover wird derzeit nur bis Anfang Januar direkt angeflogen: Air Cairo bedient die Strecke samstags und dienstags, der Flug ist laut Flugplandaten bis 9. Januar 2027 gültig. Wer später fliegen will, hat ab Hannover keinen Direktflug und fliegt über Frankfurt oder München, von beiden gibt es tägliche Verbindungen.",
+    "Die Seite nennt die belegten Flugdaten, den Weg vom Hauptbahnhof zum Flughafen, die Fahrzeiten in Hurghada und die niedersächsischen Ferientermine. Airlines, die nur in Buchungsportalen auftauchen, stehen hier bewusst nicht."
+  ],
+  "flug": {
+    "titel": "Der Flug ab Hannover",
+    "tabelle": [
+      ["Flughafen", "Hannover (HAJ)"],
+      ["Entfernung", "rund 3.467 km Luftlinie"],
+      ["Flugzeit", "rund 4 Std. 40 Min."],
+      ["Flugtage", "Samstag und Dienstag"],
+      ["Gültig bis", "9. Januar 2027 (samstags), 5. Januar 2027 (dienstags)"],
+      ["Airlines", "eine belegt: Air Cairo"]
+    ],
+    "airlines_zeile": "Belegt ist für Hannover eine Airline:",
+    "airlines": ["Air Cairo, Flug SM2935, samstags ab 02:10 Uhr mit Ankunft 07:50 Uhr", "Air Cairo, dienstags ab 03:30 Uhr mit Ankunft 09:10 Uhr, 29.12.2026 bis 05.01.2027"],
+    "absaetze": [
+      "Der Nachtflug um 02:10 Uhr ist für Gäste aus Niedersachsen praktisch: Sie landen am Samstagmorgen in Hurghada und haben den ganzen Ankunftstag. Der Dienstagsflug startet um 03:30 Uhr.",
+      "Was hier nicht steht, steht hier bewusst nicht: Eurowings und TUI fly werden in Portalen für Hannover genannt, ich konnte sie aber nicht belegen. Prüfen Sie vor der Buchung den Flugplan der Airline, und rechnen Sie damit, dass die Verbindung nach dem 9. Januar 2027 nicht fortgeführt wird."
+    ],
+    "monate_zeile": "",
+    "monate": [],
+    "quelle": "Quellen: Flugplandaten zu Air Cairo SM2935 Hannover–Hurghada, gültig bis 9. Januar 2027 (flight.info, abgerufen am 30. Dezember 2026); Zielliste Hurghada (Wikipedia, Fassung 21.12.2026) nennt Air Cairo für Hannover. Der Flughafen Hannover veröffentlicht seine Zielliste nur als interaktive Karte."
+  },
+  "transfer": {
+    "titel": "Vom Flughafen Hurghada zum Hotel",
+    "absaetze": [
+      "In Hurghada sind es fünfzehn Minuten in die Stadt und bis zu einer Stunde in die Resortgebiete im Süden. Die Tabelle nennt die Fahrzeiten, die auf unserer Transfer-Seite mit den Preisen stehen.",
+      "Die Abholung am Hotel ist bei unseren Touren im Preis; bezahlt wird erst am Tag der Tour."
+    ],
+    "ziele": [
+      ["Hurghada Stadt, Sakkala, El Kawther, Mamsha", "15 Minuten"],
+      ["Sahl Hasheesh", "25 Minuten"],
+      ["Makadi Bay", "30 Minuten"],
+      ["El Gouna", "35 Minuten"],
+      ["Soma Bay", "45 Minuten"],
+      ["Safaga", "60 Minuten"]
+    ],
+    "fussnote": "Fahrzeiten und Preise: <a href=\"/flughafentransfer.html\">Flughafentransfer ab Hurghada</a>."
+  },
+  "reisezeit": {
+    "titel": "Beste Reisemonate für Gäste aus Niedersachsen",
+    "absaetze": [
+      "Für Hannover zählt zuerst das Fenster: Direkt geht es bis Anfang Januar, danach über Frankfurt oder München. Wer über Weihnachten fliegen will, hat mit dem Samstagsflug den besseren Tag, weil er den Sonntag in Hurghada gewinnt.",
+      "Niedersachsen beginnt 2027 am 8. Juli in die Sommerferien, früher als Nordrhein-Westfalen und Bayern. Im Sommer ist Hannover ohnehin kein Direktziel; dann führen die Wege über die Drehkreuze."
+    ],
+    "ferien_zeile": "Ferientermine in Niedersachsen:",
+    "ferien": [
+      ["Weihnachtsferien 2026/27", "23.12.2026 bis 09.01.2027"],
+      ["Winterferien 2027", "01.02. bis 02.02.2027"],
+      ["Osterferien 2027", "22.03. bis 03.04.2027"],
+      ["Pfingstferien 2027", "07.05.2027 und 18.05.2027"],
+      ["Sommerferien 2027", "08.07. bis 18.08.2027"],
+      ["Herbstferien 2027", "16.10. bis 30.10.2027"],
+      ["Weihnachtsferien 2027/28", "23.12.2027 bis 08.01.2028"]
+    ],
+    "ferien_hinweis": "Die Termine sind die der Kultusministerkonferenz. Bewegliche Ferientage legt die Schule fest; verbindlich ist der Ferienkalender der Schule.",
+    "ferien_quelle": "Quelle: Kultusministerkonferenz, Ferien im Schuljahr 2026/2027 und 2027/2028, Stand 1. Dezember 2026 (kmk.org, Ferienregelung)."
+  },
+  "anreise": {
+    "titel": "So kommen Sie zum Flughafen Hannover",
+    "absaetze": [
+      "Die S-Bahn-Linie S5 fährt vom Hannover Hauptbahnhof zum Bahnhof Hannover Flughafen, die Fahrt dauert rund 18 Minuten. Die Station liegt direkt unter Terminal C.",
+      "Für den Nachtflug um 02:10 Uhr prüfen Sie die ersten S-Bahnen; ein Taxi in die Innenstadt dauert nach Angaben des Flughafens je nach Verkehr rund 30 Minuten."
+    ],
+    "quelle": "Quelle: hannover-airport.de, Anreise, abgerufen am 30. Dezember 2026."
+  },
+  "touren_titel": "Welche Touren ab Hannover passen",
+  "touren_text": "Beim Samstagsflug bleibt der Sonntag als erster voller Tag. Diese vier Touren passen in eine Woche:",
+  "touren": [
+    ["/orange-bay-hurghada.html", "Orange Bay", "Inseltag ab 25 € pro Person"],
+    ["/white-island-hurghada.html", "White Island", "Sandbank im flachen Wasser, ab 25 €"],
+    ["/2-stunden-quadtour.html", "Quad, zwei Stunden", "Kurz genug für den Nachmittag"],
+    ["/luxor-ausflug-tal-der-koenige-karnak.html", "Luxor", "Ein ganzer Tag, rund vier Stunden Fahrt"]
+  ],
+  "faq": [
+    ["Fliegt man ab Hannover ganzjährig direkt nach Hurghada?", "Nein. Air Cairo fliegt samstags und dienstags, die Verbindung ist laut Flugplandaten bis 9. Januar 2027 gültig. Danach führt der Weg über Frankfurt oder München."],
+    ["Welche Airline fliegt ab Hannover nach Hurghada?", "Belegt ist Air Cairo mit dem Flug SM2935. Eurowings und TUI fly werden in Portalen genannt, sind für Hannover aber nicht belegt."],
+    ["Wie lange dauert der Flug von Hannover nach Hurghada?", "Rund vier Stunden vierzig. Die Luftlinie beträgt etwa 3.467 Kilometer."],
+    ["Wann fliegt Air Cairo ab Hannover?", "Samstags ab 02:10 Uhr mit Ankunft um 07:50 Uhr, dienstags ab 03:30 Uhr mit Ankunft um 09:10 Uhr."],
+    ["Wie komme ich vom Hauptbahnhof Hannover zum Flughafen?", "Mit der S5 in rund 18 Minuten bis zum Bahnhof Hannover Flughafen, direkt unter Terminal C."]
+  ],
+  "weiter": [
+    ["/hurghada-aus-deutschland.html", "Gäste aus Deutschland", "Flug, Visum, Ankunft mit Quellen"],
+    ["/hurghada-ab-flughaefen.html", "Alle Flughäfen", "Deutschland, Österreich, Schweiz"],
+    ["/fluege-aegypten.html", "Flüge suchen", "Abflughafen wählen, Preise bei Skyscanner"],
+    ["/flughafentransfer.html", "Flughafentransfer", "Elf Ziele, Festpreis pro Fahrzeug"]
+  ],
+  "quellen": [
+    "Flug: Flugplandaten Air Cairo SM2935 Hannover–Hurghada, gültig bis 09.01.2027 (flight.info, 30.12.2026); Zielliste Hurghada (Wikipedia, 21.12.2026) für Air Cairo. Eurowings und TUI fly nicht belegt.",
+    "Ferien: Kultusministerkonferenz, Ferien im Schuljahr 2026/2027 und 2027/2028, Stand 01.12.2026.",
+    "Anreise: hannover-airport.de, Anreise, abgerufen 30.12.2026.",
+    "Transferzeiten: eigene Seite flughafentransfer.html."
+  ]
+}
