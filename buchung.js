@@ -400,13 +400,15 @@ kid: function (p) { return ', dzieci ' + p + ' za dziecko'; }, kidAsk: ', dzieci
       telLab.appendChild(h);
     }
   }
-  // Einziges Pflichtfeld ist die Telefonnummer.
+  // Pflichtfelder: Telefon und Name.
   function trPflichtNurTelefon(form) {
     var felder = form.querySelectorAll('[required]');
     for (var i = 0; i < felder.length; i++) {
       var n = felder[i].name;
-      if (n !== 'telefon') { felder[i].removeAttribute('required'); }
+      if (n !== 'telefon' && n !== 'name') { felder[i].removeAttribute('required'); }
     }
+    var nameFeld = form.querySelector('[name="name"]');
+    if (nameFeld) { nameFeld.setAttribute('required', ''); }
   }
 
   function init(form) {
@@ -557,7 +559,7 @@ kid: function (p) { return ', dzieci ' + p + ' za dziecko'; }, kidAsk: ', dzieci
       if (form[name]) return;
       var lab = el('label', null, label);
       var inp = document.createElement('input');
-      inp.type = type; inp.name = name; inp.required = (name === 'telefon'); inp.autocomplete = ac;
+      inp.type = type; inp.name = name; inp.required = (name === 'telefon' || name === 'name'); inp.autocomplete = ac;
       lab.appendChild(inp);
       form.insertBefore(lab, btn);
     }
