@@ -35,6 +35,23 @@ def lang_von(s):
     return m.group(1).lower()[:2] if m else 'de'
 
 
+def hero_ordner(s):
+    """Bildordner der Tour: Hero-Bild, sonst og:image, sonst erstes Bild der Seite."""
+    m = re.search(r'<div class="card hero.*?</div>', s, re.S)
+    if m:
+        q = re.search(r'src="(/images/([^/"]+)/)', m.group(0))
+        if q:
+            return q.group(1)
+    m = re.search(r'property="og:image"[^>]*content="([^"]+)"|content="([^"]+)"[^>]*property="og:image"', s)
+    if m:
+        u = m.group(1) or m.group(2)
+        q = re.search(r'/images/([^/"]+)/', u)
+        if q:
+            return '/images/%s/' % q.group(1)
+    q = re.search(r'src="(/images/([^/"]+)/)', s)
+    return q.group(1) if q else None
+
+
 def bilder(s):
     """Bildquellen und Alt-Texte, ohne Kopf, Fuss, xsell und Symbole."""
     t = re.sub(r'<!-- xsell:start -->.*?<!-- xsell:end -->', ' ', s, flags=re.S)
@@ -75,15 +92,28 @@ def main():
         if f.startswith('hotels/') or f.startswith('en/hotels/'):
             continue
         s = open(f, encoding='utf-8', errors='replace').read()
-        if 'buchung.js' not in s or MARK_AN in s:
+        orig = s
+        if 'buchung.js' not in s:
             continue
+        # eigener Block aus einem frueheren Lauf raus, dann neu entscheiden
+        hatte_block = MARK_AN in s
+        if MARK_AN in s:
+            s = re.sub(r'\s*' + re.escape(MARK_AN) + r'.*?' + re.escape(MARK_AUS) + r'\s*', '', s, flags=re.S)
         if re.search(r'<div class="gallery">', s) or 'class="gallery"' in s:
             continue
+        ordner = hero_ordner(s)
         bau = [b for b in bilder(s) if b[0]]
-        # nur Bilder mit brauchbarem Alt-Text, mindestens drei Stueck
+        # nur Bilder der eigenen Tour, nur mit brauchbarem Alt-Text
+        if ordner:
+            bau = [b for b in bau if b[0].startswith(ordner)]
         bau = [b for b in bau if len(b[1]) >= 12][:6]
         if len(bau) < 3:
             wenig += 1
+            # frueherer Block, der die Pruefung nicht mehr besteht, wird entfernt
+            if hatte_block:
+                gesetzt += 1
+                if APPLY:
+                    open(f, 'w', encoding='utf-8').write(s)
             continue
         neu = s
         # Galerie vor die FAQ-Karte, sonst vor die letzte Karte
@@ -99,7 +129,7 @@ def main():
         if ziel is None:
             continue
         neu = neu[:ziel] + block(bau, lang_von(neu)) + '\n' + neu[ziel:]
-        if neu != s:
+        if neu != orig:
             gesetzt += 1
             if APPLY:
                 open(f, 'w', encoding='utf-8').write(neu)
