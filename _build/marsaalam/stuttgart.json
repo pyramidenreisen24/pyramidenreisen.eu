@@ -1,0 +1,189 @@
+{
+  "slug": "marsa-alam-ab-stuttgart",
+  "stadt": "Stuttgart",
+  "land": "Deutschland",
+  "iata": "STR",
+  "title": "Marsa Alam ab Stuttgart: Flug, Transfer und Reisezeit 2027",
+  "description": "Direktflug ab Stuttgart nach Marsa Alam mit Air Cairo: Flugtag, Flugzeit, Fahrzeiten ab RMF und die Schulferien in Baden-Württemberg.",
+  "h1": "Marsa Alam ab Stuttgart: Flug, Transfer und beste Reisezeit",
+  "meta_zeile": "Stadtseite · Stand 30. Dezember 2026 · Lesezeit etwa 4 Minuten",
+  "krumen": [
+    [
+      "Anreise nach Marsa Alam",
+      "/marsa-alam-ab-flughaefen.html"
+    ],
+    [
+      "Marsa Alam ab Stuttgart",
+      null
+    ]
+  ],
+  "kurz": "freitags, einmal pro Woche",
+  "intro": [
+    "Stuttgart hat einen Abflug pro Woche nach Marsa Alam, freitags mit Air Cairo. Wer an einem anderen Tag fliegen will, braucht einen Umstieg.",
+    "Die Seite nennt den Flugtag, die Flugzeit, den Weg zum Flughafen, die Ferien in Baden-Württemberg und die Touren ab Marsa Alam."
+  ],
+  "flug": {
+    "titel": "Der Flug ab Stuttgart",
+    "tabelle": [
+      [
+        "Flughafen",
+        "Stuttgart (STR)"
+      ],
+      [
+        "Flugzeit",
+        "rund 4 Std. 35 Min."
+      ],
+      [
+        "Flugtage im Winter",
+        "einmal pro Woche: freitags"
+      ],
+      [
+        "Entfernung",
+        "rund 3.380 km"
+      ],
+      [
+        "Airlines",
+        "eine: Air Cairo"
+      ]
+    ],
+    "airlines_zeile": "Nach der Zielliste des Flughafens Marsa Alam fliegt ab Stuttgart:",
+    "airlines": [
+      "Air Cairo"
+    ],
+    "absaetze": [
+      "Ein Abflug pro Woche heißt: Wer freitags nicht fliegen kann, hat ab Stuttgart keine direkte Verbindung. Die Angaben stammen aus dem Flugplan des Flughafens Stuttgart.",
+      "Air Cairo steht ohne Saisonhinweis in der Zielliste; prüfen Sie den Termin trotzdem bei der Airline, weil Flugtage zwischen Winter- und Sommerplan wechseln."
+    ],
+    "quelle": "Quellen: direktab.de nach dem Flugplan des Flughafens Stuttgart (Flugtag, Flugzeit, Entfernung); Zielliste des Flughafens Marsa Alam (Wikipedia, 30.12.2026).",
+    "faq_direkt": "Ja, einmal pro Woche, freitags mit Air Cairo.",
+    "faq_zeit": "Rund vier Stunden fünfunddreißig. Die Entfernung beträgt etwa 3.380 Kilometer."
+  },
+  "ankunft": {
+    "titel": "Ankunft in Marsa Alam",
+    "absaetze": [
+      "Der Flughafen Marsa Alam liegt bei Port Ghalib, rund 68 Kilometer nördlich des Ortes Marsa Alam. Den Transfer zum Hotel organisiert in der Regel das Hotel oder der Reiseveranstalter; die Fahrzeiten in die Hotelgebiete stehen auf der Übersichtsseite.",
+      "Unsere Touren starten am Hotel: Wir holen Sie dort ab, die Abholzeit bekommen Sie bei der Buchung."
+    ]
+  },
+  "reisezeit": {
+    "titel": "Beste Reisemonate und Schulferien in Baden-Württemberg",
+    "absaetze": [
+      "Marsa Alam liegt rund 270 Kilometer südlich von Hurghada, am südlichen Abschnitt des Roten Meeres. Die beste Reisezeit sind das Frühjahr und der Herbst; der Hochsommer ist die heißeste Zeit des Jahres."
+    ],
+    "ferien_zeile": "Ferientermine in Baden-Württemberg:",
+    "ferien": [
+      [
+        "Weihnachtsferien 2026/27",
+        "23.12.2026 bis 09.01.2027"
+      ],
+      [
+        "Osterferien 2027",
+        "30.03. bis 03.04.2027, dazu der 25.03.2027"
+      ],
+      [
+        "Pfingstferien 2027",
+        "18.05. bis 29.05.2027"
+      ],
+      [
+        "Sommerferien 2027",
+        "29.07. bis 11.09.2027"
+      ],
+      [
+        "Herbstferien 2027",
+        "02.11. bis 06.11.2027"
+      ],
+      [
+        "Weihnachtsferien 2027/28",
+        "23.12.2027 bis 08.01.2028"
+      ]
+    ],
+    "ferien_hinweis": "Die Termine sind die der Kultusministerkonferenz. Baden-Württemberg hat bewegliche Ferientage, die die Schule festlegt; verbindlich ist der Ferienkalender der Schule.",
+    "ferien_quelle": "Quelle: Kultusministerkonferenz, Ferien im Schuljahr 2026/2027 und 2027/2028, Stand 1. Dezember 2026 (kmk.org, Ferienregelung)."
+  },
+  "anreise": {
+    "titel": "So kommen Sie zum Flughafen Stuttgart",
+    "absaetze": [
+      "Vom Stuttgarter Hauptbahnhof fahren die S-Bahn-Linien S2 und S3 im 15-Minuten-Takt direkt zum Flughafen, die Fahrt dauert rund 25 bis 30 Minuten. Die S-Bahn-Station liegt im Terminal und ist barrierefrei.",
+      "Die Stadtbahn U6 fährt in den Kernzeiten alle zehn Minuten bis zur Haltestelle Flughafen/Messe, von dort sind es etwa fünf Minuten zu Fuß. Für sehr frühe Abflüge fährt der Nachtbus N8 ab Schlossplatz ab 3:40 Uhr und braucht rund 40 Minuten."
+    ],
+    "quelle": "Quelle: Flughafen Stuttgart, Bus und Bahn, abgerufen am 30. Dezember 2026 (stuttgart-airport.com)."
+  },
+  "touren_titel": "Welche Touren ab Marsa Alam passen",
+  "touren_text": "Ein Flug pro Woche heißt: eine Woche Aufenthalt. Diese vier Touren passen hinein:",
+  "touren": [
+    [
+      "/abu-dabbab-ab-marsa-alam.html",
+      "Abu Dabbab",
+      "Schildkrötenbucht mit Strandtag"
+    ],
+    [
+      "/dolphin-house-marsa-alam.html",
+      "Dolphin House",
+      "Schnorcheln an der Riffkante"
+    ],
+    [
+      "/hamata-inseln-marsa-alam.html",
+      "Hamata-Inseln",
+      "Drei Inseln im Süden, ganzer Tag"
+    ],
+    [
+      "/el-quseir-stadtrundfahrt-marsa-alam.html",
+      "El Quseir",
+      "Altstadt und Hafen, halber Tag"
+    ]
+  ],
+  "faq": [
+    [
+      "Gibt es ab Stuttgart einen Direktflug nach Marsa Alam?",
+      "Ja, einmal pro Woche, freitags mit Air Cairo."
+    ],
+    [
+      "Wie lange dauert der Flug von Stuttgart nach Marsa Alam?",
+      "Rund vier Stunden fünfunddreißig. Die Entfernung beträgt etwa 3.380 Kilometer."
+    ],
+    [
+      "Wer bringt mich vom Flughafen Marsa Alam zum Hotel?",
+      "In der Regel das Hotel oder der Reiseveranstalter. Auf der Übersichtsseite stehen die Fahrzeiten ab dem Flughafen in die Hotelgebiete, damit Sie einschätzen können, wie weit Ihr Hotel liegt."
+    ],
+    [
+      "Wann sind die Schulferien in Baden-Württemberg?",
+      "Weihnachtsferien 2026/27 23.12.2026 bis 09.01.2027; Osterferien 2027 30.03. bis 03.04.2027, dazu der 25.03.2027; Pfingstferien 2027 18.05. bis 29.05.2027. Die übrigen Termine stehen in der Tabelle auf der Seite."
+    ],
+    [
+      "Kann ich die Tour vor Ort bezahlen?",
+      "Ja. Die Abholung am Hotel ist im Preis, bezahlt wird am Tag der Tour, in Euro oder ägyptischen Pfund."
+    ],
+    [
+      "Fliegt Air Cairo ab Stuttgart ganzjährig?",
+      "In der Zielliste steht Air Cairo ohne Saisonhinweis. Die Flugtage wechseln zwischen Winter- und Sommerplan; prüfen Sie Ihren Termin bei der Airline."
+    ]
+  ],
+  "weiter": [
+    [
+      "/marsa-alam-ab-flughaefen.html",
+      "Marsa Alam ab Flughäfen",
+      "Alle Flughäfen und die Fahrzeiten ab RMF"
+    ],
+    [
+      "/marsa-alam-ausfluege.html",
+      "Ausflüge ab Marsa Alam",
+      "Die Touren mit Preisen"
+    ],
+    [
+      "/marsa-alam.html",
+      "Marsa Alam",
+      "Der Ort, die Riffe und die Hotelgebiete"
+    ],
+    [
+      "/fluege-aegypten.html",
+      "Flüge suchen",
+      "Abflughafen wählen, Preise bei Skyscanner"
+    ]
+  ],
+  "quellen": [
+    "Flug: direktab.de nach dem Flugplan des Flughafens Stuttgart.",
+    "Schulferien: Kultusministerkonferenz, Ferien im Schuljahr 2026/2027 und 2027/2028, Stand 1. Dezember 2026 (kmk.org, Ferienregelung).",
+    "Anreise: Flughafen Stuttgart, Bus und Bahn, abgerufen am 30. Dezember 2026 (stuttgart-airport.com).",
+    "Fahrzeiten ab RMF: egyptairports.net, berechnet auf OpenStreetMap-Straßendaten (freier Verkehr), abgerufen 30.12.2026."
+  ]
+}
