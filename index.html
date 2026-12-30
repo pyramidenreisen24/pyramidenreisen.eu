@@ -483,6 +483,13 @@ input[type=date],input[type=text],input[type=email],input[type=tel],select,texta
   body .whatsapp-button svg{width:28px;height:28px}
 }
 </style>
+<style>
+/* startseite-hero-verlauf:v1 - Abdunklung auf schmalen Fenstern als senkrechter Verlauf, keine Kante */
+@media(max-width:640px){
+  .home-hero .home-hero-in{background:linear-gradient(180deg,rgba(2,16,34,.16) 0%,rgba(2,16,34,.32) 24%,rgba(2,16,34,.58) 46%,rgba(2,16,34,.80) 68%,rgba(2,16,34,.90) 86%,rgba(2,16,34,.94) 100%)}
+  .home-hero .home-hero-text::before{content:none}
+}
+</style>
 </head>
 <body><a class="skip-link" href="#main">Zum Inhalt springen</a>
 
