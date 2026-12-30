@@ -24,8 +24,30 @@ DIRS = {
 }
 
 
+ARTIKEL_MARKER = ('"@type": "Article"', '"@type":"Article"',
+                  '"@type": "BlogPosting"', '"@type":"BlogPosting"')
+
+
+def ist_artikel(pfad, url):
+    """Erkennt Artikel an ihrem Article-Markup; Tourseiten tragen TouristTrip.
+    Nicht gezaehlt werden Seiten mit noindex oder mit canonical auf eine andere Seite:
+    die sollen bewusst nicht in die Sitemap."""
+    try:
+        with open(pfad, encoding='utf-8') as fh:
+            kopf = fh.read(200000)
+    except Exception:
+        return False
+    if 'noindex' in kopf:
+        return False
+    m = re.search(r'<link[^>]+rel="canonical"[^>]+href="([^"]+)"', kopf)
+    if m and m.group(1).rstrip('/') != url.rstrip('/'):
+        return False
+    return any(x in kopf for x in ARTIKEL_MARKER)
+
+
 def artikel_urls(d):
-    """Alle Artikel-URLs eines Sprachordners: Index mit Schraegstrich, Artikel als .html."""
+    """Artikel-URLs einer Sprache: Index mit Schraegstrich, Artikel im Guide-Ordner,
+    dazu lose Artikeldateien direkt in der Sprachwurzel (z.B. nl/ramadan-in-egypte-2027.html)."""
     if not os.path.isdir(d):
         return []
     out = []
@@ -34,6 +56,16 @@ def artikel_urls(d):
     for f in sorted(os.listdir(d)):
         if f.endswith('.html') and f != 'index.html':
             out.append(BASE + d + '/' + f)
+    # lose Artikel in der Sprachwurzel
+    wurzel = '' if d == 'ratgeber' else d.split('/')[0]
+    if os.path.isdir(wurzel or '.'):
+        for f in sorted(os.listdir(wurzel or '.')):
+            if not f.endswith('.html') or f == 'index.html':
+                continue
+            pfad = os.path.join(wurzel, f) if wurzel else f
+            url = BASE + (f if not wurzel else wurzel + '/' + f)
+            if url not in out and ist_artikel(pfad, url):
+                out.append(url)
     return out
 
 
