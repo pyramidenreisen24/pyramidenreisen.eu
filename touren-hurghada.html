@@ -258,13 +258,14 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <style>
 .trfilter{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;align-items:end;margin:16px 0 6px;padding:14px;border:1px solid #e3ecf5;border-radius:12px;background:#f7fbff}
 .trfilter label{display:block;font-size:.82rem;font-weight:700;color:#0b3c5d;margin-bottom:4px}
-.trfilter select{width:100%;padding:10px 12px;border:1px solid #cfe0ef;border-radius:10px;background:#fff;font-size:1rem;color:#0b3c5d}
+.trfilter input{width:100%;padding:10px 12px;border:1px solid #cfe0ef;border-radius:10px;background:#fff;font-size:1rem;color:#0b3c5d;box-sizing:border-box}
+ .trfilter select{width:100%;padding:10px 12px;border:1px solid #cfe0ef;border-radius:10px;background:#fff;font-size:1rem;color:#0b3c5d}
 .trfilter-foot{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:2px 0 14px;font-size:.95rem;color:#33556f}
 .trfilter-foot button{background:none;border:1px solid #cfe0ef;border-radius:10px;padding:8px 14px;font-size:.95rem;color:#0b3c5d;cursor:pointer}
 .trfilter-empty{display:none;margin:0 0 14px;font-weight:600;color:#0b3c5d}
 .tcard[hidden]{display:none}
 </style><div id="trfilter-wrap" hidden>
-<div class="trfilter" id="trfilter">
+<div class="trfilter" id="trfilter" data-trfilter-q="1"><div><label for="f-q">Tour suchen</label><input id="f-q" type="search" placeholder="Tour suchen"></div><div><label for="f-art">Art</label><select id="f-art"><option value="">Alle Arten</option></select></div>
 <div><label for="f-preis">Preis</label><select id="f-preis"><option value="">Alle Preise</option><option value="0-50">bis 50 €</option><option value="50-100">50–100 €</option><option value="100-200">100–200 €</option><option value="200-">über 200 €</option><option value="none">ohne Preisangabe</option></select></div>
 <div><label for="f-dauer">Dauer</label><select id="f-dauer"><option value="">Alle Dauern</option><option value="0-4">bis 4 Std</option><option value="4-8">4–8 Std</option><option value="8-24">8–24 Std</option><option value="24-">mehrtägig</option><option value="none">ohne Angabe</option></select></div>
 <div><label for="f-gebiet">Gebiet</label><select id="f-gebiet"><option value="">Alle Gebiete</option><option value="hurghada">Hurghada &amp; Inseln</option><option value="luxor">Luxor</option><option value="kairo">Kairo</option><option value="assuan">Assuan</option><option value="marsa-alam">Marsa Alam</option><option value="wueste">Wüste</option></select></div><div><label for="f-abhol">Abholung</label><select id="f-abhol"><option value="">Alle Abholorte</option><option value="hurghada">Hurghada</option><option value="makadi-bay">Makadi Bay</option><option value="sahl-hasheesh">Sahl Hasheesh</option><option value="soma-bay">Soma Bay</option><option value="el-gouna">El Gouna</option><option value="safaga">Safaga</option><option value="marsa-alam">Marsa Alam</option></select></div>
@@ -548,6 +549,19 @@ document.addEventListener('click',function(e){
   var cards=[].slice.call(document.querySelectorAll('.tcard'));
   var sel={preis:document.getElementById('f-preis'),dauer:document.getElementById('f-dauer'),gebiet:document.getElementById('f-gebiet'),abhol:document.getElementById('f-abhol')};
   var count=document.getElementById('f-count'), empty=document.getElementById('f-empty');
+  var fq=document.getElementById('f-q'), fart=document.getElementById('f-art');
+  var gruppe={}, gesehen=[];
+  (function(){
+    var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_ELEMENT,null), n, letzte='';
+    while((n=walker.nextNode())){
+      if(/^H2$/i.test(n.tagName)){ letzte=(n.textContent||'').replace(/\s+/g,' ').trim(); }
+      else if(n.classList&&n.classList.contains('tcard')){
+        gruppe[n.getAttribute('href')]=letzte;
+        if(letzte&&gesehen.indexOf(letzte)<0){ gesehen.push(letzte);
+          var o=document.createElement('option'); o.value=letzte; o.textContent=letzte; fart.appendChild(o); }
+      }
+    }
+  })();
   function inRange(v,r){
     if(!r) return true;
     if(r==='none') return v==='';
@@ -564,7 +578,10 @@ document.addEventListener('click',function(e){
       var okG=!sel.gebiet.value||c.getAttribute('data-gebiet')===sel.gebiet.value;
       var a=c.getAttribute('data-abhol');
       var okA=!sel.abhol.value||!a||a.split(' ').indexOf(sel.abhol.value)>-1;
-      var ok=okP&&okD&&okG&&okA;
+      var q=(fq&&fq.value||'').toLowerCase().trim();
+      var okQ=!q||((c.textContent||'').toLowerCase().indexOf(q)>=0);
+      var okK=!fart.value||gruppe[c.getAttribute('href')]===fart.value;
+      var ok=okP&&okD&&okG&&okA&&okQ&&okK;
       c.hidden=!ok;
       if(ok) shown++;
     });
@@ -572,17 +589,23 @@ document.addEventListener('click',function(e){
       var vis=[].slice.call(g.querySelectorAll('.tcard')).some(function(c){return !c.hidden;});
       g.hidden=!vis;
       var pv=g.previousElementSibling;
-      while(pv && (pv.tagName==='P' || pv.tagName==='H2')){
-        pv.hidden=!vis; pv=pv.previousElementSibling;
-      }
+      if(pv && pv.tagName==='P'){ pv.hidden=!vis; pv=pv.previousElementSibling; }
+      if(pv && pv.tagName==='H2'){ pv.hidden=!vis; }
     });
     count.textContent=shown+' Touren';
     empty.style.display=shown?'none':'block';
   }
   Object.keys(sel).forEach(function(k){ sel[k].addEventListener('change',apply); });
+  if(fq){ fq.addEventListener('input',apply); }
+  if(fart){ fart.addEventListener('change',apply); }
   document.getElementById('f-reset').addEventListener('click',function(){
-    Object.keys(sel).forEach(function(k){ sel[k].value=''; }); apply();
+    Object.keys(sel).forEach(function(k){ sel[k].value=''; }); if(fq){fq.value='';} if(fart){fart.value='';} apply();
   });
+  try{
+    var ps=new URLSearchParams(location.search);
+    if(ps.get('q')&&fq){ fq.value=ps.get('q'); }
+    if(ps.get('art')&&fart){ fart.value=ps.get('art'); }
+  }catch(e){}
   var h=location.hash.replace('#','');
   if(h){ h.split('&').forEach(function(kv){ var p=kv.split('='); if(sel[p[0]]) sel[p[0]].value=p[1]||''; }); }
   apply();
