@@ -262,8 +262,8 @@ def hub_bauen(seiten):
              '<h1>%s</h1>\n' % seite['h1'],
              '<p class="article-meta">%s</p>\n' % seite['meta_zeile'],
              '<div class="card">\n<p>Hurghada ist von Deutschland aus der am besten angebundene Flughafen Ägyptens. '
-             'Diese Seite sammelt die Flughäfen im deutschsprachigen Raum, ab denen es Direktflüge gibt, und führt zu '
-             'je einer Seite pro Flughafen: was dort fliegt, wie lange der Flug dauert, wie weit es vom Flughafen '
+             'Diese Seite sammelt die 21 Flughäfen im deutschsprachigen Raum, ab denen es Direktflüge gibt; '
+             'jeder hat eine eigene Seite: was dort fliegt, wie lange der Flug dauert, wie weit es vom Flughafen '
              'Hurghada zum Hotel ist und wann in der Region Ferien sind.</p>\n'
              '<p>Je Flughafen eine Seite, nicht je Stadt: Leipzig/Halle und Münster/Osnabrück bedienen je zwei Städte '
              'mit einem Flughafen, Basel/Mulhouse liegt in drei Ländern. Wo keine Airline belegbar ist, steht das da.</p>\n'
