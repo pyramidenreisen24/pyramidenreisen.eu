@@ -1,0 +1,104 @@
+{
+  "slug": "hurghada-ab-basel",
+  "stadt": "Basel/Mulhouse",
+  "land": "Schweiz",
+  "region": "Basel-Stadt, Elsass und Südbaden",
+  "iata": "BSL",
+  "title": "Hurghada ab Basel/Mulhouse: Flug, Transfer und Reisezeit 2027",
+  "description": "Direktflüge ab Basel/Mulhouse nach Hurghada: Air Cairo, easyJet saisonal und Nesma, Flugzeit, Transfer vom Flughafen Hurghada und die Schulferien in Basel-Stadt.",
+  "h1": "Hurghada ab Basel/Mulhouse: Flug, Transfer und beste Reisezeit",
+  "meta_zeile": "Stadtseite · Stand 30. Dezember 2026 · Lesezeit etwa 4 Minuten",
+  "krumen": [["Anreise aus Deutschland, Österreich und der Schweiz", "/hurghada-ab-flughaefen.html"], ["Hurghada ab Basel/Mulhouse", null]],
+  "kurz": "drei Airlines, Dreiländer-Flughafen",
+  "intro": [
+    "Der EuroAirport liegt auf französischem Boden und gehört drei Ländern: Basel in der Schweiz, Mulhouse im Elsass, Freiburg in Südbaden. Nach Hurghada fliegen Air Cairo und Nesma Airlines, dazu easyJet in der Saison.",
+    "Für Gäste aus Südbaden ist das der nächste Abflughafen am Oberrhein. Die Seite nennt die Airlines, den Weg vom Bahnhof Basel SBB zum Flughafen, die Fahrzeiten in Hurghada und die Basler Schulferien."
+  ],
+  "flug": {
+    "titel": "Der Flug ab Basel/Mulhouse",
+    "tabelle": [
+      ["Flughafen", "Basel/Mulhouse (BSL)"],
+      ["Flugzeit", "rund 4 Std. 30 Min."],
+      ["Flugtage", "veröffentlicht der Flughafen nicht als Liste"],
+      ["Airlines", "drei: Air Cairo, easyJet (saisonal), Nesma Airlines"],
+      ["Einzugsgebiet", "Basel, Mulhouse, Freiburg im Breisgau"]
+    ],
+    "airlines_zeile": "Nach der Zielliste des Flughafens Hurghada fliegen diese Airlines ab Basel/Mulhouse:",
+    "airlines": ["Air Cairo", "easyJet, saisonal", "Nesma Airlines"],
+    "absaetze": [
+      "Der EuroAirport hat einen Schweizer und einen französischen Ausgang; wer mit dem Auto aus Freiburg kommt, fährt über die deutsche Seite, wer mit dem Zug aus Basel kommt, über den Schweizer Teil.",
+      "Die Airlines stammen aus der Zielliste des Flughafens Hurghada (Fassung vom 21. Dezember 2026). Eine Liste mit Flugtagen veröffentlicht der EuroAirport für die Strecke nicht; prüfen Sie Ihren Termin bei der Airline."
+    ],
+    "monate_zeile": "",
+    "monate": [],
+    "quelle": "Quellen: Zielliste des Flughafens Hurghada (Wikipedia, Fassung 21.12.2026) für Airlines; Flugzeit rund 4 Std. 30 Min. nach den Angaben auf der Seite für Gäste aus der Schweiz. Keine Flugtagliste beim EuroAirport abrufbar."
+  },
+  "transfer": {
+    "titel": "Vom Flughafen Hurghada zum Hotel",
+    "absaetze": [
+      "In Hurghada sind es fünfzehn Minuten in die Stadt und bis zu einer Stunde in die Resortgebiete im Süden. Die Tabelle nennt die Fahrzeiten, die auf unserer Transfer-Seite mit den Preisen stehen.",
+      "Die Abholung am Hotel ist bei unseren Touren im Preis; bezahlt wird erst am Tag der Tour, in Euro oder ägyptischen Pfund."
+    ],
+    "ziele": [
+      ["Hurghada Stadt, Sakkala, El Kawther, Mamsha", "15 Minuten"],
+      ["Sahl Hasheesh", "25 Minuten"],
+      ["Makadi Bay", "30 Minuten"],
+      ["El Gouna", "35 Minuten"],
+      ["Soma Bay", "45 Minuten"],
+      ["Safaga", "60 Minuten"]
+    ],
+    "fussnote": "Fahrzeiten und Preise: <a href=\"/flughafentransfer.html\">Flughafentransfer ab Hurghada</a>."
+  },
+  "reisezeit": {
+    "titel": "Beste Reisemonate für Gäste aus Basel, dem Elsass und Südbaden",
+    "absaetze": [
+      "Der EuroAirport bedient drei Schulsysteme, und die Ferien laufen auseinander: Basel-Stadt beginnt 2027 am 3. Juli in die Sommerferien, Baden-Württemberg erst am 29. Juli, das Elsass richtet sich nach dem französischen Kalender.",
+      "Wer aus Südbaden kommt, hat in den ersten drei Juliwochen den ruhigeren Flughafen und den kürzeren Weg. Basel-Stadt hat im Februar zwei Wochen Fasnachtsferien, die für eine Woche Hurghada reichen."
+    ],
+    "ferien_zeile": "Schulferien im Kanton Basel-Stadt:",
+    "ferien": [
+      ["Fasnachtsferien 2027", "06.02. bis 21.02.2027"],
+      ["Frühlingsferien 2027", "20.03. bis 04.04.2027"],
+      ["Sommerferien 2027", "03.07. bis 15.08.2027"],
+      ["Herbstferien 2027", "02.10. bis 17.10.2027"],
+      ["Weihnachtsferien 2027/28", "18.12.2027 bis 02.01.2028"]
+    ],
+    "ferien_hinweis": "Die Termine gelten für die Volksschulen des Kantons Basel-Stadt nach der offiziellen Tabelle. Baden-Württemberg und das Elsass haben eigene Termine; verbindlich ist der Ferienkalender der Schule.",
+    "ferien_quelle": "Quelle: Kanton Basel-Stadt, Schulferien-Tabelle (data.bs.ch), abgerufen am 30. Dezember 2026."
+  },
+  "anreise": {
+    "titel": "So kommen Sie zum EuroAirport",
+    "absaetze": [
+      "Vom Bahnhof Basel SBB fährt die Buslinie 50 auf der Schweizer Seite des Terminals ab. Sie fährt alle 7 bis 10 Minuten von 4:30 Uhr bis Mitternacht, die Fahrt dauert rund 20 Minuten.",
+      "Auf der französischen Seite verbindet die Buslinie 11 den Flughafen mit dem Bahnhof Saint-Louis, von dort fahren Züge nach Mulhouse, Colmar und Straßburg."
+    ],
+    "quelle": "Quelle: euroairport.com, Anreise mit dem öffentlichen Verkehr, abgerufen am 30. Dezember 2026."
+  },
+  "touren_titel": "Welche Touren ab Basel passen",
+  "touren_text": "Mit dem Abflug am Oberrhein bleibt die Wahl zwischen kurzem und langem Aufenthalt. Diese vier Touren passen in eine Woche:",
+  "touren": [
+    ["/orange-bay-hurghada.html", "Orange Bay", "Inseltag ab 25 € pro Person"],
+    ["/white-island-hurghada.html", "White Island", "Sandbank im flachen Wasser, ab 25 €"],
+    ["/2-stunden-quadtour.html", "Quad, zwei Stunden", "Kurz genug für den Nachmittag"],
+    ["/luxor-ausflug-tal-der-koenige-karnak.html", "Luxor", "Ein ganzer Tag, rund vier Stunden Fahrt"]
+  ],
+  "faq": [
+    ["Welche Airlines fliegen ab Basel/Mulhouse nach Hurghada?", "Air Cairo und Nesma Airlines, dazu easyJet in der Saison."],
+    ["Wie lange dauert der Flug von Basel nach Hurghada?", "Rund vier Stunden dreißig."],
+    ["Ist Basel ein Schweizer Flughafen?", "Der EuroAirport liegt auf französischem Boden und hat einen Schweizer und einen französischen Ausgang. Er bedient Basel, Mulhouse und Südbaden."],
+    ["Wie komme ich vom Bahnhof Basel SBB zum Flughafen?", "Mit der Buslinie 50 in rund 20 Minuten, alle 7 bis 10 Minuten von 4:30 Uhr bis Mitternacht."],
+    ["Wann sind 2027 im Kanton Basel-Stadt Sommerferien?", "Vom 3. Juli bis 15. August 2027, nach der offiziellen Schulferien-Tabelle des Kantons."]
+  ],
+  "weiter": [
+    ["/hurghada-aus-der-schweiz.html", "Gäste aus der Schweiz", "Flüge ab Zürich, Basel und Genf"],
+    ["/hurghada-ab-flughaefen.html", "Alle Flughäfen", "Deutschland, Österreich, Schweiz"],
+    ["/fluege-aegypten.html", "Flüge suchen", "Abflughafen wählen, Preise bei Skyscanner"],
+    ["/flughafentransfer.html", "Flughafentransfer", "Elf Ziele, Festpreis pro Fahrzeug"]
+  ],
+  "quellen": [
+    "Flug: Zielliste Hurghada (Wikipedia, 21.12.2026): Air Cairo, easyJet saisonal, Nesma Airlines. Flugzeit rund 4:30 nach der Seite für Gäste aus der Schweiz.",
+    "Schulferien: data.bs.ch, Schulferien Basel-Stadt, abgerufen 30.12.2026.",
+    "Anreise: euroairport.com, öffentlicher Verkehr, abgerufen 30.12.2026.",
+    "Transferzeiten: eigene Seite flughafentransfer.html."
+  ]
+}

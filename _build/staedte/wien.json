@@ -1,0 +1,104 @@
+{
+  "slug": "hurghada-ab-wien",
+  "stadt": "Wien",
+  "land": "Österreich",
+  "region": "Wien",
+  "iata": "VIE",
+  "title": "Hurghada ab Wien: Flug, Transfer und Reisezeit 2027",
+  "description": "Direktflüge ab Wien nach Hurghada: Austrian Airlines, Air Cairo, Corendon und Nile Air, Flugzeit, Transfer vom Flughafen Hurghada und die Ferien in Wien.",
+  "h1": "Hurghada ab Wien: Flug, Transfer und beste Reisezeit",
+  "meta_zeile": "Stadtseite · Stand 30. Dezember 2026 · Lesezeit etwa 4 Minuten",
+  "krumen": [["Anreise aus Deutschland, Österreich und der Schweiz", "/hurghada-ab-flughaefen.html"], ["Hurghada ab Wien", null]],
+  "kurz": "vier Airlines, auch Linienflug",
+  "intro": [
+    "Wien ist der größte Abflughafen in Österreich und der einzige in dieser Reihe mit einem Linienflug nach Hurghada: Austrian Airlines fliegt die Strecke im regulären Programm, dazu kommen Air Cairo und Corendon sowie Nile Air als Saisonflug.",
+    "Die Seite nennt die Airlines, den Weg von Wien Mitte und vom Hauptbahnhof zum Flughafen, die Fahrzeiten in Hurghada und die Wiener Ferientermine. Flugtage veröffentlicht der Flughafen Wien nicht als Liste; prüfen Sie Ihren Termin bei der Airline."
+  ],
+  "flug": {
+    "titel": "Der Flug ab Wien",
+    "tabelle": [
+      ["Flughafen", "Wien (VIE)"],
+      ["Flugzeit", "rund 4 Std."],
+      ["Flugtage", "veröffentlicht der Flughafen nicht als Liste"],
+      ["Airlines", "vier: Austrian Airlines, Air Cairo, Corendon Airlines, Nile Air"]
+    ],
+    "airlines_zeile": "Nach der Zielliste des Flughafens Hurghada fliegen diese Airlines ab Wien:",
+    "airlines": ["Austrian Airlines, Linienflug", "Air Cairo", "Corendon Airlines", "Nile Air, saisonal"],
+    "absaetze": [
+      "Der Unterschied zu den anderen österreichischen Flughäfen ist der Linienflug: Austrian Airlines fliegt Hurghada nicht als Charterziel im Winter, sondern im regulären Programm. Damit ist Wien auch außerhalb der Reiseveranstalter-Saison erreichbar.",
+      "Die Angaben zu den Airlines stammen aus der Zielliste des Flughafens Hurghada (Fassung vom 21. Dezember 2026). Der Flughafen Wien veröffentlicht seine Ziele nur in einer interaktiven Anwendung; eine Liste mit Flugtagen konnte ich dort nicht abrufen."
+    ],
+    "monate_zeile": "",
+    "monate": [],
+    "quelle": "Quellen: Zielliste des Flughafens Hurghada mit Einzelnachweisen je Strecke (Wikipedia, Fassung 21.12.2026); Flugzeit nach Angaben der Streckenseiten. Flugtage: keine Liste beim Flughafen Wien abrufbar."
+  },
+  "transfer": {
+    "titel": "Vom Flughafen Hurghada zum Hotel",
+    "absaetze": [
+      "In Hurghada sind es fünfzehn Minuten in die Stadt und bis zu einer Stunde in die Resortgebiete im Süden. Die Tabelle nennt die Fahrzeiten, die auf unserer Transfer-Seite mit den Preisen stehen.",
+      "Die Abholung am Hotel ist bei unseren Touren im Preis; bezahlt wird erst am Tag der Tour."
+    ],
+    "ziele": [
+      ["Hurghada Stadt, Sakkala, El Kawther, Mamsha", "15 Minuten"],
+      ["Sahl Hasheesh", "25 Minuten"],
+      ["Makadi Bay", "30 Minuten"],
+      ["El Gouna", "35 Minuten"],
+      ["Soma Bay", "45 Minuten"],
+      ["Safaga", "60 Minuten"]
+    ],
+    "fussnote": "Fahrzeiten und Preise: <a href=\"/flughafentransfer.html\">Flughafentransfer ab Hurghada</a>."
+  },
+  "reisezeit": {
+    "titel": "Beste Reisemonate für Gäste aus Wien",
+    "absaetze": [
+      "Wien und Niederösterreich beginnen 2027 als erste Bundesländer in die Sommerferien, am 3. Juli, und haben ihre Semesterferien vom 1. bis 6. Februar. Wer aus Wien fliegt, ist damit zwei Wochen früher dran als Gäste aus Graz, Linz oder Salzburg.",
+      "Für Ruhe heißt das: Ende Juni, bevor Wien Ferien bekommt, und die erste Septemberhälfte, wenn die Sommerferien am 5. September enden."
+    ],
+    "ferien_zeile": "Ferientermine in Österreich (Wien):",
+    "ferien": [
+      ["Herbstferien 2026", "27.10. bis 31.10.2026"],
+      ["Weihnachtsferien 2026/27", "24.12.2026 bis 06.01.2027"],
+      ["Semesterferien 2027", "01.02. bis 06.02.2027"],
+      ["Osterferien 2027", "20.03. bis 29.03.2027"],
+      ["Pfingstferien 2027", "15.05. bis 17.05.2027"],
+      ["Sommerferien 2027", "03.07. bis 05.09.2027"]
+    ],
+    "ferien_hinweis": "Wien und Niederösterreich haben dieselben Termine; die übrigen Bundesländer beginnen die Sommerferien am 10. Juli und haben Semesterferien vom 15. bis 20. Februar. Verbindlich ist der Ferienkalender der Schule.",
+    "ferien_quelle": "Quelle: Bundesministerium für Bildung, Schulferien in Österreich im Schuljahr 2026/2027, abgerufen am 30. Dezember 2026 (bmb.gv.at)."
+  },
+  "anreise": {
+    "titel": "So kommen Sie zum Flughafen Wien",
+    "absaetze": [
+      "Die Schnellbahn S7 fährt von Wien Mitte in 25 Minuten zum Flughafen, im 30-Minuten-Takt, zu den Hauptverkehrszeiten mit zusätzlichen Zügen. Vom Hauptbahnhof bringt Sie der Railjet in 15 Minuten hin, ebenfalls im Halbstundentakt.",
+      "Aus den Bundesländern ist der Flughafen direkt an das Bahnnetz angebunden: Railjets fahren ohne Umstieg nach St. Pölten, Linz, Salzburg, Innsbruck, Bregenz und Graz."
+    ],
+    "quelle": "Quelle: viennaairport.com, S-Bahn und Bahn, abgerufen am 30. Dezember 2026."
+  },
+  "touren_titel": "Welche Touren ab Wien passen",
+  "touren_text": "Mit dem Linienflug können Sie die Wochentage frei wählen. Diese vier Touren passen in eine Woche:",
+  "touren": [
+    ["/orange-bay-hurghada.html", "Orange Bay", "Inseltag ab 25 € pro Person"],
+    ["/white-island-hurghada.html", "White Island", "Sandbank im flachen Wasser, ab 25 €"],
+    ["/2-stunden-quadtour.html", "Quad, zwei Stunden", "Kurz genug für den Nachmittag"],
+    ["/luxor-ausflug-tal-der-koenige-karnak.html", "Luxor", "Ein ganzer Tag, rund vier Stunden Fahrt"]
+  ],
+  "faq": [
+    ["Welche Airlines fliegen ab Wien nach Hurghada?", "Austrian Airlines als Linienflug, dazu Air Cairo, Corendon Airlines und saisonal Nile Air."],
+    ["Gibt es ab Wien einen Linienflug nach Hurghada?", "Ja, Austrian Airlines fliegt die Strecke im regulären Programm. Das unterscheidet Wien von Graz, Linz und Salzburg, wo Reiseveranstalter die Flüge tragen."],
+    ["Wie lange dauert der Flug von Wien nach Hurghada?", "Rund vier Stunden."],
+    ["Wie komme ich zum Flughafen Wien?", "Mit der S7 von Wien Mitte in 25 Minuten oder mit dem Railjet vom Hauptbahnhof in 15 Minuten."],
+    ["Wann sind 2027 in Wien Sommerferien?", "Vom 3. Juli bis 5. September 2027, nach dem Ferienkalender des Bundesministeriums für Bildung."]
+  ],
+  "weiter": [
+    ["/hurghada-aus-oesterreich.html", "Gäste aus Österreich", "Visum, Ankunft, passende Touren"],
+    ["/hurghada-ab-flughaefen.html", "Alle Flughäfen", "Deutschland, Österreich, Schweiz"],
+    ["/fluege-aegypten.html", "Flüge suchen", "Abflughafen wählen, Preise bei Skyscanner"],
+    ["/flughafentransfer.html", "Flughafentransfer", "Elf Ziele, Festpreis pro Fahrzeug"]
+  ],
+  "quellen": [
+    "Flug: Zielliste Hurghada (Wikipedia, 21.12.2026) mit Austrian Airlines, Air Cairo, Corendon, Nile Air saisonal; Flugzeit rund 4 Std. Flugtage beim Flughafen Wien nicht als Liste abrufbar (interaktive Anwendung).",
+    "Ferien: Bundesministerium für Bildung, Schulferien Österreich 2026/2027, abgerufen 30.12.2026.",
+    "Anreise: viennaairport.com, S-Bahn und Bahn, abgerufen 30.12.2026.",
+    "Transferzeiten: eigene Seite flughafentransfer.html."
+  ]
+}

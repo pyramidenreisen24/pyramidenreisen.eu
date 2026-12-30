@@ -1,0 +1,105 @@
+{
+  "slug": "hurghada-ab-genf",
+  "stadt": "Genf",
+  "land": "Schweiz",
+  "region": "Kanton Genf",
+  "iata": "GVA",
+  "title": "Hurghada ab Genf: Flug, Transfer und Reisezeit 2027",
+  "description": "Direktflüge ab Genf nach Hurghada: easyJet in der Saison, Flugzeit, Transfer vom Flughafen Hurghada und die Genfer Schulferien 2027 mit Quelle.",
+  "h1": "Hurghada ab Genf: Flug, Transfer und beste Reisezeit",
+  "meta_zeile": "Stadtseite · Stand 30. Dezember 2026 · Lesezeit etwa 4 Minuten",
+  "krumen": [["Anreise aus Deutschland, Österreich und der Schweiz", "/hurghada-ab-flughaefen.html"], ["Hurghada ab Genf", null]],
+  "kurz": "easyJet in der Saison",
+  "intro": [
+    "Genf ist der westlichste Abflughafen dieser Reihe. Nach Hurghada fliegt easyJet in der Saison; ein zweites Angebot ist für die Strecke nicht eingetragen. Wer ganzjährig ab Genf ans Rote Meer will, fliegt über Zürich oder mit einem Umstieg.",
+    "Die Seite nennt die Airline, die Flugzeit, den Weg vom Hauptbahnhof zum Flughafen, die Fahrzeiten in Hurghada und die Genfer Schulferien mit Quelle."
+  ],
+  "flug": {
+    "titel": "Der Flug ab Genf",
+    "tabelle": [
+      ["Flughafen", "Genf (GVA)"],
+      ["Flugzeit", "rund 4 Std. 25 Min."],
+      ["Saison", "saisonal, easyJet"],
+      ["Flugtage", "veröffentlicht der Flughafen nicht als Liste"],
+      ["Airlines", "eine: easyJet"]
+    ],
+    "airlines_zeile": "Nach der Zielliste des Flughafens Hurghada fliegt ab Genf:",
+    "airlines": ["easyJet, saisonal"],
+    "absaetze": [
+      "Ein einzelnes Saisonangebot heißt: Der Flug ist an wenigen Tagen pro Woche verfügbar und nicht das ganze Jahr. Wer ab Genf fliegen will, prüft den Termin direkt bei der Airline.",
+      "Die Airline stammt aus der Zielliste des Flughafens Hurghada (Fassung vom 21. Dezember 2026), die Flugzeit aus den Angaben auf der Seite für Gäste aus der Schweiz."
+    ],
+    "monate_zeile": "",
+    "monate": [],
+    "quelle": "Quellen: Zielliste des Flughafens Hurghada (Wikipedia, Fassung 21.12.2026) für easyJet saisonal; Flugzeit rund 4 Std. 25 Min. nach den Angaben auf der Seite für Gäste aus der Schweiz."
+  },
+  "transfer": {
+    "titel": "Vom Flughafen Hurghada zum Hotel",
+    "absaetze": [
+      "In Hurghada sind es fünfzehn Minuten in die Stadt und bis zu einer Stunde in die Resortgebiete im Süden. Die Tabelle nennt die Fahrzeiten, die auf unserer Transfer-Seite mit den Preisen stehen.",
+      "Die Abholung am Hotel ist bei unseren Touren im Preis; bezahlt wird erst am Tag der Tour, in Euro oder ägyptischen Pfund."
+    ],
+    "ziele": [
+      ["Hurghada Stadt, Sakkala, El Kawther, Mamsha", "15 Minuten"],
+      ["Sahl Hasheesh", "25 Minuten"],
+      ["Makadi Bay", "30 Minuten"],
+      ["El Gouna", "35 Minuten"],
+      ["Soma Bay", "45 Minuten"],
+      ["Safaga", "60 Minuten"]
+    ],
+    "fussnote": "Fahrzeiten und Preise: <a href=\"/flughafentransfer.html\">Flughafentransfer ab Hurghada</a>."
+  },
+  "reisezeit": {
+    "titel": "Beste Reisemonate und Schulferien im Kanton Genf",
+    "absaetze": [
+      "Genf hat den spätesten Schuljahresbeginn und die spätesten Sommerferien der Schweiz: 2027 laufen sie vom 5. Juli bis 25. August, die Schule beginnt am 26. August. Für Gäste aus Genf ist der September damit die erste ruhige Zeit nach den Ferien.",
+      "Im Februar gibt es eine Woche Ferien vom 15. bis 19. Februar, über Ostern fast drei Wochen vom 26. März bis 9. April."
+    ],
+    "ferien_zeile": "Schulferien im Kanton Genf:",
+    "ferien": [
+      ["Herbstferien 2026", "19.10. bis 23.10.2026"],
+      ["Weihnachtsferien 2026/27", "24.12.2026 bis 08.01.2027"],
+      ["Februarferien 2027", "15.02. bis 19.02.2027"],
+      ["Osterferien 2027", "26.03. bis 09.04.2027"],
+      ["Auffahrt 2027", "06.05. und 07.05.2027"],
+      ["Sommerferien 2027", "05.07. bis 25.08.2027"]
+    ],
+    "ferien_hinweis": "Die Termine gelten für die öffentlichen Schulen des Kantons Genf. Andere Kantone haben abweichende Daten; verbindlich ist der Ferienkalender der Schule.",
+    "ferien_quelle": "Quelle: République et canton de Genève, Vacances scolaires 2026-2027, abgerufen am 30. Dezember 2026 (ge.ch)."
+  },
+  "anreise": {
+    "titel": "So kommen Sie zum Flughafen Genf",
+    "absaetze": [
+      "Der Bahnhof Genève-Aéroport liegt direkt unter dem Terminal; von der Ankunfts- und Abflugebene sind es etwa fünf Minuten zu Fuß. Alle Züge halten am Hauptbahnhof Genève-Cornavin, die Fahrt dauert sieben Minuten.",
+      "Der Flughafen liegt nur vier Kilometer vom Stadtzentrum entfernt, mehrere Buslinien verbinden ihn ebenfalls mit der Stadt."
+    ],
+    "quelle": "Quelle: geneve.com, Anreise nach Genf, abgerufen am 30. Dezember 2026."
+  },
+  "touren_titel": "Welche Touren ab Genf passen",
+  "touren_text": "Weil der Flugtag zuerst feststeht, hier vier Touren, die sich danach legen lassen:",
+  "touren": [
+    ["/orange-bay-hurghada.html", "Orange Bay", "Inseltag ab 25 € pro Person"],
+    ["/white-island-hurghada.html", "White Island", "Sandbank im flachen Wasser, ab 25 €"],
+    ["/2-stunden-quadtour.html", "Quad, zwei Stunden", "Kurz genug für den Nachmittag"],
+    ["/pyramidenausflug.html", "Kairo und die Pyramiden", "Ein ganzer Tag, früh los"]
+  ],
+  "faq": [
+    ["Welche Airline fliegt ab Genf nach Hurghada?", "easyJet, saisonal. Ein zweites Angebot ist für die Strecke nicht eingetragen."],
+    ["Fliegt man ab Genf ganzjährig nach Hurghada?", "Nach der Zielliste nicht. Für ganzjährige Flüge bietet sich Zürich an, ab wo Edelweiss das ganze Jahr fliegt."],
+    ["Wie lange dauert der Flug von Genf nach Hurghada?", "Rund vier Stunden fünfundzwanzig."],
+    ["Wie komme ich vom Genfer Hauptbahnhof zum Flughafen?", "Mit dem Zug in sieben Minuten bis Genève-Aéroport, der Bahnhof liegt direkt unter dem Terminal."],
+    ["Wann sind 2027 im Kanton Genf Sommerferien?", "Vom 5. Juli bis 25. August 2027, nach dem offiziellen Kalender des Kantons Genf."]
+  ],
+  "weiter": [
+    ["/hurghada-aus-der-schweiz.html", "Gäste aus der Schweiz", "Flüge ab Zürich, Basel und Genf"],
+    ["/hurghada-ab-flughaefen.html", "Alle Flughäfen", "Deutschland, Österreich, Schweiz"],
+    ["/fluege-aegypten.html", "Flüge suchen", "Abflughafen wählen, Preise bei Skyscanner"],
+    ["/flughafentransfer.html", "Flughafentransfer", "Elf Ziele, Festpreis pro Fahrzeug"]
+  ],
+  "quellen": [
+    "Flug: Zielliste Hurghada (Wikipedia, 21.12.2026): easyJet saisonal. Flugzeit rund 4:25 nach der Seite für Gäste aus der Schweiz.",
+    "Schulferien: ge.ch, Vacances scolaires 2026-2027, abgerufen 30.12.2026.",
+    "Anreise: geneve.com, Anreise, abgerufen 30.12.2026.",
+    "Transferzeiten: eigene Seite flughafentransfer.html."
+  ]
+}
