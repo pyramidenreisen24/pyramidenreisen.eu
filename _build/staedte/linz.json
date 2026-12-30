@@ -1,0 +1,107 @@
+{
+  "slug": "hurghada-ab-linz",
+  "stadt": "Linz",
+  "land": "Österreich",
+  "region": "Oberösterreich",
+  "iata": "LNZ",
+  "title": "Hurghada ab Linz: Flug, Transfer und Reisezeit 2027",
+  "description": "Direktflüge ab Linz nach Hurghada: Corendon donnerstags, in drei Zeitfenstern zwischen November und März, mit Flugnummer und Zeiten aus dem Flugplan des Flughafens.",
+  "h1": "Hurghada ab Linz: Flug, Transfer und beste Reisezeit",
+  "meta_zeile": "Stadtseite · Stand 30. Dezember 2026 · Lesezeit etwa 4 Minuten",
+  "krumen": [["Anreise aus Deutschland, Österreich und der Schweiz", "/hurghada-ab-flughaefen.html"], ["Hurghada ab Linz", null]],
+  "kurz": "Corendon donnerstags, drei Zeitfenster",
+  "intro": [
+    "Ab Linz fliegt Corendon donnerstags nach Hurghada, aber nicht durchgehend: Der Winterflugplan des Flughafens nennt drei Zeitfenster, 5. bis 19. November, 24. Dezember bis 7. Januar und 18. bis 25. März.",
+    "Damit ist Linz ein Flughafen für gezielte Termine, nicht für jede Woche. Die Seite nennt Flugnummer, Zeiten und Fenster aus dem Flugplan des Flughafens, den Weg vom Hauptbahnhof zum Airport, die Fahrzeiten in Hurghada und die oberösterreichischen Ferientermine."
+  ],
+  "flug": {
+    "titel": "Der Flug ab Linz",
+    "tabelle": [
+      ["Flughafen", "Linz (LNZ)"],
+      ["Flugtag", "Donnerstag"],
+      ["Flug", "Corendon XR 2303/2304, Boeing 737-800"],
+      ["Zeiten", "Abflug 09:30, Ankunft Hurghada 14:45; Rückflug 05:00 bis 08:50"],
+      ["Zeitfenster", "05.11.–19.11.2026, 24.12.2026–07.01.2027, 18.03.–25.03.2027"],
+      ["Airlines", "eine: Corendon Airlines"]
+    ],
+    "airlines_zeile": "Im Winterflugplan 2026/27 ist eine Airline ab Linz nach Hurghada eingetragen:",
+    "airlines": ["Corendon Airlines, donnerstags, Flug XR 2303/2304"],
+    "absaetze": [
+      "Die drei Fenster decken genau die Zeiten ab, in denen österreichische Reiseveranstalter Ägypten im Programm haben: die Herbstferien, Weihnachten und den Beginn der Osterferien. Dazwischen ist kein Flug eingetragen.",
+      "Der Rückflug startet früh: Abflug in Hurghada um 05:00 Uhr, Ankunft in Linz um 08:50. Wer die letzte Nacht im Hotel bezahlt, sollte sie nicht mit einplanen.",
+      "Die Angaben stammen aus dem Flugplan Winter 2026/27 des Flughafens Linz."
+    ],
+    "monate_zeile": "",
+    "monate": [],
+    "quelle": "Quelle: Flughafen Linz, Flugplan Winter 2026/27 (PDF, linz-airport.com), abgerufen am 30. Dezember 2026: Hurghada, Donnerstag, XR 2303/2304, 05.11.–19.11., 24.12.–07.01., 18.03.–25.03."
+  },
+  "transfer": {
+    "titel": "Vom Flughafen Hurghada zum Hotel",
+    "absaetze": [
+      "In Hurghada sind es fünfzehn Minuten in die Stadt und bis zu einer Stunde in die Resortgebiete im Süden. Die Tabelle nennt die Fahrzeiten, die auf unserer Transfer-Seite mit den Preisen stehen.",
+      "Die Abholung am Hotel ist bei unseren Touren im Preis; bezahlt wird erst am Tag der Tour."
+    ],
+    "ziele": [
+      ["Hurghada Stadt, Sakkala, El Kawther, Mamsha", "15 Minuten"],
+      ["Sahl Hasheesh", "25 Minuten"],
+      ["Makadi Bay", "30 Minuten"],
+      ["El Gouna", "35 Minuten"],
+      ["Soma Bay", "45 Minuten"],
+      ["Safaga", "60 Minuten"]
+    ],
+    "fussnote": "Fahrzeiten und Preise: <a href=\"/flughafentransfer.html\">Flughafentransfer ab Hurghada</a>."
+  },
+  "reisezeit": {
+    "titel": "Beste Reisemonate für Gäste aus Oberösterreich",
+    "absaetze": [
+      "Für Linz gilt: Der Flug entscheidet, nicht der Monat. Wer in den Weihnachtsferien fliegen will, hat mit dem 24. Dezember bis 7. Januar ein direktes Fenster; für die Semesterferien im Februar gibt es ab Linz keinen Flug.",
+      "Oberösterreich hat 2027 Semesterferien vom 15. bis 20. Februar und Sommerferien vom 10. Juli bis 12. September. Für beide Zeiten führt der Weg über Wien oder Salzburg."
+    ],
+    "ferien_zeile": "Ferientermine in Österreich (Oberösterreich):",
+    "ferien": [
+      ["Herbstferien 2026", "27.10. bis 31.10.2026"],
+      ["Weihnachtsferien 2026/27", "24.12.2026 bis 06.01.2027"],
+      ["Semesterferien 2027", "15.02. bis 20.02.2027"],
+      ["Osterferien 2027", "20.03. bis 29.03.2027"],
+      ["Pfingstferien 2027", "15.05. bis 17.05.2027"],
+      ["Sommerferien 2027", "10.07. bis 12.09.2027"]
+    ],
+    "ferien_hinweis": "Die Termine gelten für alle Bundesländer außer bei den Semesterferien und beim Sommerbeginn. Verbindlich ist der Ferienkalender der Schule.",
+    "ferien_quelle": "Quelle: Bundesministerium für Bildung, Schulferien in Österreich im Schuljahr 2026/2027, abgerufen am 30. Dezember 2026 (bmb.gv.at)."
+  },
+  "anreise": {
+    "titel": "So kommen Sie zum Flughafen Linz",
+    "absaetze": [
+      "Die Buslinie 601 des Oberösterreichischen Verkehrsverbunds fährt ohne Umsteigen vom Hauptbahnhof Linz zum Flughafen, die Fahrt dauert 22 Minuten.",
+      "Alternativ fährt der Zug im Stundentakt von Linz in zehn Minuten zum Bahnhof Hörsching, von dort sind es wenige Minuten zum Terminal. Aus Wels dauert die Zugfahrt 14 Minuten."
+    ],
+    "quelle": "Quelle: linz-airport.com, Öffentliche Verkehrsmittel, abgerufen am 30. Dezember 2026."
+  },
+  "touren_titel": "Welche Touren ab Linz passen",
+  "touren_text": "In den Weihnachtsferien bleiben mit dem Donnerstagsflug sieben oder vierzehn Nächte. Diese vier Touren passen in beide Varianten:",
+  "touren": [
+    ["/orange-bay-hurghada.html", "Orange Bay", "Inseltag ab 25 € pro Person"],
+    ["/white-island-hurghada.html", "White Island", "Sandbank im flachen Wasser, ab 25 €"],
+    ["/2-stunden-quadtour.html", "Quad, zwei Stunden", "Kurz genug für den Nachmittag"],
+    ["/luxor-ausflug-tal-der-koenige-karnak.html", "Luxor", "Ein ganzer Tag, rund vier Stunden Fahrt"]
+  ],
+  "faq": [
+    ["An welchem Tag fliegt man ab Linz nach Hurghada?", "Donnerstags, mit Corendon, Flug XR 2303."],
+    ["In welchen Zeiträumen fliegt Corendon ab Linz?", "5. bis 19. November 2026, 24. Dezember 2026 bis 7. Januar 2027 und 18. bis 25. März 2027."],
+    ["Wann geht der Rückflug ab Hurghada?", "Um 05:00 Uhr morgens, Ankunft in Linz um 08:50 Uhr."],
+    ["Wie komme ich zum Flughafen Linz?", "Mit der Buslinie 601 in 22 Minuten vom Hauptbahnhof, oder mit dem Zug in zehn Minuten zum Bahnhof Hörsching."],
+    ["Wann sind 2027 in Oberösterreich Semesterferien?", "Vom 15. bis 20. Februar 2027, nach dem Ferienkalender des Bundesministeriums für Bildung."]
+  ],
+  "weiter": [
+    ["/hurghada-aus-oesterreich.html", "Gäste aus Österreich", "Visum, Ankunft, passende Touren"],
+    ["/hurghada-ab-flughaefen.html", "Alle Flughäfen", "Deutschland, Österreich, Schweiz"],
+    ["/fluege-aegypten.html", "Flüge suchen", "Abflughafen wählen, Preise bei Skyscanner"],
+    ["/flughafentransfer.html", "Flughafentransfer", "Elf Ziele, Festpreis pro Fahrzeug"]
+  ],
+  "quellen": [
+    "Flug: linz-airport.com, Flugplan Winter 2026/27 (PDF), abgerufen 30.12.2026. Hurghada, Do, XR 2303/2304, 05.11.–19.11., 24.12.–07.01., 18.03.–25.03.",
+    "Ferien: Bundesministerium für Bildung, Schulferien Österreich 2026/2027, abgerufen 30.12.2026.",
+    "Anreise: linz-airport.com, Öffentliche Verkehrsmittel, abgerufen 30.12.2026.",
+    "Transferzeiten: eigene Seite flughafentransfer.html."
+  ]
+}

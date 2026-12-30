@@ -1,0 +1,105 @@
+{
+  "slug": "hurghada-ab-salzburg",
+  "stadt": "Salzburg",
+  "land": "Österreich",
+  "region": "Salzburg",
+  "iata": "SZG",
+  "title": "Hurghada ab Salzburg: Flug, Transfer und Reisezeit 2027",
+  "description": "Direktflüge ab Salzburg nach Hurghada: Eurowings ganzjährig, donnerstags, samstags und sonntags. Transfer vom Flughafen Hurghada und die Ferien in Salzburg.",
+  "h1": "Hurghada ab Salzburg: Flug, Transfer und beste Reisezeit",
+  "meta_zeile": "Stadtseite · Stand 30. Dezember 2026 · Lesezeit etwa 4 Minuten",
+  "krumen": [["Anreise aus Deutschland, Österreich und der Schweiz", "/hurghada-ab-flughaefen.html"], ["Hurghada ab Salzburg", null]],
+  "kurz": "Eurowings ganzjährig, drei Tage pro Woche",
+  "intro": [
+    "Salzburg ist neben Wien und Zürich einer der wenigen Flughäfen im deutschsprachigen Raum, ab denen Hurghada ganzjährig direkt angeflogen wird: Eurowings bedient die Strecke donnerstags, samstags und sonntags, im Winter wie im Sommer.",
+    "Damit ist Salzburg für Gäste aus dem Salzburger Land und aus Oberbayern auch im Sommer eine Option. Die Seite nennt die Flugtage, den Weg vom Hauptbahnhof zum Flughafen, die Fahrzeiten in Hurghada und die Salzburger Ferientermine."
+  ],
+  "flug": {
+    "titel": "Der Flug ab Salzburg",
+    "tabelle": [
+      ["Flughafen", "Salzburg (SZG)"],
+      ["Flugtage", "Donnerstag, Samstag, Sonntag"],
+      ["Saison", "ganzjährig"],
+      ["Flugzeit", "veröffentlicht der Flughafen im Flugplan nicht"],
+      ["Airlines", "eine: Eurowings"]
+    ],
+    "airlines_zeile": "Im Winterflugplan 2026/27 ist eine Airline ab Salzburg nach Hurghada eingetragen:",
+    "airlines": ["Eurowings, donnerstags, samstags und sonntags, ganzjährig"],
+    "absaetze": [
+      "Ganzjährig heißt hier: Auch im Sommer und damit außerhalb der österreichischen Winterferien gibt es einen direkten Flug. Der Flughafen führt Hurghada in seinem Winterflugplan mit dem Vermerk „ganzjährig“ und nennt Marsa Alam als reines Winterziel daneben.",
+      "Die Angaben stammen aus dem Winterflugplan 2026/27 des Flughafens Salzburg, Stand Oktober 2026. Prüfen Sie Ihren Termin bei der Airline."
+    ],
+    "monate_zeile": "",
+    "monate": [],
+    "quelle": "Quelle: Salzburg Airport, Flugplan Winter 2026/27 (PDF, Stand Oktober 2026), abgerufen am 30. Dezember 2026: Hurghada, Donnerstag, Samstag, Sonntag, Eurowings, ganzjährig."
+  },
+  "transfer": {
+    "titel": "Vom Flughafen Hurghada zum Hotel",
+    "absaetze": [
+      "In Hurghada sind es fünfzehn Minuten in die Stadt und bis zu einer Stunde in die Resortgebiete im Süden. Die Tabelle nennt die Fahrzeiten, die auf unserer Transfer-Seite mit den Preisen stehen.",
+      "Die Abholung am Hotel ist bei unseren Touren im Preis; bezahlt wird erst am Tag der Tour."
+    ],
+    "ziele": [
+      ["Hurghada Stadt, Sakkala, El Kawther, Mamsha", "15 Minuten"],
+      ["Sahl Hasheesh", "25 Minuten"],
+      ["Makadi Bay", "30 Minuten"],
+      ["El Gouna", "35 Minuten"],
+      ["Soma Bay", "45 Minuten"],
+      ["Safaga", "60 Minuten"]
+    ],
+    "fussnote": "Fahrzeiten und Preise: <a href=\"/flughafentransfer.html\">Flughafentransfer ab Hurghada</a>."
+  },
+  "reisezeit": {
+    "titel": "Beste Reisemonate für Gäste aus Salzburg",
+    "absaetze": [
+      "Weil Eurowings das ganze Jahr fliegt, ist Salzburg im Sommer die Alternative zu den großen Drehkreuzen: drei Flugtage pro Woche, ohne Umsteigen. In den Salzburger Sommerferien vom 10. Juli bis 12. September ist das der bequemste Weg ans Rote Meer.",
+      "Im Winter liegen die Semesterferien 2027 vom 15. bis 20. Februar. Wer in dieser Woche fliegen will, hat Donnerstag, Samstag und Sonntag zur Wahl."
+    ],
+    "ferien_zeile": "Ferientermine in Österreich (Salzburg):",
+    "ferien": [
+      ["Herbstferien 2026", "27.10. bis 31.10.2026"],
+      ["Weihnachtsferien 2026/27", "24.12.2026 bis 06.01.2027"],
+      ["Semesterferien 2027", "15.02. bis 20.02.2027"],
+      ["Osterferien 2027", "20.03. bis 29.03.2027"],
+      ["Pfingstferien 2027", "15.05. bis 17.05.2027"],
+      ["Sommerferien 2027", "10.07. bis 12.09.2027"]
+    ],
+    "ferien_hinweis": "Die Termine gelten für alle Bundesländer außer bei den Semesterferien und beim Sommerbeginn. Verbindlich ist der Ferienkalender der Schule.",
+    "ferien_quelle": "Quelle: Bundesministerium für Bildung, Schulferien in Österreich im Schuljahr 2026/2027, abgerufen am 30. Dezember 2026 (bmb.gv.at)."
+  },
+  "anreise": {
+    "titel": "So kommen Sie zum Flughafen Salzburg",
+    "absaetze": [
+      "Die Obuslinie 2 fährt täglich in kurzen Intervallen vom Hauptbahnhof zum Flughafen, die Fahrt dauert 23 Minuten. Die Haltestelle liegt direkt vor dem Terminal.",
+      "Aus dem salzburgischen Umland und aus Oberbayern fahren Regionalbusse, unter anderem die Linie 260 über Bad Reichenhall und Lofer sowie die Linie 180 über Wals und Großgmain."
+    ],
+    "quelle": "Quelle: salzburg-airport.com, Öffentliche Verkehrsmittel, abgerufen am 30. Dezember 2026."
+  },
+  "touren_titel": "Welche Touren ab Salzburg passen",
+  "touren_text": "Mit drei Flugtagen pro Woche bleibt die Wahl zwischen kurzem und langem Aufenthalt. Diese vier Touren passen in eine Woche:",
+  "touren": [
+    ["/orange-bay-hurghada.html", "Orange Bay", "Inseltag ab 25 € pro Person"],
+    ["/white-island-hurghada.html", "White Island", "Sandbank im flachen Wasser, ab 25 €"],
+    ["/2-stunden-quadtour.html", "Quad, zwei Stunden", "Kurz genug für den Nachmittag"],
+    ["/pyramidenausflug.html", "Kairo und die Pyramiden", "Ein ganzer Tag, früh los"]
+  ],
+  "faq": [
+    ["Fliegt man ab Salzburg ganzjährig nach Hurghada?", "Ja. Eurowings bedient die Strecke laut dem Flugplan des Salzburg Airport ganzjährig, donnerstags, samstags und sonntags."],
+    ["An welchen Tagen fliegt Eurowings ab Salzburg?", "Donnerstag, Samstag und Sonntag."],
+    ["Welche Airline fliegt ab Salzburg nach Hurghada?", "Eurowings. Marsa Alam wird daneben nur im Winter angeflogen."],
+    ["Wie komme ich vom Salzburger Hauptbahnhof zum Flughafen?", "Mit der Obuslinie 2 in 23 Minuten, die Haltestelle liegt vor dem Terminal."],
+    ["Wann sind 2027 in Salzburg Semesterferien?", "Vom 15. bis 20. Februar 2027, nach dem Ferienkalender des Bundesministeriums für Bildung."]
+  ],
+  "weiter": [
+    ["/hurghada-aus-oesterreich.html", "Gäste aus Österreich", "Visum, Ankunft, passende Touren"],
+    ["/hurghada-ab-flughaefen.html", "Alle Flughäfen", "Deutschland, Österreich, Schweiz"],
+    ["/fluege-aegypten.html", "Flüge suchen", "Abflughafen wählen, Preise bei Skyscanner"],
+    ["/flughafentransfer.html", "Flughafentransfer", "Elf Ziele, Festpreis pro Fahrzeug"]
+  ],
+  "quellen": [
+    "Flug: salzburg-airport.com, Flugplan Winter 2026/27 (PDF, Stand Oktober 2026), abgerufen 30.12.2026. Hurghada, Do/Sa/So, Eurowings, ganzjährig.",
+    "Ferien: Bundesministerium für Bildung, Schulferien Österreich 2026/2027, abgerufen 30.12.2026.",
+    "Anreise: salzburg-airport.com, Öffentliche Verkehrsmittel, abgerufen 30.12.2026.",
+    "Transferzeiten: eigene Seite flughafentransfer.html."
+  ]
+}
