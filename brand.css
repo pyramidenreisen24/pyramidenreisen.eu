@@ -1,13 +1,26 @@
-.tr-brandbar{background:#ffffff;border-bottom:1px solid #dfe7ee;padding:10px 16px;font-family:Arial,Helvetica,sans-serif;}.tr-brandbar-in{display:flex;align-items:center;justify-content:center;gap:18px;max-width:1100px;margin:0 auto;text-decoration:none;}.tr-brandbar-logo{display:block;height:auto;width:auto;max-height:60px;max-width:70vw;}
+/* Palette und Typografie, Fassung "Klar", 30.12.2026.
+   Farben: Navy #0B3A5A fuer Text und Kopf, Weiss #FFFFFF, Signal-Amber #F2A93B nur fuer den
+   Hauptknopf, Grau #4D6875 fuer Nebentext, Eisblau #E9F0F6 fuer Flaechen.
+   Gruen bleibt allein dem WhatsApp-Weg vorbehalten.
+   Schriften: Inter und Inter Tight, selbst gehostet unter /fonts/, kein Aufruf fremder Server.
+   Beide unter SIL Open Font License 1.1, Lizenztexte in /fonts/OFL-Inter.txt und
+   /fonts/OFL-Inter-Tight.txt. Arial bleibt als Rueckfall. */
+@font-face{font-family:"Inter";font-style:normal;font-weight:100 900;font-display:swap;src:url("/fonts/inter-latin.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Inter";font-style:normal;font-weight:100 900;font-display:swap;src:url("/fonts/inter-latin-ext.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Inter Tight";font-style:normal;font-weight:600;font-display:swap;src:url("/fonts/inter-tight-600-latin.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Inter Tight";font-style:normal;font-weight:600;font-display:swap;src:url("/fonts/inter-tight-600-latin-ext.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+h1,h2,h3,h4{font-family:"Inter Tight","Inter",Arial,Helvetica,sans-serif;font-weight:600;letter-spacing:-.01em}
+
+.tr-brandbar{background:#ffffff;border-bottom:1px solid #dfe7ee;padding:10px 16px;font-family:"Inter",Arial,Helvetica,sans-serif;}.tr-brandbar-in{display:flex;align-items:center;justify-content:center;gap:18px;max-width:1100px;margin:0 auto;text-decoration:none;}.tr-brandbar-logo{display:block;height:auto;width:auto;max-height:60px;max-width:70vw;}
 .tr-brandbar-word{display:block;font-size:22px;line-height:1.1;font-weight:800;letter-spacing:.2px;color:#0b3a5a;white-space:nowrap;}
-@media(max-width:700px){.tr-brandbar-word{font-size:17px;}}.tr-brandbar-tag{font-size:12px;line-height:1.35;letter-spacing:.06em;text-transform:uppercase;color:#0b3a5a;border-left:1px solid #d5e0e8;padding-left:18px;}@media (min-width:641px) and (max-width:1000px){.tr-brandbar-tag{display:none;}}@media (min-width:1001px) and (max-width:1100px){.tr-brandbar-tag{font-size:10.5px;letter-spacing:.03em;padding-left:12px;}.tr-brandbar-in{gap:12px;}.tr-brandbar-name{font-size:16px;}}@media (max-width:640px){.tr-brandbar{padding:8px 12px;}.tr-brandbar-in{gap:10px;}.tr-brandbar-logo{max-height:44px;max-width:64vw;}.tr-brandbar-tag{font-size:9.5px;letter-spacing:.06em;padding-left:10px;}}.tr-footer{background:#0b3a5a;color:#cfe0ec;text-align:center;padding:22px 20px;margin-top:40px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1.7;}.tr-footer p{margin:0 0 6px;}.tr-footer p:last-child{margin-bottom:0;}.tr-footer a{color:#cfe0ec;text-decoration:none;white-space:nowrap;}.tr-footer a:hover{text-decoration:underline;}@media(max-width:600px){.tr-footer{padding-bottom:104px;}}@media (min-width:641px){.tr-footer{padding-bottom:96px}}@media(max-width:600px){.hero img{height:auto !important;max-height:none;object-fit:contain}}img,picture,iframe,video{max-width:100%}img{height:auto}body>main,body>.wrap{max-width:900px;margin:0 auto;padding:20px}@media(max-width:600px){body>main,body>.wrap{padding:15px}}.tr-nav{background:#fff;border-bottom:1px solid #e3ecf5;position:relative;z-index:5}.tr-nav-in{max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap;gap:2px;padding:8px 10px;justify-content:center}.tr-nav a{font-size:.81rem;color:#12324f;text-decoration:none;padding:6px 6px;border-radius:999px;white-space:nowrap}.tr-nav a:hover{background:#eef5fb}.tr-navtoggle{display:none}.tr-navburger{display:none}@media(max-width:700px){.tr-navburger{display:flex;align-items:center;gap:8px;margin:8px 14px;padding:10px 14px;background:#fff;border:1px solid #d7e6f2;border-radius:10px;color:#12324f;font-size:.95rem;font-weight:700;cursor:pointer;width:calc(100% - 28px);box-sizing:border-box;}.tr-navburger::before{content:"\2630";font-size:1.1rem;line-height:1}.tr-nav-in{display:none}.tr-navtoggle:checked~.tr-nav-in{display:flex;flex-direction:column;align-items:stretch;gap:2px;padding:4px 14px 12px;}.tr-nav-in a{padding:11px 12px;border-radius:8px;background:#f4faff}}.yt-facade{position:relative;display:block;margin:0;border-radius:14px;overflow:hidden;background:#000;cursor:pointer}.yt-facade img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}.yt-facade .yt-play{position:absolute;inset:0;display:grid;place-items:center;background:rgba(2,62,138,.18);transition:background .15s}.yt-facade:hover .yt-play{background:rgba(2,62,138,.28)}.yt-facade .yt-play i{width:74px;height:74px;border-radius:50%;background:#ff0000;position:relative;box-shadow:0 6px 20px rgba(0,0,0,.35)}.yt-facade .yt-play i::after{content:"";position:absolute;left:28px;top:22px;border-style:solid;border-width:15px 0 15px 24px;border-color:transparent transparent transparent #fff}.yt-facade iframe{display:block;width:100%;aspect-ratio:16/9;border:0}.tr-footer-social{display:inline-flex;align-items:center;vertical-align:middle;direction:ltr;gap:2px;white-space:nowrap}.tr-footer .tr-social{display:inline-grid;place-items:center;min-width:17px;min-height:20px;color:inherit;border-radius:3px}.tr-footer .tr-social svg{display:block;width:12px;height:12px;opacity:.72}.tr-footer .tr-social-youtube svg{width:22px;height:22px;opacity:1}.tr-footer .tr-social:hover svg,.tr-footer .tr-social:focus-visible svg{opacity:1}.tr-footer .tr-social:focus-visible{outline:2px solid currentColor;outline-offset:1px}
-.tr-brandbar-text{display:flex;align-items:baseline;gap:16px;min-width:0}.tr-brandbar-name{font-family:Arial,Helvetica,sans-serif;font-size:18px;font-weight:700;color:#0b3a5a;letter-spacing:-.01em;white-space:nowrap}@media (max-width:640px){.tr-brandbar-text{gap:10px}.tr-brandbar-name{font-size:15px}.tr-brandbar-tag{display:none}}
+@media(max-width:700px){.tr-brandbar-word{font-size:17px;}}.tr-brandbar-tag{font-size:12px;line-height:1.35;letter-spacing:.06em;text-transform:uppercase;color:#0b3a5a;border-left:1px solid #d5e0e8;padding-left:18px;}@media (min-width:641px) and (max-width:1000px){.tr-brandbar-tag{display:none;}}@media (min-width:1001px) and (max-width:1100px){.tr-brandbar-tag{font-size:10.5px;letter-spacing:.03em;padding-left:12px;}.tr-brandbar-in{gap:12px;}.tr-brandbar-name{font-size:16px;}}@media (max-width:640px){.tr-brandbar{padding:8px 12px;}.tr-brandbar-in{gap:10px;}.tr-brandbar-logo{max-height:44px;max-width:64vw;}.tr-brandbar-tag{font-size:9.5px;letter-spacing:.06em;padding-left:10px;}}.tr-footer{background:#0b3a5a;color:#cfe0ec;text-align:center;padding:22px 20px;margin-top:40px;font-family:"Inter",Arial,Helvetica,sans-serif;font-size:13px;line-height:1.7;}.tr-footer p{margin:0 0 6px;}.tr-footer p:last-child{margin-bottom:0;}.tr-footer a{color:#cfe0ec;text-decoration:none;white-space:nowrap;}.tr-footer a:hover{text-decoration:underline;}@media(max-width:600px){.tr-footer{padding-bottom:104px;}}@media (min-width:641px){.tr-footer{padding-bottom:96px}}@media(max-width:600px){.hero img{height:auto !important;max-height:none;object-fit:contain}}img,picture,iframe,video{max-width:100%}img{height:auto}body>main,body>.wrap{max-width:900px;margin:0 auto;padding:20px}@media(max-width:600px){body>main,body>.wrap{padding:15px}}.tr-nav{background:#fff;border-bottom:1px solid #e3ecf5;position:relative;z-index:5}.tr-nav-in{max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap;gap:2px;padding:8px 10px;justify-content:center}.tr-nav a{font-size:.81rem;color:#0b3a5a;text-decoration:none;padding:6px 6px;border-radius:999px;white-space:nowrap}.tr-nav a:hover{background:#e9f0f6}.tr-navtoggle{display:none}.tr-navburger{display:none}@media(max-width:700px){.tr-navburger{display:flex;align-items:center;gap:8px;margin:8px 14px;padding:10px 14px;background:#fff;border:1px solid #d7e6f2;border-radius:10px;color:#0b3a5a;font-size:.95rem;font-weight:700;cursor:pointer;width:calc(100% - 28px);box-sizing:border-box;}.tr-navburger::before{content:"\2630";font-size:1.1rem;line-height:1}.tr-nav-in{display:none}.tr-navtoggle:checked~.tr-nav-in{display:flex;flex-direction:column;align-items:stretch;gap:2px;padding:4px 14px 12px;}.tr-nav-in a{padding:11px 12px;border-radius:8px;background:#e9f0f6}}.yt-facade{position:relative;display:block;margin:0;border-radius:14px;overflow:hidden;background:#000;cursor:pointer}.yt-facade img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}.yt-facade .yt-play{position:absolute;inset:0;display:grid;place-items:center;background:rgba(11,58,90,.18);transition:background .15s}.yt-facade:hover .yt-play{background:rgba(11,58,90,.28)}.yt-facade .yt-play i{width:74px;height:74px;border-radius:50%;background:#ff0000;position:relative;box-shadow:0 6px 20px rgba(0,0,0,.35)}.yt-facade .yt-play i::after{content:"";position:absolute;left:28px;top:22px;border-style:solid;border-width:15px 0 15px 24px;border-color:transparent transparent transparent #fff}.yt-facade iframe{display:block;width:100%;aspect-ratio:16/9;border:0}.tr-footer-social{display:inline-flex;align-items:center;vertical-align:middle;direction:ltr;gap:2px;white-space:nowrap}.tr-footer .tr-social{display:inline-grid;place-items:center;min-width:17px;min-height:20px;color:inherit;border-radius:3px}.tr-footer .tr-social svg{display:block;width:12px;height:12px;opacity:.72}.tr-footer .tr-social-youtube svg{width:22px;height:22px;opacity:1}.tr-footer .tr-social:hover svg,.tr-footer .tr-social:focus-visible svg{opacity:1}.tr-footer .tr-social:focus-visible{outline:2px solid currentColor;outline-offset:1px}
+.tr-brandbar-text{display:flex;align-items:baseline;gap:16px;min-width:0}.tr-brandbar-name{font-family:"Inter",Arial,Helvetica,sans-serif;font-size:18px;font-weight:700;color:#0b3a5a;letter-spacing:-.01em;white-space:nowrap}@media (max-width:640px){.tr-brandbar-text{gap:10px}.tr-brandbar-name{font-size:15px}.tr-brandbar-tag{display:none}}
 
 /* Mobil-Pass 23.12.2026: Lesbarkeit und Tippflaechen */
 @media (max-width:640px){.tr-footer{padding-left:64px;padding-right:64px;padding-bottom:150px;}}@media (max-width:640px){span.tcard-badge,.tcard-badge{font-size:12px;padding:3px 10px;}.tr-brandbar-tag{font-size:11.5px;letter-spacing:.04em;}.tr-footer{font-size:14px;line-height:1.6;}.tr-footer a{display:inline-block;padding:6px 2px;white-space:normal;overflow-wrap:break-word;max-width:100%;}.tr-footer p{margin:0 0 10px;}}@media (max-width:640px){.tr-footer .tr-footer-social a{display:inline-grid;min-width:40px;min-height:40px;place-items:center;}.tr-footer .tr-social{min-width:34px;min-height:34px;}.tr-footer .tr-social svg{width:18px;height:18px;}.tr-footer .tr-social-youtube svg{width:26px;height:26px;}}
 
 /* Positionierungszeile unter der H1 */
-.home-hero-in .positioning{font-size:1.06rem;line-height:1.5;font-weight:600;margin:.4rem 0 .9rem;max-width:46rem;color:#eaf6ff}
+.home-hero-in .positioning{font-size:1.06rem;line-height:1.5;font-weight:600;margin:.4rem 0 .9rem;max-width:46rem;color:#e9f0f6}
 .home-hero-in .positioning+.positioning{margin-top:0}
 
 .positioning-sub{font-size:17px;font-weight:600;color:#0b3a5a;margin:6px 0 0;}
@@ -18,11 +31,12 @@
 .hero.hero-portrait .hero-portrait-fg{position:relative;height:100%!important;width:auto!important;max-width:100%;object-fit:contain!important;box-shadow:0 6px 26px rgba(0,0,0,.35)}
 @media(max-width:700px){.hero.hero-portrait{aspect-ratio:4/3}}
 
-.hero-caption{font-size:13px;color:#4a6b88;margin:8px 0 0;}
+.hero-caption{font-size:13px;color:#4d6875;margin:8px 0 0;}
 
 /* Kontrast-Fix 24.12.2026: WhatsApp- und Formular-Knoepfe, Breadcrumbs, Bildunterschriften, Links im Text.
-   Ziel 4,5:1. Vorher: weisser Text auf #0f7a3d = 1,98:1, Grau #5a7a8c auf #f4fbff = 4,37:1. */
-a.cta-wa,.ec-cta,.tcard-wa,.cta.wa,.lb-btn-wa,.rp-send,.tr-form button,form.tr-form button{background:#0E7A3F !important;color:#ffffff !important}
+   Ziel 4,5:1. Gemessen 30.12.2026: weisser Text auf #0E7A3F = 5,42:1, Grau #4D6875 auf #E9F0F6 = 5,14:1. Die frueheren 1,98:1 gehoerten zum alten WhatsApp-Gruen. */
+a.cta-wa,.ec-cta,.tcard-wa,.cta.wa,.lb-btn-wa,.rp-send{background:#0E7A3F !important;color:#ffffff !important}
+.tr-form button,form.tr-form button{background:#F2A93B !important;color:#000000 !important}
 a.cta-wa:hover,.ec-cta:hover,.tcard-wa:hover,.lb-btn-wa:hover,.rp-send:hover,.tr-form button:hover{background:#0B6633 !important}
 nav.breadcrumbs,nav.breadcrumbs a,nav.breadcrumbs li,.breadcrumbs,.breadcrumbs a,.breadcrumbs li,nav.breadcrumb,nav.breadcrumb a,nav.breadcrumb li,.breadcrumb,.breadcrumb a,.breadcrumb li{color:#4D6875 !important}
 figcaption,.gallery figcaption,figure figcaption,blockquote cite,cite{color:#4D6875 !important}
@@ -46,16 +60,16 @@ img.btn-wa-ico{width:1.05em !important;height:1.05em !important;aspect-ratio:aut
 @media (min-width:641px){.tr-footer{padding-right:110px}}
 /* Vertrauensblock 27.12.2026 */
 .tr-trust{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 10px;margin:0 0 18px;padding:0;list-style:none}
-.tr-trust li{background:#eef5fb;border:1px solid #dbe8f3;border-radius:999px;padding:6px 12px;font-size:13px;line-height:1.3;color:#12324f;white-space:nowrap}
+.tr-trust li{background:#e9f0f6;border:1px solid #dbe8f3;border-radius:999px;padding:6px 12px;font-size:13px;line-height:1.3;color:#0b3a5a;white-space:nowrap}
 @media(max-width:640px){.tr-trust{gap:6px 8px;margin-bottom:14px}.tr-trust li{font-size:12px;padding:5px 10px}}
 .tr-trust-lead{text-align:center;font-size:15px;font-weight:700;color:#0b3a5a;margin:0 0 10px}
 @media(max-width:640px){.tr-trust-lead{font-size:14px;margin-bottom:8px}}
 @media(min-width:900px){.tr-trust{display:grid;grid-template-columns:repeat(3,max-content);justify-content:center;gap:8px 10px}}
-.tr-trust-note{text-align:center;font-size:13px;color:#4a6a83;margin:6px 0 14px}
+.tr-trust-note{text-align:center;font-size:13px;color:#4d6875;margin:6px 0 14px}
 @media(max-width:640px){.tr-trust-note{font-size:12px;margin:4px 0 12px}}
 .price-link{margin:10px 0 0;font-size:14px}
-.price-link a{color:#0b5c8a;text-decoration:underline;text-underline-offset:2px}
-.date-hint{display:block;font-size:13px;color:#3e6079;margin-top:3px}
+.price-link a{color:#0b3a5a;text-decoration:underline;text-underline-offset:2px}
+.date-hint{display:block;font-size:13px;color:#4d6875;margin-top:3px}
 
 /* Tourseiten ohne Breadcrumb: die Ueberschrift gehoert in die erste Zeile.
    Fehlt der Breadcrumb, blieb Zeile 1 leer und die erste Karte darunter
@@ -73,7 +87,7 @@ img.btn-wa-ico{width:1.05em !important;height:1.05em !important;aspect-ratio:aut
 }
 
 /* Breadcrumb: einzige Quelle, die Seiten tragen kein eigenes Spur-CSS mehr */
-.breadcrumbs{font-size:13px;color:#5a7a8c;padding:14px 0 0}
+.breadcrumbs{font-size:13px;color:#4d6875;padding:14px 0 0}
 .breadcrumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0}
 .breadcrumbs li{list-style:none}
 .breadcrumbs li:not(:last-child)::after{content:" › ";color:#9db4c2}
@@ -87,21 +101,21 @@ body:not(:has(.tr-bar)):has(.whatsapp-button){padding-bottom:84px}
 }
 
 /* Schwebender WhatsApp-Knopf: eine Groesse, ein Ring, nur hier definiert */
-.whatsapp-button{position:fixed;right:20px;bottom:25px;width:62px;height:62px;background:#0f7a3d;border-radius:50%;display:flex;align-items:center;justify-content:center;z-index:9999;box-shadow:0 4px 15px rgba(0,0,0,.3);transition:transform .3s ease;animation:whatsappFloat 2.2s infinite ease-in-out}
+.whatsapp-button{position:fixed;right:20px;bottom:25px;width:62px;height:62px;background:#0e7a3f;border-radius:50%;display:flex;align-items:center;justify-content:center;z-index:9999;box-shadow:0 4px 15px rgba(0,0,0,.3);transition:transform .3s ease;animation:whatsappFloat 2.2s infinite ease-in-out}
 .whatsapp-button svg{width:34px;height:34px;fill:#fff}
 .whatsapp-button:hover{transform:scale(1.12);text-decoration:none}
-.whatsapp-button::after{content:"";position:absolute;width:100%;height:100%;border-radius:50%;border:3px solid #0f7a3d;animation:whatsappPulse 2s infinite;box-sizing:border-box}
+.whatsapp-button::after{content:"";position:absolute;width:100%;height:100%;border-radius:50%;border:3px solid #0e7a3f;animation:whatsappPulse 2s infinite;box-sizing:border-box}
 .tr-bar .whatsapp-button::after{content:none}
 @keyframes whatsappFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
 @keyframes whatsappPulse{0%{transform:scale(1);opacity:.7}70%{transform:scale(1.35);opacity:0}100%{transform:scale(1.35);opacity:0}}
 @media(max-width:600px){.whatsapp-button{width:58px;height:58px;right:15px;bottom:20px}.whatsapp-button svg{width:31px;height:31px}}
 
 /* Sprachleiste: einzige Quelle */
-.tr-langbar{background:#f7fbfd;border-bottom:1px solid #e2edf3}
+.tr-langbar{background:#e9f0f6;border-bottom:1px solid #e2edf3}
 .tr-langbar-in{max-width:1100px;margin:0 auto;padding:5px 14px;display:flex;flex-wrap:wrap;gap:2px 10px;font-size:.76rem;line-height:1.4}
-.tr-langbar-in a{color:#4a6b80;text-decoration:none;padding:1px 3px;border-radius:4px}
-.tr-langbar-in a:hover{color:#0f5c86;text-decoration:underline}
-.tr-langbar-in a[aria-current]{color:#0f5c86;font-weight:700;background:#e8f3fa}
+.tr-langbar-in a{color:#4d6875;text-decoration:none;padding:1px 3px;border-radius:4px}
+.tr-langbar-in a:hover{color:#0b3a5a;text-decoration:underline}
+.tr-langbar-in a[aria-current]{color:#0b3a5a;font-weight:700;background:#e9f0f6}
 @media(max-width:640px){.tr-langbar-in a{display:inline-flex;align-items:center;min-height:44px;padding:0 8px}}
 
 /* Mit Buchungsleiste kein zweiter Knopf: der schwebende ist dann aus */
@@ -110,34 +124,34 @@ table{display:block;overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:to
 @media(max-width:400px){body .tr-bar .tr-bar-b{white-space:normal}body .tour-list span{white-space:normal}}
 
 /* css9: Basis-Layout */
-.button { display:inline-block; margin-top:15px; padding:12px 18px; background:#ffb703; color:#000; font-weight:bold; border-radius:8px; }
-.button:hover { background:#faa307; text-decoration:none; }
+.button { display:inline-block; margin-top:15px; padding:12px 18px; background:#f2a93b; color:#000; font-weight:bold; border-radius:8px; }
+.button:hover { background:#e39a2b; text-decoration:none; }
 .card { background:#fff; padding:20px; margin-top:18px; border-radius:12px; box-shadow:0 3px 10px rgba(0,0,0,0.08); }
 .container { max-width:900px; margin:auto; padding:20px; }
 .cta-box { text-align:center; margin-top:16px; }
-.cta-mail { display:inline-block; margin-top:10px; color:#0077b6; font-size:15px; }
-.cta-wa { display:inline-block; background:#0f7a3d; color:#fff; font-weight:bold; padding:15px 26px; border-radius:10px; font-size:17px; }
-.cta-wa:hover { background:#1ebe5a; text-decoration:none; }
-.fact { background:#e8f4fb; border-radius:10px; padding:10px 8px; font-size:14px; line-height:1.35; }
-.fact b { display:block; color:#023e8a; font-size:16px; }
+.cta-mail { display:inline-block; margin-top:10px; color:#0b3a5a; font-size:15px; }
+.cta-wa { display:inline-block; background:#0e7a3f; color:#fff; font-weight:bold; padding:15px 26px; border-radius:10px; font-size:17px; }
+.cta-wa:hover { background:#0b6633; text-decoration:none; }
+.fact { background:#e9f0f6; border-radius:10px; padding:10px 8px; font-size:14px; line-height:1.35; }
+.fact b { display:block; color:#0b3a5a; font-size:16px; }
 .facts { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; margin-top:16px; text-align:center; }
 .faq p { margin:0 0 16px; }
 .gallery { display:grid; grid-template-columns:repeat(2,1fr); gap:12px; margin-top:16px; }
-.gallery figcaption { font-size:13px; color:#555; padding-top:6px; }
+.gallery figcaption { font-size:13px; color:#4d6875; padding-top:6px; }
 .gallery figure { margin:0; }
 .gallery img { width:100%; aspect-ratio:4/3; object-fit:cover; height:auto; display:block; border-radius:10px; }
 .hero img { width:100%; height:340px; object-fit:cover; object-position:center 50%; display:block; border-radius:12px; }
-.price-box { text-align:center; background:#e8f9f1; color:#0a7f5a; border-radius:10px; padding:16px; font-weight:bold; font-size:18px; }
-.price-box span { font-size:26px; color:#023e8a; }
-.topbar { background:#ffb703; text-align:center; padding:12px; font-weight:bold; }
-a { color:#0077b6; text-decoration:none; }
+.price-box { text-align:center; background:#e9f0f6; color:#0b3a5a; border-radius:10px; padding:16px; font-weight:bold; font-size:18px; }
+.price-box span { font-size:26px; color:#0b3a5a; }
+.topbar { background:#f2a93b; text-align:center; padding:12px; font-weight:bold; }
+a { color:#0b3a5a; text-decoration:none; }
 a:hover { text-decoration:underline; }
-body { margin:0; font-family:Arial,sans-serif; background:#f4fbff; color:#222; line-height:1.7; }
-footer { text-align:center; padding:25px 15px; background:#023e8a; color:white; margin-top:20px; font-size:14px; }
+body { margin:0; font-family:"Inter",Arial,Helvetica,sans-serif; background:#e9f0f6; color:#0b3a5a; line-height:1.7; }
+footer { text-align:center; padding:25px 15px; background:#0b3a5a; color:white; margin-top:20px; font-size:14px; }
 footer a { color:white; }
-h1 { text-align:center; color:#023e8a; font-size:32px; line-height:1.3; }
-h2 { color:#0077b6; margin-top:0; }
-h3 { color:#023e8a; margin-bottom:4px; }
+h1 { text-align:center; color:#0b3a5a; font-size:32px; line-height:1.3; }
+h2 { color:#0b3a5a; margin-top:0; }
+h3 { color:#0b3a5a; margin-bottom:4px; }
 li { margin-bottom:6px; }
 ul { padding-left:18px; }
 @media(max-width:600px) { .container { padding:15px; } }
@@ -165,19 +179,19 @@ ul { padding-left:18px; }
    Leiste ueber die Cookie-Leiste, solange die zu sehen ist. */
 @media (max-width:640px){
   .tr-bar{position:fixed;left:0;right:0;bottom:0;z-index:2147482000;display:flex;align-items:stretch;gap:6px;background:#fff;border-top:1px solid #cddced;padding:7px 8px calc(7px + env(safe-area-inset-bottom,0px));box-shadow:0 -2px 10px rgba(0,0,0,.12);box-sizing:border-box}
-  .tr-bar-b{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:6px 8px;border-radius:9px;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:700;line-height:1.1;text-decoration:none;text-align:center;white-space:nowrap;box-sizing:border-box}
+  .tr-bar-b{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:6px 8px;border-radius:9px;font-family:"Inter",Arial,Helvetica,sans-serif;font-size:14px;font-weight:700;line-height:1.1;text-decoration:none;text-align:center;white-space:nowrap;box-sizing:border-box}
   .tr-bar-b svg{width:19px;height:19px;flex:0 0 auto;fill:currentColor}
   .tr-bar-b:hover,.tr-bar-b:focus{text-decoration:none}
-  .tr-bar-call{background:#eef5fb;border:1px solid #cfe0ee;color:#0b3a5a}
-  .tr-bar-wa{background:#0f7a3d;color:#fff}
-  .tr-bar-ask{background:#ffb703;color:#0b3a5a}
+  .tr-bar-call{background:#e9f0f6;border:1px solid #cfe0ee;color:#0b3a5a}
+  .tr-bar-wa{background:#0e7a3f;color:#fff}
+  .tr-bar-ask{background:#f2a93b;color:#0b3a5a}
   body:has(.tr-bar){padding-bottom:calc(66px + env(safe-area-inset-bottom,0px))}
   body:has(.tr-bar) .tr-footer{padding-bottom:calc(120px + env(safe-area-inset-bottom,0px))}
 }
 @media (min-width:641px){.tr-bar{display:none!important}}
 
 /* 2026-12-30 Tourenseiten: Inklusiv-Liste in der Buchungskarte, Seitenende einklappbar */
-.booking-request .br-inkl{margin:10px 0 2px;font-size:13px;line-height:1.45;color:#33566f}
+.booking-request .br-inkl{margin:10px 0 2px;font-size:13px;line-height:1.45;color:#4d6875}
 .booking-request .br-inkl>summary{font-weight:600;color:#0b3a5a;cursor:pointer}
 .booking-request .br-inkl ul{margin:6px 0 0 18px;padding:0}
 main.tour>details.card>summary{cursor:pointer}
