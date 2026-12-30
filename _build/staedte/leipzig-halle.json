@@ -1,0 +1,108 @@
+{
+  "slug": "hurghada-ab-leipzig-halle",
+  "stadt": "Leipzig/Halle",
+  "land": "Deutschland",
+  "region": "Sachsen und Sachsen-Anhalt",
+  "iata": "LEJ",
+  "title": "Hurghada ab Leipzig/Halle: Flug, Transfer und Reisezeit 2027",
+  "description": "Direktflüge ab Leipzig/Halle nach Hurghada: im Winter täglich, 89 Flugtage, fünf Airlines, Transfer vom Flughafen Hurghada und die Ferien in Sachsen.",
+  "h1": "Hurghada ab Leipzig/Halle: Flug, Transfer und beste Reisezeit",
+  "meta_zeile": "Stadtseite · Stand 30. Dezember 2026 · Lesezeit etwa 4 Minuten",
+  "krumen": [["Anreise aus Deutschland, Österreich und der Schweiz", "/hurghada-ab-flughaefen.html"], ["Hurghada ab Leipzig/Halle", null]],
+  "kurz": "täglich im Winter, fünf Airlines",
+  "intro": [
+    "Der Flughafen Leipzig/Halle liegt zwischen zwei Städten und zwei Bundesländern: Leipzig in Sachsen, Halle in Sachsen-Anhalt. Er ist der einzige Flughafen in Mitteldeutschland mit täglichem Direktflug nach Hurghada, im Winterflugplan 2026/27 mit 89 Flugtagen und fünf Airlines.",
+    "Die Seite nennt die Zahlen, den Weg von beiden Hauptbahnhöfen zum Flughafen, die Fahrzeiten in Hurghada und die sächsischen Ferientermine. Visum und Ankunft stehen auf der Seite für Gäste aus Deutschland."
+  ],
+  "flug": {
+    "titel": "Der Flug ab Leipzig/Halle",
+    "tabelle": [
+      ["Flughafen", "Leipzig/Halle (LEJ)"],
+      ["Entfernung", "rund 3.250 km Luftlinie"],
+      ["Flugzeit", "veröffentlicht der Flughafen nicht"],
+      ["Flugtage im Winter", "täglich"],
+      ["Flugtage im Plan", "89 zwischen 29.12.2026 und 27.03.2027"],
+      ["Abflugzeiten", "zwischen 07:40 und 20:20 Uhr"],
+      ["Airlines", "fünf"]
+    ],
+    "airlines_zeile": "Im Winterflugplan 2026/27 fliegen fünf Airlines ab Leipzig/Halle direkt nach Hurghada:",
+    "airlines": ["Air Cairo", "Corendon Airlines", "FlyPlus", "Marabu", "SkyUp Europe"],
+    "absaetze": [
+      "Der Januar ist mit 31 Flugtagen voll belegt, der Februar hat 28, der März bis zum 27. wieder 27. Im Dezember sind es drei, weil der Plan am 29. beginnt. Wer im Winter kurzfristig fliegen will, findet hier fast immer einen Tag.",
+      "Eine Flugzeit veröffentlicht der Flughafen für die Strecke nicht. Die Angaben stammen aus dem Flugplan vom 20. Dezember 2026; prüfen Sie Ihren Termin bei der Airline."
+    ],
+    "monate_zeile": "Flugtage pro Monat ab Leipzig/Halle nach Hurghada, Winterflugplan:",
+    "monate": [["Dezember 2026 (ab 29.)", "3"], ["Januar 2027", "31"], ["Februar 2027", "28"], ["März 2027 (bis 27.)", "27"]],
+    "quelle": "Quelle: Flugplan des Flughafens Leipzig/Halle (PDF, Stand 6. November 2026), geprüft am 20. Dezember 2026 (über direktab.de, Direktflug Leipzig/Halle–Hurghada)."
+  },
+  "transfer": {
+    "titel": "Vom Flughafen Hurghada zum Hotel",
+    "absaetze": [
+      "In Hurghada sind es fünfzehn Minuten in die Stadt und bis zu einer Stunde in die Resortgebiete im Süden. Die Tabelle nennt die Fahrzeiten, die auf unserer Transfer-Seite mit den Preisen stehen.",
+      "Die Abholung am Hotel ist bei unseren Touren im Preis; bezahlt wird erst am Tag der Tour."
+    ],
+    "ziele": [
+      ["Hurghada Stadt, Sakkala, El Kawther, Mamsha", "15 Minuten"],
+      ["Sahl Hasheesh", "25 Minuten"],
+      ["Makadi Bay", "30 Minuten"],
+      ["El Gouna", "35 Minuten"],
+      ["Soma Bay", "45 Minuten"],
+      ["Safaga", "60 Minuten"]
+    ],
+    "fussnote": "Fahrzeiten und Preise: <a href=\"/flughafentransfer.html\">Flughafentransfer ab Hurghada</a>."
+  },
+  "reisezeit": {
+    "titel": "Beste Reisemonate für Gäste aus Mitteldeutschland",
+    "absaetze": [
+      "Sachsen beginnt 2027 früh in die Sommerferien, am 10. Juli, und bleibt bis 20. August. Für Familien aus Leipzig ist der Juli damit der Monat mit dem größten Andrang; wer ohne Kinder reist, nimmt den September.",
+      "Sachsen hat im Februar eine Woche Winterferien, die für einen Kurzurlaub am Roten Meer reicht. Sachsen-Anhalt hat seine Winterferien in derselben Zeit, für Gäste aus Halle ändert sich also nichts."
+    ],
+    "ferien_zeile": "Ferientermine in Sachsen:",
+    "ferien": [
+      ["Weihnachtsferien 2026/27", "23.12.2026 bis 02.01.2027"],
+      ["Winterferien 2027", "08.02. bis 19.02.2027"],
+      ["Osterferien 2027", "26.03. bis 02.04.2027"],
+      ["Pfingstferien 2027", "07.05.2027, dazu 15.05. bis 18.05.2027"],
+      ["Sommerferien 2027", "10.07. bis 20.08.2027"],
+      ["Herbstferien 2027", "11.10. bis 23.10.2027"],
+      ["Weihnachtsferien 2027/28", "23.12.2027 bis 01.01.2028"]
+    ],
+    "ferien_hinweis": "Die Tabelle nennt die Termine für Sachsen. Für Sachsen-Anhalt weichen sie im Detail ab, die Winter- und Sommerferien liegen aber in derselben Zeit. Verbindlich ist der Ferienkalender der Schule.",
+    "ferien_quelle": "Quelle: Kultusministerkonferenz, Ferien im Schuljahr 2026/2027 und 2027/2028, Stand 1. Dezember 2026 (kmk.org, Ferienregelung)."
+  },
+  "anreise": {
+    "titel": "So kommen Sie zum Flughafen Leipzig/Halle",
+    "absaetze": [
+      "Die S-Bahn-Linien S5 und S5X fahren direkt zum Flughafen. Vom Leipziger Hauptbahnhof dauert die Fahrt zwölf Minuten, vom Hauptbahnhof Halle zehn. Zusammen fahren die beiden Linien alle 30 Minuten.",
+      "Die Station liegt unter dem Abfertigungsgebäude; Aufzüge und Rolltreppen führen barrierefrei zum Check-in. Wer aus Altenburg oder Zwickau kommt, fährt mit derselben Linie durch."
+    ],
+    "quelle": "Quelle: S-Bahn Mitteldeutschland, Anreise zum Flughafen, abgerufen am 30. Dezember 2026."
+  },
+  "touren_titel": "Welche Touren ab Leipzig/Halle passen",
+  "touren_text": "Mit täglichen Flügen im Winter lassen sich die langen Tage frei legen. Diese vier decken Wasser, Wüste und Kultur ab:",
+  "touren": [
+    ["/orange-bay-hurghada.html", "Orange Bay", "Inseltag ab 25 € pro Person"],
+    ["/white-island-hurghada.html", "White Island", "Sandbank im flachen Wasser, ab 25 €"],
+    ["/2-stunden-quadtour.html", "Quad, zwei Stunden", "Kurz genug für den Nachmittag"],
+    ["/luxor-ausflug-tal-der-koenige-karnak.html", "Luxor", "Ein ganzer Tag, rund vier Stunden Fahrt"]
+  ],
+  "faq": [
+    ["Fliegt man ab Leipzig/Halle täglich nach Hurghada?", "Im Winterflugplan 2026/27 täglich, mit 89 Flugtagen zwischen dem 29. Dezember 2026 und dem 27. März 2027."],
+    ["Welche Airlines fliegen ab Leipzig/Halle nach Hurghada?", "Air Cairo, Corendon Airlines, FlyPlus, Marabu und SkyUp Europe."],
+    ["Wie lange dauert der Flug von Leipzig/Halle nach Hurghada?", "Eine Flugzeit veröffentlicht der Flughafen für die Strecke nicht. Die Luftlinie beträgt etwa 3.250 Kilometer."],
+    ["Wie komme ich vom Hauptbahnhof zum Flughafen Leipzig/Halle?", "Mit der S5 oder S5X in zwölf Minuten ab Leipzig, in zehn Minuten ab Halle. Zusammen fahren sie alle 30 Minuten."],
+    ["Wann sind 2027 in Sachsen Sommerferien?", "Vom 10. Juli bis 20. August 2027, nach dem Ferienkalender der Kultusministerkonferenz."]
+  ],
+  "weiter": [
+    ["/hurghada-aus-deutschland.html", "Gäste aus Deutschland", "Flug, Visum, Ankunft mit Quellen"],
+    ["/hurghada-ab-flughaefen.html", "Alle Flughäfen", "Deutschland, Österreich, Schweiz"],
+    ["/fluege-aegypten.html", "Flüge suchen", "Abflughafen wählen, Preise bei Skyscanner"],
+    ["/flughafentransfer.html", "Flughafentransfer", "Elf Ziele, Festpreis pro Fahrzeug"]
+  ],
+  "quellen": [
+    "Flug: Flugplan des Flughafens Leipzig/Halle (PDF, Stand 06.11.2026), geprüft 20.12.2026, 89 Flugtage bis 27.03.2027 (direktab.de).",
+    "Ferien: Kultusministerkonferenz, Ferien im Schuljahr 2026/2027 und 2027/2028, Stand 01.12.2026.",
+    "Anreise: S-Bahn Mitteldeutschland, Anreise Flughafen, abgerufen 30.12.2026.",
+    "Transferzeiten: eigene Seite flughafentransfer.html."
+  ]
+}
