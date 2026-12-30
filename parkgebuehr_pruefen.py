@@ -37,6 +37,30 @@ AUS = ['Nationalpark Giftun', 'nemzeti parkban', 'nationalparken', 'im Nationalp
        'der Frage, ob', 'de vraag of', 'W cenie transfer z hotelu, opłata za wstęp', 'the bay in the national park']
 
 
+
+
+# --- Zweite Regel: Aussage "es faellt eine Gebuehr an" ohne Klarstellung -----------
+AUSSAGE = re.compile(r'(f[äa]llt\s+eine\s+\w*geb[üu]hr|kommt\s+eine\s+\w*geb[üu]hr|geb[üu]hr\s+an|'
+                     r'obowiązuje\s+opłata|opłata\s+parkowa\s+obowiązuje|pobierana\s+jest\s+opłata|'
+                     r'parkdíjat\s+kell\s+fizetni|díjat\s+kell\s+fizetni|a\s+park\s+fee\s+applies|'
+                     r'there\s+is\s+a\s+park\s+fee|geldt\s+een\s+parkkosten|er\s+zijn\s+parkkosten|'
+                     r'se\s+aplic[ăa]\s+o\s+tax[ăa]|exist[ăa]\s+o\s+tax[ăa]|tillkommer\s+en\s+avgift|'
+                     r'une\s+taxe\s+s.applique|il\s+y\s+a\s+une\s+taxe)', re.I)
+KLAR = re.compile(r'(nicht im preis|nicht enthalten|nicht inklusive|niet in de prijs|niet inbegrepen|'
+                  r'not included|not in the price|non inclus|non comprise|nu este inclus|nu sunt incluse|'
+                  r'nie jest w cenie|nie jest wliczon|poza ceną|inte i priset|inte ingår|nincs az árban|'
+                  r'nincs benne|kell kifizetni|płaci się|przy pomoście|pomoście|hafen|haven|hamnen|'
+                  r'debarcader|harbour|au port|la fața locului|plătește|betalas)', re.I)
+
+
+def aussage_ohne_klarstellung(rel, txt):
+    funde = []
+    for m in AUSSAGE.finditer(txt):
+        fenster = txt[max(0, m.start() - 120):m.start() + 260]
+        if not KLAR.search(fenster):
+            funde.append((rel, fenster.strip()[:160]))
+    return funde
+
 def main():
     root = '.'
     funde = []
@@ -59,6 +83,8 @@ def main():
                 if '?' in win or any(a.lower() in win.lower() for a in AUS):
                     continue
                 funde.append((rel, win[:160]))
+            txt = re.sub(r'\s+', ' ', TAG.sub(' ', s))
+            funde.extend(aussage_ohne_klarstellung(rel, txt))
     if STILL:
         print(len(funde))
     else:
