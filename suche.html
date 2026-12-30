@@ -35,6 +35,7 @@
 <input id="q" type="search" autocomplete="off" placeholder="Suchbegriff eingeben" aria-describedby="trefferzahl">
 <button type="submit" id="los">Suchen</button>
 </form>
+<div style="flex:1 1 100%;margin:0 0 4px"><label for="ort" id="ortlbl" class="suchhinweis" style="display:block;margin:0 0 4px">Ort</label><select id="ort" style="min-height:44px;padding:8px 10px;font-size:15px;border:1px solid #cfe0ee;border-radius:10px;font-family:inherit;min-width:230px"><option value="">Alle Orte</option></select></div>
 <p class="suchhinweis" id="trefferzahl" aria-live="polite"></p>
 <ul class="suchtreffer" id="treffer"></ul>
 <p class="suchleer" id="leer" hidden>Dazu haben wir keine Seite gefunden. Schreiben Sie uns per WhatsApp, wir helfen direkt weiter.</p>
@@ -62,6 +63,7 @@
           punkte += imTitel?3:1;
         }
         if(!alle) continue;
+        if(ortAktiv && (d[i].o||[]).indexOf(ortAktiv)===-1) continue;
         if(t.indexOf(klein(q))>-1) punkte+=5;
         if(t.indexOf(klein(q))===0) punkte+=6;
         if(d[i].l===(window.TRL_LANG||'de')) punkte+=2;
@@ -82,7 +84,56 @@
       leer.hidden = top.length>0;
     });
   }
+  var ort=document.getElementById('ort'), ortAktiv='';
+  function orteFuellen(){
+    if(!ort) return;
+    var L=window.TRL_LANG||'de';
+    var namen=(window.TRORT&&window.TRORT[L])||null;
+    if(!namen) return;
+    var OW=(window.TRORT_WORT&&window.TRORT_WORT[L])||['Ort','Alle Orte'];
+    while(ort.options.length>1){ ort.remove(1); }
+    if(ort.options[0]) ort.options[0].textContent=OW[1];
+    var lbl=document.getElementById('ortlbl'); if(lbl) lbl.textContent=OW[0];
+    var labels=window.TRORT_REIHENFOLGE||[];
+    for(var i=0;i<labels.length;i++){
+      var o=document.createElement('option'); o.value=labels[i];
+      o.textContent=namen[labels[i]]||labels[i]; ort.appendChild(o);
+    }
+    if(ortAktiv) ort.value=ortAktiv;
+    if(!window.__ortInit){
+      window.__ortInit=1;
+      var m=location.search.match(/[?&]ort=([a-z-]+)/);
+      if(m){
+        var treffer=false;
+        for(var k=0;k<ort.options.length;k++){ if(ort.options[k].value===m[1]) treffer=true; }
+        if(treffer){ ortAktiv=m[1]; ort.value=m[1]; if(feld.value.trim().length>2){suchen(feld.value)}else{ortsTreffer()} }
+      }
+    }
+  }
+  window.orteFuellen=orteFuellen;
+  function ortsTreffer(){
+    if(!ortAktiv) return null;
+    laden().then(function(d){
+      var r=[]; for(var i=0;i<d.length;i++){ if((d[i].o||[]).indexOf(ortAktiv)>-1) r.push(d[i]); }
+      var cur=window.TRL_LANG||'de';
+      function rang(e){ return e.l===cur?0:(e.l==='de'?1:2); }
+      r.sort(function(a,b){ return rang(a)-rang(b) || a.t.length-b.t.length });
+      var top=r.slice(0,30); liste.innerHTML='';
+      for(var k=0;k<top.length;k++){
+        var e=top[k], li=document.createElement('li'), a=document.createElement('a');
+        a.href=e.u; a.textContent=e.t;
+        if(e.l&&e.l!=='de'){var sp=document.createElement('span');sp.className='suchsprache';sp.textContent=e.l.toUpperCase();a.appendChild(sp)}
+        var p=document.createElement('p'); p.textContent=e.d||'';
+        li.appendChild(a); if(e.d) li.appendChild(p); liste.appendChild(li);
+      }
+      zahl.textContent = r.length ? (r.length + ' ' + (window.TRL&&window.TRL.zn?window.TRL.zn:'Seiten')) : '';
+      leer.hidden = r.length>0;
+    });
+    return true;
+  }
   feld.addEventListener('input', function(){ if(feld.value.trim().length>2) suchen(feld.value) });
+  if(ort){ ort.addEventListener('change', function(){ ortAktiv=ort.value; if(!ortAktiv){liste.innerHTML='';zahl.textContent='';leer.hidden=true;return} if(feld.value.trim().length>2){suchen(feld.value)}else{ortsTreffer()} }); }
+  orteFuellen();
   document.getElementById('los').addEventListener('click', function(){ suchen(feld.value) });
   document.querySelector('form').addEventListener('submit', function(e){e.preventDefault(); suchen(feld.value)});
   if(location.hash==='#q'||location.search.indexOf('q=')>-1){
@@ -91,6 +142,9 @@
 })();
 </script>
 <script>
+window.TRORT_REIHENFOLGE=["hurghada", "makadi", "sahl-hasheesh", "soma-bay", "safaga", "el-gouna", "el-quseir", "port-ghalib", "marsa-alam", "luxor", "kairo", "assuan"];
+window.TRORT={"de": {"hurghada": "Hurghada", "makadi": "Makadi Bay", "sahl-hasheesh": "Sahl Hasheesh", "soma-bay": "Soma Bay", "safaga": "Safaga", "el-gouna": "El Gouna", "el-quseir": "El Quseir", "port-ghalib": "Port Ghalib", "marsa-alam": "Marsa Alam", "luxor": "Luxor", "kairo": "Kairo", "assuan": "Assuan"}, "en": {"hurghada": "Hurghada", "makadi": "Makadi Bay", "sahl-hasheesh": "Sahl Hasheesh", "soma-bay": "Soma Bay", "safaga": "Safaga", "el-gouna": "El Gouna", "el-quseir": "El Quseir", "port-ghalib": "Port Ghalib", "marsa-alam": "Marsa Alam", "luxor": "Luxor", "kairo": "Cairo", "assuan": "Aswan"}, "fr": {"hurghada": "Hurghada", "makadi": "Makadi Bay", "sahl-hasheesh": "Sahl Hasheesh", "soma-bay": "Soma Bay", "safaga": "Safaga", "el-gouna": "El Gouna", "el-quseir": "El Quseir", "port-ghalib": "Port Ghalib", "marsa-alam": "Marsa Alam", "luxor": "Louxor", "kairo": "Le Caire", "assuan": "Assouan"}, "hu": {"hurghada": "Hurghada", "makadi": "Makadi Bay", "sahl-hasheesh": "Sahl Hasheesh", "soma-bay": "Soma Bay", "safaga": "Safaga", "el-gouna": "El Gouna", "el-quseir": "El Quseir", "port-ghalib": "Port Ghalib", "marsa-alam": "Marsa Alam", "luxor": "Luxor", "kairo": "Kairó", "assuan": "Asszuán"}, "sv": {"hurghada": "Hurghada", "makadi": "Makadi Bay", "sahl-hasheesh": "Sahl Hasheesh", "soma-bay": "Soma Bay", "safaga": "Safaga", "el-gouna": "El Gouna", "el-quseir": "El Quseir", "port-ghalib": "Port Ghalib", "marsa-alam": "Marsa Alam", "luxor": "Luxor", "kairo": "Kairo", "assuan": "Assuan"}, "nl": {"hurghada": "Hurghada", "makadi": "Makadi Bay", "sahl-hasheesh": "Sahl Hasheesh", "soma-bay": "Soma Bay", "safaga": "Safaga", "el-gouna": "El Gouna", "el-quseir": "El Quseir", "port-ghalib": "Port Ghalib", "marsa-alam": "Marsa Alam", "luxor": "Luxor", "kairo": "Caïro", "assuan": "Aswan"}, "pl": {"hurghada": "Hurghada", "makadi": "Makadi Bay", "sahl-hasheesh": "Sahl Hasheesh", "soma-bay": "Soma Bay", "safaga": "Safaga", "el-gouna": "El Gouna", "el-quseir": "El Quseir", "port-ghalib": "Port Ghalib", "marsa-alam": "Marsa Alam", "luxor": "Luksor", "kairo": "Kair", "assuan": "Asuan"}, "ro": {"hurghada": "Hurghada", "makadi": "Makadi Bay", "sahl-hasheesh": "Sahl Hasheesh", "soma-bay": "Soma Bay", "safaga": "Safaga", "el-gouna": "El Gouna", "el-quseir": "El Quseir", "port-ghalib": "Port Ghalib", "marsa-alam": "Marsa Alam", "luxor": "Luxor", "kairo": "Cairo", "assuan": "Assuan"}};
+window.TRORT_WORT={"de": ["Ort", "Alle Orte"], "en": ["Destination", "All destinations"], "fr": ["Destination", "Toutes les destinations"], "hu": ["Helyszín", "Minden helyszín"], "sv": ["Plats", "Alla platser"], "nl": ["Bestemming", "Alle bestemmingen"], "pl": ["Miejsce", "Wszystkie miejsca"], "ro": ["Destinație", "Toate destinațiile"]};
 window.TRSUCH={"de": {"t": "Suche", "h": "Suche", "l": "Wonach suchen Sie? Zum Beispiel White Island, Quad Makadi, Luxor, Hotel.", "p": "Suchbegriff eingeben", "b": "Suchen", "e": "Dazu haben wir keine Seite gefunden. Schreiben Sie uns per WhatsApp, wir helfen direkt weiter.", "z": "Seite", "zn": "Seiten", "g": "gefunden", "s": "Zum Inhalt springen", "ti": "Suche"}, "en": {"t": "Search", "h": "Search", "l": "What are you looking for? For example White Island, Quad Makadi, Luxor, hotel.", "p": "Enter a search term", "b": "Search", "e": "We found no page for that. Message us on WhatsApp and we will help you directly.", "z": "page", "zn": "pages", "g": "found", "s": "Skip to content", "ti": "Search"}, "ro": {"t": "Căutare", "h": "Căutare", "l": "Ce căutați? De exemplu White Island, Quad Makadi, Luxor, hotel.", "p": "Introduceți termenul căutat", "b": "Caută", "e": "Nu am găsit nicio pagină. Scrieți-ne pe WhatsApp, vă ajutăm direct.", "z": "pagină", "zn": "pagini", "g": "găsite", "s": "Sari la conținut", "ti": "Căutare"}, "fr": {"t": "Recherche", "h": "Recherche", "l": "Que cherchez-vous ? Par exemple White Island, Quad Makadi, Louxor, hôtel.", "p": "Saisir un terme", "b": "Rechercher", "e": "Nous n’avons trouvé aucune page. Écrivez-nous sur WhatsApp, nous vous aidons directement.", "z": "page", "zn": "pages", "g": "trouvées", "s": "Aller au contenu", "ti": "Recherche"}, "hu": {"t": "Keresés", "h": "Keresés", "l": "Mit keres? Például White Island, Quad Makadi, Luxor, hotel.", "p": "Keresőszó", "b": "Keresés", "e": "Nem találtunk oldalt. Írjon nekünk WhatsAppon, segítünk.", "z": "találat", "zn": "találat", "g": "", "s": "Ugrás a tartalomra", "ti": "Keresés"}, "sv": {"t": "Sök", "h": "Sök", "l": "Vad söker du? Till exempel White Island, Quad Makadi, Luxor, hotell.", "p": "Ange sökord", "b": "Sök", "e": "Vi hittade ingen sida. Skriv till oss på WhatsApp så hjälper vi dig.", "z": "sida", "zn": "sidor", "g": "hittade", "s": "Hoppa till innehåll", "ti": "Sök"}, "nl": {"t": "Zoeken", "h": "Zoeken", "l": "Waar zoekt u naar? Bijvoorbeeld White Island, Quad Makadi, Luxor, hotel.", "p": "Zoekterm invoeren", "b": "Zoeken", "e": "We vonden geen pagina. Stuur ons een WhatsApp-bericht, we helpen u graag.", "z": "pagina", "zn": "pagina's", "g": "gevonden", "s": "Naar de inhoud", "ti": "Zoeken"}, "pl": {"t": "Szukaj", "h": "Szukaj", "l": "Czego szukasz? Na przykład White Island, Quad Makadi, Luksor, hotel.", "p": "Wpisz szukaną frazę", "b": "Szukaj", "e": "Nie znaleźliśmy takiej strony. Napisz do nas na WhatsApp, pomożemy.", "z": "strona", "zn": "stron", "g": "znalezionych", "s": "Przejdź do treści", "ti": "Szukaj"}};
 (function(){
   var m=location.search.match(/[?&]lang=([a-z]{2})/); var L=(m&&window.TRSUCH[m[1]])?m[1]:"de";
@@ -98,7 +152,8 @@ window.TRSUCH={"de": {"t": "Suche", "h": "Suche", "l": "Wonach suchen Sie? Zum B
   document.documentElement.lang=L;
   document.title=T.ti+" | Tünnes Reisen by Pyramiden Reisen EU";
   function set(id,val){var e=document.getElementById(id); if(e) e.textContent=val;}
-  set("h1",T.h); set("lbl",T.l); set("los",T.b); set("leer",T.e);
+  set("h1",T.h); set("lbl",T.l);
+  if(window.orteFuellen) window.orteFuellen(); set("los",T.b); set("leer",T.e);
   var sk=document.querySelector(".skip-link"); if(sk) sk.textContent=T.s;
   var q=document.getElementById("q"); if(q) q.placeholder=T.p;
 })();
