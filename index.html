@@ -460,6 +460,29 @@ input[type=date],input[type=text],input[type=email],input[type=tel],select,texta
 @media(max-width:640px){.home-hero .hero-img{height:clamp(430px,118vw,540px)}}
 </style>
 <script type="application/ld+json">{"@type": "Organization", "@id": "https://pyramidenreisen.eu/#organization", "name": "Tünnes Reisen by Pyramiden Reisen EU", "alternateName": "Pyramiden Reisen EU", "legalName": "Pyramiden Reisen EU", "url": "https://pyramidenreisen.eu/", "logo": {"@type": "ImageObject", "url": "https://pyramidenreisen.eu/images/brand/og-card.png"}, "telephone": "+201026134719", "address": {"@type": "PostalAddress", "streetAddress": "Redcon building, Sheraton Street", "addressLocality": "Hurghada", "addressRegion": "Red Sea Governorate", "postalCode": "84511", "addressCountry": "EG"}, "identifier": {"@type": "PropertyValue", "propertyID": "Tourism licence no.", "value": "2466"}, "sameAs": ["https://www.youtube.com/@Hurghada.Marsa.Alam.Touren", "https://www.facebook.com/Hurghada.Marsa.Alam.Touren", "https://www.instagram.com/visit___egypt"]}</script>
+<style>
+/* startseite-slider:v1 */
+/* Startseite: Bildfolie im Kopf, Text darueber, WhatsApp-Knopf weicht dem Text */
+
+.home-hero .home-hero-slider{width:100%;margin:0}
+.home-hero .home-hero-frame{aspect-ratio:auto;height:clamp(320px,46vw,500px);border-radius:0;background:#0f2d40}
+.home-hero .trip-slide img{width:100%;height:100%;object-fit:cover}
+.home-hero .trip-slide:not([hidden])::before{display:none}
+.home-hero-in{background:none}
+.home-hero-text{position:relative;isolation:isolate;align-self:flex-start;max-width:100%}
+.home-hero-text::before{content:"";position:absolute;left:-20px;right:-90px;top:-70px;bottom:-14px;z-index:-1;background:radial-gradient(120% 78% at 0% 70%,rgba(2,16,34,.90) 0%,rgba(2,16,34,.88) 50%,rgba(2,16,34,.74) 76%,rgba(2,16,34,.40) 90%,rgba(2,16,34,0) 100%)}
+@media(min-width:641px){.home-hero-text::before{content:none}.home-hero-in::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(52% 56% at 24% 52%,rgba(2,16,34,.66) 0%,rgba(2,16,34,.62) 42%,rgba(2,16,34,.46) 70%,rgba(2,16,34,.20) 88%,rgba(2,16,34,0) 100%)}.home-hero .cta-wa{position:relative;z-index:2}.home-hero-text{position:relative;z-index:1}}
+.home-hero h1{text-shadow:0 1px 2px rgba(0,10,25,.92),0 2px 12px rgba(0,10,25,.55)}
+.home-hero p{text-shadow:0 1px 2px rgba(0,10,25,.9),0 2px 10px rgba(0,10,25,.5)}
+@media(max-width:640px){
+  .home-hero .home-hero-frame{height:clamp(560px,150vw,700px)}
+  .home-hero .trip-slider-controls{top:10px;right:10px}
+  .home-hero-in{padding-top:54px}
+  .home-hero h1{max-width:20ch;font-size:clamp(1.42rem,6.1vw,1.85rem)}
+  body .whatsapp-button{width:52px;height:52px;right:12px;bottom:14px}
+  body .whatsapp-button svg{width:28px;height:28px}
+}
+</style>
 </head>
 <body><a class="skip-link" href="#main">Zum Inhalt springen</a>
 
@@ -471,16 +494,37 @@ input[type=date],input[type=text],input[type=email],input[type=tel],select,texta
 
 
 <div class="home-hero">
-<img class="hero-img" src="/images/white-island-hurghada/white-island-sandbank-flachwasser-boot.webp" srcset="/images/white-island-hurghada/white-island-sandbank-flachwasser-boot-480.webp 480w, /images/white-island-hurghada/white-island-sandbank-flachwasser-boot-720.webp 720w, /images/white-island-hurghada/white-island-sandbank-flachwasser-boot-960.webp 960w, /images/white-island-hurghada/white-island-sandbank-flachwasser-boot.webp 1200w" sizes="100vw" width="1200" height="1600" alt="Weißer Sand und flaches türkisfarbenes Wasser an der White Island bei Hurghada" decoding="async" fetchpriority="high">
+<!-- hero-slider:v1 -->
+<section class="trip-slider home-hero-slider" data-interval="5000" aria-label="Bilder unserer Touren" data-play="Bildfolge starten" data-pause="Bildfolge anhalten">
+<div class="trip-slider-frame home-hero-frame" data-frame>
+<div class="trip-slide home-hero-slide" role="group" aria-label="Foto 1 von 6"><img srcset="/images/white-island-hurghada/white-island-sandbank-flachwasser-boot-480.webp 480w, /images/white-island-hurghada/white-island-sandbank-flachwasser-boot-720.webp 720w, /images/white-island-hurghada/white-island-sandbank-flachwasser-boot-960.webp 960w" sizes="100vw" src="/images/white-island-hurghada/white-island-sandbank-flachwasser-boot.webp" width="1200" height="1600" alt="Weißer Sand und flaches türkisfarbenes Wasser an der White Island bei Hurghada" decoding="async" draggable="false" loading="eager" fetchpriority="high"></div>
+<div class="trip-slide home-hero-slide" role="group" aria-label="Foto 2 von 6" hidden><img srcset="/images/orange-bay-hurghada/orange-bay-bucht-luftbild-480.webp 480w, /images/orange-bay-hurghada/orange-bay-bucht-luftbild-720.webp 720w, /images/orange-bay-hurghada/orange-bay-bucht-luftbild-960.webp 960w" sizes="100vw" src="/images/orange-bay-hurghada/orange-bay-bucht-luftbild.webp" width="1600" height="897" alt="Luftbild der Bucht von Orange Bay mit Sandbank, Steg und Riffkante" decoding="async" draggable="false" loading="lazy"></div>
+<div class="trip-slide home-hero-slide" role="group" aria-label="Foto 3 von 6" hidden><img srcset="/images/wuestensafaris-hurghada/wuestensafari-hurghada-duenen-480.webp 480w, /images/wuestensafaris-hurghada/wuestensafari-hurghada-duenen-720.webp 720w, /images/wuestensafaris-hurghada/wuestensafari-hurghada-duenen-960.webp 960w" sizes="100vw" src="/images/wuestensafaris-hurghada/wuestensafari-hurghada-duenen.webp" width="1100" height="825" alt="Dünen in der Wüste bei Hurghada" decoding="async" draggable="false" loading="lazy"></div>
+<div class="trip-slide home-hero-slide" role="group" aria-label="Foto 4 von 6" hidden><img srcset="/images/pferde-reiten-hurghada/pferde-wueste-480.webp 480w" sizes="100vw" src="/images/pferde-reiten-hurghada/pferde-wueste.webp" width="690" height="460" alt="Pferde reiten in der Wüste bei Hurghada" decoding="async" draggable="false" loading="lazy"></div>
+<div class="trip-slide home-hero-slide" role="group" aria-label="Foto 5 von 6" hidden><img srcset="/images/white-island-hurghada/white-island-hurghada-boote-horizont-480.webp 480w, /images/white-island-hurghada/white-island-hurghada-boote-horizont-720.webp 720w" sizes="100vw" src="/images/white-island-hurghada/white-island-hurghada-boote-horizont.webp" width="902" height="676" alt="Türkises Wasser mit Ausflugsbooten am Horizont bei Hurghada" decoding="async" draggable="false" loading="lazy"></div>
+<div class="trip-slide home-hero-slide" role="group" aria-label="Foto 6 von 6" hidden><img srcset="/images/hammam-massage-und-spa/massageraum-zwei-liegen-480.webp 480w, /images/hammam-massage-und-spa/massageraum-zwei-liegen-720.webp 720w, /images/hammam-massage-und-spa/massageraum-zwei-liegen-960.webp 960w" sizes="100vw" src="/images/hammam-massage-und-spa/massageraum-zwei-liegen.webp" width="1200" height="900" alt="Massageraum im Hammam in Hurghada" decoding="async" draggable="false" loading="lazy"></div>
+</div>
+<div class="trip-slider-controls" data-controls hidden>
+<button type="button" data-prev aria-label="Vorheriges Bild"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+<button type="button" data-toggle aria-label="Bildfolge anhalten"><svg data-pause-icon viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v14m6-14v14"/></svg><svg data-play-icon viewBox="0 0 24 24" aria-hidden="true" hidden><path d="m9 5 11 7-11 7z"/></svg></button>
+<button type="button" data-next aria-label="Nächstes Bild"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+<span class="trip-slider-sr" data-status aria-live="polite"></span>
+</div>
+</section>
+<!-- /hero-slider -->
 <div class="home-hero-in">
-<h1>Hurghada Ausflüge: White Island, Quad Makadi, Reiten und Spa</h1>
-<p>Hurghada Ausflüge mit Preis, Dauer und Abholung am Hotel: White Island und die weiße Sandbank, Quad-Touren in Makadi Bay, Reiten am Strand und Hammam mit Massage. Dazu Inseln, Schnorcheln, Speedboot, Wüste, Luxor und Kairo.</p>
-      <p class="positioning">Deutschsprachige Betreuung. Persönlich. Transparent. Ohne Vorauszahlung.</p>
+<div class="home-hero-text">
+<h1>Hurghada Ausflüge: White Island, Quad, Reiten und Spa</h1>
+<p>Hurghada Ausflüge mit Preis, Dauer und Abholung am Hotel: White Island und die weiße Sandbank, Quad-Touren in Makadi Bay, Reiten am Strand und Hammam mit Massage.</p>
+<p class="positioning">Deutschsprachige Betreuung. Persönlich. Transparent. Ohne Vorauszahlung.</p>
+</div>
 <a class="cta-wa" href="https://wa.me/201026134719?text=Hallo%2C%20ich%20habe%20eine%20Frage%20zu%20einer%20Tour%20in%20Hurghada." target="_blank" rel="noopener noreferrer"><img decoding="async" loading="lazy" class="btn-wa-ico" src="/icons/whatsapp-btn.svg" alt="" width="18" height="18">Unverbindlich anfragen</a>
 </div>
 </div>
 
 <main id="main" class="container"><p><a href="/hurghada-ausfluege.html">Überblick: Ausflüge ab Hurghada mit Abholgebieten und Planungshilfe</a></p>
+<!-- hero-rest:v1 -->
+<p>Außerdem im Programm: Inseln, Schnorcheln, Speedboot, Wüste, Luxor und Kairo.</p>
 <p class="tr-trust-lead">Deutschsprachige Betreuung, Zahlung vor Ort, keine Anzahlung.</p>
 <ul class="tr-trust"><li>Tourismuslizenz Nr. 2466</li><li>8 Sprachen</li><li>Zahlung vor Ort</li><li>Abholung vom Hotel inklusive</li></ul>
 <div class="card" style="margin-top:0"><h2>Unsere Touren</h2>
@@ -659,5 +703,8 @@ document.addEventListener('click',function(e){
 
 </style>
 <script src="/assets/nav-menu.js?v=20261229" defer></script>
+<script>/* whatsapp-nicht-ueber-text:v1 */
+(function(){var b=document.querySelector(".whatsapp-button"),h=document.querySelector(".home-hero");if(!b||!h||!("IntersectionObserver" in window))return;var mq=matchMedia("(max-width:640px)"),sicht=true;function set(){var v=sicht&&mq.matches;b.style.visibility=v?"hidden":"";b.setAttribute("aria-hidden",v?"true":"false");}new IntersectionObserver(function(e){sicht=e[0].isIntersecting;set();},{threshold:.3}).observe(h);if(mq.addEventListener){mq.addEventListener("change",set);}function vor(){var i=document.querySelectorAll(".home-hero-slide img[loading=lazy]");for(var k=0;k<i.length;k++){i[k].loading="eager";}}if(document.readyState==="complete"){vor();}else{addEventListener("load",vor);}})();
+</script>
 </body>
 </html>
