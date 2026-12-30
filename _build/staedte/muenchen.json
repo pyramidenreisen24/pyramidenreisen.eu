@@ -1,0 +1,108 @@
+{
+  "slug": "hurghada-ab-muenchen",
+  "stadt": "München",
+  "land": "Deutschland",
+  "region": "Bayern",
+  "iata": "MUC",
+  "title": "Hurghada ab München: Flug, Transfer und Reisezeit 2027",
+  "description": "Direktflüge ab München nach Hurghada: sechs Flüge pro Woche, acht Airlines, Flugzeit, Transfer vom Flughafen Hurghada und die Ferien in Bayern.",
+  "h1": "Hurghada ab München: Flug, Transfer und beste Reisezeit",
+  "meta_zeile": "Stadtseite · Stand 30. Dezember 2026 · Lesezeit etwa 4 Minuten",
+  "krumen": [["Anreise aus Deutschland, Österreich und der Schweiz", "/hurghada-ab-flughaefen.html"], ["Hurghada ab München", null]],
+  "kurz": "sechs Flüge pro Woche, acht Airlines",
+  "intro": [
+    "Ab München fliegen Sie an sechs Tagen der Woche direkt nach Hurghada, mit acht Airlines. Der Mittwoch ist der Tag, an dem im Winterflugplan 2026/27 nur einzelne Termine belegt sind: Wer mittwochs fliegen will, prüft den Termin bei der Airline oder weicht auf Dienstag oder Donnerstag aus.",
+    "Die Seite nennt die Zahlen zur Strecke ab München, den Weg vom Hauptbahnhof zum Flughafen, die Fahrzeiten vom Flughafen Hurghada in die Hotelgebiete und die bayerischen Ferientermine. Visum und Ankunft stehen auf der Seite für Gäste aus Deutschland."
+  ],
+  "flug": {
+    "titel": "Der Flug ab München",
+    "tabelle": [
+      ["Flughafen", "München (MUC)"],
+      ["Entfernung", "rund 3.020 km Luftlinie"],
+      ["Flugzeit", "rund 4 Std. 20 Min."],
+      ["Flugtage im Winter", "Montag, Dienstag, Donnerstag, Freitag, Samstag, Sonntag; mittwochs einzelne Termine"],
+      ["Flugtage im Plan", "81 zwischen 29.12.2026 und 27.03.2027"],
+      ["Abflugzeiten", "zwischen 07:05 und 19:45 Uhr"],
+      ["Airlines", "acht"]
+    ],
+    "airlines_zeile": "Im Winterflugplan 2026/27 fliegen acht Airlines ab München direkt nach Hurghada:",
+    "airlines": ["Air Cairo", "AlMasria Universal Airlines", "Condor", "Corendon Airlines", "Discover Airlines", "Nile Air", "Sky Vision Airlines", "TUIfly"],
+    "absaetze": [
+      "Die ersten Maschinen gehen kurz nach sieben Uhr morgens, die letzte gegen zwanzig Uhr. Wer am Ankunftstag noch eine Tour buchen will, sollte den Vormittagsflug nehmen: Bei der Landung um 13:45 Uhr bleibt der Nachmittag, bei der Landung am Abend nicht.",
+      "Discover Airlines fliegt saisonal, die übrigen Airlines im Winterflugplan. Stand dieser Angaben ist der 29. Dezember 2026; den Termin selbst prüfen Sie im Flugplan der Airline oder am Flughafen."
+    ],
+    "monate_zeile": "Flugtage pro Monat ab München nach Hurghada, Winterflugplan:",
+    "monate": [["Dezember 2026 (ab 29.)", "3"], ["Januar 2027", "29"], ["Februar 2027", "24"], ["März 2027 (bis 27.)", "25"]],
+    "quelle": "Quelle: Flugplan des Flughafens München, Stand 29. Dezember 2026 (über direktab.de, Direktflug München–Hurghada; dort jeder Flug mit Uhrzeit und Gültigkeit)."
+  },
+  "transfer": {
+    "titel": "Vom Flughafen Hurghada zum Hotel",
+    "absaetze": [
+      "Der Flughafen Hurghada liegt direkt an der Hotelküste. Hurghada Stadt erreichen Sie in etwa fünfzehn Minuten, die Resortgebiete weiter südlich in einer halben bis einer Stunde.",
+      "Bei unseren Touren holen wir am Hotel ab, die Abholung ist im Preis. Für den reinen Flughafentransfer stehen die Preise pro Fahrzeug auf der Transfer-Seite."
+    ],
+    "ziele": [
+      ["Hurghada Stadt, Sakkala, El Kawther, Mamsha", "15 Minuten"],
+      ["Sahl Hasheesh", "25 Minuten"],
+      ["Makadi Bay", "30 Minuten"],
+      ["El Gouna", "35 Minuten"],
+      ["Soma Bay", "45 Minuten"],
+      ["Safaga", "60 Minuten"]
+    ],
+    "fussnote": "Fahrzeiten und Preise: <a href=\"/flughafentransfer.html\">Flughafentransfer ab Hurghada</a>."
+  },
+  "reisezeit": {
+    "titel": "Beste Reisemonate für Gäste aus Bayern",
+    "absaetze": [
+      "Bayern hat 2027 die spätesten Sommerferien aller Bundesländer: Sie beginnen am 2. August und laufen bis 13. September. Die zweite Julihälfte ist damit die ruhigste Zeit im bayerischen Sommer, während aus Nordrhein-Westfalen und Baden-Württemberg längst Ferien sind.",
+      "Umgekehrt ist Mitte September noch warm und deutlich leerer als im August. Der Winterflugplan endet am 27. März 2027; was danach ab München fliegt, steht im Sommerflugplan der Airlines."
+    ],
+    "ferien_zeile": "Ferientermine in Bayern:",
+    "ferien": [
+      ["Weihnachtsferien 2026/27", "24.12.2026 bis 08.01.2027"],
+      ["Frühjahrsferien 2027", "08.02. bis 12.02.2027"],
+      ["Osterferien 2027", "22.03. bis 02.04.2027"],
+      ["Pfingstferien 2027", "18.05. bis 28.05.2027"],
+      ["Sommerferien 2027", "02.08. bis 13.09.2027"],
+      ["Herbstferien 2027", "02.11. bis 05.11.2027, dazu der 17.11.2027"],
+      ["Weihnachtsferien 2027/28", "24.12.2027 bis 07.01.2028"]
+    ],
+    "ferien_hinweis": "Die Termine sind die der Kultusministerkonferenz. Bewegliche Ferientage legt die Schule fest; verbindlich ist der Ferienkalender der Schule.",
+    "ferien_quelle": "Quelle: Kultusministerkonferenz, Ferien im Schuljahr 2026/2027 und 2027/2028, Stand 1. Dezember 2026 (kmk.org, Ferienregelung)."
+  },
+  "anreise": {
+    "titel": "So kommen Sie zum Flughafen München",
+    "absaetze": [
+      "Vom Münchner Hauptbahnhof fahren die S-Bahn-Linien S1 und S8 abwechselnd zum Flughafen, zusammen ergibt das einen Takt von etwa zehn Minuten. Die Fahrt dauert rund vierzig Minuten; die S1 fährt über den Münchner Westen, die S8 über den Osten.",
+      "Für frühe Abflüge ist die S8 die sichere Wahl: Sie fährt durchgehend, nachts im 40-Minuten-Takt. Die S1 fährt täglich etwa von 3:30 bis 0 Uhr im 20-Minuten-Takt, an Wochenenden und Feiertagen durchgehend."
+    ],
+    "quelle": "Quelle: Flughafen München, Öffentliche Verkehrsmittel, abgerufen am 30. Dezember 2026 (munich-airport.de)."
+  },
+  "touren_titel": "Welche Touren ab München passen",
+  "touren_text": "Bei der Landung um 13:45 Uhr bleibt am Ankunftstag noch der Nachmittag. Für die folgenden Tage passen diese vier:",
+  "touren": [
+    ["/orange-bay-hurghada.html", "Orange Bay", "Inseltag ab 25 € pro Person"],
+    ["/white-island-hurghada.html", "White Island", "Sandbank im flachen Wasser, ab 25 €"],
+    ["/2-stunden-quadtour.html", "Quad, zwei Stunden", "Kurz genug für den Nachmittag"],
+    ["/pyramidenausflug.html", "Kairo und die Pyramiden", "Ein ganzer Tag, früh los"]
+  ],
+  "faq": [
+    ["Wie oft fliegt man ab München direkt nach Hurghada?", "Im Winterflugplan 2026/27 an sechs Tagen pro Woche, mittwochs nur an einzelnen Terminen. Zwischen dem 29. Dezember 2026 und dem 27. März 2027 sind 81 Flugtage im Plan."],
+    ["Wie lange dauert der Flug von München nach Hurghada?", "Rund vier Stunden zwanzig. Die Luftlinie beträgt etwa 3.020 Kilometer."],
+    ["Welche Airlines fliegen ab München nach Hurghada?", "Air Cairo, AlMasria Universal Airlines, Condor, Corendon Airlines, Discover Airlines, Nile Air, Sky Vision Airlines und TUIfly."],
+    ["Wie lange fährt die S-Bahn vom Münchner Hauptbahnhof zum Flughafen?", "Rund vierzig Minuten. S1 und S8 fahren abwechselnd, zusammen etwa alle zehn Minuten."],
+    ["Wann sind 2027 in Bayern Sommerferien?", "Vom 2. August bis 13. September 2027. Bayern beginnt später als alle anderen Bundesländer."]
+  ],
+  "weiter": [
+    ["/hurghada-aus-deutschland.html", "Gäste aus Deutschland", "Flug, Visum, Ankunft mit Quellen"],
+    ["/hurghada-ab-flughaefen.html", "Alle Flughäfen", "Deutschland, Österreich, Schweiz"],
+    ["/fluege-aegypten.html", "Flüge suchen", "Abflughafen wählen, Preise bei Skyscanner"],
+    ["/flughafentransfer.html", "Flughafentransfer", "Elf Ziele, Festpreis pro Fahrzeug"]
+  ],
+  "quellen": [
+    "Flug: Flugplan des Flughafens München, Stand 29.12.2026, jeder Flug mit Uhrzeit und Gültigkeit (direktab.de, Direktflug München–Hurghada).",
+    "Ferien: Kultusministerkonferenz, Ferien im Schuljahr 2026/2027 und 2027/2028, Stand 01.12.2026.",
+    "Anreise: Flughafen München, Öffentliche Verkehrsmittel, abgerufen 30.12.2026.",
+    "Transferzeiten: eigene Seite flughafentransfer.html."
+  ]
+}
