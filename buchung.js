@@ -20,11 +20,11 @@
     de: { wa: '201026134719', dec: ',', priv: '/datenschutz.html',
       ask: 'Preis auf Anfrage.', group: 'Gruppe ab 6 Personen: Preis auf Anfrage, wir nennen ihn mit der Bestätigung.',
             fzg: 'Fahrzeuge',
-      fzgEst: function (sum, n) { return 'Voraussichtlicher Preis: ' + sum + ' für ' + n + (n === 1 ? ' Fahrzeug' : ' Fahrzeuge') + '. Gezahlt wird vor Ort, jetzt wird nichts berechnet.'; },
+      fzgEst: function (sum, n, calc) { return 'Endpreis: ' + (calc || sum) + '. Gezahlt wird vor Ort, jetzt wird nichts berechnet.'; },
       fzgFlat: function (p) { return 'Preis: ab ' + p + ' pro Fahrzeug, unabhängig von der Personenzahl.'; },
 boat: function (p) { return 'Preis: ab ' + p + ' pro Boot, unabhängig von der Personenzahl.'; },
       grp: function (p) { return 'Preis: ab ' + p + ' pro Gruppe, unabhängig von der Personenzahl.'; },
-      est: function (sum, e, k, kt) { return 'Voraussichtlicher Preis: ' + sum + ' für ' + e + (e === 1 ? ' Erwachsenen' : ' Erwachsene') + (k > 0 ? ' und ' + k + (k === 1 ? ' Kind' : ' Kinder') : '') + kt + '. Gezahlt wird vor Ort, jetzt wird nichts berechnet.'; },
+      est: function (sum, e, k, kt, calc) { return 'Endpreis: ' + (calc || sum) + '. Gezahlt wird vor Ort, jetzt wird nichts berechnet.'; },
       kid: function (p) { return ', Kinder ' + p + ' pro Kind'; }, kidAsk: ', Kinder auf Anfrage',
       hello: 'Hallo, ich möchte diese Tour anfragen: ', date: 'Datum', adults: 'Erwachsene', children: 'Kinder', hotel: 'Hotel',
       abholort: 'Abholort', kinderalter: 'Alter der Kinder', nachricht: 'Nachricht',
@@ -46,11 +46,11 @@ stufe: 'Kinder: 0–5 Jahre frei, 6–11 Jahre halber Preis, ab 12 Jahren voller
     en: { wa: '201281758065', dec: '.', priv: '/en/privacy.html',
       ask: 'Price on request.', group: 'Group of 6 or more: price on request, we will quote it with the confirmation.',
             fzg: 'Vehicles',
-      fzgEst: function (sum, n) { return 'Estimated price: ' + sum + ' for ' + n + (n === 1 ? ' vehicle' : 'vehicles') + '. You pay on site after the trip, nothing is charged now.'; },
+      fzgEst: function (sum, n, calc) { return 'Final price: ' + (calc || sum) + '. You pay on site after the trip, nothing is charged now.'; },
       fzgFlat: function (p) { return 'Price: from ' + p + ' per vehicle, whatever the number of guests.'; },
 boat: function (p) { return 'Price: from ' + p + ' per boat, whatever the number of guests.'; },
       grp: function (p) { return 'Price: from ' + p + ' per group, whatever the number of guests.'; },
-      est: function (sum, e, k, kt) { return 'Estimated price: ' + sum + ' for ' + e + (e === 1 ? ' adult' : ' adults') + (k > 0 ? ' and ' + k + (k === 1 ? ' child' : ' children') : '') + kt + '. You pay on site after the trip, nothing is charged now.'; },
+      est: function (sum, e, k, kt, calc) { return 'Final price: ' + (calc || sum) + '. You pay on site after the trip, nothing is charged now.'; },
             kidAlter: function (frei, halb, voll, p) { var t = []; if (frei) t.push(frei + (frei === 1 ? ' child' : ' children') + ' 0–5 free'); if (halb) t.push(halb + (halb === 1 ? ' child' : ' children') + ' 6–11 half price (' + p + ')'); if (voll) t.push(voll + (voll === 1 ? ' child' : ' children') + ' from 12 full'); return ', ' + t.join(', '); },
             kidFehlt: ', children not included yet – please give their ages',
 stufe: 'Children: 0–5 free, 6–11 half price, from 12 full price.',
@@ -71,11 +71,11 @@ kid: function (p) { return ', children ' + p + ' each'; }, kidAsk: ', children o
     ro: { wa: '201281758065', dec: ',', priv: '/en/privacy.html',
       ask: 'Preț la cerere.', group: 'Grup de la 6 persoane: preț la cerere, îl comunicăm odată cu confirmarea.',
             fzg: 'Vehicule',
-      fzgEst: function (sum, n) { return 'Preț estimativ: ' + sum + ' pentru ' + n + (n === 1 ? ' vehicul' : ' vehicule') + '. Plata se face la fața locului, acum nu se percepe nimic.'; },
+      fzgEst: function (sum, n, calc) { return 'Preț final: ' + (calc || sum) + '. Plata se face la fața locului, acum nu se percepe nimic.'; },
       fzgFlat: function (p) { return 'Preț: de la ' + p + ' pe vehicul, indiferent de numărul de persoane.'; },
 boat: function (p) { return 'Preț: de la ' + p + ' pe barcă, indiferent de numărul de persoane.'; },
       grp: function (p) { return 'Preț: de la ' + p + ' pe grup, indiferent de numărul de persoane.'; },
-      est: function (sum, e, k, kt) { return 'Preț estimativ: ' + sum + ' pentru ' + e + (e === 1 ? ' adult' : ' adulți') + (k > 0 ? ' și ' + k + (k === 1 ? ' copil' : ' copii') : '') + kt + '. Plata se face la fața locului, acum nu se percepe nimic.'; },
+      est: function (sum, e, k, kt, calc) { return 'Preț final: ' + (calc || sum) + '. Plata se face la fața locului, acum nu se percepe nimic.'; },
             kidAlter: function (frei, halb, voll, p) { var t = []; if (frei) t.push(frei + (frei === 1 ? ' copil' : ' copii') + ' 0–5 gratuit'); if (halb) t.push(halb + (halb === 1 ? ' copil' : ' copii') + ' 6–11 jumătate de preț (' + p + ')'); if (voll) t.push(voll + (voll === 1 ? ' copil' : ' copii') + ' de la 12 preț întreg'); return ', ' + t.join(', '); },
             kidFehlt: ', copiii nu sunt încă incluși – vă rugăm să indicați vârsta',
 stufe: 'Copii: 0–5 ani gratuit, 6–11 ani jumătate de preț, de la 12 ani preț întreg.',
@@ -96,11 +96,11 @@ kid: function (p) { return ', copii ' + p + ' de copil'; }, kidAsk: ', copii la 
     fr: { wa: '201281758065', dec: ',', priv: '/en/privacy.html',
       ask: 'Prix sur demande.', group: 'Groupe de 6 personnes ou plus : prix sur demande, nous le communiquons avec la confirmation.',
             fzg: 'Véhicules',
-      fzgEst: function (sum, n) { return 'Prix estimé : ' + sum + ' pour ' + n + (n === 1 ? ' véhicule' : ' véhicules') + '. Le paiement se fait sur place, rien n’est débité maintenant.'; },
+      fzgEst: function (sum, n, calc) { return 'Prix estimé : ' + (calc || sum) + '. Le paiement se fait sur place, rien n’est débité maintenant.'; },
       fzgFlat: function (p) { return 'Prix : à partir de ' + p + ' par véhicule, quel que soit le nombre de personnes.'; },
 boat: function (p) { return 'Prix : à partir de ' + p + ' par bateau, quel que soit le nombre de personnes.'; },
       grp: function (p) { return 'Prix : à partir de ' + p + ' par groupe, quel que soit le nombre de personnes.'; },
-      est: function (sum, e, k, kt) { return 'Prix estimé : ' + sum + ' pour ' + e + (e === 1 ? ' adulte' : ' adultes') + (k > 0 ? ' et ' + k + (k === 1 ? ' enfant' : ' enfants') : '') + kt + '. Le paiement se fait sur place, rien n\u2019est débité maintenant.'; },
+      est: function (sum, e, k, kt, calc) { return 'Prix estimé : ' + (calc || sum) + '. Le paiement se fait sur place, rien n\u2019est débité maintenant.'; },
             kidAlter: function (frei, halb, voll, p) { var t = []; if (frei) t.push(frei + (frei === 1 ? ' enfant' : ' enfants') + ' 0–5 gratuit'); if (halb) t.push(halb + (halb === 1 ? ' enfant' : ' enfants') + ' 6–11 demi-tarif (' + p + ')'); if (voll) t.push(voll + (voll === 1 ? ' enfant' : ' enfants') + ' à partir de 12 plein tarif'); return ', ' + t.join(', '); },
             kidFehlt: ', enfants pas encore inclus – merci d’indiquer leur âge',
 stufe: 'Enfants : 0–5 ans gratuit, 6–11 ans demi-tarif, à partir de 12 ans plein tarif.',
@@ -121,11 +121,11 @@ kid: function (p) { return ', enfants ' + p + ' par enfant'; }, kidAsk: ', enfan
     hu: { wa: '201281758065', dec: ',', priv: '/en/privacy.html',
       ask: 'Ár kérésre.', group: '6 fős vagy nagyobb csoport: ár kérésre, a visszaigazolással együtt küldjük.',
             fzg: 'Járművek',
-      fzgEst: function (sum, n) { return 'Becsült ár: ' + sum + ' összesen ' + n + ' járműre. Fizetés a helyszínen, most nem terhelünk semmit.'; },
+      fzgEst: function (sum, n, calc) { return 'Végleges ár: ' + (calc || sum) + '. Fizetés a helyszínen, most nem terhelünk semmit.'; },
       fzgFlat: function (p) { return 'Ár: ' + p + '-tól járművenként, a létszámtól függetlenül.'; },
 boat: function (p) { return 'Ár: ' + p + '-tól hajónként, a létszámtól függetlenül.'; },
       grp: function (p) { return 'Ár: ' + p + '-tól csoportonként, a létszámtól függetlenül.'; },
-      est: function (sum, e, k, kt) { return 'Becsült ár: ' + sum + ' összesen ' + e + ' felnőtt' + (k > 0 ? ' és ' + k + ' gyerek' : '') + kt + '. Fizetés a helyszínen, most nem terhelünk semmit.'; },
+      est: function (sum, e, k, kt, calc) { return 'Végleges ár: ' + (calc || sum) + '. Fizetés a helyszínen, most nem terhelünk semmit.'; },
             kidAlter: function (frei, halb, voll, p) { var t = []; if (frei) t.push(frei + ' gyerek 0–5 ingyenes'); if (halb) t.push(halb + ' gyerek 6–11 fél ár (' + p + ')'); if (voll) t.push(voll + ' gyerek 12 évtől teljes ár'); return ', ' + t.join(', '); },
             kidFehlt: ', a gyerekek még nincsenek beszámítva – kérjük, adja meg az életkorukat',
 stufe: 'Gyerekek: 0–5 év ingyenes, 6–11 év fél ár, 12 évtől teljes ár.',
@@ -146,11 +146,11 @@ kid: function (p) { return ', gyerek ' + p + ' gyerekenként'; }, kidAsk: ', gye
     sv: { wa: '201281758065', dec: ',', priv: '/en/privacy.html',
       ask: 'Pris på förfrågan.', group: 'Grupp från 6 personer: pris på förfrågan, vi anger det med bekräftelsen.',
             fzg: 'Fordon',
-      fzgEst: function (sum, n) { return 'Beräknat pris: ' + sum + ' för ' + n + ' fordon. Du betalar på plats, inget debiteras nu.'; },
+      fzgEst: function (sum, n, calc) { return 'Slutpris: ' + (calc || sum) + '. Du betalar på plats, inget debiteras nu.'; },
       fzgFlat: function (p) { return 'Pris: från ' + p + ' per fordon, oavsett antal personer.'; },
 boat: function (p) { return 'Pris: från ' + p + ' per båt, oavsett antal personer.'; },
       grp: function (p) { return 'Pris: från ' + p + ' per grupp, oavsett antal personer.'; },
-      est: function (sum, e, k, kt) { return 'Beräknat pris: ' + sum + ' för ' + e + ' vuxna' + (k > 0 ? ' och ' + k + ' barn' : '') + kt + '. Betalning på plats, inget debiteras nu.'; },
+      est: function (sum, e, k, kt, calc) { return 'Slutpris: ' + (calc || sum) + '. Betalning på plats, inget debiteras nu.'; },
             kidAlter: function (frei, halb, voll, p) { var t = []; if (frei) t.push(frei + ' barn 0–5 gratis'); if (halb) t.push(halb + ' barn 6–11 halva priset (' + p + ')'); if (voll) t.push(voll + ' barn från 12 fullt pris'); return ', ' + t.join(', '); },
             kidFehlt: ', barnen är inte inräknade än – ange deras ålder',
 stufe: 'Barn: 0–5 år gratis, 6–11 år halva priset, från 12 år fullt pris.',
@@ -171,11 +171,11 @@ kid: function (p) { return ', barn ' + p + ' per barn'; }, kidAsk: ', barn på f
     nl: { wa: '201281758065', dec: ',', priv: '/nl/privacy.html',
       ask: 'Prijs op aanvraag.', group: 'Groep vanaf 6 personen: prijs op aanvraag, we noemen die bij de bevestiging.',
             fzg: 'Voertuigen',
-      fzgEst: function (sum, n) { return 'Verwachte prijs: ' + sum + ' voor ' + n + (n === 1 ? ' voertuig' : ' voertuigen') + '. U betaalt ter plaatse, er wordt nu niets afgeschreven.'; },
+      fzgEst: function (sum, n, calc) { return 'Verwachte prijs: ' + (calc || sum) + '. U betaalt ter plaatse, er wordt nu niets afgeschreven.'; },
       fzgFlat: function (p) { return 'Prijs: vanaf ' + p + ' per voertuig, ongeacht het aantal personen.'; },
 boat: function (p) { return 'Prijs: vanaf ' + p + ' per boot, ongeacht het aantal personen.'; },
       grp: function (p) { return 'Prijs: vanaf ' + p + ' per groep, ongeacht het aantal personen.'; },
-      est: function (sum, e, k, kt) { return 'Verwachte prijs: ' + sum + ' voor ' + e + ' volwassenen' + (k > 0 ? ' en ' + k + ' kinderen' : '') + kt + '. Betalen ter plaatse, nu wordt niets afgeschreven.'; },
+      est: function (sum, e, k, kt, calc) { return 'Verwachte prijs: ' + (calc || sum) + '. Betalen ter plaatse, nu wordt niets afgeschreven.'; },
             kidAlter: function (frei, halb, voll, p) { var t = []; if (frei) t.push(frei + (frei === 1 ? ' kind' : ' kinderen') + ' 0–5 gratis'); if (halb) t.push(halb + (halb === 1 ? ' kind' : ' kinderen') + ' 6–11 halve prijs (' + p + ')'); if (voll) t.push(voll + (voll === 1 ? ' kind' : ' kinderen') + ' vanaf 12 volle prijs'); return ', ' + t.join(', '); },
             kidFehlt: ', kinderen nog niet meegerekend – geef hun leeftijd op',
 stufe: 'Kinderen: 0–5 jaar gratis, 6–11 jaar halve prijs, vanaf 12 jaar volle prijs.',
@@ -196,11 +196,11 @@ kid: function (p) { return ', kinderen ' + p + ' per kind'; }, kidAsk: ', kinder
     pl: { wa: '201281758065', dec: ',', priv: '/en/privacy.html',
       ask: 'Cena na zapytanie.', group: 'Grupa od 6 osób: cena na zapytanie, podamy ją przy potwierdzeniu.',
             fzg: 'Pojazdy',
-      fzgEst: function (sum, n) { return 'Przewidywana cena: ' + sum + ' za ' + n + (n === 1 ? ' pojazd' : ' pojazdy') + '. Płatność na miejscu, teraz nic nie jest pobierane.'; },
+      fzgEst: function (sum, n, calc) { return 'Przewidywana cena: ' + (calc || sum) + '. Płatność na miejscu, teraz nic nie jest pobierane.'; },
       fzgFlat: function (p) { return 'Cena: od ' + p + ' za pojazd, niezależnie od liczby osób.'; },
 boat: function (p) { return 'Cena: od ' + p + ' za łódź, niezależnie od liczby osób.'; },
       grp: function (p) { return 'Cena: od ' + p + ' za grupę, niezależnie od liczby osób.'; },
-      est: function (sum, e, k, kt) { return 'Szacowana cena: ' + sum + ' za ' + e + ' dorosłych' + (k > 0 ? ' i ' + k + ' dzieci' : '') + kt + '. Płatność na miejscu, teraz nic nie pobieramy.'; },
+      est: function (sum, e, k, kt, calc) { return 'Cena końcowa: ' + (calc || sum) + '. Płatność na miejscu, teraz nic nie pobieramy.'; },
             kidAlter: function (frei, halb, voll, p) { var t = []; if (frei) t.push(frei + (frei === 1 ? ' dziecko' : ' dzieci') + ' 0–5 bezpłatnie'); if (halb) t.push(halb + (halb === 1 ? ' dziecko' : ' dzieci') + ' 6–11 pół ceny (' + p + ')'); if (voll) t.push(voll + (voll === 1 ? ' dziecko' : ' dzieci') + ' od 12 pełna cena'); return ', ' + t.join(', '); },
             kidFehlt: ', dzieci jeszcze nie wliczone – proszę podać wiek',
 stufe: 'Dzieci: 0–5 lat bezpłatnie, 6–11 lat pół ceny, od 12 lat pełna cena.',
@@ -275,6 +275,18 @@ kid: function (p) { return ', dzieci ' + p + ' za dziecko'; }, kidAsk: ', dzieci
   ];
   var lang = (document.documentElement.lang || 'de').slice(0, 2).toLowerCase();
   var L = T[lang] || T.en;
+  /* Endpreis-Zeile und Detailblock: eigene Texte je Sprache */
+  var EXTRA = {
+    de: {sum: 'zusammen', noDate: 'Datum noch offen', head: 'Ihre Anfrage', a1: 'Erwachsener', aN: 'Erwachsene', date: 'de'},
+    en: {sum: 'total', noDate: 'date still open', head: 'Your request', a1: 'adult', aN: 'adults', date: 'en'},
+    ro: {sum: 'total', noDate: 'data inca deschisa', head: 'Cererea dumneavoastra', a1: 'adult', aN: 'adulti', date: 'de'},
+    fr: {sum: 'total', noDate: 'date encore ouverte', head: 'Votre demande', a1: 'adulte', aN: 'adultes', date: 'de'},
+    hu: {sum: 'osszesen', noDate: 'a datum meg nyitott', head: 'Az On kérése', a1: 'felnott', aN: 'felnott', date: 'de'},
+    sv: {sum: 'totalt', noDate: 'datumet ar fortfarande oppet', head: 'Din forfragan', a1: 'vuxen', aN: 'vuxna', date: 'de'},
+    nl: {sum: 'samen', noDate: 'datum nog open', head: 'Uw aanvraag', a1: 'volwassene', aN: 'volwassenen', date: 'de'},
+    pl: {sum: 'razem', noDate: 'data jeszcze otwarta', head: 'Panstwa zapytanie', a1: 'dorosly', aN: 'dorosli', date: 'de'}
+  };
+  var X = EXTRA[lang] || EXTRA.en;
 
   function euro(n) {
     var s = (Math.round(n * 100) / 100).toFixed(n % 1 ? 2 : 0);
@@ -429,6 +441,27 @@ kid: function (p) { return ', dzieci ' + p + ' za dziecko'; }, kidAsk: ', dzieci
       var v = o ? parseFloat(o.getAttribute('data-preis') || '') : NaN;
       return { preis: v, text: o ? o.textContent.trim() : '' };
     }
+    var detEl = null;
+    function details() {
+      if (!detEl) {
+        detEl = el('p', 'buchung-details');
+        detEl.style.cssText = 'margin:10px 0 0;padding:10px 12px;border:1px solid #cfe6d8;border-radius:10px;background:#f4fbf7;font-size:13.5px;line-height:1.55;color:#0b3a5a';
+        if (btn && btn.parentNode) { btn.parentNode.insertBefore(detEl, btn); } else { form.appendChild(detEl); }
+      }
+      var z = [], v;
+      v = form.datum && form.datum.value ? form.datum.value : '';
+      if (v && /^\d{4}-\d{2}-\d{2}$/.test(v)) { var t = v.split('-'); v = X.date === 'en' ? (t[2] + '/' + t[1] + '/' + t[0]) : (t[2] + '.' + t[1] + '.' + t[0]); }
+      z.push(L.date + ': ' + (v || X.noDate));
+      v = form.erwachsene && form.erwachsene.value ? form.erwachsene.value : '';
+      if (v) { z.push(L.adults + ': ' + v); }
+      v = form.kinder && form.kinder.value ? (parseInt(form.kinder.value, 10) || 0) : 0;
+      if (v > 0) { z.push(L.children + ': ' + v + (form.kinderalter && form.kinderalter.value ? ' (' + form.kinderalter.value + ')' : '')); }
+      v = form.abholort && form.abholort.value ? form.abholort.value : '';
+      if (v) { z.push(L.abholort + ': ' + v); }
+      v = form.hotel && form.hotel.value ? form.hotel.value.trim() : '';
+      if (v) { z.push(L.hotel + ': ' + v); }
+      detEl.textContent = X.head + ': ' + z.join(' \u00b7 ');
+    }
     function kalk() {
       if (!out) return '';
       var e = parseInt(form.erwachsene && form.erwachsene.value || '0', 10) || 0;
@@ -441,7 +474,7 @@ kid: function (p) { return ', dzieci ' + p + ' za dziecko'; }, kidAsk: ', dzieci
       else if (einheit === 'boot') { var bw = bootWahl(); txt = L.boat(euro(bw && isFinite(bw.preis) ? bw.preis : preis)); }
       else if (einheit === 'fahrzeug') {
         var fz = form.fahrzeuge ? (parseInt(form.fahrzeuge.value, 10) || 0) : 0;
-        txt = form.fahrzeuge ? L.fzgEst(euro(fz * preis), fz) : L.fzgFlat(euro(preis));
+        txt = form.fahrzeuge ? L.fzgEst(euro(fz * preis), fz, fz + ' \u00d7 ' + euro(preis) + ' = ' + euro(fz * preis)) : L.fzgFlat(euro(preis));
       }
       else {
         var summe = e * preis, kinderText = '', kOhneAlter = false;
@@ -458,9 +491,12 @@ kid: function (p) { return ', dzieci ' + p + ' za dziecko'; }, kidAsk: ', dzieci
             kinderText = L.kidAlter(frei, halbZ, voll, euro(halb));
           } else { kinderText = L.kidFehlt || ''; kOhneAlter = true; }
         }
-        txt = L.est(euro(summe), e, kOhneAlter ? 0 : k, kinderText);
+        var calc = e + ' ' + (e === 1 ? X.a1 : X.aN) + ' \u00d7 ' + euro(preis) + ' = ' + euro(e * preis) + kinderText
+          + (k > 0 && !kOhneAlter ? ', ' + X.sum + ' ' + euro(summe) : '');
+        txt = L.est(euro(summe), e, kOhneAlter ? 0 : k, kinderText, calc);
       }
       out.textContent = txt;
+      details();
       return txt;
     }
     if (L.stufe && form.parentNode && !form.parentNode.querySelector('.br-stufe')) {
@@ -479,6 +515,7 @@ kid: function (p) { return ', dzieci ' + p + ' za dziecko'; }, kidAsk: ', dzieci
     }
     if (tourSel) { tourSel.addEventListener('change', syncTour); syncTour(); }
     ['erwachsene', 'kinder', 'fahrzeuge'].forEach(function (n) { if (form[n]) form[n].addEventListener('input', kalk); });
+    ['datum', 'abholort', 'hotel', 'kinderalter'].forEach(function (n) { if (form[n]) { form[n].addEventListener('input', details); form[n].addEventListener('change', details); } });
     if (form.kinderalter) form.kinderalter.addEventListener('input', kalk);
     if (gruppe) gruppe.addEventListener('change', kalk);
     if (bootSel) bootSel.addEventListener('change', kalk);
