@@ -1,119 +1,123 @@
 #!/usr/bin/env python3
-"""Gleicht die FAQPage-Auszeichnung (JSON-LD) an die sichtbaren FAQ-Karten an.
-
-Was es tut: sucht je Seite die FAQ-Karte (Ueberschrift in acht Sprachen), liest die
-sichtbaren Fragen und Antworten und schreibt sie in den FAQPage-Knoten des JSON-LD.
-Es aendert ausschliesslich JSON-LD, keine sichtbare Zeile. Seiten ohne FAQPage-Knoten
-werden nicht angefasst - es legt also kein neues Schema an.
-
-Idempotent: ein zweiter Lauf meldet 0 Aenderungen.
+"""Gleicht die FAQPage-Auszeichnung an die sichtbaren FAQ an. Aendert nur JSON-LD.
 
 Aufruf im Repo-Root:
-    python3 _build/sync_faq_schema.py            # Trockenlauf, nennt nur die Zahl
-    python3 _build/sync_faq_schema.py --apply    # schreibt, danach Selbstpruefung
+    python3 _build/sync_faq_schema.py            # Trockenlauf
+    python3 _build/sync_faq_schema.py --apply    # schreibt und prueft danach selbst
+
+Das Skript liest die FAQ-Karte (Karte, in der die FAQ-Ueberschrift steht), sammelt
+die Fragen aus <details><summary> oder, wenn es keine gibt, aus <h3> mit <p>, und
+setzt genau diese Fragen in den FAQPage-Knoten der Seite. Sichtbarer Text wird
+nicht angefasst. Idempotent: ein zweiter Lauf meldet 0 Aenderungen.
 """
-import json, os, re, sys
+import json
+import os
+import re
+import sys
 
 APPLY = '--apply' in sys.argv
-FAQRX = re.compile(r'<h2[^>]*>([^<]*(?:Häufige Fragen|Frequently asked|Questions fréquentes|'
-                   r'Veelgestelde|Gyakori|Vanliga frågor|Częste pytania|Întrebări frecvente)[^<]*)</h2>', re.I)
+SKIP_DIRS = {'_build', '_internal', '.git', 'node_modules'}
+FAQ_HEADING = re.compile(
+    r'<h2[^>]*>([^<]*(?:Häufige Fragen|Häufig gestellte|Frequently asked|Questions fréquentes|'
+    r'Veelgestelde|Gyakori|Vanliga frågor|Częste pytania|Întrebări frecvente|\bFAQ\b)[^<]*)</h2>', re.I)
 
 
-def karten_ende(h, start):
-    """Ende der Karte, in der start liegt: ueber die div-Verschachtelung zaehlen."""
-    tiefe = 0
-    for m in re.finditer(r'<div\b|</div>', h[start:]):
+def umschliessende_karte(h, pos):
+    """(start, ende) der innersten div, die pos enthaelt."""
+    stapel, treffer = [], (0, len(h))
+    for m in re.finditer(r'<div\b|</div>', h):
         if m.group(0) == '</div>':
-            tiefe -= 1
-            if tiefe == 0:
-                return start + m.end()
+            if stapel:
+                start = stapel.pop()
+                if start < pos < m.end():
+                    treffer = (start, m.end())
         else:
-            tiefe += 1
-    return len(h)
+            stapel.append(m.start())
+    return treffer
 
 
 def sichtbar(h):
-    m = FAQRX.search(h)
+    """Liste (frage, antwort) aus der FAQ-Karte."""
+    m = FAQ_HEADING.search(h)
     if not m:
         return []
-    kstart = h.rfind('<div class="card', 0, m.start())
-    end = karten_ende(h, kstart) if kstart > 0 else h.find('</main>', m.end())
-    seg = h[m.start():end]
+    _, ende = umschliessende_karte(h, m.start())
+    seg = h[m.start():ende]
     out = []
     for d in re.finditer(r'<details[^>]*>\s*<summary>([^<]+)</summary>\s*(.*?)</details>', seg, re.S):
         q = re.sub(r'\s+', ' ', d.group(1)).strip()
         a = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', d.group(2))).strip()
         if q and a:
             out.append((q, a))
+    if not out:
+        for d in re.finditer(r'<h3[^>]*>([^<]+)</h3>\s*<p[^>]*>(.*?)</p>', seg, re.S):
+            q = re.sub(r'\s+', ' ', d.group(1)).strip()
+            a = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', d.group(2))).strip()
+            if q and a:
+                out.append((q, a))
     return out
 
 
 def seiten():
     for root, dirs, files in os.walk('.'):
-        dirs[:] = [d for d in dirs if d not in ('_build', '_internal', '.git', 'node_modules')]
-        for f in files:
+        dirs[:] = [d for d in dirs if d not in SKIP_DIRS]
+        for f in sorted(files):
             if f.endswith('.html'):
                 yield os.path.join(root, f)
 
 
+def sync(p, schreiben=True):
+    """Setzt den FAQPage-Knoten auf die sichtbaren Fragen. Rueckgabe: 0/1/2 (nein/ja/kein Knoten)."""
+    h = open(p, encoding='utf-8').read()
+    if 'FAQPage' not in h:
+        return 0
+    vis = sichtbar(h)
+    if not vis:
+        return 0
+    main_entity = [{'@type': 'Question', 'name': q,
+                    'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in vis]
+    for m in re.finditer(r'(<script type="application/ld\+json">)(.*?)(</script>)', h, re.S):
+        try:
+            d = json.loads(m.group(2))
+        except Exception:
+            continue
+        knoten = d.get('@graph') if isinstance(d, dict) and '@graph' in d else ([d] if isinstance(d, dict) else [])
+        ziel = None
+        for k in knoten:
+            if isinstance(k, dict) and k.get('@type') == 'FAQPage':
+                ziel = k
+                break
+        if ziel is None:
+            continue
+        if [q.get('name', '') for q in ziel.get('mainEntity', [])] == [q['name'] for q in main_entity]:
+            return 0
+        ziel['mainEntity'] = main_entity
+        if schreiben:
+            neu = h[:m.start(2)] + json.dumps(d, ensure_ascii=False) + h[m.end(2):]
+            open(p, 'w', encoding='utf-8').write(neu)
+        return 1
+    return 0
+
+
+def zaehle():
+    offen = 0
+    for p in seiten():
+        if sync(p, schreiben=False):
+            offen += 1
+    return offen
+
+
 def main():
     geaendert = 0
-    probleme = []
     for p in seiten():
-        h = open(p, encoding='utf-8').read()
-        if 'FAQPage' not in h:
-            continue
-        vis = sichtbar(h)
-        if not vis:
-            continue
-        main_entity = [{'@type': 'Question', 'name': q,
-                        'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in vis]
-        for m in re.finditer(r'(<script type="application/ld\+json">)(.*?)(</script>)', h, re.S):
-            try:
-                d = json.loads(m.group(2))
-            except Exception:
-                continue
-            knoten = d.get('@graph') if isinstance(d, dict) and '@graph' in d else ([d] if isinstance(d, dict) else [])
-            ziel = None
-            for k in knoten:
-                if isinstance(k, dict) and k.get('@type') == 'FAQPage':
-                    ziel = k
-                    break
-            if ziel is None:
-                continue
-            if [q['name'] for q in ziel.get('mainEntity', [])] == [q['name'] for q in main_entity]:
-                break
-            ziel['mainEntity'] = main_entity
-            h = h[:m.start(2)] + json.dumps(d, ensure_ascii=False) + h[m.end(2):]
-            if APPLY:
-                open(p, 'w', encoding='utf-8').write(h)
-            geaendert += 1
-            break
-    print(('waeren geaendert' if not APPLY else 'geaendert'), geaendert)
+        geaendert += sync(p, schreiben=APPLY)
+    print(('waeren geaendert' if not APPLY else 'geaendert') + ': %d' % geaendert)
     if APPLY:
-        offen = 0
-        for p in seiten():
-            h = open(p, encoding='utf-8').read()
-            if 'FAQPage' not in h:
-                continue
-            vis = [q for q, _ in sichtbar(h)]
-            if not vis:
-                continue
-            for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', h, re.S):
-                try:
-                    d = json.loads(b)
-                except Exception:
-                    probleme.append((p, 'JSON nicht lesbar'))
-                    continue
-                for k in (d.get('@graph') if isinstance(d, dict) and '@graph' in d else [d]):
-                    if isinstance(k, dict) and k.get('@type') == 'FAQPage':
-                        if [q['name'] for q in k.get('mainEntity', [])] != vis:
-                            offen += 1
-        print('nach dem Lauf noch abweichend:', offen)
-        print('JSON-Probleme:', len(probleme))
-        for x in probleme[:5]:
-            print(' ', x)
+        rest = zaehle()
+        print('nach dem Lauf noch abweichend: %d' % rest)
+        return 0 if rest == 0 else 1
+    return 0
 
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())
