@@ -64,7 +64,7 @@
         if(!alle) continue;
         if(t.indexOf(klein(q))>-1) punkte+=5;
         if(t.indexOf(klein(q))===0) punkte+=6;
-        if(d[i].l==='de') punkte+=2;
+        if(d[i].l===(window.TRL_LANG||'de')) punkte+=2;
         if(d[i].u.split('/').length===2) punkte+=1;
         treffer.push([punkte,d[i]]);
       }
@@ -94,7 +94,7 @@
 window.TRSUCH={"de": {"t": "Suche", "h": "Suche", "l": "Wonach suchen Sie? Zum Beispiel White Island, Quad Makadi, Luxor, Hotel.", "p": "Suchbegriff eingeben", "b": "Suchen", "e": "Dazu haben wir keine Seite gefunden. Schreiben Sie uns per WhatsApp, wir helfen direkt weiter.", "z": "Seite", "zn": "Seiten", "g": "gefunden", "s": "Zum Inhalt springen", "ti": "Suche"}, "en": {"t": "Search", "h": "Search", "l": "What are you looking for? For example White Island, Quad Makadi, Luxor, hotel.", "p": "Enter a search term", "b": "Search", "e": "We found no page for that. Message us on WhatsApp and we will help you directly.", "z": "page", "zn": "pages", "g": "found", "s": "Skip to content", "ti": "Search"}, "ro": {"t": "Căutare", "h": "Căutare", "l": "Ce căutați? De exemplu White Island, Quad Makadi, Luxor, hotel.", "p": "Introduceți termenul căutat", "b": "Caută", "e": "Nu am găsit nicio pagină. Scrieți-ne pe WhatsApp, vă ajutăm direct.", "z": "pagină", "zn": "pagini", "g": "găsite", "s": "Sari la conținut", "ti": "Căutare"}, "fr": {"t": "Recherche", "h": "Recherche", "l": "Que cherchez-vous ? Par exemple White Island, Quad Makadi, Louxor, hôtel.", "p": "Saisir un terme", "b": "Rechercher", "e": "Nous n’avons trouvé aucune page. Écrivez-nous sur WhatsApp, nous vous aidons directement.", "z": "page", "zn": "pages", "g": "trouvées", "s": "Aller au contenu", "ti": "Recherche"}, "hu": {"t": "Keresés", "h": "Keresés", "l": "Mit keres? Például White Island, Quad Makadi, Luxor, hotel.", "p": "Keresőszó", "b": "Keresés", "e": "Nem találtunk oldalt. Írjon nekünk WhatsAppon, segítünk.", "z": "találat", "zn": "találat", "g": "", "s": "Ugrás a tartalomra", "ti": "Keresés"}, "sv": {"t": "Sök", "h": "Sök", "l": "Vad söker du? Till exempel White Island, Quad Makadi, Luxor, hotell.", "p": "Ange sökord", "b": "Sök", "e": "Vi hittade ingen sida. Skriv till oss på WhatsApp så hjälper vi dig.", "z": "sida", "zn": "sidor", "g": "hittade", "s": "Hoppa till innehåll", "ti": "Sök"}, "nl": {"t": "Zoeken", "h": "Zoeken", "l": "Waar zoekt u naar? Bijvoorbeeld White Island, Quad Makadi, Luxor, hotel.", "p": "Zoekterm invoeren", "b": "Zoeken", "e": "We vonden geen pagina. Stuur ons een WhatsApp-bericht, we helpen u graag.", "z": "pagina", "zn": "pagina's", "g": "gevonden", "s": "Naar de inhoud", "ti": "Zoeken"}, "pl": {"t": "Szukaj", "h": "Szukaj", "l": "Czego szukasz? Na przykład White Island, Quad Makadi, Luksor, hotel.", "p": "Wpisz szukaną frazę", "b": "Szukaj", "e": "Nie znaleźliśmy takiej strony. Napisz do nas na WhatsApp, pomożemy.", "z": "strona", "zn": "stron", "g": "znalezionych", "s": "Przejdź do treści", "ti": "Szukaj"}};
 (function(){
   var m=location.search.match(/[?&]lang=([a-z]{2})/); var L=(m&&window.TRSUCH[m[1]])?m[1]:"de";
-  var T=window.TRSUCH[L]; window.TRL=T;
+  var T=window.TRSUCH[L]; window.TRL=T; window.TRL_LANG=L;
   document.documentElement.lang=L;
   document.title=T.ti+" | Tünnes Reisen by Pyramiden Reisen EU";
   function set(id,val){var e=document.getElementById(id); if(e) e.textContent=val;}
