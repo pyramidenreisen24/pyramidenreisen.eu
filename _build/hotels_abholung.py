@@ -9,6 +9,13 @@ Aufruf: python3 _build/hotels_abholung.py [--only slug]
 """
 import os, re, json, html, sys
 
+GESPERRT = ('STOP: Dieser Generator ist aelter als die Live-Seiten. Ein Lauf setzt den '
+            'Consent-Block, das Tuennes-Branding, die Twitter-Card, og:image, die CSS-Version '
+            'und den Zahlungstext auf einen alten Stand zurueck (betrifft 180 Seiten je Sprache). '
+            'Die Hotelseiten werden direkt gepflegt. Nur mit '
+            '--ich-weiss-dass-die-shell-veraltet-ist laeuft das Skript.')
+
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 BASE = 'https://pyramidenreisen.eu'
@@ -351,6 +358,9 @@ def page(h, lang):
     return prefix + head + css + '</head>\n' + body + main + mob + tail
 
 def main():
+    if '--ich-weiss-dass-die-shell-veraltet-ist' not in sys.argv:
+        print(GESPERRT)
+        sys.exit(2)
     src = '/tmp/hotels-batch1.json'
     if '--data' in sys.argv: src = sys.argv[sys.argv.index('--data') + 1]
     data = json.load(open(src, encoding='utf-8'))
