@@ -34,6 +34,9 @@
       exactNote: 'Die genaue Abholzeit bestätigen wir mit der Buchung.',
       confirm: 'Die Abholzeit bekommen Sie am Vortag per WhatsApp bestätigt.',
       confirmShort: 'mit der Bestätigung',
+      wish: 'nach Wunsch',
+      wishNote: 'Die Abholung stimmen wir mit der Buchung ab, morgens oder nachmittags wie es Ihnen passt.',
+      wishNoteLong: 'Die Abholung stimmen wir mit der Buchung ab.',
       notServed: function (p) { return 'Von ' + p + ' holen wir diese Tour nicht ab.'; },
       notServedHelp: 'Schreiben Sie uns trotzdem: wir prüfen, ob es geht.',
       cta: 'Formular mit diesen Angaben öffnen',
@@ -153,7 +156,8 @@
     if (!pickupLine) {
       var drive = place.type === 'hotel' && place.min ? T.driveMin(place.min)
                 : (served.m != null ? T.driveMin(served.m) : (served.km != null ? T.driveKm(served.km) : null));
-      pickupLine = { v: T.confirmShort, note: T.confirm };
+      var wish = tour.pk === 'wunsch';
+      pickupLine = { v: wish ? T.wish : T.confirmShort, note: wish ? (tour.long ? T.wishNoteLong : T.wishNote) : T.confirm };
       if (drive) pickupLine.drive = T.drive + ': ' + drive;
       if (w && w.area && w.area !== place.area && DATA.areas[w.area]) {
         pickupLine.note = 'Auf der Seite steht: „' + w.src + '“ Das gilt für ' + DATA.areas[w.area] + '. Von ' + areaName + ' aus kommt die Fahrzeit dazu. Die genaue Abholzeit bestätigen wir mit der Buchung.';
