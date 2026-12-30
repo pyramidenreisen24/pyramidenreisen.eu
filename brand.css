@@ -175,3 +175,11 @@ ul { padding-left:18px; }
   body:has(.tr-bar) .tr-footer{padding-bottom:calc(120px + env(safe-area-inset-bottom,0px))}
 }
 @media (min-width:641px){.tr-bar{display:none!important}}
+
+/* 2026-12-30 Tourenseiten: Inklusiv-Liste in der Buchungskarte, Seitenende einklappbar */
+.booking-request .br-inkl{margin:10px 0 2px;font-size:13px;line-height:1.45;color:#33566f}
+.booking-request .br-inkl>summary{font-weight:600;color:#0b3a5a;cursor:pointer}
+.booking-request .br-inkl ul{margin:6px 0 0 18px;padding:0}
+main.tour>details.card>summary{cursor:pointer}
+main.tour>details.card>summary h2{display:inline;margin:0;font-size:1.08rem}
+main.tour>details.card[open]>summary{margin-bottom:10px}
