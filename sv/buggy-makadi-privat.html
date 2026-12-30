@@ -40,7 +40,7 @@ window.addEventListener('tr-consent-granted',trLoadGA);
 var granted=false;try{granted=localStorage.getItem('tr_consent_v1')==='granted';}catch(e){}
 if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}})();
 </script>
-<script src="/assets/consent.js?v=20261229e" defer></script>
+<script src="/assets/consent.js?v=20261230a" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TouristTrip", "name": "Buggy Makadi privat: öken och hav i eget fordon", "description": "Privat buggytur från Makadi Bay: sanddyner, öken och hav i egen buggy, med hjälm, te och hoteltransfer. 195 € per dubbelbuggy, 260 € per familjebuggy.", "touristType": "Privat tur", "itinerary": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Upphämtning på hotellet i Makadi Bay eller i närheten"}, {"@type": "ListItem", "position": 2, "name": "Genomgång och hjälm vid startplatsen"}, {"@type": "ListItem", "position": 3, "name": "Körning genom dynerna"}, {"@type": "ListItem", "position": 4, "name": "Stopp vid havet med te"}, {"@type": "ListItem", "position": 5, "name": "Tillbaka till startplatsen"}, {"@type": "ListItem", "position": 6, "name": "Hemkörning till hotellet"}]}, "offers": {"@type": "Offer", "price": "195", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://pyramidenreisen.eu/sv/buggy-makadi-privat.html"}, "@id": "https://pyramidenreisen.eu/sv/buggy-makadi-privat.html#trip", "url": "https://pyramidenreisen.eu/sv/buggy-makadi-privat.html"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Betalar man per person eller per fordon?", "acceptedAnswer": {"@type": "Answer", "text": "Per fordon. En dubbelbuggy kostar 195 € för två gäster, en familjebuggy 260 € för upp till fyra."}}, {"@type": "Question", "name": "Kan man köra själv?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, föraren sitter vid ratten. Guiden kör före och visar vägen."}}, {"@type": "Question", "name": "Passar det barn?", "acceptedAnswer": {"@type": "Answer", "text": "I familjebuggyen ja, med en vuxen bredvid. För mycket små barn, fråga först."}}]}</script>
 <link rel="stylesheet" href="/brand.css?v=20261229-css14">
@@ -138,7 +138,7 @@ footer.links{
   main.tour>h1{grid-column:1/-1;grid-row:2}
   main.tour>.card.hero{grid-column:1;grid-row:3}
   main.tour>*{grid-column:1;min-width:0}
-  main.tour>.booking-request{grid-column:2;grid-row:3/span 200;position:sticky;top:84px;align-self:start;box-sizing:border-box;max-height:calc(100vh - 120px);overflow:auto}
+  main.tour>.booking-request{grid-column:2;grid-row:3/span 200;position:static;align-self:start;box-sizing:border-box}
 }
 @media(max-width:1000px){
   main.tour{display:flex;flex-direction:column}

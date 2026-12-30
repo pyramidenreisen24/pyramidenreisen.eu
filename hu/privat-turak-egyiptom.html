@@ -39,7 +39,7 @@ window.addEventListener('tr-consent-granted',trLoadGA);
 var granted=false;try{granted=localStorage.getItem('tr_consent_v1')==='granted';}catch(e){}
 if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}})();
 </script>
-<script src="/assets/consent.js?v=20261229e" defer></script>
+<script src="/assets/consent.js?v=20261230a" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Privát túrák Egyiptomban", "description": "Minden privát túra Hurghadából egy helyen: Kairó, Luxor, sivatag, lovaglás és kolostorok saját autóval, saját idegenvezetővel, más vendég nélkül.", "url": "https://pyramidenreisen.eu/hu/privat-turak-egyiptom.html", "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Kairó privát egy nap alatt: piramisok, Szfinx, GEM", "url": "https://pyramidenreisen.eu/hu/privat-kairo-egy-nap.html"}, {"@type": "ListItem", "position": 2, "name": "Kairó privát repülővel", "url": "https://pyramidenreisen.eu/hu/privat-kairo-repulovel.html"}, {"@type": "ListItem", "position": 3, "name": "Kairó privát két nap alatt, hotelben", "url": "https://pyramidenreisen.eu/hu/privat-kairo-ket-nap.html"}, {"@type": "ListItem", "position": 4, "name": "Kairó privát három nap alatt, hotelben", "url": "https://pyramidenreisen.eu/hu/privat-kairo-harom-nap.html"}, {"@type": "ListItem", "position": 5, "name": "Luxor, a csendes oldal: Medinet Habu és a Királynők völgye", "url": "https://pyramidenreisen.eu/hu/luxor-privat-medinet-habu-kiralnok-volgye.html"}, {"@type": "ListItem", "position": 6, "name": "Luxor privát két nap alatt, hotelben", "url": "https://pyramidenreisen.eu/hu/privat-luxor-ket-nap.html"}, {"@type": "ListItem", "position": 7, "name": "Luxor privát a safagai kikötőből", "url": "https://pyramidenreisen.eu/hu/luxor-privat-safaga-kikoto.html"}, {"@type": "ListItem", "position": 8, "name": "Buggy Makadi privát: sivatag és tenger", "url": "https://pyramidenreisen.eu/hu/buggy-makadi-privat.html"}, {"@type": "ListItem", "position": 9, "name": "Umm Al Huwaytat szellemváros privát", "url": "https://pyramidenreisen.eu/hu/geisterstadt-safaga-privat.html"}, {"@type": "ListItem", "position": 10, "name": "Privát dzsip szafari tevegeléssel", "url": "https://pyramidenreisen.eu/hu/jeep-safari-privat.html"}, {"@type": "ListItem", "position": 11, "name": "Privát lovaglás a tengerparton", "url": "https://pyramidenreisen.eu/hu/lovaglas-privat.html"}, {"@type": "ListItem", "position": 12, "name": "Szent Antal és Szent Pál kolostor privát", "url": "https://pyramidenreisen.eu/hu/kolostorok-privat.html"}]}}</script>
 <link rel="stylesheet" href="/brand.css?v=20261229-css14">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -136,7 +136,7 @@ footer.links{
   main.tour>h1{grid-column:1/-1;grid-row:2}
   main.tour>.card.hero{grid-column:1;grid-row:3}
   main.tour>*{grid-column:1;min-width:0}
-  main.tour>.booking-request{grid-column:2;grid-row:3/span 200;position:sticky;top:84px;align-self:start;box-sizing:border-box;max-height:calc(100vh - 120px);overflow:auto}
+  main.tour>.booking-request{grid-column:2;grid-row:3/span 200;position:static;align-self:start;box-sizing:border-box}
 }
 @media(max-width:1000px){
   main.tour{display:flex;flex-direction:column}

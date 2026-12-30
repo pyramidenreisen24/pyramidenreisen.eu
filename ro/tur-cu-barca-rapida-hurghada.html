@@ -180,7 +180,7 @@ window.addEventListener('tr-consent-granted',trLoadGA);
 var granted=false;try{granted=localStorage.getItem('tr_consent_v1')==='granted';}catch(e){}
 if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}})();
 </script>
-<script src="/assets/consent.js?v=20261229e" defer></script>
+<script src="/assets/consent.js?v=20261230a" defer></script>
 <style>.tr-brandbar .tr-brandbar-badge{height:74px;width:auto;margin:-7px 0}@media (max-width:640px){.tr-brandbar .tr-brandbar-badge{height:48px;margin:-4px 0}}</style><style>@media(max-width:640px){.whatsapp-button{position:static;margin:22px auto;animation:none;transform:none}}
 /* Mobil: Buchung erreichbar und bedienbar */
 @media(max-width:640px){
@@ -352,7 +352,7 @@ schmalen Bildschirmen die Seite seitlich auf. Auf Handy-Breite aus. */
   main.tour>h1{grid-column:1/-1;grid-row:2}
   main.tour>.card.hero{grid-column:1;grid-row:3}
   main.tour>*{grid-column:1;min-width:0}
-  main.tour>.booking-request{grid-column:2;grid-row:3/span 200;position:sticky;top:84px;align-self:start;box-sizing:border-box;max-height:calc(100vh - 120px);overflow:auto}
+  main.tour>.booking-request{grid-column:2;grid-row:3/span 200;position:static;align-self:start;box-sizing:border-box}
 }
 @media(max-width:1000px){
   main.tour{display:flex;flex-direction:column}

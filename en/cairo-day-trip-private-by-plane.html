@@ -40,7 +40,7 @@ window.addEventListener('tr-consent-granted',trLoadGA);
 var granted=false;try{granted=localStorage.getItem('tr_consent_v1')==='granted';}catch(e){}
 if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}})();
 </script>
-<script src="/assets/consent.js?v=20261229e" defer></script>
+<script src="/assets/consent.js?v=20261230a" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TouristTrip", "name": "Cairo private by plane: pyramids and museum without the long drive", "description": "Cairo private by plane: domestic flight from Hurghada, Giza plateau, Sphinx and Grand Egyptian Museum with your own guide. From €340 per person, flights included.", "touristType": "Private tour", "itinerary": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Pickup at your hotel and drive to Hurghada airport"}, {"@type": "ListItem", "position": 2, "name": "Domestic flight to Cairo"}, {"@type": "ListItem", "position": 3, "name": "Giza plateau: pyramids, Sphinx and the valley temple"}, {"@type": "ListItem", "position": 4, "name": "Lunch in a restaurant"}, {"@type": "ListItem", "position": 5, "name": "Grand Egyptian Museum with your guide"}, {"@type": "ListItem", "position": 6, "name": "Transfer to Cairo airport and flight back"}, {"@type": "ListItem", "position": 7, "name": "Return to your hotel"}]}, "offers": {"@type": "Offer", "price": "340", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://pyramidenreisen.eu/en/cairo-day-trip-private-by-plane.html"}, "@id": "https://pyramidenreisen.eu/en/cairo-day-trip-private-by-plane.html#trip", "url": "https://pyramidenreisen.eu/en/cairo-day-trip-private-by-plane.html"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why is the flight version more expensive?", "acceptedAnswer": {"@type": "Answer", "text": "Because the domestic flights are included. In return you spend about eight hours less in the car."}}, {"@type": "Question", "name": "What if the flight is delayed?", "acceptedAnswer": {"@type": "Answer", "text": "We plan the day with a buffer. If the flight moves, we adjust the order and let you know."}}, {"@type": "Question", "name": "Are entrance fees included?", "acceptedAnswer": {"@type": "Answer", "text": "Giza plateau and Grand Egyptian Museum yes, inside the pyramids no."}}, {"@type": "Question", "name": "How many guests join?", "acceptedAnswer": {"@type": "Answer", "text": "Only your group, plus driver and guide."}}]}</script>
 <link rel="stylesheet" href="/brand.css?v=20261229-css14">
@@ -138,7 +138,7 @@ footer.links{
   main.tour>h1{grid-column:1/-1;grid-row:2}
   main.tour>.card.hero{grid-column:1;grid-row:3}
   main.tour>*{grid-column:1;min-width:0}
-  main.tour>.booking-request{grid-column:2;grid-row:3/span 200;position:sticky;top:84px;align-self:start;box-sizing:border-box;max-height:calc(100vh - 120px);overflow:auto}
+  main.tour>.booking-request{grid-column:2;grid-row:3/span 200;position:static;align-self:start;box-sizing:border-box}
 }
 @media(max-width:1000px){
   main.tour{display:flex;flex-direction:column}

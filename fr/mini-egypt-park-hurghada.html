@@ -87,7 +87,7 @@ window.addEventListener('tr-consent-granted',trLoadGA);
 var granted=false;try{granted=localStorage.getItem('tr_consent_v1')==='granted';}catch(e){}
 if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}})();
 </script>
-<script src="/assets/consent.js?v=20261229e" defer></script>
+<script src="/assets/consent.js?v=20261230a" defer></script>
 
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristTrip", "name": "Mini Egypt Park", "description": "Le Mini Egypt Park à Hurghada : les monuments de l’Égypte en miniature, avec guide privé et transfert.", "inLanguage": "fr", "url": "https://pyramidenreisen.eu/fr/mini-egypt-park-hurghada.html", "offers": {"@type": "Offer", "price": "40", "priceCurrency": "EUR", "priceValidUntil": "2027-12-31"}, "touristType": "Vacanciers à Hurghada", "image": "https://pyramidenreisen.eu/images/brand/tuennes-reisen.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://pyramidenreisen.eu/fr/"}, {"@type": "ListItem", "position": 2, "name": "Toutes les excursions", "item": "https://pyramidenreisen.eu/fr/toutes-les-excursions.html"}, {"@type": "ListItem", "position": 3, "name": "Mini Egypt Park", "item": "https://pyramidenreisen.eu/fr/mini-egypt-park-hurghada.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Combien coûte le Mini Egypt Park ?", "acceptedAnswer": {"@type": "Answer", "text": "Dès 40 € par personne, transfert privé, guide, entrée et boissons compris."}}, {"@type": "Question", "name": "Combien de temps dure la visite ?", "acceptedAnswer": {"@type": "Answer", "text": "Environ deux heures."}}, {"@type": "Question", "name": "Y a-t-il un guide ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, un guide privé explique les monuments."}}, {"@type": "Question", "name": "Comment se passe le paiement ?", "acceptedAnswer": {"@type": "Answer", "text": "Sur place, à la prise en charge, sans acompte."}}]}]}</script>
 
@@ -198,7 +198,7 @@ footer.links{
   main.tour>h1{grid-column:1/-1;grid-row:2}
   main.tour>.card.hero{grid-column:1;grid-row:3}
   main.tour>*{grid-column:1;min-width:0}
-  main.tour>.booking-request{grid-column:2;grid-row:3/span 200;position:sticky;top:84px;align-self:start;box-sizing:border-box;max-height:calc(100vh - 120px);overflow:auto}
+  main.tour>.booking-request{grid-column:2;grid-row:3/span 200;position:static;align-self:start;box-sizing:border-box}
 }
 @media(max-width:1000px){
   main.tour{display:flex;flex-direction:column}

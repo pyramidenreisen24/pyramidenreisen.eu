@@ -79,7 +79,7 @@ window.addEventListener('tr-consent-granted',trLoadGA);
 var granted=false;try{granted=localStorage.getItem('tr_consent_v1')==='granted';}catch(e){}
 if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}})();
 </script>
-<script src="/assets/consent.js?v=20261229e" defer></script>
+<script src="/assets/consent.js?v=20261230a" defer></script>
 
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristTrip", "name": "PADI Open Water Diver à Hurghada", "description": "PADI Open Water Diver à Hurghada : trois jours, matériel et certificat compris, à partir de 300 € par personne.", "inLanguage": "fr", "url": "https://pyramidenreisen.eu/fr/padi-open-water-hurghada.html", "touristType": "Vacanciers à Hurghada", "provider": {"@id": "https://pyramidenreisen.eu/#organization", "@type": "Organization", "name": "Tünnes Reisen by Pyramiden Reisen EU", "url": "https://pyramidenreisen.eu/", "legalName": "Pyramiden Reisen EU"}, "offers": {"@type": "Offer", "price": "300", "priceCurrency": "EUR", "url": "https://pyramidenreisen.eu/fr/padi-open-water-hurghada.html", "availability": "https://schema.org/InStock", "priceValidUntil": "2027-12-31"}, "image": "https://pyramidenreisen.eu/images/glasbodenboot-hurghada/hero.webp", "@id": "https://pyramidenreisen.eu/fr/padi-open-water-hurghada.html#trip"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Le brevet est-il reconnu ailleurs ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Le PADI Open Water est reconnu dans le monde entier et ne se refait pas à chaque voyage."}}, {"@type": "Question", "name": "Combien de temps par jour ?", "acceptedAnswer": {"@type": "Answer", "text": "Comptez la journée, avec la sortie en bateau et le retour à l'hôtel."}}, {"@type": "Question", "name": "Et si je n'ai jamais plongé ?", "acceptedAnswer": {"@type": "Answer", "text": "C'est le cas de la plupart des participants. Les deux premières plongées se font en eau peu profonde."}}]}]}</script>
 
@@ -199,7 +199,7 @@ footer.links{
   main.tour>h1{grid-column:1/-1;grid-row:2}
   main.tour>.card.hero{grid-column:1;grid-row:3}
   main.tour>*{grid-column:1;min-width:0}
-  main.tour>.booking-request{grid-column:2;grid-row:3/span 200;position:sticky;top:84px;align-self:start;box-sizing:border-box;max-height:calc(100vh - 120px);overflow:auto}
+  main.tour>.booking-request{grid-column:2;grid-row:3/span 200;position:static;align-self:start;box-sizing:border-box}
 }
 @media(max-width:1000px){
   main.tour{display:flex;flex-direction:column}

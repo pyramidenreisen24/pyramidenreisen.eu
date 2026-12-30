@@ -108,7 +108,7 @@ window.addEventListener('tr-consent-granted',trLoadGA);
 var granted=false;try{granted=localStorage.getItem('tr_consent_v1')==='granted';}catch(e){}
 if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}})();
 </script>
-<script src="/assets/consent.js?v=20261229e" defer></script>
+<script src="/assets/consent.js?v=20261230a" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristTrip", "@id": "https://pyramidenreisen.eu/en/aswan-abu-simbel-edfu-three-days-marsa-alam.html#trip", "name": "Three days Aswan and Abu Simbel from Marsa Alam", "description": "Three days from Marsa Alam to Aswan: the High Dam, Philae and the unfinished obelisk, early to Abu Simbel, then Kom Ombo and Edfu on the way back. From 400 € per person.", "url": "https://pyramidenreisen.eu/en/aswan-abu-simbel-edfu-three-days-marsa-alam.html", "inLanguage": "en", "touristType": "Holidaymakers in Marsa Alam", "provider": {"@id": "https://pyramidenreisen.eu/#organization", "@type": "Organization", "name": "Tünnes Reisen by Pyramiden Reisen EU", "url": "https://pyramidenreisen.eu/", "legalName": "Pyramiden Reisen EU"}, "offers": {"@type": "Offer", "price": "400", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://pyramidenreisen.eu/en/aswan-abu-simbel-edfu-three-days-marsa-alam.html", "priceValidUntil": "2027-12-31"}, "image": "https://pyramidenreisen.eu/images/nilkreuzfahrt-3-naechte/philae-tempel.webp"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pyramidenreisen.eu/en/"}, {"@type": "ListItem", "position": 2, "name": "Aswan and Abu Simbel, three days", "item": "https://pyramidenreisen.eu/en/aswan-abu-simbel-edfu-three-days-marsa-alam.html"}]}]}</script>
 <script type="application/ld+json">{
  "@context": "https://schema.org",
@@ -257,7 +257,7 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
   main.tour>h1{grid-column:1/-1;grid-row:2}
   main.tour>.card.hero{grid-column:1;grid-row:3}
   main.tour>*{grid-column:1;min-width:0}
-  main.tour>.booking-request{grid-column:2;grid-row:3/span 200;position:sticky;top:84px;align-self:start;box-sizing:border-box;max-height:calc(100vh - 120px);overflow:auto}
+  main.tour>.booking-request{grid-column:2;grid-row:3/span 200;position:static;align-self:start;box-sizing:border-box}
 }
 @media(max-width:1000px){
   main.tour{display:flex;flex-direction:column}

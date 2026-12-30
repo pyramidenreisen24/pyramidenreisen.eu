@@ -40,7 +40,7 @@ window.addEventListener('tr-consent-granted',trLoadGA);
 var granted=false;try{granted=localStorage.getItem('tr_consent_v1')==='granted';}catch(e){}
 if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}})();
 </script>
-<script src="/assets/consent.js?v=20261229e" defer></script>
+<script src="/assets/consent.js?v=20261230a" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TouristTrip", "name": "Reiten privat: Strand, Dünen und Meer ohne fremde Gruppe", "description": "Privater Reitausflug ab Hurghada: Strand, Wüstendünen und Meer mit eigenem Guide, Helm inklusive, ohne weitere Gäste. Ab 25 € pro Person.", "touristType": "Privattour", "itinerary": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Abholung am Hotel"}, {"@type": "ListItem", "position": 2, "name": "Fahrt zum Stall"}, {"@type": "ListItem", "position": 3, "name": "Pferd nach Können und kurze Einweisung"}, {"@type": "ListItem", "position": 4, "name": "Ritt am Strand entlang"}, {"@type": "ListItem", "position": 5, "name": "Auf Wunsch weiter in die Dünen"}, {"@type": "ListItem", "position": 6, "name": "Rückbringen zum Hotel"}]}, "offers": {"@type": "Offer", "price": "25", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://pyramidenreisen.eu/reiten-privat.html"}, "@id": "https://pyramidenreisen.eu/reiten-privat.html#trip", "url": "https://pyramidenreisen.eu/reiten-privat.html"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Muss man reiten können?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Anfänger reiten mit ruhigem Pferd und Einweisung, der Guide bleibt dabei."}}, {"@type": "Question", "name": "Gibt es eine Altersgrenze?", "acceptedAnswer": {"@type": "Answer", "text": "Nein, auch Kinder können mit. Kleine Kinder reiten am Führstrick."}}, {"@type": "Question", "name": "Strand oder Wüste?", "acceptedAnswer": {"@type": "Answer", "text": "Beides ist möglich. Sagen Sie es bei der Anfrage, dann plant der Guide die Runde."}}, {"@type": "Question", "name": "Wie lange reitet man?", "acceptedAnswer": {"@type": "Answer", "text": "Rund zwei Stunden, dazu Transfer."}}]}</script>
 <link rel="stylesheet" href="/brand.css?v=20261229-css14">
@@ -138,7 +138,7 @@ footer.links{
   main.tour>h1{grid-column:1/-1;grid-row:2}
   main.tour>.card.hero{grid-column:1;grid-row:3}
   main.tour>*{grid-column:1;min-width:0}
-  main.tour>.booking-request{grid-column:2;grid-row:3/span 200;position:sticky;top:84px;align-self:start;box-sizing:border-box;max-height:calc(100vh - 120px);overflow:auto}
+  main.tour>.booking-request{grid-column:2;grid-row:3/span 200;position:static;align-self:start;box-sizing:border-box}
 }
 @media(max-width:1000px){
   main.tour{display:flex;flex-direction:column}

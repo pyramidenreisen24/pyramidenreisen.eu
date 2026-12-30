@@ -174,6 +174,11 @@
       if (on) { bars[b].style.zIndex = "2147483000"; bars[b].style.bottom = (o + 16) + "px"; }
       else { bars[b].style.zIndex = ""; bars[b].style.bottom = bars[b].dataset.trBaseBottom; }
     }
+    var ft = D.querySelector(".tr-footer");
+    if (ft) {
+      if (!ft.dataset.trPad) ft.dataset.trPad = ft.style.paddingBottom || "";
+      ft.style.paddingBottom = on ? (o + 104) + "px" : ft.dataset.trPad;
+    }
     var n = D.querySelectorAll(".whatsapp-button"), k, r;
     for (k = 0; k < n.length; k++) {
       r = n[k];

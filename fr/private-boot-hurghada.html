@@ -88,7 +88,7 @@ window.addEventListener('tr-consent-granted',trLoadGA);
 var granted=false;try{granted=localStorage.getItem('tr_consent_v1')==='granted';}catch(e){}
 if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}})();
 </script>
-<script src="/assets/consent.js?v=20261229e" defer></script>
+<script src="/assets/consent.js?v=20261230a" defer></script>
 
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristTrip", "name": "Bateau privé à Hurghada : une journée entière", "description": "Sortie en bateau privé depuis Hurghada : huit heures avec votre bateau, capitaine et équipage, itinéraire à votre goût, matériel de snorkeling, déjeuner et transfert. À partir de 340 € par bateau.", "inLanguage": "fr", "url": "https://pyramidenreisen.eu/fr/private-boot-hurghada.html", "touristType": "Vacanciers à Hurghada", "provider": {"@id": "https://pyramidenreisen.eu/#organization", "@type": "Organization", "name": "Tünnes Reisen by Pyramiden Reisen EU", "url": "https://pyramidenreisen.eu/", "legalName": "Pyramiden Reisen EU"}, "offers": {"@type": "Offer", "price": "340", "priceCurrency": "EUR", "url": "https://pyramidenreisen.eu/fr/private-boot-hurghada.html", "availability": "https://schema.org/InStock", "priceValidUntil": "2027-12-31"}, "image": "https://pyramidenreisen.eu/images/private-boot-hurghada/hero.webp"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Le prix est-il par personne ?", "acceptedAnswer": {"@type": "Answer", "text": "Non, 340 € par bateau pour la journée, quel que soit le nombre de passagers dans la limite du bateau."}}, {"@type": "Question", "name": "Où va-t-on ?", "acceptedAnswer": {"@type": "Answer", "text": "L'itinéraire se décide avec le capitaine le matin, selon la mer et vos envies."}}, {"@type": "Question", "name": "Comment réserver ?", "acceptedAnswer": {"@type": "Answer", "text": "Par WhatsApp, avec la date, le nombre de personnes et votre hôtel."}}]}]}</script>
 
@@ -230,7 +230,7 @@ footer.links{
   main.tour>h1{grid-column:1/-1;grid-row:2}
   main.tour>.card.hero{grid-column:1;grid-row:3}
   main.tour>*{grid-column:1;min-width:0}
-  main.tour>.booking-request{grid-column:2;grid-row:3/span 200;position:sticky;top:84px;align-self:start;box-sizing:border-box;max-height:calc(100vh - 120px);overflow:auto}
+  main.tour>.booking-request{grid-column:2;grid-row:3/span 200;position:static;align-self:start;box-sizing:border-box}
 }
 @media(max-width:1000px){
   main.tour{display:flex;flex-direction:column}

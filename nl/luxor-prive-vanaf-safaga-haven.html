@@ -40,7 +40,7 @@ window.addEventListener('tr-consent-granted',trLoadGA);
 var granted=false;try{granted=localStorage.getItem('tr_consent_v1')==='granted';}catch(e){}
 if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}})();
 </script>
-<script src="/assets/consent.js?v=20261229e" defer></script>
+<script src="/assets/consent.js?v=20261230a" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TouristTrip", "name": "Luxor privé vanaf de haven van Safaga: Karnak en het Dal der Koningen, terug naar het schip", "description": "Privé-excursie vanaf de haven van Safaga naar Luxor: Karnaktempel en Dal der Koningen met eigen gids, terug naar het schip. Vanaf € 115 per persoon.", "touristType": "Privétour", "itinerary": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Ophalen bij de terminal in Safaga"}, {"@type": "ListItem", "position": 2, "name": "Rit naar Luxor over de woestijnweg"}, {"@type": "ListItem", "position": 3, "name": "Karnaktempel met de gids"}, {"@type": "ListItem", "position": 4, "name": "Lunch in Luxor"}, {"@type": "ListItem", "position": 5, "name": "Dal der Koningen met drie graven en de tempel van Hatsjepsoet"}, {"@type": "ListItem", "position": 6, "name": "Terug naar het schip met marge voor vertrek"}]}, "offers": {"@type": "Offer", "price": "115", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://pyramidenreisen.eu/nl/luxor-prive-vanaf-safaga-haven.html"}, "@id": "https://pyramidenreisen.eu/nl/luxor-prive-vanaf-safaga-haven.html#trip", "url": "https://pyramidenreisen.eu/nl/luxor-prive-vanaf-safaga-haven.html"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Zijn we terug voor het schip vertrekt?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, de terugkomst wordt met marge gepland. We vragen naar het schip en de havontijd en bouwen de dag daaromheen."}}, {"@type": "Question", "name": "Wat als het schip later aankomt?", "acceptedAnswer": {"@type": "Answer", "text": "Dan verschuift het ophalen. Laat het ons weten via WhatsApp bij wijzigingen, wij wachten."}}, {"@type": "Question", "name": "Zijn de entrees inbegrepen?", "acceptedAnswer": {"@type": "Answer", "text": "Karnak, het Dal der Koningen met drie graven en Hatsjepsoet ja. Extra graven kosten ter plaatse meer."}}]}</script>
 <link rel="stylesheet" href="/brand.css?v=20261229-css14">
@@ -138,7 +138,7 @@ footer.links{
   main.tour>h1{grid-column:1/-1;grid-row:2}
   main.tour>.card.hero{grid-column:1;grid-row:3}
   main.tour>*{grid-column:1;min-width:0}
-  main.tour>.booking-request{grid-column:2;grid-row:3/span 200;position:sticky;top:84px;align-self:start;box-sizing:border-box;max-height:calc(100vh - 120px);overflow:auto}
+  main.tour>.booking-request{grid-column:2;grid-row:3/span 200;position:static;align-self:start;box-sizing:border-box}
 }
 @media(max-width:1000px){
   main.tour{display:flex;flex-direction:column}

@@ -40,7 +40,7 @@ window.addEventListener('tr-consent-granted',trLoadGA);
 var granted=false;try{granted=localStorage.getItem('tr_consent_v1')==='granted';}catch(e){}
 if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}})();
 </script>
-<script src="/assets/consent.js?v=20261229e" defer></script>
+<script src="/assets/consent.js?v=20261230a" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TouristTrip", "name": "Paardrijden privé: strand, duinen en zee zonder groep", "description": "Privé paardrijden vanaf Hurghada: strand, duinen en zee met eigen gids, helm inbegrepen, geen andere gasten. Vanaf € 25 per persoon.", "touristType": "Privétour", "itinerary": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Ophalen bij het hotel"}, {"@type": "ListItem", "position": 2, "name": "Transfer naar de stal"}, {"@type": "ListItem", "position": 3, "name": "Paard naar niveau en korte uitleg"}, {"@type": "ListItem", "position": 4, "name": "Rit langs het strand"}, {"@type": "ListItem", "position": 5, "name": "De duinen in op verzoek"}, {"@type": "ListItem", "position": 6, "name": "Terugbrengen naar het hotel"}]}, "offers": {"@type": "Offer", "price": "25", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://pyramidenreisen.eu/nl/paardrijden-prive.html"}, "@id": "https://pyramidenreisen.eu/nl/paardrijden-prive.html#trip", "url": "https://pyramidenreisen.eu/nl/paardrijden-prive.html"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Moet je al kunnen rijden?", "acceptedAnswer": {"@type": "Answer", "text": "Nee. Beginners rijden een rustig paard met uitleg en de gids blijft bij u."}}, {"@type": "Question", "name": "Is er een leeftijdsgrens?", "acceptedAnswer": {"@type": "Answer", "text": "Nee, kinderen mogen mee. Kleine kinderen rijden aan een lijn."}}, {"@type": "Question", "name": "Strand of woestijn?", "acceptedAnswer": {"@type": "Answer", "text": "Beide kan. Zeg het bij de aanvraag en de gids plant de ronde."}}]}</script>
 <link rel="stylesheet" href="/brand.css?v=20261229-css14">
@@ -138,7 +138,7 @@ footer.links{
   main.tour>h1{grid-column:1/-1;grid-row:2}
   main.tour>.card.hero{grid-column:1;grid-row:3}
   main.tour>*{grid-column:1;min-width:0}
-  main.tour>.booking-request{grid-column:2;grid-row:3/span 200;position:sticky;top:84px;align-self:start;box-sizing:border-box;max-height:calc(100vh - 120px);overflow:auto}
+  main.tour>.booking-request{grid-column:2;grid-row:3/span 200;position:static;align-self:start;box-sizing:border-box}
 }
 @media(max-width:1000px){
   main.tour{display:flex;flex-direction:column}
