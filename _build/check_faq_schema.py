@@ -17,6 +17,7 @@ Zahlen und die Fragen, die fehlen.
 Das Skript schreibt nichts. Reparatur: python3 _build/sync_faq_schema.py --apply,
 danach erneut pruefen.
 """
+import html
 import json
 import os
 import re
@@ -24,9 +25,23 @@ import subprocess
 import sys
 
 SKIP_DIRS = {'_build', '_internal', '.git', 'node_modules'}
-FAQ_HEADING = re.compile(
-    r'<h2[^>]*>([^<]*(?:Häufige Fragen|Häufig gestellte|Frequently asked|Questions fréquentes|'
-    r'Veelgestelde|Gyakori|Vanliga frågor|Częste pytania|Întrebări frecvente)[^<]*)</h2>', re.I)
+H2RX = re.compile(r'<h2[^>]*>([^<]*)</h2>', re.I)
+# Ueberschriften, die eine FAQ-Karte ankuendigen - in allen Sprachen des Baums.
+# Der Text wird vorher HTML-dekodiert, weil viele Seiten "H&auml;ufige Fragen" schreiben.
+FAQ_WOERTER = re.compile(
+    r'(häufige fragen|häufig gestellte|\bFAQ\b|frequent|questions people ask|questions visitors|'
+    r'questions about|questions fréquentes|veelgestelde|vaak gestelde|gyakori|vanliga frågor|'
+    r'częste pytania|pytania|întrebări frecvente|أسئلة|preguntas frecuentes|domande frequenti)', re.I)
+KEIN_FAQ = re.compile(r'Anfrage|aanvraag|Buchung|Boeking|Booking|Request|Anfahrt|Touren ab', re.I)
+
+
+def faq_kopf(h):
+    for m in H2RX.finditer(h):
+        text = html.unescape(m.group(1))
+        if FAQ_WOERTER.search(text) and not KEIN_FAQ.search(text):
+            return m
+    return None
+
 DETAILS = re.compile(r'<details[^>]*>\s*<summary>([^<]+)</summary>', re.I)
 
 
@@ -43,15 +58,37 @@ def umschliessende_karte(h, pos):
     return treffer
 
 
+H3 = re.compile(r'<h3[^>]*>([^<]+)</h3>', re.I)
+
+
 def sichtbare_fragen(h):
-    m = FAQ_HEADING.search(h)
+    """Fragen der sichtbaren FAQ-Karte: details/summary oder h3-Ueberschriften.
+
+    Beide Bauarten sind im Baum. Wird nur details gelesen, erscheinen Seiten mit
+    h3-Fragen als "Schema ohne sichtbaren Text" - ein falscher Alarm, der den
+    echten Fall verdeckt.
+    """
+    m = faq_kopf(h)
     if not m:
         return []
-    _, ende = umschliessende_karte(h, m.start())
-    return [re.sub(r'\s+', ' ', q).strip() for q in DETAILS.findall(h[m.start():ende])]
+    naechste = h.find('<h2', m.end())
+    ende = naechste if naechste > 0 else h.find('</main>', m.end())
+    if ende < 0:
+        ende = len(h)
+    karte = h[m.start():ende]
+    fragen = [re.sub(r'\s+', ' ', q).strip() for q in DETAILS.findall(karte)]
+    if not fragen:
+        fragen = [re.sub(r'\s+', ' ', q).strip() for q in H3.findall(karte)]
+    return fragen
 
 
 def schema_fragen(h):
+    """Alle FAQPage-Knoten aus allen JSON-LD-Bloecken, nicht nur den ersten.
+
+    Eine Seite kann mehrere ld+json-Bloecke haben. Wird nur der erste gelesen,
+    faellt ein zweiter FAQPage-Block nicht auf - genau so sind zwoelf englische
+    Seiten mit zehn Schema-Fragen und fuenf sichtbaren Fragen live gegangen.
+    """
     fragen, fehler = None, []
     for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', h, re.S):
         try:
@@ -59,9 +96,12 @@ def schema_fragen(h):
         except Exception as e:
             fehler.append(str(e))
             continue
-        for k in (d.get('@graph') if isinstance(d, dict) and '@graph' in d else [d]):
-            if isinstance(k, dict) and k.get('@type') == 'FAQPage' and fragen is None:
-                fragen = [q.get('name', '') for q in k.get('mainEntity', [])]
+        knoten = d.get('@graph') if isinstance(d, dict) and '@graph' in d else [d]
+        for k in knoten:
+            if isinstance(k, dict) and k.get('@type') == 'FAQPage':
+                if fragen is None:
+                    fragen = []
+                fragen.extend(q.get('name', '') for q in k.get('mainEntity', []))
     return fragen, fehler
 
 
@@ -82,46 +122,74 @@ def alle_dateien():
 def main():
     nur_geaendert = '--changed' in sys.argv
     dateien = geaenderte_dateien() if nur_geaendert else list(alle_dateien())
-    abweichend, nur_schema, nur_sichtbar, kaputt = [], [], [], []
+    verstoesse, ohne_schema, kaputt = [], [], []
     for p in dateien:
         h = open(p, encoding='utf-8', errors='replace').read()
-        if 'FAQPage' not in h and 'Häufige' not in h and 'Frequently' not in h:
+        if 'FAQPage' not in h:
+            if re.search(r'<details', h, re.I):
+                ohne_schema.append(p)
             continue
-        sichtbar = sichtbare_fragen(h)
         schema, fehler = schema_fragen(h)
         if fehler:
             kaputt.append((p, fehler[0]))
-        if sichtbar and schema is None:
-            nur_sichtbar.append((p, len(sichtbar)))
-        elif schema is not None and not sichtbar:
-            nur_schema.append((p, len(schema)))
-        elif sichtbar and schema is not None and sichtbar != schema:
-            abweichend.append((p, sichtbar, schema))
+            continue
+        if schema is None:
+            continue
+        fehlt = fehlende_fragen(h, schema)
+        if fehlt:
+            verstoesse.append((p, len(schema), fehlt))
     print('geprueft:', len(dateien), 'Dateien' + (' (nur geaenderte)' if nur_geaendert else ''))
-    for titel, liste in (('ABWEICHUNG', abweichend), ('NUR IM SCHEMA', nur_schema), ('NUR SICHTBAR', nur_sichtbar)):
-        if liste:
-            print('%s: %d Seiten' % (titel, len(liste)))
-            for eintrag in liste[:10]:
-                p = eintrag[0]
-                if titel == 'ABWEICHUNG':
-                    s, n = eintrag[1], eintrag[2]
-                    fehlt = [q for q in s if q not in n]
-                    print('  %s  sichtbar=%d schema=%d' % (p, len(s), len(n)))
-                    for q in fehlt[:5]:
-                        print('     fehlt im Schema:', q)
-                else:
-                    print('  %s  Fragen=%d' % (p, eintrag[1]))
-            if len(liste) > 10:
-                print('  ... und %d weitere' % (len(liste) - 10))
+    if verstoesse:
+        print('VERSTOSS (Schema-Frage auf der Seite nicht sichtbar): %d Seiten' % len(verstoesse))
+        for p, n, fehlt in verstoesse[:15]:
+            print('  %s  Schema-Fragen=%d, nicht sichtbar=%d' % (p, n, len(fehlt)))
+            for q in fehlt[:5]:
+                print('     -', q)
+        if len(verstoesse) > 15:
+            print('  ... und %d weitere' % (len(verstoesse) - 15))
     if kaputt:
         print('JSON-FEHLER: %d' % len(kaputt))
         for p, msg in kaputt[:10]:
             print('  %s: %s' % (p, msg))
-    if abweichend or nur_schema or nur_sichtbar or kaputt:
-        print('Reparatur: python3 _build/sync_faq_schema.py --apply, dann erneut pruefen.')
+    if ohne_schema:
+        print('Hinweis: %d Seiten haben eine sichtbare FAQ, aber keine FAQPage-Auszeichnung '
+              '(kein Verstoss, nur eine fehlende Auszeichnung).' % len(ohne_schema))
+    if verstoesse or kaputt:
         return 1
-    print('OK: sichtbare FAQ und Schema stimmen ueberein.')
+    print('OK: jede Frage im FAQPage-Schema steht auch auf der Seite.')
     return 0
+
+
+
+SKRIPT = re.compile(r'<script\b.*?</script>', re.S | re.I)
+STIL = re.compile(r'<style\b.*?</style>', re.S | re.I)
+TAG = re.compile(r'<[^>]+>')
+
+
+def sichtbarer_text(h):
+    """Der Text, den ein Gast liest: ohne Skripte (also ohne JSON-LD), ohne Tags."""
+    t = SKRIPT.sub(' ', h)
+    t = STIL.sub(' ', t)
+    t = TAG.sub(' ', t)
+    t = html.unescape(t)
+    return re.sub(r'\s+', ' ', t).lower()
+
+
+def fehlende_fragen(h, schema):
+    """Schema-Fragen, deren Text nirgends auf der Seite steht.
+
+    Das ist der Test, den Google anlegt: eine Frage im FAQPage-Schema muss fuer
+    den Gast sichtbar sein. Er ist unabhaengig von der Bauart der Seite - details,
+    h3, thematische Ueberschriften - und deshalb verlaesslicher als jede Heuristik
+    ueber FAQ-Ueberschriften.
+    """
+    text = sichtbarer_text(h)
+    fehlt = []
+    for q in schema:
+        n = re.sub(r'\s+', ' ', html.unescape(q)).strip().lower()
+        if n and n not in text:
+            fehlt.append(q)
+    return fehlt
 
 
 if __name__ == '__main__':
