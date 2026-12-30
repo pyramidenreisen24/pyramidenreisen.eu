@@ -1,0 +1,105 @@
+{
+  "slug": "hurghada-ab-koeln-bonn",
+  "stadt": "Köln/Bonn",
+  "land": "Deutschland",
+  "region": "Nordrhein-Westfalen",
+  "iata": "CGN",
+  "title": "Hurghada ab Köln/Bonn: Flug, Transfer und Reisezeit 2027",
+  "description": "Direktflüge ab Köln/Bonn nach Hurghada: sieben Airlines, Flugzeit, Transfer vom Flughafen Hurghada und die Ferien in Nordrhein-Westfalen 2027.",
+  "h1": "Hurghada ab Köln/Bonn: Flug, Transfer und beste Reisezeit",
+  "meta_zeile": "Stadtseite · Stand 30. Dezember 2026 · Lesezeit etwa 4 Minuten",
+  "krumen": [["Anreise aus Deutschland, Österreich und der Schweiz", "/hurghada-ab-flughaefen.html"], ["Hurghada ab Köln/Bonn", null]],
+  "kurz": "sieben Airlines, Flugtage nicht veröffentlicht",
+  "intro": [
+    "Köln/Bonn ist der Flughafen für das Rheinland und das südliche Nordrhein-Westfalen. Nach der Zielliste des Flughafens fliegen sieben Airlines ohne Umsteigen nach Hurghada, darunter Air Cairo, Corendon und Eurowings.",
+    "Eine Einschränkung wie bei Berlin: Der Flughafen veröffentlicht für die Saison keine Flugtage. Die Seite nennt deshalb Airlines, Flugzeit, den Weg zum Flughafen, die Fahrzeiten in Hurghada und die Ferientermine in Nordrhein-Westfalen."
+  ],
+  "flug": {
+    "titel": "Der Flug ab Köln/Bonn",
+    "tabelle": [
+      ["Flughafen", "Köln/Bonn (CGN)"],
+      ["Entfernung", "rund 3.460 km Luftlinie"],
+      ["Flugzeit", "rund 4 Std. 45 Min."],
+      ["Flugtage", "veröffentlicht der Flughafen für die Saison nicht"],
+      ["Airlines", "sieben"]
+    ],
+    "airlines_zeile": "Nach der Zielliste des Flughafens fliegen diese sieben Airlines ab Köln/Bonn ohne Umsteigen nach Hurghada:",
+    "airlines": ["Air Cairo", "Corendon Airlines", "Eurowings", "LEAV Aviation", "Nesma Airlines", "Nile Air", "SkyUp Airlines"],
+    "absaetze": [
+      "Sieben Airlines auf einer Strecke heißt: mehrere Anbieter pro Woche, aber kein veröffentlichter Fahrplan für die Saison. Wer flexibel ist, findet ab Köln/Bonn fast immer einen Platz; wer ein festes Datum hat, prüft es bei der Airline.",
+      "Die Angaben stammen aus der Zielliste des Flughafens vom 15. November 2026."
+    ],
+    "monate_zeile": "",
+    "monate": [],
+    "quelle": "Quelle: Zielliste „Flugziele“ des Köln Bonn Airport, geprüft am 15. November 2026 (über direktab.de, Direktflug Köln/Bonn–Hurghada)."
+  },
+  "transfer": {
+    "titel": "Vom Flughafen Hurghada zum Hotel",
+    "absaetze": [
+      "Vom Flughafen Hurghada sind es fünfzehn Minuten in die Stadt und bis zu einer Stunde in die Resortgebiete im Süden. Die Tabelle nennt die Fahrzeiten, die auf unserer Transfer-Seite mit den Preisen stehen.",
+      "Die Abholung am Hotel ist bei unseren Touren im Preis; bezahlt wird erst am Tag der Tour."
+    ],
+    "ziele": [
+      ["Hurghada Stadt, Sakkala, El Kawther, Mamsha", "15 Minuten"],
+      ["Sahl Hasheesh", "25 Minuten"],
+      ["Makadi Bay", "30 Minuten"],
+      ["El Gouna", "35 Minuten"],
+      ["Soma Bay", "45 Minuten"],
+      ["Safaga", "60 Minuten"]
+    ],
+    "fussnote": "Fahrzeiten und Preise: <a href=\"/flughafentransfer.html\">Flughafentransfer ab Hurghada</a>."
+  },
+  "reisezeit": {
+    "titel": "Beste Reisemonate für Gäste aus dem Rheinland",
+    "absaetze": [
+      "Für Gäste aus dem Rheinland entscheiden die NRW-Ferien über den Andrang, nicht das Wetter. Die Sommerferien laufen 2027 vom 19. Juli bis 31. August; in diesen sechs Wochen sind Flüge und Hotels am vollsten.",
+      "Angenehm ist die Zeit dazwischen: Ende Juni, bevor NRW Ferien bekommt, und die erste Septemberhälfte. Im Winter gibt es in NRW keine Ferienwoche, die den Andrang bündelt, außer Weihnachten und Ostern."
+    ],
+    "ferien_zeile": "Ferientermine in Nordrhein-Westfalen:",
+    "ferien": [
+      ["Weihnachtsferien 2026/27", "23.12.2026 bis 06.01.2027"],
+      ["Osterferien 2027", "22.03. bis 03.04.2027"],
+      ["Pfingstferien 2027", "18.05.2027"],
+      ["Sommerferien 2027", "19.07. bis 31.08.2027"],
+      ["Herbstferien 2027", "23.10. bis 06.11.2027"],
+      ["Weihnachtsferien 2027/28", "24.12.2027 bis 08.01.2028"]
+    ],
+    "ferien_hinweis": "Die Termine sind die der Kultusministerkonferenz. Bewegliche Ferientage legt die Schule fest; verbindlich ist der Ferienkalender der Schule.",
+    "ferien_quelle": "Quelle: Kultusministerkonferenz, Ferien im Schuljahr 2026/2027 und 2027/2028, Stand 1. Dezember 2026 (kmk.org, Ferienregelung)."
+  },
+  "anreise": {
+    "titel": "So kommen Sie zum Flughafen Köln/Bonn",
+    "absaetze": [
+      "Der Flughafen hat einen eigenen ICE-Bahnhof direkt bei beiden Terminals. Dazu fahren rund um die Uhr S-Bahnen, Regionalzüge und Busse aus Köln, Bonn, Bergisch Gladbach und der Region.",
+      "Vom Bonner Hauptbahnhof verbindet ein Schnellbus den Flughafen mit der Innenstadt. Wer aus dem Kölner Zentrum kommt, nimmt S-Bahn oder Regionalzug bis zum Flughafenbahnhof."
+    ],
+    "quelle": "Quelle: koeln-bonn-airport.de, An- und Abreise mit Bahn und Bus, abgerufen am 30. Dezember 2026."
+  },
+  "touren_titel": "Welche Touren ab Köln/Bonn passen",
+  "touren_text": "Weil der Flugtag erst mit der Buchung feststeht, hier vier Touren, die sich kurzfristig legen lassen:",
+  "touren": [
+    ["/orange-bay-hurghada.html", "Orange Bay", "Inseltag ab 25 € pro Person"],
+    ["/white-island-hurghada.html", "White Island", "Sandbank im flachen Wasser, ab 25 €"],
+    ["/2-stunden-quadtour.html", "Quad, zwei Stunden", "Kurz genug für den Nachmittag"],
+    ["/pyramidenausflug.html", "Kairo und die Pyramiden", "Ein ganzer Tag, früh los"]
+  ],
+  "faq": [
+    ["Welche Airlines fliegen ab Köln/Bonn nach Hurghada?", "Nach der Zielliste des Flughafens Air Cairo, Corendon Airlines, Eurowings, LEAV Aviation, Nesma Airlines, Nile Air und SkyUp Airlines, alle ohne Umsteigen."],
+    ["Gibt es einen festen Flugplan ab Köln/Bonn?", "Der Flughafen veröffentlicht für die Saison keine Flugtage. Ob an Ihrem Datum geflogen wird, zeigt der Flugplan der Airline."],
+    ["Wie lange dauert der Flug von Köln/Bonn nach Hurghada?", "Rund vier Stunden fünfundvierzig. Die Luftlinie beträgt etwa 3.460 Kilometer."],
+    ["Wie komme ich zum Flughafen Köln/Bonn?", "Mit S-Bahn oder Regionalzug bis zum Flughafenbahnhof, der bei beiden Terminals liegt. Aus Bonn fährt ein Schnellbus vom Hauptbahnhof."],
+    ["Wann sind 2027 in Nordrhein-Westfalen Sommerferien?", "Vom 19. Juli bis 31. August 2027, nach dem Ferienkalender der Kultusministerkonferenz."]
+  ],
+  "weiter": [
+    ["/hurghada-aus-deutschland.html", "Gäste aus Deutschland", "Flug, Visum, Ankunft mit Quellen"],
+    ["/hurghada-ab-flughaefen.html", "Alle Flughäfen", "Deutschland, Österreich, Schweiz"],
+    ["/fluege-aegypten.html", "Flüge suchen", "Abflughafen wählen, Preise bei Skyscanner"],
+    ["/flughafentransfer.html", "Flughafentransfer", "Elf Ziele, Festpreis pro Fahrzeug"]
+  ],
+  "quellen": [
+    "Flug: Zielliste „Flugziele“ des Köln Bonn Airport, geprüft 15.11.2026 (direktab.de, Direktflug Köln/Bonn–Hurghada). Keine Flugtage veröffentlicht.",
+    "Ferien: Kultusministerkonferenz, Ferien im Schuljahr 2026/2027 und 2027/2028, Stand 01.12.2026.",
+    "Anreise: koeln-bonn-airport.de, Bahn und Bus, abgerufen 30.12.2026.",
+    "Transferzeiten: eigene Seite flughafentransfer.html."
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "slug": "hurghada-ab-berlin",
+  "stadt": "Berlin",
+  "land": "Deutschland",
+  "region": "Berlin",
+  "iata": "BER",
+  "title": "Hurghada ab Berlin: Flug, Transfer und Reisezeit 2027",
+  "description": "Direktflüge ab Berlin nach Hurghada: fünf Airlines, Flugzeit, Transfer vom Flughafen Hurghada und die Berliner Ferientermine 2027. Der Flughafen nennt keine Flugtage.",
+  "h1": "Hurghada ab Berlin: Flug, Transfer und beste Reisezeit",
+  "meta_zeile": "Stadtseite · Stand 30. Dezember 2026 · Lesezeit etwa 4 Minuten",
+  "krumen": [["Anreise aus Deutschland, Österreich und der Schweiz", "/hurghada-ab-flughaefen.html"], ["Hurghada ab Berlin", null]],
+  "kurz": "fünf Airlines, Flugtage nicht veröffentlicht",
+  "intro": [
+    "Ab Berlin fliegen fünf Airlines ohne Umsteigen nach Hurghada. Eine Einschränkung vorweg, die auf anderen Seiten fehlt: Der Flughafen veröffentlicht für Berlin keine Flugtage für die ganze Saison. Wer wissen will, ob an seinem Datum geflogen wird, muss bei der Airline nachsehen.",
+    "Die Seite nennt deshalb nur, was belegbar ist: die Airlines, die Flugzeit, den Weg vom Hauptbahnhof zum Flughafen, die Fahrzeiten in Hurghada und die Berliner Ferientermine."
+  ],
+  "flug": {
+    "titel": "Der Flug ab Berlin",
+    "tabelle": [
+      ["Flughafen", "Berlin Brandenburg (BER)"],
+      ["Flugzeit", "rund 4 Std. 40 Min."],
+      ["Flugtage", "veröffentlicht der Flughafen für die Saison nicht"],
+      ["Airlines", "fünf"]
+    ],
+    "airlines_zeile": "Nach der Zielliste des Flughafens fliegen diese fünf Airlines ab Berlin ohne Umsteigen nach Hurghada:",
+    "airlines": ["Air Cairo", "Condor", "easyJet", "Eurowings", "Nile Air"],
+    "absaetze": [
+      "Was der Flughafen nicht veröffentlicht, ist der Flugplan für die Saison: keine Wochentage, keine Zahl der Flüge pro Woche. Für die Planung heißt das: erst den Flug buchen, dann die Touren. Unsere Touren lassen sich bis 48 Stunden vor der Abholung kostenlos stornieren, falls der Flug sich verschiebt.",
+      "Die Angaben stammen aus der Zielliste des Flughafens vom 5. November 2026. Airlines kommen und gehen; prüfen Sie die Verbindung bei der Airline."
+    ],
+    "monate_zeile": "",
+    "monate": [],
+    "quelle": "Quelle: Zielliste „Alle Direktziele ab BER von A–Z“ des Flughafens Berlin Brandenburg, geprüft am 5. November 2026 (über direktab.de, Direktflug Berlin–Hurghada)."
+  },
+  "transfer": {
+    "titel": "Vom Flughafen Hurghada zum Hotel",
+    "absaetze": [
+      "In Hurghada sind es fünfzehn Minuten in die Stadt und bis zu einer Stunde in die Resortgebiete im Süden. Die Tabelle nennt die Fahrzeiten, die auf unserer Transfer-Seite mit den Preisen stehen.",
+      "Bei unseren Touren ist die Abholung am Hotel im Preis; bezahlt wird erst am Tag der Tour."
+    ],
+    "ziele": [
+      ["Hurghada Stadt, Sakkala, El Kawther, Mamsha", "15 Minuten"],
+      ["Sahl Hasheesh", "25 Minuten"],
+      ["Makadi Bay", "30 Minuten"],
+      ["El Gouna", "35 Minuten"],
+      ["Soma Bay", "45 Minuten"],
+      ["Safaga", "60 Minuten"]
+    ],
+    "fussnote": "Fahrzeiten und Preise: <a href=\"/flughafentransfer.html\">Flughafentransfer ab Hurghada</a>."
+  },
+  "reisezeit": {
+    "titel": "Beste Reisemonate für Gäste aus Berlin",
+    "absaetze": [
+      "Berlin beginnt 2027 als erstes Bundesland in die Sommerferien, am 1. Juli, und bleibt bis 14. August. Der Juli ist damit für Berliner Familien der Monat mit dem größten Andrang, während in Bayern noch Schule ist.",
+      "Ruhiger wird es Ende August und im September. Wer im Winter fliegt, hat den Vorteil, dass die Berliner Winterferien nur eine Woche dauern, Anfang Februar."
+    ],
+    "ferien_zeile": "Ferientermine in Berlin:",
+    "ferien": [
+      ["Weihnachtsferien 2026/27", "23.12.2026 bis 02.01.2027"],
+      ["Winterferien 2027", "01.02. bis 06.02.2027"],
+      ["Osterferien 2027", "22.03. bis 02.04.2027"],
+      ["Pfingstferien 2027", "18.05. bis 19.05.2027"],
+      ["Sommerferien 2027", "01.07. bis 14.08.2027"],
+      ["Herbstferien 2027", "11.10. bis 23.10.2027"],
+      ["Weihnachtsferien 2027/28", "22.12. bis 31.12.2027"]
+    ],
+    "ferien_hinweis": "Die Termine sind die der Kultusministerkonferenz. In Berlin kommen einzelne schulfreie Tage hinzu, die die Schule festlegt.",
+    "ferien_quelle": "Quelle: Kultusministerkonferenz, Ferien im Schuljahr 2026/2027 und 2027/2028, Stand 1. Dezember 2026 (kmk.org, Ferienregelung)."
+  },
+  "anreise": {
+    "titel": "So kommen Sie zum Flughafen BER",
+    "absaetze": [
+      "Der Airport Express (FEX) fährt vom Berliner Hauptbahnhof in etwa 23 Minuten zum Flughafen, vom Südkreuz in 14 und vom Potsdamer Platz in 19 Minuten. Er fährt täglich von 4 bis 1 Uhr alle 15 Minuten.",
+      "Der Flughafenbahnhof liegt direkt unter Terminal 1 auf Ebene U2, von dort sind es wenige Minuten in die Check-in-Halle. Wer von Terminal 2 fliegt, geht über die Ankunftsebene E0 und folgt der Beschilderung."
+    ],
+    "quelle": "Quelle: ber.berlin-airport.de, Öffentliche Verkehrsmittel, abgerufen am 30. Dezember 2026."
+  },
+  "touren_titel": "Welche Touren ab Berlin passen",
+  "touren_text": "Weil der Flugtag erst mit der Buchung feststeht, hier vier Touren, die sich kurzfristig legen lassen:",
+  "touren": [
+    ["/orange-bay-hurghada.html", "Orange Bay", "Inseltag ab 25 € pro Person"],
+    ["/white-island-hurghada.html", "White Island", "Sandbank im flachen Wasser, ab 25 €"],
+    ["/2-stunden-quadtour.html", "Quad, zwei Stunden", "Kurz genug für den Nachmittag"],
+    ["/luxor-ausflug-tal-der-koenige-karnak.html", "Luxor", "Ein ganzer Tag, rund vier Stunden Fahrt"]
+  ],
+  "faq": [
+    ["Welche Airlines fliegen ab Berlin nach Hurghada?", "Nach der Zielliste des Flughafens Air Cairo, Condor, easyJet, Eurowings und Nile Air, alle ohne Umsteigen."],
+    ["Gibt es einen festen Flugplan ab Berlin?", "Der Flughafen veröffentlicht für die Saison keine Flugtage. Ob an Ihrem Datum geflogen wird, zeigt der Flugplan der Airline."],
+    ["Wie lange dauert der Flug von Berlin nach Hurghada?", "Rund vier Stunden vierzig, nach der Angabe des Flughafens."],
+    ["Wie komme ich vom Berliner Hauptbahnhof zum Flughafen?", "Mit dem Airport Express in etwa 23 Minuten, täglich von 4 bis 1 Uhr alle 15 Minuten. Vom Südkreuz sind es 14 Minuten."],
+    ["Wann sind 2027 in Berlin Sommerferien?", "Vom 1. Juli bis 14. August 2027, nach dem Ferienkalender der Kultusministerkonferenz."]
+  ],
+  "weiter": [
+    ["/hurghada-aus-deutschland.html", "Gäste aus Deutschland", "Flug, Visum, Ankunft mit Quellen"],
+    ["/hurghada-ab-flughaefen.html", "Alle Flughäfen", "Deutschland, Österreich, Schweiz"],
+    ["/fluege-aegypten.html", "Flüge suchen", "Abflughafen wählen, Preise bei Skyscanner"],
+    ["/flughafentransfer.html", "Flughafentransfer", "Elf Ziele, Festpreis pro Fahrzeug"]
+  ],
+  "quellen": [
+    "Flug: Zielliste „Alle Direktziele ab BER von A–Z“ des Flughafens Berlin Brandenburg, geprüft 05.11.2026 (direktab.de, Direktflug Berlin–Hurghada). Keine Flugtage veröffentlicht.",
+    "Ferien: Kultusministerkonferenz, Ferien im Schuljahr 2026/2027 und 2027/2028, Stand 01.12.2026.",
+    "Anreise: ber.berlin-airport.de, Öffentliche Verkehrsmittel, abgerufen 30.12.2026.",
+    "Transferzeiten: eigene Seite flughafentransfer.html."
+  ]
+}

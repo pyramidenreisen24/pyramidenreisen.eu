@@ -1,0 +1,106 @@
+{
+  "slug": "hurghada-ab-frankfurt",
+  "stadt": "Frankfurt",
+  "land": "Deutschland",
+  "region": "Hessen",
+  "iata": "FRA",
+  "title": "Hurghada ab Frankfurt: Flug, Transfer und Reisezeit 2027",
+  "description": "Direktflüge ab Frankfurt nach Hurghada: im Winter täglich, 308 Flugtage bis Oktober 2027, acht Airlines, Flugzeit, Transfer und die Ferien in Hessen.",
+  "h1": "Hurghada ab Frankfurt: Flug, Transfer und beste Reisezeit",
+  "meta_zeile": "Stadtseite · Stand 30. Dezember 2026 · Lesezeit etwa 4 Minuten",
+  "krumen": [["Anreise aus Deutschland, Österreich und der Schweiz", "/hurghada-ab-flughaefen.html"], ["Hurghada ab Frankfurt", null]],
+  "kurz": "täglich im Winter, acht Airlines",
+  "intro": [
+    "Frankfurt ist das Drehkreuz der Strecke: Im Winterflugplan 2026/27 gibt es täglich mindestens einen Direktflug nach Hurghada, und der Flugplan des Flughafens reicht bis zum 30. Oktober 2027 mit 308 Flugtagen. Acht Airlines teilen sich die Strecke.",
+    "Die Seite nennt die Zahlen ab Frankfurt, den Weg vom Hauptbahnhof zum Flughafen, die Fahrzeiten vom Flughafen Hurghada in die Hotelgebiete und die hessischen Ferientermine. Visum und Ankunft stehen auf der Seite für Gäste aus Deutschland."
+  ],
+  "flug": {
+    "titel": "Der Flug ab Frankfurt",
+    "tabelle": [
+      ["Flughafen", "Frankfurt (FRA)"],
+      ["Entfernung", "rund 3.320 km Luftlinie"],
+      ["Flugzeit", "rund 4 Std. 35 Min."],
+      ["Flugtage im Winter", "täglich"],
+      ["Flugtage im Plan", "308 zwischen 23.12.2026 und 30.10.2027"],
+      ["Abflugzeiten", "zwischen 07:40 und 20:15 Uhr"],
+      ["Airlines", "acht"]
+    ],
+    "airlines_zeile": "Im Winterflugplan 2026/27 fliegen acht Airlines ab Frankfurt direkt nach Hurghada:",
+    "airlines": ["Air Cairo", "Condor", "Discover Airlines", "flyplus Airlines", "Nesma Airlines", "Nile Air", "SkyUp Airlines", "TUIfly"],
+    "absaetze": [
+      "Ab Frankfurt lohnt der Blick auf den Monat: Im Januar und März ist fast jeder Tag belegt, im Dezember sind es nach dem Plan neun Flugtage, weil der Zeitraum erst am 23. Dezember beginnt. Für Kurzreisen im Winter ist Frankfurt damit die flexibelste der großen Optionen.",
+      "Die Angaben stammen aus dem Flugplan des Flughafens vom 20. Dezember 2026. Flugpläne ändern sich; prüfen Sie Ihren Termin bei der Airline."
+    ],
+    "monate_zeile": "Flugtage pro Monat ab Frankfurt nach Hurghada:",
+    "monate": [["Dezember 2026 (ab 23.)", "9"], ["Januar 2027", "29"], ["Februar 2027", "26"], ["März 2027", "31"], ["April 2027", "30"], ["Mai 2027", "31"]],
+    "quelle": "Quelle: Flugplan des Flughafens Frankfurt, Stand 20. Dezember 2026 (über direktab.de, Direktflug Frankfurt–Hurghada, 308 Flugtage bis 30.10.2027)."
+  },
+  "transfer": {
+    "titel": "Vom Flughafen Hurghada zum Hotel",
+    "absaetze": [
+      "In Hurghada sind es fünfzehn Minuten in die Stadt und bis zu einer Stunde in die Resortgebiete im Süden. Die Tabelle nennt die Fahrzeiten, die auf unserer Transfer-Seite mit den Preisen stehen.",
+      "Bei unseren Touren ist die Abholung am Hotel im Preis; bezahlt wird erst am Tag der Tour."
+    ],
+    "ziele": [
+      ["Hurghada Stadt, Sakkala, El Kawther, Mamsha", "15 Minuten"],
+      ["Sahl Hasheesh", "25 Minuten"],
+      ["Makadi Bay", "30 Minuten"],
+      ["El Gouna", "35 Minuten"],
+      ["Soma Bay", "45 Minuten"],
+      ["Safaga", "60 Minuten"]
+    ],
+    "fussnote": "Fahrzeiten und Preise: <a href=\"/flughafentransfer.html\">Flughafentransfer ab Hurghada</a>."
+  },
+  "reisezeit": {
+    "titel": "Beste Reisemonate für Gäste aus Hessen",
+    "absaetze": [
+      "Hessen beginnt 2027 als eines der ersten Länder in die Sommerferien: am 28. Juni, Ende am 6. August. Der Juli ist damit der vollste Monat für Gäste aus Hessen, und weil Hessen früher dran ist als Bayern oder Baden-Württemberg, trifft der Andrang andere Flughäfen zu anderen Zeiten.",
+      "Wer außerhalb der Ferien reisen kann, nimmt den September oder den Oktober: Der Flugplan ab Frankfurt reicht bis zum 30. Oktober 2027."
+    ],
+    "ferien_zeile": "Ferientermine in Hessen:",
+    "ferien": [
+      ["Weihnachtsferien 2026/27", "23.12.2026 bis 12.01.2027"],
+      ["Osterferien 2027", "22.03. bis 02.04.2027"],
+      ["Sommerferien 2027", "28.06. bis 06.08.2027"],
+      ["Herbstferien 2027", "04.10. bis 16.10.2027"],
+      ["Weihnachtsferien 2027/28", "23.12.2027 bis 11.01.2028"]
+    ],
+    "ferien_hinweis": "Hessen hat keine Winterferien im eigentlichen Sinn; im Februar gibt es nur einzelne schulfreie Tage. Die Termine sind die der Kultusministerkonferenz, verbindlich ist der Ferienkalender der Schule.",
+    "ferien_quelle": "Quelle: Kultusministerkonferenz, Ferien im Schuljahr 2026/2027 und 2027/2028, Stand 1. Dezember 2026 (kmk.org, Ferienregelung)."
+  },
+  "anreise": {
+    "titel": "So kommen Sie zum Flughafen Frankfurt",
+    "absaetze": [
+      "Vom Frankfurter Hauptbahnhof fahren die S-Bahn-Linien S8 und S9 alle zehn Minuten zum Regionalbahnhof des Flughafens, die Fahrt dauert rund zwölf Minuten. Der Regionalbahnhof liegt im Untergeschoss von Terminal 1.",
+      "Der Flughafen hat zwei eigene Bahnhöfe: den Regionalbahnhof für S-Bahn und Regionalzüge und den Fernbahnhof für die ICE-Strecken. Zwischen 0:30 und 4:30 Uhr ist der Fernbahnhof geschlossen, einzelne Fernzüge halten dann am Regionalbahnhof."
+    ],
+    "quelle": "Quelle: frankfurt-airport.com, Mit der Bahn zum Flughafen, abgerufen am 30. Dezember 2026."
+  },
+  "touren_titel": "Welche Touren ab Frankfurt passen",
+  "touren_text": "Mit täglichen Flügen im Winter können Sie die langen Tage frei legen. Diese vier decken Wasser, Wüste und Kultur ab:",
+  "touren": [
+    ["/orange-bay-hurghada.html", "Orange Bay", "Inseltag ab 25 € pro Person"],
+    ["/white-island-hurghada.html", "White Island", "Sandbank im flachen Wasser, ab 25 €"],
+    ["/2-stunden-quadtour.html", "Quad, zwei Stunden", "Kurz genug für den Nachmittag"],
+    ["/pyramidenausflug.html", "Kairo und die Pyramiden", "Ein ganzer Tag, früh los"]
+  ],
+  "faq": [
+    ["Fliegt man ab Frankfurt täglich nach Hurghada?", "Im Winterflugplan 2026/27 täglich. Der Flugplan des Flughafens reicht bis zum 30. Oktober 2027 und verzeichnet 308 Flugtage."],
+    ["Wie lange dauert der Flug von Frankfurt nach Hurghada?", "Rund vier Stunden fünfunddreißig. Die Luftlinie beträgt etwa 3.320 Kilometer."],
+    ["Welche Airlines fliegen ab Frankfurt nach Hurghada?", "Air Cairo, Condor, Discover Airlines, flyplus Airlines, Nesma Airlines, Nile Air, SkyUp Airlines und TUIfly."],
+    ["Wie komme ich vom Frankfurter Hauptbahnhof zum Flughafen?", "Mit der S8 oder S9 alle zehn Minuten in rund zwölf Minuten zum Regionalbahnhof im Untergeschoss von Terminal 1."],
+    ["Wann sind 2027 in Hessen Sommerferien?", "Vom 28. Juni bis 6. August 2027, nach dem Ferienkalender der Kultusministerkonferenz."]
+  ],
+  "weiter": [
+    ["/hurghada-aus-deutschland.html", "Gäste aus Deutschland", "Flug, Visum, Ankunft mit Quellen"],
+    ["/hurghada-ab-flughaefen.html", "Alle Flughäfen", "Deutschland, Österreich, Schweiz"],
+    ["/fluege-aegypten.html", "Flüge suchen", "Abflughafen wählen, Preise bei Skyscanner"],
+    ["/flughafentransfer.html", "Flughafentransfer", "Elf Ziele, Festpreis pro Fahrzeug"]
+  ],
+  "quellen": [
+    "Flug: Flugplan des Flughafens Frankfurt, Stand 20.12.2026, 308 Flugtage bis 30.10.2027 (direktab.de, Direktflug Frankfurt–Hurghada).",
+    "Ferien: Kultusministerkonferenz, Ferien im Schuljahr 2026/2027 und 2027/2028, Stand 01.12.2026.",
+    "Anreise: frankfurt-airport.com, Mit der Bahn, abgerufen 30.12.2026.",
+    "Transferzeiten: eigene Seite flughafentransfer.html."
+  ]
+}
