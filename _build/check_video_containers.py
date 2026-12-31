@@ -10,6 +10,11 @@ Eine Tag-Zaehlung findet das nicht - die Zahlen sind ausgeglichen, schief ist
 nur die Reihenfolge. Dieser Pruefer baut den Baum und schaut nach, was
 tatsaechlich IM Container liegt.
 
+Zweite Regel: ein Textknoten, der nur aus ">" oder "<" besteht, ist ein Fehler.
+So etwas bleibt zurueck, wenn beim Reparieren ein Zeichen aus einem Tag faellt -
+im Quelltext kaum zu sehen, auf der Seite steht dann ein einzelnes ">" ueber
+dem Footer.
+
 Verdaechtig ist eine Videokarte, wenn darin
   - eine weitere Karte (div mit class card) steckt, oder
   - mehr als eine Ueberschrift steht, oder
@@ -44,6 +49,7 @@ class Baum(HTMLParser):
         self.stapel = []
         self.offen = None
         self.karten = []
+        self.lose = []
 
     def handle_starttag(self, tag, attrs):
         if tag in VOID:
@@ -72,6 +78,8 @@ class Baum(HTMLParser):
                 break
 
     def handle_data(self, d):
+        if d.strip() in ('>', '<', '&gt;', '&lt;'):
+            self.lose.append((d.strip(), self.getpos()[0]))
         if self.offen is not None and d.strip():
             self.offen['text'] += len(d.strip())
 
@@ -104,15 +112,16 @@ def main():
     nur_geaendert = '--changed' in sys.argv
     dateien = geaenderte_dateien() if nur_geaendert else list(alle_dateien())
     treffer = []
+    lose = []
     for p in dateien:
         h = open(p, encoding='utf-8', errors='replace').read()
-        if 'tr-video' not in h:
-            continue
         b = Baum()
         b.feed(h)
         for k in b.karten:
             if verdaechtig(k):
                 treffer.append((p, k))
+        for zeichen, zeile in b.lose:
+            lose.append((p, zeile, zeichen))
     print('geprueft:', len(dateien), 'Dateien' + (' (nur geaenderte)' if nur_geaendert else ''))
     if treffer:
         print('VERSTOSS (Inhalt in der Videokarte statt daneben): %d Karten auf %d Seiten'
@@ -120,8 +129,14 @@ def main():
         for p, k in treffer:
             print('  %s Zeile %d: %d Karte(n), %d Ueberschrift(en), %d Zeichen Text'
                   % (p, k['zeile'], k['karten'], k['titel'], k['text']))
+    if lose:
+        print('VERSTOSS (loses Zeichen als Text statt Markup): %d Stellen auf %d Seiten'
+              % (len(lose), len({p for p, _, _ in lose})))
+        for p, zeile, zeichen in lose:
+            print('  %s Zeile %d: einzelnes %s' % (p, zeile, zeichen))
+    if treffer or lose:
         return 1
-    print('OK: in jeder Videokarte steht nur das Video.')
+    print('OK: in jeder Videokarte steht nur das Video, kein loses Zeichen im Baum.')
     return 0
 
 
