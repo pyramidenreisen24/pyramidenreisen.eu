@@ -1,0 +1,19 @@
+name: struktur check
+
+# Tageslauf und bei jedem Push: prueft, dass in der Videokarte nur das Video
+# steht. Der Fehler ist unsichtbar, weil die Tag-Zahlen dabei ausgeglichen
+# bleiben - nur die Reihenfolge ist schief. Siehe _build/check_video_containers.py.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: '0 6 * * *'
+
+jobs:
+  videokarte:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Inhalt darf nicht in der Videokarte liegen
+        run: python3 _build/check_video_containers.py
