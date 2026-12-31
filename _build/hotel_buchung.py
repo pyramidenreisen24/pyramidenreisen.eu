@@ -391,7 +391,7 @@ def einsetzen(path, block, lang):
         return False
     s = s[:ende] + '\n' + block + s[ende:]
     if '/buchung.js' not in s:
-        s = s.replace('</body>', '<script src="/buchung.js?v=20261229g"></script>\n</body>', 1)
+        s = s.replace('</body>', '<script src="/buchung.js?v=20261230d"></script>\n</body>', 1)
     open(path, 'w', encoding='utf-8').write(s)
     return True
 

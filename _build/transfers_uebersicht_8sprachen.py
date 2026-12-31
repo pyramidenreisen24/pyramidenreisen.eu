@@ -105,7 +105,7 @@ def main():
             raise SystemExit('CTA-Karte nicht gefunden')
         h = h.replace(anker, (KARTE % deutsches_formular()) + anker, 1)
         if 'buchung.js' not in h:
-            h = h.replace('</body>', '<script src="/buchung.js?v=20261229g" defer></script>\n</body>', 1)
+            h = h.replace('</body>', '<script src="/buchung.js?v=20261230d" defer></script>\n</body>', 1)
         schritte.append('Buchungsanfrage mit Formular')
 
     if schritte:

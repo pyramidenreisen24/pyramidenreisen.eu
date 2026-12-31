@@ -88,7 +88,7 @@ for a, b in swaps:
 main = open('/tmp/hu_kair_main.html', encoding='utf-8').read().replace('FORMBLOCK', form)
 
 if '/buchung.js' not in suffix:
-    suffix = suffix.replace('</body>', '<script src="/buchung.js?v=20261224a" defer></script>\n</body>')
+    suffix = suffix.replace('</body>', '<script src="/buchung.js?v=20261230d" defer></script>\n</body>')
 
 page = head + rest + main + suffix
 assert '\u2014' not in page
