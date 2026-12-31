@@ -26,9 +26,13 @@ for f in sorted(glob.glob('**/*.html', recursive=True)):
         continue
     alt = re.search(r'<nav class="tr-langbar".*?</nav>', s, re.S)
     vorhanden = {}
+    # Zuerst die hreflang-Verweise der Seite: sie sagen, welche Fassung es gibt.
+    # Die Leiste kann veraltet sein (Hub oder Planungsseite statt echter Seite).
+    for l, u in re.findall(r'<link rel="alternate" hreflang="([a-z]{2})" href="https://pyramidenreisen\.eu([^"]*)">', s):
+        vorhanden.setdefault(l, u or '/')
     if alt:
         for h, l in re.findall(r'<a href="([^"]+)" hreflang="([^"]+)"', alt.group(0)):
-            vorhanden[l] = h
+            vorhanden.setdefault(l, h)
     if cur not in vorhanden:
         can = re.search(r'<link rel="canonical" href="https://pyramidenreisen\.eu([^"]*)"', s)
         vorhanden[cur] = can.group(1) if can else '/' + f

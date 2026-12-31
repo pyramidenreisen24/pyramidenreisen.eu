@@ -252,14 +252,19 @@ def langbar(spec, de_html):
     die neue Seite, die anderen behalten ihren Verweis (echte Fassung oder Hub)."""
     nav = re.search(r'<nav class="tr-langbar"[^>]*><div class="tr-langbar-in">(.*?)</div></nav>',
                     de_html, re.S)
-    out = []
+    je_sprache = {}
     for m in re.finditer(r'<a href="([^"]+)" hreflang="([a-z-]+)"[^>]*>([A-Z]+)</a>', nav.group(1)):
         href, code, label = m.group(1), m.group(2), m.group(3)
         if code == spec["lang"]:
-            out.append('<a href="%s" hreflang="%s" lang="%s" aria-current="true">%s</a>'
-                       % (rel(spec["url"]), code, code, label))
-        else:
-            out.append('<a href="%s" hreflang="%s" lang="%s">%s</a>' % (href, code, code, label))
+            je_sprache[code] = ('<a href="%s" hreflang="%s" lang="%s" aria-current="true">%s</a>'
+                                % (rel(spec["url"]), code, code, label))
+        elif code not in je_sprache or je_sprache[code] == '':
+            # je Sprache genau ein Eintrag: eine Doppelung in der deutschen
+            # Leiste (Hub oder Planungsseite plus echter Seitenverweis) wird
+            # hier nicht mitkopiert.
+            je_sprache[code] = '<a href="%s" hreflang="%s" lang="%s">%s</a>' % (href, code, code, label)
+    out = [je_sprache[l] for l in LANG_ORDER if l in je_sprache]
+    out += [v for k, v in je_sprache.items() if k not in LANG_ORDER]
     return '<div class="tr-langbar-in">' + "".join(out) + "</div>"
 
 
