@@ -256,6 +256,34 @@ def airlines_en(liste):
     return out
 
 
+TOUR_ZIEL = {
+    '/orange-bay-hurghada.html': '/en/orange-bay-hurghada.html',
+    '/white-island-hurghada.html': '/en/white-island-hurghada.html',
+    '/2-stunden-quadtour.html': '/en/two-hour-quad-tour-hurghada.html',
+    '/luxor-ausflug-tal-der-koenige-karnak.html': '/en/luxor-day-trip-hurghada.html',
+    '/pyramidenausflug.html': '/en/pyramid-excursions.html',
+}
+TOUR_TEXT = {
+    'Orange Bay': ('Orange Bay', 'Island day from €25 per person'),
+    'White Island': ('White Island', 'Sandbank in shallow water, from €25'),
+    'Quad, zwei Stunden': ('Quad, two hours', 'Short enough for the afternoon'),
+    'Luxor': ('Luxor', 'A full day, about four hours each way'),
+    'Kairo und die Pyramiden': ('Cairo and the pyramids', 'A full day, an early start'),
+}
+
+
+def touren_en(liste):
+    """Dieselben vier Touren wie auf der deutschen Seite, mit denselben Preisen."""
+    out = []
+    for pfad, titel, text in liste:
+        ziel = TOUR_ZIEL.get(pfad)
+        if not ziel:
+            continue
+        t, b = TOUR_TEXT.get(titel, (titel, text))
+        out.append([ziel, t, b])
+    return out
+
+
 def kurz_text(tage_en, n):
     """Kurzzeile fuer den Hub: Zahl der Airlines und die Flugtage, ohne Wiederholung."""
     air = '%d airline%s' % (n, '' if n == 1 else 's')
@@ -324,12 +352,7 @@ def baue(slug, de):
                     'quelle': de['anreise']['quelle'].replace('Quelle:', 'Source:').replace('Quellen:', 'Sources:')},
         'touren_titel': 'Trips that suit a stay in Hurghada',
         'touren_text': 'These four trips fit a week, and the first two are the ones most guests from %s book:' % stadt,
-        'touren': [
-            ['/en/boat-trips-hurghada.html', 'Boat trips and islands', 'The full list with prices'],
-            ['/en/orange-bay-hurghada.html', 'Orange Bay', 'The white beach inside Giftun National Park'],
-            ['/en/diving-padi-hurghada.html', 'Diving and PADI', 'From a first dive to the open water course'],
-            ['/en/desert-safaris-hurghada.html', 'Desert safaris', 'Quad, buggy and the Bedouin evening'],
-        ],
+        'touren': touren_en(de['touren']),
         'faq': [
             ['Is there a direct flight from %s to Hurghada?' % stadt,
              'Yes.' if tage_en not in ('not published by the airport', 'not published by the airport as a list', 'not published by the airport for the season') else

@@ -108,7 +108,7 @@ def main_bauen(s):
     a = s['ankunft']
     teile.append('<div class="card">\n<h2>%s</h2>\n' % a['titel'])
     teile.append('\n'.join('<p>%s</p>' % p for p in a['absaetze']))
-    teile.append('\n<p><a href="/en/%s">Driving times from Hurghada airport</a></p>\n</div>\n' % HUB)
+    teile.append('\n<p><a href="/en/%s.html">Driving times from Hurghada airport</a></p>\n</div>\n' % HUB)
 
     r = s['reisezeit']
     teile.append('<div class="card">\n<h2>%s</h2>\n' % r['titel'])

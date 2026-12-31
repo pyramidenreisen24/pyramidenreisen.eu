@@ -114,24 +114,24 @@
   "touren_text": "These four trips fit a week, and the first two are the ones most guests from Hanover book:",
   "touren": [
     [
-      "/en/boat-trips-hurghada.html",
-      "Boat trips and islands",
-      "The full list with prices"
-    ],
-    [
       "/en/orange-bay-hurghada.html",
       "Orange Bay",
-      "The white beach inside Giftun National Park"
+      "Island day from €25 per person"
     ],
     [
-      "/en/diving-padi-hurghada.html",
-      "Diving and PADI",
-      "From a first dive to the open water course"
+      "/en/white-island-hurghada.html",
+      "White Island",
+      "Sandbank in shallow water, from €25"
     ],
     [
-      "/en/desert-safaris-hurghada.html",
-      "Desert safaris",
-      "Quad, buggy and the Bedouin evening"
+      "/en/two-hour-quad-tour-hurghada.html",
+      "Quad, two hours",
+      "Short enough for the afternoon"
+    ],
+    [
+      "/en/luxor-day-trip-hurghada.html",
+      "Luxor",
+      "A full day, about four hours each way"
     ]
   ],
   "faq": [
