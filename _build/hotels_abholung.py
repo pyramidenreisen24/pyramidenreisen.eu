@@ -264,7 +264,7 @@ def page(h, lang):
 <link rel="alternate" hreflang="de" href="{BASE}{de_url}">
 <link rel="alternate" hreflang="en" href="{BASE}{en_url}">
 <link rel="alternate" hreflang="x-default" href="{BASE}{de_url}">
-<link rel="stylesheet" href="/brand.css?v=20261231-css6">
+<link rel="stylesheet" href="/brand.css?v=20261231-css7">
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(re.sub('<[^>]+>','',desc))}">
 <meta property="og:type" content="website">
