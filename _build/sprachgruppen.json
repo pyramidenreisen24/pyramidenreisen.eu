@@ -651,6 +651,7 @@
  "/halb-u-boot-marsa-alam.html": {
   "de": "/halb-u-boot-marsa-alam.html",
   "en": "/en/half-submarine-marsa-alam.html",
+  "hu": "/hu/felvizi-hajo-marsa-alambol.html",
   "nl": "/nl/semi-onderzeeboot-marsa-alam.html",
   "pl": "/pl/pol-podwodna-lodz-marsa-alam.html",
   "ro": "/ro/semibarca-cu-fund-de-sticla-marsa-alam.html"
@@ -2451,6 +2452,7 @@
  "/nefertari-bootsfahrt-hurghada.html": {
   "de": "/nefertari-bootsfahrt-hurghada.html",
   "en": "/en/nefertari-boat-trip-hurghada.html",
+  "hu": "/hu/nefertari-hajout-hurgada.html",
   "nl": "/nl/nefertari-boottocht-hurghada.html",
   "pl": "/pl/rejs-nefertari-hurghada.html"
  },
@@ -2589,6 +2591,7 @@
  "/paket-drei-inseln-pass.html": {
   "de": "/paket-drei-inseln-pass.html",
   "en": "/en/bundle-three-island-pass.html",
+  "hu": "/hu/haromszigetes-berlet-hurgada.html",
   "nl": "/nl/pakket-drie-eilandenpas.html",
   "pl": "/pl/pakiet-trzy-wyspy.html",
   "ro": "/ro/pachet-trei-insule.html"
@@ -2596,6 +2599,7 @@
  "/paket-familie.html": {
   "de": "/paket-familie.html",
   "en": "/en/bundle-family.html",
+  "hu": "/hu/csaladi-csomag-hurgada.html",
   "nl": "/nl/pakket-familie.html",
   "pl": "/pl/pakiet-rodzinny.html",
   "ro": "/ro/pachet-familie.html"
@@ -2603,6 +2607,7 @@
  "/paket-flitterwochen.html": {
   "de": "/paket-flitterwochen.html",
   "en": "/en/bundle-honeymoon.html",
+  "hu": "/hu/naszut-csomag-hurgada.html",
   "nl": "/nl/pakket-huwelijksreis.html",
   "pl": "/pl/pakiet-podroz-poslubna.html",
   "ro": "/ro/pachet-luna-de-miere.html"
@@ -2610,6 +2615,7 @@
  "/paket-inseltag-wuestenabend.html": {
   "de": "/paket-inseltag-wuestenabend.html",
   "en": "/en/bundle-island-day-desert-evening.html",
+  "hu": "/hu/szigetnap-es-sivatagi-este-hurgada.html",
   "nl": "/nl/pakket-eilanddag-woestijnavond.html",
   "pl": "/pl/pakiet-dzien-na-wyspie-wieczor-na-pustyni.html",
   "ro": "/ro/pachet-zi-pe-insula-si-seara-in-desert.html"
@@ -2622,6 +2628,7 @@
  "/paket-tauchen-schnorcheln.html": {
   "de": "/paket-tauchen-schnorcheln.html",
   "en": "/en/bundle-dive-and-snorkel.html",
+  "hu": "/hu/buvar-es-snorkel-csomag-hurgada.html",
   "nl": "/nl/pakket-duiken-snorkelen.html",
   "pl": "/pl/pakiet-nurkowanie-snorkeling.html",
   "ro": "/ro/pachet-scufundari-si-snorkeling.html"
@@ -2711,6 +2718,7 @@
  "/private-speedboot-4-stunden-hurghada.html": {
   "de": "/private-speedboot-4-stunden-hurghada.html",
   "en": "/en/private-speedboat-4-hours-hurghada.html",
+  "hu": "/hu/privat-motorcsonak-4-ora-hurgada.html",
   "nl": "/nl/prive-speedboot-4-uur-hurghada.html",
   "pl": "/pl/prywatna-motorowka-hurghada-4-godziny.html",
   "ro": "/ro/barca-rapida-privata-4-ore-hurghada.html"
@@ -2719,12 +2727,14 @@
   "de": "/private-speedboot-inselhopping-hurghada.html",
   "en": "/en/private-speedboat-island-hopping-hurghada.html",
   "fr": "/fr/private-speedboot-inselhopping-hurghada.html",
+  "hu": "/hu/privat-motorcsonak-szigetek-hurgada.html",
   "nl": "/nl/prive-speedboot-eilandhoppen-hurghada.html",
   "pl": "/pl/prywatna-motorowka-wyspy-hurghada.html",
   "ro": "/ro/excursie-privata-insule-barca-rapida-hurghada.html"
  },
  "/privates-boot-marsa-alam.html": {
   "de": "/privates-boot-marsa-alam.html",
+  "hu": "/hu/privat-hajo-marsa-alambol.html",
   "nl": "/nl/prive-boot-marsa-alam.html",
   "pl": "/pl/prywatna-lodz-marsa-alam.html"
  },
@@ -3098,6 +3108,7 @@
  "/safaga-hafen-schnorcheln-orange-bay.html": {
   "de": "/safaga-hafen-schnorcheln-orange-bay.html",
   "en": "/en/safaga-port-snorkelling-orange-bay.html",
+  "hu": "/hu/snorkel-safaga-kikoto-orange-bay.html",
   "nl": "/nl/snorkelen-haven-safaga-orange-bay.html",
   "pl": "/pl/snorkeling-port-safaga-orange-bay.html"
  },
@@ -3150,6 +3161,7 @@
  "/sataya-uebernachtung-marsa-alam.html": {
   "de": "/sataya-uebernachtung-marsa-alam.html",
   "en": "/en/sataya-overnight-marsa-alam.html",
+  "hu": "/hu/sataya-ejszakazas-marsa-alambol.html",
   "nl": "/nl/sataya-overnachting-marsa-alam.html",
   "pl": "/pl/sataya-nocleg-marsa-alam.html",
   "ro": "/ro/sataya-cu-o-noapte-la-bord-marsa-alam.html"
@@ -3266,6 +3278,7 @@
  "/sonnenuntergang-yachtfahrt-hurghada.html": {
   "de": "/sonnenuntergang-yachtfahrt-hurghada.html",
   "en": "/en/sunset-yacht-cruise-hurghada.html",
+  "hu": "/hu/naplemente-jacht-hurgada.html",
   "nl": "/nl/zonsondergang-yachttour-hurghada.html",
   "pl": "/pl/rejs-jachtem-zachod-slonca-hurghada.html"
  },
@@ -3484,6 +3497,7 @@
  "/wassersport-twister-hurghada.html": {
   "de": "/wassersport-twister-hurghada.html",
   "en": "/en/water-sports-twister-hurghada.html",
+  "hu": "/hu/vizi-sportok-hurgada-banan-tubing-twister.html",
   "nl": "/nl/watersport-hurghada-banaan-tubing-twister.html",
   "pl": "/pl/sporty-wodne-hurghada-banan-tubing-twister.html"
  },
