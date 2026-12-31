@@ -39,7 +39,7 @@
       ],
       [
         "Distance",
-        "about 3,710 km"
+        "about 3,510 km"
       ],
       [
         "Airlines",
@@ -110,7 +110,10 @@
     "absaetze": [
       "The S11 runs from Düsseldorf main station straight into the airport; you get off in the basement of the terminal. From the city centre the U80 and U81 trams stop at Terminal C."
     ],
-    "quelle": "Source: dus.com, Bus und Bahn am Flughafen Düsseldorf, abgerufen am 30. Dezember 2026."
+    "quelle": "Source: dus.com, Bus und Bahn am Flughafen Düsseldorf, abgerufen am 30. Dezember 2026.",
+    "absaetze_zusatz": [
+      "From the Ruhr and the Rhineland, regional and long-distance trains stop at Düsseldorf Flughafen station, east of the airport grounds. From there the SkyTrain takes passengers to the terminals in about seven minutes; it runs daily from 3:45 to 0:45."
+    ]
   },
   "touren_titel": "Trips that suit a stay in Hurghada",
   "touren_text": "These four trips fit a week, and the first two are the ones most guests from Düsseldorf book:",
@@ -147,7 +150,7 @@
     ],
     [
       "How long is the flight from Düsseldorf?",
-      "About 4 hrs 50."
+      "About 4 hrs 50. The great-circle distance is about 3,510 kilometres."
     ],
     [
       "Is hotel pickup included?",
@@ -182,5 +185,19 @@
   ],
   "quellen": [
     "Source: Düsseldorf airport flight search as at 28 November 2026, every flight with its date (via direktab.de)."
+  ],
+  "flug_zusatz": {
+    "titel": "Departure times and flight days",
+    "html": "<p>Departures go between 06:25 and 18:40. Condor flies the route almost daily according to aegypten.de, with about seven frequencies a week between June 2026 and April 2027. For the other airlines the rule is: they fly in the winter schedule, but not on every day.</p>\n<h3>Flight days month by month</h3>\n<ul>\n<li>November 2026 (from 28 November): 3 flight days</li>\n<li>December 2026: 31 flight days</li>\n<li>January 2027: 31 flight days</li>\n<li>February 2027: 28 flight days</li>\n<li>March 2027 (to 27 March): 27 flight days</li>\n</ul>\n<p>All of this is as at 28 November 2026. Schedules change, individual connections disappear or are added. Check your date in the airline's schedule or at the airport before you book hotel and tours.</p>\n<p><small>Source: Düsseldorf airport flight search, as at 28 November 2026, every flight with its date (via direktab.de); Condor frequency from aegypten.de.</small></p>"
+  },
+  "faq_zusatz": [
+    [
+      "How do I get from the main station to Düsseldorf airport?",
+      "With the S11 straight into the terminal, with the U80 or U81 to Terminal C, or with a regional train to Düsseldorf Flughafen station and on with the SkyTrain."
+    ],
+    [
+      "When are the 2027 summer holidays in North Rhine-Westphalia?",
+      "From 19 July to 31 August 2027, according to the Kultusministerkonferenz holiday calendar."
+    ]
   ]
 }

@@ -100,7 +100,10 @@
     "absaetze": [
       "From Münster main station the express bus S50 and line R51 run to the airport, both timed to connect with the trains."
     ],
-    "quelle": "Source: fmo.de, Anreise, abgerufen am 30. Dezember 2026."
+    "quelle": "Source: fmo.de, Anreise, abgerufen am 30. Dezember 2026.",
+    "absaetze_zusatz": [
+      "From Osnabrück you take the train to Münster and change to the bus there; the airport is about 35 kilometres from Osnabrück."
+    ]
   },
   "touren_titel": "Trips that suit a stay in Hurghada",
   "touren_text": "These four trips fit a week, and the first two are the ones most guests from Münster/Osnabrück book:",
@@ -172,5 +175,24 @@
   ],
   "quellen": [
     "Source: Münster/Osnabrück airport flight search as at 19 November 2026, every flight with its date (via direktab.de)."
+  ],
+  "flug_zusatz": {
+    "titel": "Departure times and flight days",
+    "html": "<p>The departures are early: the first goes at 03:00, the last at 13:35. For guests from the Münsterland that means getting to the airport in the middle of the night; the airport is connected to Münster main station by the express bus S50.</p>\n<p>The airport publishes no flight time for the route. These figures are from the airport's flight search as at 19 November 2026, every flight with its date. Check your date with the airline.</p>\n<h3>Flight days month by month</h3>\n<ul>\n<li>November 2026 (from 21 November): 3 flight days</li>\n<li>December 2026: 9 flight days</li>\n<li>January 2027: 9 flight days</li>\n<li>February 2027: 8 flight days</li>\n<li>March 2027: 11 flight days</li>\n<li>April 2027: 14 flight days</li>\n<li>May 2027: 18 flight days</li>\n<li>June 2027: 13 flight days</li>\n<li>July 2027: 20 flight days</li>\n<li>August 2027: 22 flight days</li>\n<li>September 2027: 21 flight days</li>\n<li>October 2027: 22 flight days</li>\n</ul>\n<p><small>Source: Münster/Osnabrück airport flight search as at 19 November 2026, every flight with its date (via direktab.de, direct flight Münster/Osnabrück-Hurghada, 170 flight days up to 30 October 2027).</small></p>",
+    "nach": "anreise"
+  },
+  "faq_zusatz": [
+    [
+      "How many flight days are there in the year?",
+      "170 between 21 November 2026 and 30 October 2027. The strongest months are August and October with 22 flight days each."
+    ],
+    [
+      "How do I get to Münster/Osnabrück airport?",
+      "From Münster main station with the express bus S50 or line R51. From Osnabrück the way goes via Münster."
+    ],
+    [
+      "When are the 2027 summer holidays in North Rhine-Westphalia?",
+      "From 19 July to 31 August 2027. In Lower Saxony, and so for Osnabrück, they start on 8 July and end on 18 August."
+    ]
   ]
 }

@@ -39,7 +39,7 @@
       ],
       [
         "Distance",
-        "about 3,220 km"
+        "about 3,020 km"
       ],
       [
         "Airlines",
@@ -114,7 +114,10 @@
     "absaetze": [
       "S-Bahn lines S1 and S8 run from Munich main station to the airport alternately, together about every ten minutes; the ride takes around forty minutes."
     ],
-    "quelle": "Source: Flughafen München, Öffentliche Verkehrsmittel, abgerufen am 30. Dezember 2026 (munich-airport.de)."
+    "quelle": "Source: Flughafen München, Öffentliche Verkehrsmittel, abgerufen am 30. Dezember 2026 (munich-airport.de).",
+    "absaetze_zusatz": [
+      "The S1 goes through western Munich, the S8 through the east. For early departures the S8 is the safe choice: it runs through the night, every 40 minutes after midnight. The S1 runs daily from about 3:30 to midnight every 20 minutes, and through the night at weekends and on public holidays."
+    ]
   },
   "touren_titel": "Trips that suit a stay in Hurghada",
   "touren_text": "These four trips fit a week, and the first two are the ones most guests from Munich book:",
@@ -151,7 +154,7 @@
     ],
     [
       "How long is the flight from Munich?",
-      "About 4 hrs 20."
+      "About 4 hrs 20. The great-circle distance is about 3,020 kilometres."
     ],
     [
       "Is hotel pickup included?",
@@ -186,5 +189,20 @@
   ],
   "quellen": [
     "Source: Munich airport timetable as at 29 December 2026 (via direktab.de), every flight with time and validity."
+  ],
+  "flug_zusatz": {
+    "titel": "Departure times and flight days",
+    "html": "<p>The first planes leave shortly after seven in the morning, the last around eight in the evening: departures go between 07:05 and 19:45. If you want to book a trip on the day you arrive, take the morning flight: landing at 13:45 leaves the afternoon, landing in the evening does not.</p>\n<p>Discover Airlines flies seasonally, the other airlines in the winter schedule. These figures are as at 29 December 2026; check your date in the airline's timetable or at the airport.</p>\n<h3>Flight days month by month</h3>\n<ul>\n<li>December 2026 (from 29 December): 3 flight days</li>\n<li>January 2027: 29 flight days</li>\n<li>February 2027: 24 flight days</li>\n<li>March 2027 (to 27 March): 25 flight days</li>\n</ul>\n<p><small>Source: Munich airport timetable as at 29 December 2026 (via direktab.de, direct flight Munich-Hurghada; every flight with time and validity).</small></p>",
+    "nach": "anreise"
+  },
+  "faq_zusatz": [
+    [
+      "How long does the S-Bahn take from Munich main station to the airport?",
+      "About forty minutes. S1 and S8 run alternately, together about every ten minutes."
+    ],
+    [
+      "When are the 2027 summer holidays in Bavaria?",
+      "From 2 August to 13 September 2027. Bavaria starts later than any other federal state."
+    ]
   ]
 }

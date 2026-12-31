@@ -103,7 +103,10 @@
     "absaetze": [
       "Tram line 4 runs from Erfurt main station and the city centre to the airport in about 20 minutes; the stop is in front of the terminal."
     ],
-    "quelle": "Source: erfurt.de, Anreise mit dem Flugzeug, abgerufen am 30. Dezember 2026."
+    "quelle": "Source: erfurt.de, Anreise mit dem Flugzeug, abgerufen am 30. Dezember 2026.",
+    "absaetze_zusatz": [
+      "That makes the airport reachable without a car, which is not a given at one of Germany's smallest commercial airports."
+    ]
   },
   "touren_titel": "Trips that suit a stay in Hurghada",
   "touren_text": "These four trips fit a week, and the first two are the ones most guests from Erfurt book:",
@@ -175,5 +178,28 @@
   ],
   "quellen": [
     "Source: Erfurt-Weimar airport, winter timetable 2026/27, read 30 December 2026 (flughafen-erfurt-weimar.de)."
+  ],
+  "flug_zusatz": {
+    "titel": "The narrow window",
+    "html": "<p>According to the airport's winter timetable the connection ends in mid-November and runs from December to January. For Christmas and New Year Erfurt is therefore a direct departure, for Easter it is not.</p>\n<p>Air Cairo flies Mondays, Wednesdays and Saturdays. The figures are from the winter timetable 2026/27 of Erfurt-Weimar airport. Check your date with the airline, because individual flight days inside the window can drop out.</p>\n<p><small>Source: Erfurt-Weimar airport, winter timetable 2026/27, read 30 December 2026 (flughafen-erfurt-weimar.de).</small></p>",
+    "nach": "anreise"
+  },
+  "faq_zusatz": [
+    [
+      "When does Air Cairo fly from Erfurt to Hurghada?",
+      "Mondays, Wednesdays and Saturdays. The connection runs until mid-November and then from December to January."
+    ],
+    [
+      "Are there direct flights from Erfurt all year?",
+      "No. According to the winter timetable the connection ends in January. In February and in summer the way goes via another airport, for example Leipzig/Halle."
+    ],
+    [
+      "How do I get from Erfurt main station to the airport?",
+      "With tram line 4 in about 20 minutes to the Flughafen stop, directly in front of the terminal."
+    ],
+    [
+      "When are the 2027 summer holidays in Thuringia?",
+      "From 10 July to 20 August 2027, according to the Kultusministerkonferenz holiday calendar."
+    ]
   ]
 }

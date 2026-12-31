@@ -101,7 +101,10 @@
     "absaetze": [
       "The Flughafen Graz/Feldkirchen station is about 300 metres from the terminal, a few minutes on foot, with trains towards Graz main station."
     ],
-    "quelle": "Source: graz-airport.at, An- und Abreise, abgerufen am 30. Dezember 2026."
+    "quelle": "Source: graz-airport.at, An- und Abreise, abgerufen am 30. Dezember 2026.",
+    "absaetze_zusatz": [
+      "Bus 630 goes via Puntigam to the central cemetery, and from there tram line 5 continues into the centre."
+    ]
   },
   "touren_titel": "Trips that suit a stay in Hurghada",
   "touren_text": "These four trips fit a week, and the first two are the ones most guests from Graz book:",
@@ -173,5 +176,24 @@
   ],
   "quellen": [
     "Source: Graz airport timetable with flight numbers and validity periods, read 30 December 2026 (graz-airport.at)."
+  ],
+  "flug_zusatz": {
+    "titel": "The two windows in the timetable",
+    "html": "<p>Corendon Airlines flight XR2377 leaves on Wednesdays at 14:00 and flies from 4 November to 6 January and from 10 February to 24 March. Nile Air flight NP7504 leaves on Fridays at 07:45, only in the week from 19 to 26 March 2027. Eurowings flies the route all year according to the airport.</p>\n<p>That leaves the core winter without a Wednesday flight. The figures are from Graz airport's timetable, read on 30 December 2026. Check your date with the airline.</p>\n<p><small>Source: Graz airport timetable with flight numbers and validity periods, read 30 December 2026 (graz-airport.at).</small></p>",
+    "nach": "anreise"
+  },
+  "faq_zusatz": [
+    [
+      "When does the Corendon flight from Graz pause?",
+      "Between 6 January and 10 February 2027 no Wednesday flight is scheduled."
+    ],
+    [
+      "How do I get to Graz airport?",
+      "By train to Flughafen Graz/Feldkirchen station, about 300 metres from the terminal, or with bus 630 and tram line 5 into the centre."
+    ],
+    [
+      "When are the 2027 summer holidays in Styria?",
+      "From 10 July to 12 September 2027, according to the holiday calendar of the Federal Ministry of Education."
+    ]
   ]
 }

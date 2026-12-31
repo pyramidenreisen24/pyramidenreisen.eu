@@ -99,7 +99,10 @@
     "absaetze": [
       "Bus line 601 of the Upper Austrian transport network runs from Linz main station to the airport without changing; the ride takes 22 minutes."
     ],
-    "quelle": "Source: linz-airport.com, Öffentliche Verkehrsmittel, abgerufen am 30. Dezember 2026."
+    "quelle": "Source: linz-airport.com, Öffentliche Verkehrsmittel, abgerufen am 30. Dezember 2026.",
+    "absaetze_zusatz": [
+      "Alternatively the train runs hourly from Linz to Hörsching station in ten minutes, a few minutes from the terminal. From Wels the train takes 14 minutes."
+    ]
   },
   "touren_titel": "Trips that suit a stay in Hurghada",
   "touren_text": "These four trips fit a week, and the first two are the ones most guests from Linz book:",
@@ -171,5 +174,28 @@
   ],
   "quellen": [
     "Source: Linz airport winter timetable 2026/27 (PDF, linz-airport.com), read 30 December 2026."
+  ],
+  "flug_zusatz": {
+    "titel": "Flight times and the three windows",
+    "html": "<p>Corendon flight XR 2303/2304, a Boeing 737-800, leaves Linz at 09:30 and lands in Hurghada at 14:45. The return flight leaves Hurghada at 05:00 and lands in Linz at 08:50.</p>\n<p>The three windows cover exactly the periods in which Austrian tour operators have Egypt in their programme: the autumn holidays, Christmas, and the start of the Easter holidays. The windows are 5 to 19 November 2026, 24 December 2026 to 7 January 2027, and 18 to 25 March 2027. Between them no flight is scheduled.</p>\n<p>The return flight starts early: departure in Hurghada at 05:00, arrival in Linz at 08:50. If you pay for the last night in the hotel, do not plan on it.</p>\n<p><small>Source: Linz airport winter timetable 2026/27 (PDF, linz-airport.com), read 30 December 2026: Hurghada, Thursday, XR 2303/2304, 5-19 November, 24 December-7 January.</small></p>",
+    "nach": "anreise"
+  },
+  "faq_zusatz": [
+    [
+      "In which periods does Corendon fly from Linz?",
+      "5 to 19 November 2026, 24 December 2026 to 7 January 2027, and 18 to 25 March 2027."
+    ],
+    [
+      "When does the return flight leave Hurghada?",
+      "At 05:00 in the morning, arriving in Linz at 08:50."
+    ],
+    [
+      "How do I get to Linz airport?",
+      "With bus line 601 in 22 minutes from the main station, or by train in ten minutes to Hörsching station."
+    ],
+    [
+      "When are the 2027 semester holidays in Upper Austria?",
+      "From 15 to 20 February 2027, according to the holiday calendar of the Federal Ministry of Education."
+    ]
   ]
 }

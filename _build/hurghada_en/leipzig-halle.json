@@ -38,6 +38,10 @@
         "daily in winter"
       ],
       [
+        "Distance",
+        "about 3,250 km"
+      ],
+      [
         "Airlines",
         "5: Air Cairo, Corendon Airlines, FlyPlus, Marabu, SkyUp Europe"
       ]
@@ -107,7 +111,10 @@
     "absaetze": [
       "S-Bahn lines S5 and S5X run to the airport; from Leipzig main station it takes twelve minutes, from Halle ten."
     ],
-    "quelle": "Source: S-Bahn Mitteldeutschland, Anreise zum Flughafen, abgerufen am 30. Dezember 2026."
+    "quelle": "Source: S-Bahn Mitteldeutschland, Anreise zum Flughafen, abgerufen am 30. Dezember 2026.",
+    "absaetze_zusatz": [
+      "The station lies under the terminal building, with lifts and escalators to check-in. From Altenburg or Zwickau you stay on the same line."
+    ]
   },
   "touren_titel": "Trips that suit a stay in Hurghada",
   "touren_text": "These four trips fit a week, and the first two are the ones most guests from Leipzig/Halle book:",
@@ -179,5 +186,20 @@
   ],
   "quellen": [
     "Source: Leipzig/Halle airport timetable (PDF as at 6 November 2026), checked 20 December 2026 (via direktab.de)."
+  ],
+  "flug_zusatz": {
+    "titel": "Departure times and flight days",
+    "html": "<p>Departures go between 07:40 and 20:20. January is fully booked with 31 flight days, February has 28, and March up to the 27th again 27. December has three, because the timetable starts on 29 December. If you want to fly at short notice in winter, there is almost always a day here.</p>\n<p>The airport publishes no flight time for the route. These figures are from the timetable as at 20 December 2026; check your date with the airline.</p>\n<h3>Flight days month by month</h3>\n<ul>\n<li>December 2026 (from 29 December): 3 flight days</li>\n<li>January 2027: 31 flight days</li>\n<li>February 2027: 28 flight days</li>\n<li>March 2027 (to 27 March): 27 flight days</li>\n</ul>\n<p><small>Source: Leipzig/Halle airport timetable (PDF as at 6 November 2026), checked on 20 December 2026 (via direktab.de, direct flight Leipzig/Halle-Hurghada).</small></p>",
+    "nach": "anreise"
+  },
+  "faq_zusatz": [
+    [
+      "How do I get from the main station to Leipzig/Halle airport?",
+      "With the S5 or S5X, twelve minutes from Leipzig and ten from Halle. Together they run every 30 minutes."
+    ],
+    [
+      "When are the 2027 summer holidays in Saxony?",
+      "From 10 July to 20 August 2027, according to the Kultusministerkonferenz holiday calendar."
+    ]
   ]
 }

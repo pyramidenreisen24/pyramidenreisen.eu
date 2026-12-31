@@ -31,6 +31,26 @@ TRANSFER = [
 ]
 
 
+CONSENT = '20261231a'  # Stand des Assets seit Commit 9ecea9369b (Footer-Padding)
+
+
+def sprachleiste_en(head, seite):
+    """Die Sprachleiste zeigt auf die Stadteiten, nicht auf die Marsa-Alam-Seiten des Geruests."""
+    de = de_slug(seite['slug'])
+    en = seite['slug']
+    leiste = ('<nav class="tr-langbar" aria-label="Language"><div class="tr-langbar-in">'
+              '<a href="/%s.html" hreflang="de" lang="de">DE</a>'
+              '<a href="/en/%s.html" hreflang="en" lang="en" aria-current="true">EN</a>'
+              '<a href="/fr/" hreflang="fr" lang="fr">FR</a>'
+              '<a href="/hu/" hreflang="hu" lang="hu">HU</a>'
+              '<a href="/nl/" hreflang="nl" lang="nl">NL</a>'
+              '<a href="/pl/" hreflang="pl" lang="pl">PL</a>'
+              '<a href="/ro/" hreflang="ro" lang="ro">RO</a>'
+              '<a href="/sv/" hreflang="sv" lang="sv">SV</a>'
+              '</div></nav>' % (de, en))
+    return re.sub(r'<nav class="tr-langbar".*?</nav>', leiste, head, count=1, flags=re.S)
+
+
 def de_slug(slug):
     if slug == HUB:
         return HUB_DE
@@ -50,10 +70,12 @@ def head_bauen_en(head, seite):
                         '<link rel="alternate" hreflang="en" href="%s">\n'
                         '<link rel="alternate" hreflang="de" href="%s">\n'
                         '<link rel="alternate" hreflang="x-default" href="%s">' % (url, url, de, url), 1)
-    for prop, wert in (('og:title', desc), ('og:description', desc), ('og:url', url), ('og:image:alt', title)):
+    head = sprachleiste_en(head, seite)
+    head = re.sub(r'consent\.js\?v=[0-9a-z]+', 'consent.js?v=%s' % CONSENT, head, count=1)
+    for prop, wert in (('og:title', title), ('og:description', desc), ('og:url', url), ('og:image:alt', title)):
         head = re.sub(r'<meta property="%s" content="[^"]*">' % prop,
                       '<meta property="%s" content="%s">' % (prop, wert), head, count=1)
-    for prop, wert in (('twitter:title', desc), ('twitter:description', desc)):
+    for prop, wert in (('twitter:title', title), ('twitter:description', desc)):
         head = re.sub(r'<meta name="%s" content="[^"]*">' % prop,
                       '<meta name="%s" content="%s">' % (prop, wert), head, count=1)
     head = head.replace('</head>', S.TF_CSS + '\n</head>', 1)
@@ -104,11 +126,17 @@ def main_bauen(s):
     teile.append('<ul class="clean">%s</ul>\n' % ''.join('<li>%s</li>' % a for a in f['airlines']))
     teile.append('\n'.join('<p>%s</p>' % p for p in f['absaetze']))
     teile.append('\n<p><small>%s</small></p>\n</div>\n' % f['quelle'])
+    if s.get('flug_zusatz') and s['flug_zusatz'].get('nach') != 'anreise':
+        z = s['flug_zusatz']
+        teile.append('<div class="card">\n<h2>%s</h2>\n%s\n</div>\n' % (z['titel'], z['html']))
 
     a = s['ankunft']
     teile.append('<div class="card">\n<h2>%s</h2>\n' % a['titel'])
     teile.append('\n'.join('<p>%s</p>' % p for p in a['absaetze']))
     teile.append('\n<p><a href="/en/%s.html">Driving times from Hurghada airport</a></p>\n</div>\n' % HUB)
+    if s.get('flug_zusatz') and s['flug_zusatz'].get('nach') == 'anreise':
+        z = s['flug_zusatz']
+        teile.append('<div class="card">\n<h2>%s</h2>\n%s\n</div>\n' % (z['titel'], z['html']))
 
     r = s['reisezeit']
     teile.append('<div class="card">\n<h2>%s</h2>\n' % r['titel'])
@@ -120,6 +148,8 @@ def main_bauen(s):
     an = s['anreise']
     teile.append('<div class="card">\n<h2>%s</h2>\n' % an['titel'])
     teile.append('\n'.join('<p>%s</p>' % p for p in an['absaetze']))
+    if an.get('absaetze_zusatz'):
+        teile.append('\n' + '\n'.join('<p>%s</p>' % p for p in an['absaetze_zusatz']))
     teile.append('\n<p><small>%s</small></p>\n</div>\n' % an['quelle'])
 
     teile.append('<div class="card">\n<h2>%s</h2>\n<p>%s</p>\n<div class="readnext">\n' % (s['touren_titel'], s['touren_text']))
@@ -128,6 +158,8 @@ def main_bauen(s):
 
     teile.append('<div class="card faq">\n<h2>Frequently asked questions</h2>\n')
     for q, a_ in s['faq']:
+        teile.append('<details><summary>%s</summary><p>%s</p></details>' % (q, a_))
+    for q, a_ in s.get('faq_zusatz', []):
         teile.append('<details><summary>%s</summary><p>%s</p></details>' % (q, a_))
     teile.append('\n</div>\n')
 

@@ -39,7 +39,7 @@
       ],
       [
         "Distance",
-        "about 3,520 km"
+        "about 3,320 km"
       ],
       [
         "Airlines",
@@ -106,7 +106,10 @@
     "absaetze": [
       "S-Bahn lines S8 and S9 run from Frankfurt main station to the airport regional station every ten minutes; the ride takes about twelve minutes. The station is in the basement of Terminal 1."
     ],
-    "quelle": "Source: frankfurt-airport.com, Mit der Bahn zum Flughafen, abgerufen am 30. Dezember 2026."
+    "quelle": "Source: frankfurt-airport.com, Mit der Bahn zum Flughafen, abgerufen am 30. Dezember 2026.",
+    "absaetze_zusatz": [
+      "The airport has two stations of its own: the regional station for S-Bahn and regional trains, and the long-distance station for the ICE lines. Between 0:30 and 4:30 the long-distance station is closed, and individual long-distance trains then stop at the regional station."
+    ]
   },
   "touren_titel": "Trips that suit a stay in Hurghada",
   "touren_text": "These four trips fit a week, and the first two are the ones most guests from Frankfurt book:",
@@ -143,7 +146,7 @@
     ],
     [
       "How long is the flight from Frankfurt?",
-      "About 4 hrs 35."
+      "About 4 hrs 35. The great-circle distance is about 3,320 kilometres."
     ],
     [
       "Is hotel pickup included?",
@@ -178,5 +181,20 @@
   ],
   "quellen": [
     "Source: Frankfurt airport timetable as at 20 December 2026 (via direktab.de), 308 flight days up to 30 October 2027."
+  ],
+  "flug_zusatz": {
+    "titel": "Departure times and flight days",
+    "html": "<p>Departures go between 07:40 and 20:15. From Frankfurt it is worth looking at the month: in January and March almost every day is served, while December has nine flight days because the period only starts on 23 December. For short winter breaks Frankfurt is therefore the most flexible of the large options.</p>\n<p>These figures are from the airport's timetable as at 20 December 2026. Schedules change; check your date with the airline.</p>\n<h3>Flight days month by month</h3>\n<ul>\n<li>December 2026 (from 23 December): 9 flight days</li>\n<li>January 2027: 29 flight days</li>\n<li>February 2027: 26 flight days</li>\n<li>March 2027: 31 flight days</li>\n<li>April 2027: 30 flight days</li>\n<li>May 2027: 31 flight days</li>\n</ul>\n<p><small>Source: Frankfurt airport timetable as at 20 December 2026 (via direktab.de, direct flight Frankfurt-Hurghada, 308 flight days up to 30 October 2027).</small></p>",
+    "nach": "anreise"
+  },
+  "faq_zusatz": [
+    [
+      "How do I get from Frankfurt main station to the airport?",
+      "With the S8 or S9 every ten minutes, about twelve minutes to the regional station in the basement of Terminal 1."
+    ],
+    [
+      "When are the 2027 summer holidays in Hesse?",
+      "From 28 June to 6 August 2027, according to the Kultusministerkonferenz holiday calendar."
+    ]
   ]
 }

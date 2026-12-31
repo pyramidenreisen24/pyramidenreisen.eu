@@ -38,6 +38,10 @@
         "not published by the airport as a list"
       ],
       [
+        "Distance",
+        "about 3,150 km"
+      ],
+      [
         "Airlines",
         "3: Edelweiss Air, Chair Airlines, Air Cairo"
       ]
@@ -105,7 +109,10 @@
     "absaetze": [
       "Trains run from Zurich main station to the airport every ten minutes; the ride takes fifteen minutes and the station is under the airport building."
     ],
-    "quelle": "Source: Flughafen Zürich, Zug, Tram und Bus, abgerufen am 30. Dezember 2026 (flughafen-zuerich.ch)."
+    "quelle": "Source: Flughafen Zürich, Zug, Tram und Bus, abgerufen am 30. Dezember 2026 (flughafen-zuerich.ch).",
+    "absaetze_zusatz": [
+      "If you come from another canton, take the Intercity to Zurich main station and change there. For luggage there is the SBB luggage service; on flights with Swiss and Edelweiss the railway also takes over check-in."
+    ]
   },
   "touren_titel": "Trips that suit a stay in Hurghada",
   "touren_text": "These four trips fit a week, and the first two are the ones most guests from Zurich book:",
@@ -142,7 +149,7 @@
     ],
     [
       "How long is the flight from Zurich?",
-      "About 4 hrs 25."
+      "About 4 hrs 25. The great-circle distance is about 3,150 kilometres."
     ],
     [
       "Is hotel pickup included?",
@@ -177,5 +184,24 @@
   ],
   "quellen": [
     "Sources: flyedelweiss.com, Zurich–Hurghada timetable, December 2026 with 32 flights; chair.ch; Hurghada destination list."
+  ],
+  "flug_zusatz": {
+    "titel": "When the planes leave",
+    "html": "<p>On the Edelweiss flight the timetable for December 2026 shows departures early in the morning and late in the morning, arriving in Hurghada from midday to early afternoon. For the first day that means: if you fly in the morning, the afternoon is still usable.</p>\n<p>Chair Airlines and Air Cairo add to the offer. Check your date in the airline's timetable: even a route that runs all year does not fly every day.</p>\n<p><small>Sources: flyedelweiss.com, Zurich-Hurghada timetable, December 2026 with 32 flights; chair.ch, Zurich-Hurghada flights; Hurghada destination list (Wikipedia, version of 21 December 2026, references per route).</small></p>",
+    "nach": "anreise"
+  },
+  "faq_zusatz": [
+    [
+      "How do I get from Zurich main station to the airport?",
+      "By train every ten minutes, fifteen minutes' ride. The station is directly under the airport building."
+    ],
+    [
+      "Are the Zurich school holidays the same for every school?",
+      "No. The primary schools in the canton set their own holidays; only the start of the school year and the Christmas holidays are binding. The table on this page is the recommendation of the cantonal school office."
+    ],
+    [
+      "When are the 2027 summer holidays in the canton of Zurich?",
+      "According to the recommendation of the cantonal school office, from 19 July to 21 August 2027. Your school can differ."
+    ]
   ]
 }

@@ -102,7 +102,10 @@
     "absaetze": [
       "S-Bahn line S7 runs from Wien Mitte to the airport in 25 minutes every 30 minutes; from the main station the Railjet takes 15 minutes."
     ],
-    "quelle": "Source: viennaairport.com, S-Bahn und Bahn, abgerufen am 30. Dezember 2026."
+    "quelle": "Source: viennaairport.com, S-Bahn und Bahn, abgerufen am 30. Dezember 2026.",
+    "absaetze_zusatz": [
+      "From the other federal states the airport is directly on the rail network: Railjets run without changing to St. Pölten, Linz, Salzburg, Innsbruck, Bregenz and Graz."
+    ]
   },
   "touren_titel": "Trips that suit a stay in Hurghada",
   "touren_text": "These four trips fit a week, and the first two are the ones most guests from Vienna book:",
@@ -174,5 +177,24 @@
   ],
   "quellen": [
     "Source: Hurghada destination list with references per route (Wikipedia, version 21 December 2026); flight time from the route pages."
+  ],
+  "flug_zusatz": {
+    "titel": "What makes Vienna different",
+    "html": "<p>Austrian Airlines flies Hurghada not as a charter destination in winter but in its regular programme. That makes Vienna reachable outside the tour operator season as well.</p>\n<p>Next to it, Air Cairo, Corendon Airlines and, seasonally, Nile Air fly the route. The airline data comes from the Hurghada destination list (version of 21 December 2026). Vienna airport publishes its destinations only in an interactive application; a list with flight days could not be retrieved there.</p>\n<p><small>Sources: Hurghada destination list with references per route (Wikipedia, version of 21 December 2026).</small></p>",
+    "nach": "anreise"
+  },
+  "faq_zusatz": [
+    [
+      "Is there a scheduled flight from Vienna to Hurghada?",
+      "Yes, Austrian Airlines flies the route in its regular programme. That is what distinguishes Vienna from Graz, Linz and Salzburg, where tour operators carry the flights."
+    ],
+    [
+      "How do I get to Vienna airport?",
+      "With the S7 from Wien Mitte in 25 minutes, or with the Railjet from the main station in 15 minutes."
+    ],
+    [
+      "When are the 2027 summer holidays in Vienna?",
+      "From 3 July to 5 September 2027, according to the holiday calendar of the Federal Ministry of Education."
+    ]
   ]
 }

@@ -107,7 +107,10 @@
     "absaetze": [
       "The Airport Express runs from Berlin main station to the airport in about 23 minutes, from Südkreuz in 14; it runs daily from 4 a.m. to 1 a.m. every 15 minutes."
     ],
-    "quelle": "Source: ber.berlin-airport.de, Öffentliche Verkehrsmittel, abgerufen am 30. Dezember 2026."
+    "quelle": "Source: ber.berlin-airport.de, Öffentliche Verkehrsmittel, abgerufen am 30. Dezember 2026.",
+    "absaetze_zusatz": [
+      "The airport station lies directly under Terminal 1 on level U2, a few minutes from the check-in hall. If you fly from Terminal 2, go via the arrivals level E0 and follow the signs."
+    ]
   },
   "touren_titel": "Trips that suit a stay in Hurghada",
   "touren_text": "These four trips fit a week, and the first two are the ones most guests from Berlin book:",
@@ -179,5 +182,24 @@
   ],
   "quellen": [
     "Source: Berlin Brandenburg airport destination list \"All direct destinations A–Z\", checked 5 November 2026 (via direktab.de)."
+  ],
+  "flug_zusatz": {
+    "titel": "What the airport does not publish",
+    "html": "<p>Five airlines fly from Berlin to Hurghada without changing: Air Cairo, Condor, easyJet, Eurowings and Nile Air.</p>\n<p>What the airport does not publish is the timetable for the season: no weekdays, no number of flights per week. For planning that means: book the flight first, then the tours. Our tours can be cancelled free of charge up to 48 hours before pickup if the flight moves.</p>\n<p>The airline data comes from the airport's destination list of 5 November 2026. Airlines come and go; check the connection with the airline.</p>\n<p><small>Source: destination list \"Alle Direktziele ab BER von A-Z\" of Berlin Brandenburg airport, checked on 5 November 2026 (via direktab.de, direct flight Berlin-Hurghada).</small></p>",
+    "nach": "anreise"
+  },
+  "faq_zusatz": [
+    [
+      "Is there a fixed timetable from Berlin?",
+      "The airport publishes no flight days for the season. Whether there is a flight on your date is shown by the airline's timetable."
+    ],
+    [
+      "How do I get from Berlin main station to the airport?",
+      "With the Airport Express in about 23 minutes, daily from 4 to 1 o'clock every 15 minutes. From Südkreuz it is 14 minutes."
+    ],
+    [
+      "When are the 2027 summer holidays in Berlin?",
+      "From 1 July to 14 August 2027, according to the Kultusministerkonferenz holiday calendar."
+    ]
   ]
 }
