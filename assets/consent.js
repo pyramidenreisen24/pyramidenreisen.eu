@@ -177,7 +177,7 @@
     var ft = D.querySelector(".tr-footer");
     if (ft) {
       if (!ft.dataset.trPad) ft.dataset.trPad = ft.style.paddingBottom || "";
-      ft.style.paddingBottom = on ? (o + 104) + "px" : ft.dataset.trPad;
+      ft.style.paddingBottom = on ? (o + (D.documentElement.clientWidth <= 640 ? 84 : 24)) + "px" : ft.dataset.trPad;
     }
     var n = D.querySelectorAll(".whatsapp-button"), k, r;
     for (k = 0; k < n.length; k++) {
