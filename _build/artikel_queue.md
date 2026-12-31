@@ -11,9 +11,9 @@ Zahl beantwortet. Eigene Preise nur, wie sie auf unseren Seiten stehen.
 | # | Thema | Sprache | Status |
 |---|-------|---------|--------|
 | 1 | Nilkreuzfahrt mit Kindern: welche Schiffe, welche Naechte, was Kinder mitmachen | de | in Arbeit |
-| 2 | Schnorcheln ohne Schwimmen koennen: was geht, was nicht | de | offen |
+| 2 | Schnorcheln ohne Schwimmen koennen: was geht, was nicht | de | deutsch fertig 30.12., sieben Uebersetzungen offen |
 | 3 | Was kostet ein Taxi in Hurghada (mit Quellen) | de | offen |
-| 4 | Quad-Tour mit Kindern: ab welchem Alter, was die Veranstalter verlangen | de | offen |
+| 4 | Quad-Tour mit Kindern: ab welchem Alter, was die Veranstalter verlangen | de | deutsch fertig 30.12., sieben Uebersetzungen offen |
 | 5 | Hurghada im August: Hitze, Wind und was trotzdem geht | de | offen |
 | 6 | Impfungen und Gesundheit in Aegypten: was offizielle Stellen empfehlen | de | offen |
 | 7 | Bargeld, Karten und Wechseln in Hurghada | de | offen |
