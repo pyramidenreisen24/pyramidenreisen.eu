@@ -460,10 +460,10 @@ kid: function (p) { return ', dzieci ' + p + ' za dziecko'; }, kidAsk: ', dzieci
     en: {sum: 'total', noDate: 'date still open', head: 'Your request', a1: 'adult', aN: 'adults', date: 'en'},
     ro: {sum: 'total', noDate: 'data inca deschisa', head: 'Cererea dumneavoastra', a1: 'adult', aN: 'adulti', date: 'de'},
     fr: {sum: 'total', noDate: 'date encore ouverte', head: 'Votre demande', a1: 'adulte', aN: 'adultes', date: 'de'},
-    hu: {sum: 'osszesen', noDate: 'a datum meg nyitott', head: 'Az On kérése', a1: 'felnott', aN: 'felnott', date: 'de'},
+    hu: {sum: 'osszesen', noDate: 'a datum meg nyitott', head: 'Az On kérése', a1: 'felnőtt', aN: 'felnőtt', date: 'de'},
     sv: {sum: 'totalt', noDate: 'datumet ar fortfarande oppet', head: 'Din forfragan', a1: 'vuxen', aN: 'vuxna', date: 'de'},
     nl: {sum: 'samen', noDate: 'datum nog open', head: 'Uw aanvraag', a1: 'volwassene', aN: 'volwassenen', date: 'de'},
-    pl: {sum: 'razem', noDate: 'data jeszcze otwarta', head: 'Panstwa zapytanie', a1: 'dorosly', aN: 'dorosli', date: 'de'}
+    pl: {sum: 'razem', noDate: 'data jeszcze otwarta', head: 'Panstwa zapytanie', a1: 'dorosly', aN: 'dorośli', date: 'de'}
   };
   var X = EXTRA[lang] || EXTRA.en;
 
