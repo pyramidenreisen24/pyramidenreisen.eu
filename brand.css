@@ -219,3 +219,14 @@ main.tour>details.card[open]>summary{margin-bottom:10px}
 .readnext a b{display:block;color:#023e8a;font-size:14.5px}
 .readnext a span{color:#5a7a8c;font-size:12.5px}
 @media(max-width:640px){.readnext{grid-template-columns:1fr}}
+
+/* 31.12.2026: Regeln aus dem alten Inline-Block der Startseite, die es in dieser Datei
+   noch nicht gab. Der Block selbst ist aus index.html entfernt; er hatte body auf Arial
+   gesetzt und damit Schrift und Farben dieser Datei ueberschrieben. */
+ul.clean{list-style:none;padding-left:0}
+.hero picture,.gallery picture{display:block}
+.rat-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px}
+.rat-item{display:block;background:#e9f0f6;border:1px solid #dfe7ee;border-radius:9px;padding:11px 13px;font-size:14px;line-height:1.45;text-decoration:none}
+.rat-item b{display:block;color:#0b3a5a;font-size:14.5px;margin-bottom:2px}
+.rat-item:hover{background:#e9f0f6;text-decoration:none}
+@media(max-width:640px){.rat-grid{grid-template-columns:1fr}}
