@@ -651,6 +651,7 @@
  "/halb-u-boot-marsa-alam.html": {
   "de": "/halb-u-boot-marsa-alam.html",
   "en": "/en/half-submarine-marsa-alam.html",
+  "nl": "/nl/semi-onderzeeboot-marsa-alam.html",
   "ro": "/ro/semibarca-cu-fund-de-sticla-marsa-alam.html"
  },
  "/hamata-inseln-marsa-alam.html": {
@@ -2448,7 +2449,8 @@
  },
  "/nefertari-bootsfahrt-hurghada.html": {
   "de": "/nefertari-bootsfahrt-hurghada.html",
-  "en": "/en/nefertari-boat-trip-hurghada.html"
+  "en": "/en/nefertari-boat-trip-hurghada.html",
+  "nl": "/nl/nefertari-boottocht-hurghada.html"
  },
  "/nefertari-seascope-marsa-alam.html": {
   "de": "/nefertari-seascope-marsa-alam.html",
@@ -2585,21 +2587,25 @@
  "/paket-drei-inseln-pass.html": {
   "de": "/paket-drei-inseln-pass.html",
   "en": "/en/bundle-three-island-pass.html",
+  "nl": "/nl/pakket-drie-eilandenpas.html",
   "ro": "/ro/pachet-trei-insule.html"
  },
  "/paket-familie.html": {
   "de": "/paket-familie.html",
   "en": "/en/bundle-family.html",
+  "nl": "/nl/pakket-familie.html",
   "ro": "/ro/pachet-familie.html"
  },
  "/paket-flitterwochen.html": {
   "de": "/paket-flitterwochen.html",
   "en": "/en/bundle-honeymoon.html",
+  "nl": "/nl/pakket-huwelijksreis.html",
   "ro": "/ro/pachet-luna-de-miere.html"
  },
  "/paket-inseltag-wuestenabend.html": {
   "de": "/paket-inseltag-wuestenabend.html",
   "en": "/en/bundle-island-day-desert-evening.html",
+  "nl": "/nl/pakket-eilanddag-woestijnavond.html",
   "ro": "/ro/pachet-zi-pe-insula-si-seara-in-desert.html"
  },
  "/paket-luxor-kairo.html": {
@@ -2610,6 +2616,7 @@
  "/paket-tauchen-schnorcheln.html": {
   "de": "/paket-tauchen-schnorcheln.html",
   "en": "/en/bundle-dive-and-snorkel.html",
+  "nl": "/nl/pakket-duiken-snorkelen.html",
   "ro": "/ro/pachet-scufundari-si-snorkeling.html"
  },
  "/pakete.html": {
@@ -2697,6 +2704,7 @@
  "/private-speedboot-4-stunden-hurghada.html": {
   "de": "/private-speedboot-4-stunden-hurghada.html",
   "en": "/en/private-speedboat-4-hours-hurghada.html",
+  "nl": "/nl/prive-speedboot-4-uur-hurghada.html",
   "pl": "/pl/prywatna-motorowka-hurghada-4-godziny.html",
   "ro": "/ro/barca-rapida-privata-4-ore-hurghada.html"
  },
@@ -2704,10 +2712,12 @@
   "de": "/private-speedboot-inselhopping-hurghada.html",
   "en": "/en/private-speedboat-island-hopping-hurghada.html",
   "fr": "/fr/private-speedboot-inselhopping-hurghada.html",
+  "nl": "/nl/prive-speedboot-eilandhoppen-hurghada.html",
   "ro": "/ro/excursie-privata-insule-barca-rapida-hurghada.html"
  },
  "/privates-boot-marsa-alam.html": {
-  "de": "/privates-boot-marsa-alam.html"
+  "de": "/privates-boot-marsa-alam.html",
+  "nl": "/nl/prive-boot-marsa-alam.html"
  },
  "/pyramidenausflug.html": {
   "de": "/pyramidenausflug.html",
@@ -3078,7 +3088,8 @@
  },
  "/safaga-hafen-schnorcheln-orange-bay.html": {
   "de": "/safaga-hafen-schnorcheln-orange-bay.html",
-  "en": "/en/safaga-port-snorkelling-orange-bay.html"
+  "en": "/en/safaga-port-snorkelling-orange-bay.html",
+  "nl": "/nl/snorkelen-haven-safaga-orange-bay.html"
  },
  "/safaga.html": {
   "de": "/safaga.html",
@@ -3129,6 +3140,7 @@
  "/sataya-uebernachtung-marsa-alam.html": {
   "de": "/sataya-uebernachtung-marsa-alam.html",
   "en": "/en/sataya-overnight-marsa-alam.html",
+  "nl": "/nl/sataya-overnachting-marsa-alam.html",
   "ro": "/ro/sataya-cu-o-noapte-la-bord-marsa-alam.html"
  },
  "/sc-mediahouse.html": {
@@ -3242,7 +3254,8 @@
  },
  "/sonnenuntergang-yachtfahrt-hurghada.html": {
   "de": "/sonnenuntergang-yachtfahrt-hurghada.html",
-  "en": "/en/sunset-yacht-cruise-hurghada.html"
+  "en": "/en/sunset-yacht-cruise-hurghada.html",
+  "nl": "/nl/zonsondergang-yachttour-hurghada.html"
  },
  "/speedboot-tour-hurghada.html": {
   "de": "/speedboot-tour-hurghada.html",
@@ -3458,7 +3471,8 @@
  },
  "/wassersport-twister-hurghada.html": {
   "de": "/wassersport-twister-hurghada.html",
-  "en": "/en/water-sports-twister-hurghada.html"
+  "en": "/en/water-sports-twister-hurghada.html",
+  "nl": "/nl/watersport-hurghada-banaan-tubing-twister.html"
  },
  "/waves-island-hurghada.html": {
   "de": "/waves-island-hurghada.html",

@@ -182,20 +182,80 @@ def remap_links(page, spec):
     return page, dict(seen)
 
 
+def _xsell_cards(body):
+    """Karten als (href, vollstaendiger HTML-Block). Der Block endet am </a>, das
+    die Karte oeffnet - nicht am ersten </a> im Inneren: die Karten enthalten
+    eigene Verweise, und ein zu frue geschnittenes Ende laesst ein </div> offen."""
+    cards = []
+    for m in re.finditer(r'<a class="xsell-card" href="([^"]+)">', body):
+        start = m.start()
+        depth = 0
+        pos = m.end()
+        while True:
+            nxt = re.search(r'<a\b|</a>', body[pos:])
+            if not nxt:
+                pos = len(body)
+                break
+            pos += nxt.start()
+            if nxt.group(0) == "</a>":
+                if depth == 0:
+                    pos += 4
+                    break
+                depth -= 1
+                pos += 4
+            else:
+                depth += 1
+                pos += 2
+        cards.append((m.group(1), body[start:pos]))
+    return cards
+
+
+
+def _grid_span(page, inner_start):
+    """Ende des <div class="xsell-grid">-Blocks: die passende schliessende </div>,
+    ueber div-Tiefe gezaehlt und erst ab dem Inhalt nach dem oeffnenden Tag. Sonst
+    zaehlt das oeffnende Tag selbst als Tiefe 1 und die naechste schliessende Klammer
+    gilt als Grid-Ende - dann verschwindet das </div> der umgebenden Karte."""
+    depth = 0
+    for m in re.finditer(r"<div\b[^>]*>|</div>", page[inner_start:]):
+        if m.group(0).startswith("</"):
+            if depth == 0:
+                return inner_start + m.start(), inner_start + m.end()
+            depth -= 1
+        else:
+            depth += 1
+    return None, None
+
+
+def _filter_grid(page, keep):
+    out = []
+    pos = 0
+    while True:
+        m = re.search(r'<div class="xsell-grid">', page[pos:])
+        if not m:
+            out.append(page[pos:])
+            break
+        start = pos + m.start()
+        open_end = pos + m.end()
+        close_start, close_end = _grid_span(page, open_end)
+        if close_start is None:
+            out.append(page[pos:])
+            break
+        out.append(page[pos:open_end])
+        inner = page[open_end:close_start]
+        cards = _xsell_cards(inner)
+        kept = [c for c in cards if keep(c[0])]
+        if cards:
+            out.append("\n" + "\n".join(c[1] for c in kept) + "\n")
+        else:
+            out.append(inner)
+        out.append(page[close_start:close_end])
+        pos = close_end
+    return "".join(out)
+
 def filter_xsell(page, spec):
     lang = spec["lang"]
-    def fix(m):
-        head, body, tail = m.group(1), m.group(2), m.group(3)
-        cards = re.findall(r'<a class="xsell-card" href="([^"]+)">(.*?)</a>', body, re.S)
-        keep = [c for c in cards if c[0].startswith("/%s/" % lang)]
-        if not cards:
-            return m.group(0)
-        if not keep:
-            return ""
-        new = "\n" + "\n".join('<a class="xsell-card" href="%s">%s</a>' % c for c in keep) + "\n"
-        return head + new + tail
-    page = re.sub(r'(<div class="xsell-grid">)(.*?)(\n</div>)', fix, page, flags=re.S)
-    return page
+    return _filter_grid(page, lambda href: href.startswith("/%s/" % lang))
 
 
 def translate_datamaps(main, spec):
@@ -219,16 +279,7 @@ def translate_datamaps(main, spec):
 
 
 def prefilter_xsell(main, lang):
-    def fix(m):
-        cards = re.findall(r'<a class="xsell-card" href="([^"]+)">(.*?)</a>', m.group(2), re.S)
-        if not cards:
-            return m.group(0)
-        keep = [c for c in cards if (URL2GROUP.get(c[0]) or {}).get(lang)]
-        if not keep:
-            return ""
-        return m.group(1) + "\n" + "\n".join(
-            '<a class="xsell-card" href="%s">%s</a>' % c for c in keep) + "\n" + m.group(3)
-    return re.sub(r'(<div class="xsell-grid">)(.*?)(\n</div>)', fix, main, flags=re.S)
+    return _filter_grid(main, lambda href: bool((URL2GROUP.get(href) or {}).get(lang)))
 
 
 def rel(url):
@@ -460,10 +511,11 @@ def build_head(de_html, donor_html, spec):
             # Verweis, keine zweite Definition: der Organization-Knoten steht schon im
             # Graphen der Vorlage. main traegt hier "provider" als Referenz.
             "provider": {"@id": "https://pyramidenreisen.eu/#organization"},
-            "offers": {"@type": "Offer", "price": spec["price"], "priceCurrency": "EUR",
-                       "availability": "https://schema.org/InStock", "url": spec["url"],
-                       "priceValidUntil": "2027-12-31"},
             "image": spec["img"]}
+    if spec["price"]:
+        trip["offers"] = {"@type": "Offer", "price": spec["price"], "priceCurrency": "EUR",
+                          "availability": "https://schema.org/InStock", "url": spec["url"],
+                          "priceValidUntil": "2027-12-31"}
     out = ['<script type="application/ld+json">%s</script>' % json.dumps(crumb, ensure_ascii=False)]
     out += blocks
     out.append('<script type="application/ld+json">%s</script>' % json.dumps(trip, ensure_ascii=False))
@@ -663,6 +715,10 @@ def baum_werte(de_html, spec):
     m = re.search(r'<meta property="og:image" content="([^"]*)"', head)
     if m:
         werte["bild"] = m.group(1)
+    if "preis" not in werte and spec.get("kein_preis"):
+        # Seite ohne festen Preis ("Preis auf Anfrage"): die deutsche Quelle hat
+        # weder Offer-Knoten noch data-preis. Dann gibt es auch kein Angebot.
+        werte["preis"] = ""
     for pflicht in ("preis", "bild"):
         if pflicht not in werte:
             raise SystemExit("%s fehlt im Baum: %s" % (pflicht, spec["de"]))
@@ -742,7 +798,13 @@ def build(spec):
         if want and re.search(re.escape(asset) + r'\?v=', head):
             head = re.sub(re.escape(asset) + r'\?v=[^"&]*',
                           asset + "?v=" + want.group(1), head)
-    page = head + "<body>" + donor_html[donor_html.find("<body>") + 6: donor_html.find("<main")]
+    # Der Spender kann ein <body> mit Attributen haben ("<body class=...>"): dann
+    # liefert find("<body>") -1 und der Schnitt beginnt mitten im <!DOCTYPE html>,
+    # was als "TYPE html>" auf der Seite steht. Deshalb ueber das Tag-Ende schneiden.
+    m_body = re.search(r"<body[^>]*>", donor_html)
+    if not m_body:
+        raise SystemExit("Spender hat kein <body>: %s" % spec["donor"])
+    page = head + m_body.group(0) + donor_html[m_body.end(): donor_html.find("<main")]
     page = re.sub(r'<nav class="tr-langbar"[^>]*>.*?</nav>',
                   lambda m: '<nav class="tr-langbar" aria-label="%s">%s</nav>'
                   % (spec.get("langbar_label", "Language"), langbar(spec, de_html)),
@@ -771,10 +833,11 @@ def checks(page, spec, donor_html=""):
     nums = set(re.findall(r"wa\.me/(\d+)", page))
     if nums != {WA_DEFAULT}:
         problems.append("WhatsApp-Nummern: %s" % nums)
-    if 'data-preis="%s"' % spec["price"] not in page:
-        problems.append("data-preis fehlt")
-    if 'class="tr-bar-p"' in page and spec["bar_p"].replace("&", "&amp;") not in page and spec["bar_p"] not in page:
-        problems.append("Preis in der Leiste fehlt")
+    if not spec.get("kein_preis"):
+        if 'data-preis="%s"' % spec["price"] not in page:
+            problems.append("data-preis fehlt")
+        if 'class="tr-bar-p"' in page and spec["bar_p"].replace("&", "&amp;") not in page and spec["bar_p"] not in page:
+            problems.append("Preis in der Leiste fehlt")
     body = re.search(r"<main[^>]*>(.*)</main>", page, re.S).group(1)
     text = re.sub(r"<(script|style)\b.*?</\1>", "", body, flags=re.S)
     text = re.sub(r"<[^>]+>", " ", text)
