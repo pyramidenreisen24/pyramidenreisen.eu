@@ -476,6 +476,7 @@ def collect(lang):
             img = img[0] if img else None
             if isinstance(img, dict):
                 img = img.get('url')
+        img = prefer_webp(img)
         out.append(dict(
             file=rel, url='/%s' % rel.replace(os.sep, '/'), headline=headline,
             desc=desc, iso=iso, image=img, cat=cat,
@@ -483,6 +484,26 @@ def collect(lang):
         ))
     out.sort(key=lambda a: (a['iso'], a['headline']), reverse=True)
     return out
+
+
+def prefer_webp(url):
+    """Nimmt die .webp-Fassung, wenn sie neben der Datei liegt und kleiner ist.
+
+    Der Artikel liefert im JSON-LD oft die .jpg-Fallback-Datei; fuer die Karte
+    im Magazin ist die .webp-Fassung kleiner und wird von allen Browsern
+    verstanden. Fehlt sie oder ist sie groesser, bleibt der Originalpfad.
+    """
+    if not url or not isinstance(url, str):
+        return url
+    m = re.match(r'https://pyramidenreisen\.eu(/images/[^?#]+\.(?:jpe?g|png))$', url)
+    if not m:
+        return url
+    rel = m.group(1)
+    src = os.path.join(ROOT, rel.lstrip('/'))
+    webp = os.path.splitext(src)[0] + '.webp'
+    if os.path.exists(src) and os.path.exists(webp) and os.path.getsize(webp) < os.path.getsize(src):
+        return 'https://pyramidenreisen.eu' + os.path.splitext(rel)[0] + '.webp'
+    return url
 
 
 def first(pattern, text, flags=0):
