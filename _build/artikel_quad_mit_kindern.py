@@ -34,7 +34,7 @@ DATE = "2026-12-30"
 HERO = ('<div class="card hero article-hero">'
         '<img srcset="/images/2-stunden-quadtour/quad-am-strand-hurghada-480.webp 480w, '
         '/images/2-stunden-quadtour/quad-am-strand-hurghada-720.webp 720w, '
-        '/images/buggy-tour-hurghada/buggy-wueste-hurghada.webp 760w" '
+        '/images/2-stunden-quadtour/quad-am-strand-hurghada-960.webp 960w" '
         'sizes="100vw" src="/images/2-stunden-quadtour/quad-am-strand-hurghada.webp" '
         'width="760" height="570" fetchpriority="high" decoding="async" '
         'alt="Quad am Strand bei Hurghada">'
