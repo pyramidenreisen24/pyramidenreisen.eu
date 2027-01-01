@@ -33,7 +33,7 @@ APPLY = '--apply' in sys.argv
 MARK_AN = '<!-- tr-mobibar:v1 -->'
 MARK_AUS = '<!-- /tr-mobibar -->'
 CSS_MARK = '/* Mobil-Leiste v1 (30.12.2026)'
-CSS_VER = 'brand.css?v=20261231-css7'
+CSS_VER = 'brand.css?v=20270101-css8'
 
 TEXTE = {
     'de': ('Anrufen', 'WhatsApp', 'Anfragen', 'Schnellzugriff', 'Hallo, ich interessiere mich für eine Tour.'),

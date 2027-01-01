@@ -159,7 +159,7 @@ def render(r):
 <meta property="og:image" content="https://pyramidenreisen.eu{hero}.webp">
 <meta property="og:url" content="{url}">
 <meta property="og:locale" content="de_DE">
-<link rel="stylesheet" href="/brand.css?v=20261231-css7">
+<link rel="stylesheet" href="/brand.css?v=20270101-css8">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16.png">
@@ -311,7 +311,7 @@ def hub():
 <meta property="og:type" content="article">
 <meta property="og:url" content="{url}">
 <meta property="og:locale" content="de_DE">
-<link rel="stylesheet" href="/brand.css?v=20261231-css7">
+<link rel="stylesheet" href="/brand.css?v=20270101-css8">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16.png">
