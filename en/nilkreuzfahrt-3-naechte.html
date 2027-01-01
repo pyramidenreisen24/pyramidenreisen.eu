@@ -48,6 +48,7 @@ footer.links{
 
 .hero picture,.gallery picture{display:block}</style>
 <link rel="stylesheet" href="/brand.css?v=20261231-css7">
+<link rel="stylesheet" href="/assets/trip-map.css?v=20261227a">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16.png">
@@ -343,6 +344,25 @@ function trAnfrage(f){
 </ol>
 </div>
 <div class="card">
+<div class="card tripmap" id="route">
+<h2>Route: down the Nile from Aswan to Luxor</h2>
+<p>The cruise goes downstream from Aswan to Luxor, with stops at Kom Ombo and Edfu. The map shows the stops.</p>
+<div class="tr-map" role="region" aria-label="Map of the route" data-map="{&quot;stops&quot;: [{&quot;name&quot;: &quot;Aswan&quot;, &quot;lat&quot;: 24.09107, &quot;lon&quot;: 32.89731, &quot;note&quot;: &quot;Start of the cruise&quot;}, {&quot;name&quot;: &quot;Kom Ombo&quot;, &quot;lat&quot;: 24.45207, &quot;lon&quot;: 32.92841, &quot;note&quot;: &quot;Double temple on the Nile&quot;}, {&quot;name&quot;: &quot;Edfu&quot;, &quot;lat&quot;: 24.97837, &quot;lon&quot;: 32.8735, &quot;note&quot;: &quot;Temple of Horus&quot;}, {&quot;name&quot;: &quot;Esna&quot;, &quot;lat&quot;: 25.29367, &quot;lon&quot;: 32.5532, &quot;note&quot;: &quot;Lock and temple&quot;}, {&quot;name&quot;: &quot;Luxor&quot;, &quot;lat&quot;: 25.69953, &quot;lon&quot;: 32.63907, &quot;note&quot;: &quot;End of the cruise&quot;}], &quot;line&quot;: [[24.09107, 32.89731], [24.45207, 32.92841], [24.97837, 32.8735], [25.29367, 32.5532], [25.69953, 32.63907]]}">
+<div class="tr-map-fallback">
+<p>The map only loads on click, because it fetches map tiles from OpenStreetMap. Until then, and without JavaScript, all stops are listed under the map.</p>
+<button type="button" class="tr-map-load">Load map</button>
+</div>
+</div>
+<ol class="tr-map-stops">
+<li><b>Aswan</b> <span>Start of the cruise</span></li>
+<li><b>Kom Ombo</b> <span>Double temple on the Nile</span></li>
+<li><b>Edfu</b> <span>Temple of Horus</span></li>
+<li><b>Esna</b> <span>Lock and temple</span></li>
+<li><b>Luxor</b> <span>End of the cruise</span></li>
+</ol>
+<p class="tr-map-note">Schematic route, not an exact boat or driving route. Map data: &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors.</p>
+</div>
+<!-- tr-map:end -->
 <h2>What is included</h2>
 <ul>
 <li>Hotel pick-up and private transfers in an air-conditioned vehicle</li>
@@ -465,5 +485,6 @@ function trAnfrage(f){
 <a class="tr-bar-b tr-bar-ask" href="#buchung"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 3h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm3 6h10v1.8H7V9zm0-3.2h10v1.8H7V5.8z"/></svg>Enquire</a>
 </nav>
 <!-- /tr-mobibar -->
+<script src="/assets/trip-map.js?v=20261227a" defer></script>
 </body>
 </html>

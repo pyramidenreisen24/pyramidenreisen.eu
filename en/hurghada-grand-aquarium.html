@@ -47,6 +47,7 @@ footer.links{
 
 .hero picture,.gallery picture{display:block}</style>
 <link rel="stylesheet" href="/brand.css?v=20261231-css7">
+<link rel="stylesheet" href="/assets/trip-map.css?v=20261227a">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16.png">
@@ -290,6 +291,22 @@ function trAnfrage(f){
 </ol>
 </div>
 <div class="card">
+<div class="card tripmap" id="route">
+<h2>Location: hotel and Hurghada Grand Aquarium</h2>
+<p>The aquarium lies in the south of Hurghada on the road to Makadi. The map shows the pickup and the destination. The line leads back to the starting point at the end.</p>
+<div class="tr-map" role="region" aria-label="Map of the route" data-map="{&quot;stops&quot;: [{&quot;name&quot;: &quot;Hotel pickup in Hurghada&quot;, &quot;lat&quot;: 27.22256, &quot;lon&quot;: 33.83071}, {&quot;name&quot;: &quot;Hurghada Grand Aquarium&quot;, &quot;lat&quot;: 27.13399, &quot;lon&quot;: 33.82178, &quot;note&quot;: &quot;Aquarium, underwater tunnel, zoo and Wadi Al Hitan museum&quot;}], &quot;line&quot;: [[27.22256, 33.83071], [27.13399, 33.82178], [27.22256, 33.83071]]}">
+<div class="tr-map-fallback">
+<p>The map only loads on click, because it fetches map tiles from OpenStreetMap. Until then, and without JavaScript, all stops are listed under the map.</p>
+<button type="button" class="tr-map-load">Load map</button>
+</div>
+</div>
+<ol class="tr-map-stops">
+<li><b>Hotel pickup in Hurghada</b></li>
+<li><b>Hurghada Grand Aquarium</b> <span>Aquarium, underwater tunnel, zoo and Wadi Al Hitan museum</span></li>
+</ol>
+<p class="tr-map-note">Schematic route, not an exact boat or driving route. Map data: &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors.</p>
+</div>
+<!-- tr-map:end -->
 <h2>What is included</h2>
 <ul>
 <li>Entrance to the Hurghada Grand Aquarium</li>
@@ -414,5 +431,6 @@ function trAnfrage(f){
 <a class="tr-bar-b tr-bar-ask" href="#buchung"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 3h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm3 6h10v1.8H7V9zm0-3.2h10v1.8H7V5.8z"/></svg>Enquire</a>
 </nav>
 <!-- /tr-mobibar -->
+<script src="/assets/trip-map.js?v=20261227a" defer></script>
 </body>
 </html>

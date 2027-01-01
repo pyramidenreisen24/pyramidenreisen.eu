@@ -39,6 +39,7 @@
 <meta name="twitter:title" content="Dolphin Tour Hurghada 2027 | Dolphins in the Open Red Sea">
 <meta name="twitter:description" content="Dolphin tour from Hurghada: out into the open Red Sea to look for dolphins, with a snorkelling stop on the reef and hotel transfer. From 30 euro.">
 <link rel="stylesheet" href="/brand.css?v=20261231-css7">
+<link rel="stylesheet" href="/assets/trip-map.css?v=20261227a">
 <style>
 >.tr-brandbar .tr-brandbar-badge{height:74px;width:auto;margin:-7px 0}@media (max-width:640px){.tr-brandbar .tr-brandbar-badge{height:48px;margin:-4px 0}}</style>
 <link rel="stylesheet" href="/reviews.css?v=20261219">
@@ -287,6 +288,23 @@ function trAnfrage(f){
 <ul><li>Morning trips have the calmest sea, which is when dolphins are easiest to find.</li><li>Dolphins are wild animals: a sighting is likely but not guaranteed.</li><li>Bring a towel, swimwear, sun cream, a hat and sunglasses.</li><li>Hotel transfer is included.</li></ul>
 </div>
 <div class="card">
+<div class="card tripmap" id="route">
+<h2>Route: hotel, marina and Dolphin House</h2>
+<p>Dolphin House is the name of the Shaab El Erg reef, north of Hurghada. The map shows the pickup, the departure and the reef area. The line leads back to the starting point at the end.</p>
+<div class="tr-map" role="region" aria-label="Map of the route" data-map="{&quot;stops&quot;: [{&quot;name&quot;: &quot;Hotel pickup in Hurghada&quot;, &quot;lat&quot;: 27.22256, &quot;lon&quot;: 33.83071}, {&quot;name&quot;: &quot;Marina Hurghada&quot;, &quot;lat&quot;: 27.22552, &quot;lon&quot;: 33.84205, &quot;note&quot;: &quot;Departure&quot;}, {&quot;name&quot;: &quot;Dolphin House, Shaab El Erg&quot;, &quot;lat&quot;: 27.4079, &quot;lon&quot;: 33.8538, &quot;note&quot;: &quot;Reef area where the dolphins are regularly seen&quot;}], &quot;line&quot;: [[27.22256, 33.83071], [27.22552, 33.84205], [27.4079, 33.8538], [27.22256, 33.83071]]}">
+<div class="tr-map-fallback">
+<p>The map only loads on click, because it fetches map tiles from OpenStreetMap. Until then, and without JavaScript, all stops are listed under the map.</p>
+<button type="button" class="tr-map-load">Load map</button>
+</div>
+</div>
+<ol class="tr-map-stops">
+<li><b>Hotel pickup in Hurghada</b></li>
+<li><b>Marina Hurghada</b> <span>Departure</span></li>
+<li><b>Dolphin House, Shaab El Erg</b> <span>Reef area where the dolphins are regularly seen</span></li>
+</ol>
+<p class="tr-map-note">Schematic route, not an exact boat or driving route. Map data: &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors.</p>
+</div>
+<!-- tr-map:end -->
 <h2>Price</h2>
 <p style="margin-top:16px">The trip starts at <b>30 euro per person</b>, including the hotel transfer. You pay on the day at pick-up, no prepayment.</p>
 </div>
@@ -408,5 +426,6 @@ function trAnfrage(f){
 <a class="tr-bar-b tr-bar-ask" href="#buchung"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 3h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm3 6h10v1.8H7V9zm0-3.2h10v1.8H7V5.8z"/></svg>Enquire</a>
 </nav>
 <!-- /tr-mobibar -->
+<script src="/assets/trip-map.js?v=20261227a" defer></script>
 </body>
 </html>
