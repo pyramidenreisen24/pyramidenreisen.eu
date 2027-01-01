@@ -236,6 +236,10 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 <p>You pay on the day, at pick-up. No prepayment, no deposit.</p>
 </div>
 <div class="card">
+<h2>What the snorkelling at the reef looks like</h2>
+<div class="yt-embed"><a class="yt-facade" data-id="hN9xURVDrk8" data-title="What the snorkelling at the reef looks like" href="https://www.youtube.com/watch?v=hN9xURVDrk8" target="_blank" rel="noopener"><img srcset="/images/video/hN9xURVDrk8-480.webp 480w, /images/video/hN9xURVDrk8-720.webp 720w, /images/video/hN9xURVDrk8-960.webp 960w, /images/video/hN9xURVDrk8.webp 1280w" sizes="(max-width: 700px) 340px, 480px" src="/images/video/hN9xURVDrk8.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Snorkellers over the reef in the Red Sea off Hurghada"><span class="yt-play"><i></i></span></a></div>
+</div>
+<div class="card">
 <h2>Pictures from this trip</h2>
 <div class="gallery">
 <figure>
@@ -296,5 +300,8 @@ if(granted){gtag('consent','update',{analytics_storage:'granted'});trLoadGA();}}
 
 </style>
 <script src="/assets/nav-menu.js?v=20261229" defer></script>
+<script>
+document.addEventListener('click',function(e){var a=e.target.closest('.yt-facade');if(!a||a.dataset.loaded)return;e.preventDefault();var id=a.getAttribute('data-id');var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=a.getAttribute('data-title')||'Video';f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';f.allowFullscreen=true;f.loading='lazy';a.dataset.loaded='1';a.innerHTML='';a.appendChild(f);});
+</script>
 </body>
 </html>
