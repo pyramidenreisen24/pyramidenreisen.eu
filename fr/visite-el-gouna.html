@@ -111,6 +111,7 @@ footer.links{
 <link rel="stylesheet" href="/brand.css?v=20270101-css8">
 <style>@media(max-width:640px){}</style>
 <style>/* Helios: Datum optional, Storno in der Leiste */.datum-hinweis{display:block;font-size:12px;line-height:1.45;color:#33566f;margin-top:2px;font-weight:400}.tr-bar-info{display:flex;flex-direction:column;gap:1px;min-width:0;flex:1 1 auto}.tr-bar-s{font-size:11px;line-height:1.25;font-weight:600;color:#0b7a3b}</style><style>.skip-link{position:absolute;left:-9999px;top:0;z-index:1000;background:#0b3c5d;color:#fff;padding:10px 16px;border-radius:0 0 8px 0;font-weight:600}.skip-link:focus{left:0;outline:3px solid #ffd166}</style><script type="application/ld+json">{"@type": "Organization", "@id": "https://pyramidenreisen.eu/#organization", "name": "Tünnes Reisen by Pyramiden Reisen EU", "alternateName": "Pyramiden Reisen EU", "legalName": "Pyramiden Reisen EU", "url": "https://pyramidenreisen.eu/", "logo": {"@type": "ImageObject", "url": "https://pyramidenreisen.eu/images/brand/og-card.png"}, "telephone": "+201281758065", "address": {"@type": "PostalAddress", "streetAddress": "Redcon building, Sheraton Street", "addressLocality": "Hurghada", "addressRegion": "Red Sea Governorate", "postalCode": "84511", "addressCountry": "EG"}, "identifier": {"@type": "PropertyValue", "propertyID": "Tourism licence no.", "value": "2466"}, "sameAs": ["https://www.youtube.com/@Hurghada.Marsa.Alam.Touren", "https://www.facebook.com/Hurghada.Marsa.Alam.Touren", "https://www.instagram.com/visit___egypt"]}</script>
+<link rel="stylesheet" href="/assets/trip-map.css?v=20270102a">
 </head>
 <body class="tr-hat-leiste"><a class="skip-link" href="#main">Aller au contenu</a>
 <div class="tr-brandbar"><a class="tr-brandbar-in" href="/fr/"><img class="tr-brandbar-logo" src="/images/brand/tuennes-reisen-lockup-1332.webp" alt="Tünnes Reisen by Pyramiden Reisen EU" width="414" height="120" loading="eager"></a></div>
@@ -265,6 +266,24 @@ function trAnfrage(f){
 /* Mobil: Buchung erreichbar und bedienbar */
 
 </style>
+<div class="card tripmap" id="route">
+<h2>Itinéraire : hôtel, Abu Tig Marina et Downtown El Gouna</h2>
+<p>La visite passe par Abu Tig Marina jusqu'au centre d'El Gouna. La carte montre les étapes. La ligne revient à la fin au point de départ.</p>
+<div class="tr-map" role="region" aria-label="Carte de l'itinéraire" data-attr="&amp;copy; &lt;a href=&quot;https://www.openstreetmap.org/copyright&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;contributeurs d'OpenStreetMap&lt;/a&gt;" data-map="{&quot;stops&quot;: [{&quot;name&quot;: &quot;Prise en charge à l&#x27;hôtel à Hurghada&quot;, &quot;lat&quot;: 27.22256, &quot;lon&quot;: 33.83071}, {&quot;name&quot;: &quot;Abu Tig Marina&quot;, &quot;note&quot;: &quot;Port avec yachts et promenade&quot;, &quot;lat&quot;: 27.40846, &quot;lon&quot;: 33.67676}, {&quot;name&quot;: &quot;Downtown El Gouna&quot;, &quot;note&quot;: &quot;Centre avec boutiques, places et lagunes&quot;, &quot;lat&quot;: 27.39893, &quot;lon&quot;: 33.67416}], &quot;line&quot;: [[27.22256, 33.83071], [27.40846, 33.67676], [27.39893, 33.67416], [27.22256, 33.83071]]}">
+<div class="tr-map-fallback">
+<p>La carte ne se charge qu'au clic, parce qu'elle appelle des tuiles cartographiques d'OpenStreetMap. D'ici là, et sans JavaScript, toutes les étapes figurent dans la liste sous la carte.</p>
+<button type="button" class="tr-map-load">Afficher la carte</button>
+</div>
+</div>
+<ol class="tr-map-stops">
+<li><b>Prise en charge à l'hôtel à Hurghada</b></li>
+<li><b>Abu Tig Marina</b> <span>Port avec yachts et promenade</span></li>
+<li><b>Downtown El Gouna</b> <span>Centre avec boutiques, places et lagunes</span></li>
+</ol>
+<p class="tr-map-note">Itinéraire schématique, pas la route exacte du bateau. Données cartographiques : &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">contributeurs d'OpenStreetMap</a>.</p>
+</div>
+<!-- tr-map:end -->
+
 <div class="card faq">
 <h2>Questions fréquentes</h2>
 <details><summary>Combien coûte la visite d’El Gouna ?</summary><p>Dès 18 € par personne, transfert privé, guide et entrées compris.</p></details>
@@ -294,6 +313,7 @@ function trAnfrage(f){
 </footer>
 <script src="/buchung.js?v=20261231b" defer></script>
 <script src="/js/abholrechner.js?v=20261230a" defer></script>
+<script src="/assets/trip-map.js?v=20270102a" defer></script>
 
 <style>
 /* Mobil: WhatsApp-Knopf in der Leiste, kein Ueberdecken von Text */
