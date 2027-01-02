@@ -42,6 +42,7 @@
 <meta name="twitter:image" content="https://pyramidenreisen.eu/images/white-island-hurghada/white-island-speedboot-hero-aerial.jpg">
 <meta name="twitter:image:alt" content="White Island Hurghada: a white speedboat with twin outboards crossing turquoise reef water">
 <link rel="stylesheet" href="/brand.css?v=20270101-css8">
+<link rel="stylesheet" href="/assets/trip-map.css?v=20261227a">
 <style>
 >.tr-brandbar .tr-brandbar-badge{height:74px;width:auto;margin:-7px 0}@media (max-width:640px){.tr-brandbar .tr-brandbar-badge{height:48px;margin:-4px 0}}</style>
 <style>
@@ -138,8 +139,10 @@ footer.links{
 <div class="facts">
 <div class="fact"><b>on request</b>duration</div>
 <div class="fact"><b>Hotel</b>pick-up included</div>
+<div class="fact"><b>Pick-up</b>time at booking</div>
 
 </div>
+<p class="price-note"><b>Pick-up:</b> at your hotel in Hurghada, El Gouna, Makadi Bay, Sahl Hasheesh, Soma Bay and Safaga. Included in the price, with the return transfer to the hotel. <b>Format:</b> group boat, privately on request, and then the boat is yours alone. <a class="hotel-hub-link" href="/en/hotels/index.html">Hotels in the area</a>.</p>
 <p class="price-link"><a href="#buchung">See the price</a></p>
 <div class="cta-box"><p class="tr-trust-lead">English-speaking support, payment on site, no deposit.</p><ul class="tr-trust"><li>Tourism licence no. 2466</li><li>8 languages</li><li>Pay on site, no deposit</li><li>Hotel pickup included</li></ul><p class="tr-trust-note">English-speaking support, language confirmed at booking.</p>
 <a class="cta-wa" href="https://wa.me/201281758065?text=Hello%2C%20I%20would%20like%20to%20book%20the%20tour%20%22White%20Island%20Hurghada%20%E2%80%93%20the%20white%20sandbank%20in%20the%20open%20Red%20Sea%22." target="_blank" rel="noopener noreferrer"><img decoding="async" loading="lazy" class="btn-wa-ico" src="/icons/whatsapp-btn.svg" alt="" width="18" height="18">Ask without obligation</a>
@@ -288,13 +291,13 @@ function trAnfrage(f){
 <h2>What is White Island?</h2>
 <p><b>White Island</b> is a natural sandbank in the middle of the Red Sea off Hurghada, and the only way to reach it is by boat. The sand is so white and the water so turquoise that guests also call it the <b>Maldives sandbank</b>.</p>
 <p>Around it is open sea. No beach club, no loungers, no music, just sand, sun and water. That is why the sandbank photographs the way it does: white sand, shallow clear water and a horizon that looks like a postcard in every picture.</p>
-<p>We take you out by speedboat, stop on the coral reef to snorkel, and leave you time on the sandbank itself, without the crowds.</p>
+<p>We take you out by speedboat, stop on the coral reef to snorkel, and leave you time on the sandbank itself, without the crowds. Anyone who wants to join the sandbank to more islands in one day takes our <a href="/en/private-speedboat-island-hopping-hurghada.html">private speedboat with island hopping</a>.</p>
 
 <p>What the day looks like on the sandbank, what is not there and what to bring is in the guide <a href="/en/guides/white-island-hurghada-sandbank.html">White Island: a day on the sandbank</a>.</p>
 </div>
 <div class="card">
 <h2>How the day runs</h2>
-<p>The order is always the same. The times we fit to your holiday.</p>
+<p>The order is always the same. The times we fit to your holiday. We confirm the exact pick-up time at booking.</p>
 <ol>
 <li><b>Hotel pick-up in Hurghada</b> &ndash; we collect you at your hotel.</li>
 <li><b>Speedboat out into the open sea</b> &ndash; out of the bay, towards the sandbank.</li>
@@ -304,16 +307,24 @@ function trAnfrage(f){
 <li><b>Back to Hurghada</b> &ndash; the return crossing and the transfer to your hotel.</li>
 </ol>
 </div>
-<div class="card">
+<!-- tr-map:start -->
+<div class="card tripmap" id="route">
 <h2>The route: hotel, marina and the sandbank</h2>
 <p>Four stops come back on every White Island trip: pick-up at the hotel, departure from the marina in Hurghada, the sandbank itself and the way back. The snorkelling stop lies between the marina and the sandbank.</p>
-<ul class="clean">
-<li><b>Hotel pick-up in Hurghada</b> &ndash; directly at the hotel, also in Makadi, Sahl Hasheesh, Soma Bay and El Gouna.</li>
-<li><b>Departure from Hurghada marina</b> &ndash; this is where the boat trip starts.</li>
-<li><b>White Island: the sandbank near Abu Mingar</b> &ndash; a natural sandbank in the open sea, smaller at high tide.</li>
-</ul>
-<p class="smallnote">This is the order of the stops, not a fixed boat route.</p>
+<div class="tr-map" role="region" aria-label="Map of the route" data-map="{&quot;stops&quot;:[{&quot;name&quot;:&quot;Hotel pick-up in Hurghada&quot;,&quot;lat&quot;:27.22256,&quot;lon&quot;:33.83071,&quot;note&quot;:&quot;Directly at the hotel, also in Makadi, Sahl Hasheesh, Soma Bay and El Gouna&quot;},{&quot;name&quot;:&quot;Departure from Hurghada marina&quot;,&quot;lat&quot;:27.22552,&quot;lon&quot;:33.84205,&quot;note&quot;:&quot;This is where the boat trip starts&quot;},{&quot;name&quot;:&quot;White Island: the sandbank near Abu Mingar&quot;,&quot;lat&quot;:27.21374,&quot;lon&quot;:33.87644,&quot;note&quot;:&quot;A natural sandbank in the open sea, smaller at high tide&quot;}],&quot;line&quot;:[[27.22256,33.83071],[27.22552,33.84205],[27.21374,33.87644],[27.22256,33.83071]]}">
+<div class="tr-map-fallback">
+<p>The map loads on click, because it fetches map tiles from OpenStreetMap. Until then, and without JavaScript, every stop is listed under the map.</p>
+<button type="button" class="tr-map-load">Load map</button>
 </div>
+</div>
+<ol class="tr-map-stops">
+<li><b>Hotel pick-up in Hurghada</b> <span>Directly at the hotel, also in Makadi, Sahl Hasheesh, Soma Bay and El Gouna</span></li>
+<li><b>Departure from Hurghada marina</b> <span>This is where the boat trip starts</span></li>
+<li><b>White Island: the sandbank near Abu Mingar</b> <span>A natural sandbank in the open sea, smaller at high tide</span></li>
+</ol>
+<p class="tr-map-note">Schematic route, not an exact boat or driving route. Map data: &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors.</p>
+</div>
+<!-- tr-map:end -->
 <div class="card">
 <h2>What is included</h2>
 <ul>
@@ -323,6 +334,12 @@ function trAnfrage(f){
 <li>Snorkelling stop on the coral reef, full gear included</li>
 <li>Time on the sandbank</li>
 <li>Pay on the day, no prepayment</li>
+</ul>
+<h3 style="margin-top:22px">Not included</h3>
+<ul>
+<li>Personal expenses and drinks beyond what the price covers</li>
+<li>Photos and videos offered on board</li>
+<li>Tip for the crew, voluntary</li>
 </ul>
 <h3 style="margin-top:22px">Good to know</h3>
 <ul>
@@ -351,12 +368,13 @@ function trAnfrage(f){
 </div>
 <div class="card">
 <h2>White Island, Orange Bay or Mahmya?</h2>
-<p>Three boat trips run into the same reef area north of Hurghada, and they are not interchangeable. White Island is the sandbank: shallow, clear water, a few steps through the wet sand, the photo everyone wants. <b>Orange Bay</b> is the bay with a beach and loungers, often the easier choice for families with smaller children, because you can stay on the sand for hours. <b>Mahmya</b> is the island with a restaurant, the quietest of the three, as a group trip or with a private speedboat.</p>
-<p>In short: sandbank and photo stop is White Island, a beach day with children is Orange Bay, a quiet day with a kitchen is Mahmya. If you are unsure, tell us who you are travelling with when you ask.</p>
+<p>Three boat trips run into the same reef area north of Hurghada, and they are not interchangeable. White Island is the sandbank: shallow, clear water, a few steps through the wet sand, the photo everyone wants. <a href="/en/orange-bay-hurghada.html">Orange Bay</a> is the bay with a beach and loungers, often the easier choice for families with smaller children, because you can stay on the sand for hours. <a href="/en/mahmya-island-hurghada.html">Mahmya</a> is the island with a restaurant, the quietest of the three, as a group trip or with a private speedboat.</p>
+<p>In short: sandbank and photo stop is White Island, a beach day with children is Orange Bay, a quiet day with a kitchen is Mahmya. If you are unsure, tell us when you ask who you are travelling with and how much time you have, and we tell you which of the three fits your day.</p>
+<p>Two of the three are set out side by side here, with price, duration and what each one includes: <a href="/en/white-island-orange-bay-comparison.html">White Island or Orange Bay</a> and <a href="/en/mahmya-white-island-comparison.html">Mahmya or White Island</a>.</p>
 </div>
 <div class="card">
 <h2>Tides and time of day</h2>
-<p>White Island is a sandbank, not a fixed island: how much of it you see depends on the water level. At low tide more sand is dry, at high tide a narrow strip remains. How the tides run in the reef area around Abu Mingar, and what that means for your time, is in the guide <a href="/en/guides/white-island-abu-mingar-tides.html">White Island, Abu Mingar and the tides</a>.</p>
+<p>White Island is a sandbank, not a fixed island: how much of it you see depends on the water level. At low tide more sand is dry, at high tide a narrow strip remains. If you want photos and want to stand in knee-deep water, you are usually better off in the morning, because fewer boats are there at the same time. How the tides run in the reef area around Abu Mingar, and what that means for your time, is in the guide <a href="/en/guides/white-island-abu-mingar-tides.html">White Island, Abu Mingar and the tides</a>.</p>
 </div>
 <div class="card">
 <h2>What to bring</h2>
@@ -379,6 +397,22 @@ function trAnfrage(f){
 <figure><picture><source srcset="/images/white-island-hurghada/white-island-sandbank-vom-wasser-480.webp 480w, /images/white-island-hurghada/white-island-sandbank-vom-wasser.webp 675w" type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img srcset="/images/white-island-hurghada/white-island-sandbank-vom-wasser-480.webp 480w, /images/white-island-hurghada/white-island-sandbank-vom-wasser.webp 675w" sizes="(max-width: 700px) 340px, 480px" src="/images/white-island-hurghada/white-island-sandbank-vom-wasser.webp" width="675" height="900" loading="lazy" decoding="async" alt="The white sandbank seen from the water, lying shallow under clear turquoise water"></picture><figcaption>The sandbank from the water: white sand under clear, shallow water.</figcaption></figure>
 <figure><picture><source srcset="/images/white-island-hurghada/white-island-sandbank-flachwasser-boot-480.webp 480w, /images/white-island-hurghada/white-island-sandbank-flachwasser-boot-720.webp 720w, /images/white-island-hurghada/white-island-sandbank-flachwasser-boot-960.webp 960w, /images/white-island-hurghada/white-island-sandbank-flachwasser-boot.webp 1200w" type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img srcset="/images/white-island-hurghada/white-island-sandbank-flachwasser-boot-480.webp 480w, /images/white-island-hurghada/white-island-sandbank-flachwasser-boot-720.webp 720w, /images/white-island-hurghada/white-island-sandbank-flachwasser-boot-960.webp 960w, /images/white-island-hurghada/white-island-sandbank-flachwasser-boot.webp 1200w" sizes="(max-width: 700px) 340px, 480px" src="/images/white-island-hurghada/white-island-sandbank-flachwasser-boot.webp" width="1200" height="1600" loading="lazy" decoding="async" alt="Shallow turquoise water at the sandbank with a boat moored at the strip of white sand"></picture><figcaption>Shallow, clear water at the sandbank, the boat in the background.</figcaption></figure>
 <figure><picture><source srcset="/images/white-island-hurghada/white-island-sandbank-sandherz-480.webp 480w, /images/white-island-hurghada/white-island-sandbank-sandherz-720.webp 720w, /images/white-island-hurghada/white-island-sandbank-sandherz-960.webp 960w, /images/white-island-hurghada/white-island-sandbank-sandherz.webp 900w" type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img srcset="/images/white-island-hurghada/white-island-sandbank-sandherz-480.webp 480w, /images/white-island-hurghada/white-island-sandbank-sandherz-720.webp 720w, /images/white-island-hurghada/white-island-sandbank-sandherz-960.webp 960w, /images/white-island-hurghada/white-island-sandbank-sandherz.webp 900w" sizes="(max-width: 700px) 340px, 480px" src="/images/white-island-hurghada/white-island-sandbank-sandherz.webp" width="1200" height="1600" loading="lazy" decoding="async" alt="White sand on the sandbank with a heart drawn into it, mountains on the horizon"></picture><figcaption>White sand on the sandbank, the mountains on the horizon.</figcaption></figure>
+<figure>
+<picture><source type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img src="/images/white-island-hurghada/white-island-hurghada-lagune-badegaeste.webp" width="1200" height="900" loading="lazy" decoding="async" alt="White Island Hurghada: a lagoon with swimmers and boats"></picture>
+<figcaption>Lagoon with swimmers and boats.</figcaption>
+</figure>
+<figure>
+<picture><source type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img src="/images/white-island-hurghada/white-island-hurghada-sandbank-tuerkis.webp" width="1200" height="1600" loading="lazy" decoding="async" alt="Turquoise water over pale sand: White Island Hurghada"></picture>
+<figcaption>Turquoise water over pale sand.</figcaption>
+</figure>
+<figure>
+<picture><source type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img src="/images/white-island-hurghada/white-island-hurghada-weisser-sandstrand.webp" width="1200" height="900" loading="lazy" decoding="async" alt="White Island Hurghada: the white sand beach on the sandbank"></picture>
+<figcaption>White sand beach on the sandbank.</figcaption>
+</figure>
+<figure>
+<picture><source type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img src="/images/white-island-hurghada/white-island-hurghada-gruppe-flachwasser.webp" width="675" height="900" loading="lazy" decoding="async" alt="A group in the shallow water off the White Island sandbank"></picture>
+<figcaption>In the shallow water off the sandbank.</figcaption>
+</figure>
 
 <figure>
 <picture><source srcset="/images/white-island-hurghada/white-island-hurghada-sandbank-flachwasser-480.webp 480w, /images/white-island-hurghada/white-island-hurghada-sandbank-flachwasser-720.webp 720w, /images/white-island-hurghada/white-island-hurghada-sandbank-flachwasser.webp 804w" type="image/webp"><img srcset="/images/white-island-hurghada/white-island-hurghada-sandbank-flachwasser-480.webp 480w, /images/white-island-hurghada/white-island-hurghada-sandbank-flachwasser-720.webp 720w, /images/white-island-hurghada/white-island-hurghada-sandbank-flachwasser.webp 804w" sizes="(max-width: 700px) 340px, 480px" src="/images/white-island-hurghada/white-island-hurghada-sandbank-flachwasser.webp" width="804" height="603" loading="lazy" decoding="async" alt="White sandbank near Hurghada, turquoise water on both sides"></picture>
@@ -391,9 +425,14 @@ function trAnfrage(f){
 </div>
 <p style="margin-top:16px">Want to pair the sandbank with a beach day? Guests often combine it with <a href="/en/paradise-island-hurghada.html">Paradise Island</a>, <a href="/en/eden-island-hurghada.html">Eden Island</a> or a <a href="/en/private-boot-hurghada.html">private boat day</a>. Tell us what matters to you when you ask.</p>
 </div>
+<div class="card">
+<h2>What applies with us</h2>
+<p class="value-line" style="margin:10px 0 12px;font-weight:600;color:#0b3a5a">What you book here is what you get: pick-up included, English-speaking support, and you pay on the day at pick-up. Anything that costs extra we tell you before the confirmation. <span class="naturschutz-fee">The marine park fee is not included in the price and is paid on site at the harbour.</span></p>
+<ul><li>Officially licensed: tourism licence no. 2466 of the Egyptian Ministry of Tourism. The proof is in the <a href="/impressum.html">imprint</a>.</li><li>No hidden costs: anything that costs extra we tell you before the confirmation.</li><li>Cancellation: free of charge more than 48 hours before pick-up, after that 50 % between 48 and 24 hours, 100 % of the trip price under 24 hours. The scale is in our <a href="/en/cancellation.html">cancellation policy</a>.</li></ul><div class="trust-badges" style="display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 2px"><span style="display:inline-flex;align-items:center;gap:6px;background:#eef7f1;border:1px solid #cfe6d8;border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600;color:#0b3a5a">&#10003; Officially licensed</span><span style="display:inline-flex;align-items:center;gap:6px;background:#eef7f1;border:1px solid #cfe6d8;border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600;color:#0b3a5a">&#10003; Pay on site</span><span style="display:inline-flex;align-items:center;gap:6px;background:#eef7f1;border:1px solid #cfe6d8;border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600;color:#0b3a5a">&#10003; Hotel pickup included</span><span style="display:inline-flex;align-items:center;gap:6px;background:#eef7f1;border:1px solid #cfe6d8;border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600;color:#0b3a5a">&#10003; English-speaking support</span><span style="display:inline-flex;align-items:center;gap:6px;background:#eef7f1;border:1px solid #cfe6d8;border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600;color:#0b3a5a">&#10003; No hidden costs</span></div>
+</div>
 <div class="card familie">
 <h2>Groups and families</h2>
-<p>For larger groups and families we work out a group price. Tell us how many people are coming and we will quote the price for your group. <span class="naturschutz-fee">The marine park fee is not included in the price and is paid on site at the harbour.</span></p>
+<p>For larger groups and families we work out a group price. Tell us how many people are coming and we will quote the price for your group.</p>
 </div>
 <style>
 .familie .fam-ladder{list-style:none;padding:0;margin:14px 0 10px;display:grid;gap:0;max-width:460px}
@@ -404,6 +443,10 @@ function trAnfrage(f){
 /* Mobil: Buchung erreichbar und bedienbar */
 
 </style>
+<div class="card">
+<h2>Payment</h2>
+<p>You pay on the day at pick-up, nothing in advance, so there is no risk on your side.</p>
+</div>
 <div class="card faq">
 <h2>Questions people ask</h2>
 <details><summary>What does the White Island trip cost?</summary><p>From 25 euro per person, including hotel pick-up in Hurghada and the return transfer. You pay on the day, at pick-up.</p></details>
@@ -499,7 +542,8 @@ function trAnfrage(f){
 <p class="tr-flinks"><a href="/en/egypt-excursions.html">Egypt excursions</a> <span class="legal-note">The legal texts are in German, English, Romanian, Polish, Hungarian, Swedish, Dutch and French.</span><br><a href="/en/guides/">Magazine</a> <a href="/suche.html?lang=en">Search</a> <a href="/impressum.html">Legal notice </a> <a href="/en/terms.html">Terms</a> <a href="/en/cancellation.html">Cancellation</a> <a href="/en/privacy.html">Privacy</a> <a href="/en/accessibility.html">Accessibility</a>  <span class="tr-footer-social"><a class="tr-social tr-social-youtube" href="https://www.youtube.com/@Hurghada.Marsa.Alam.Touren" target="_blank" rel="noopener me" aria-label="YouTube"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="5" width="20" height="14" rx="4" fill="#f22d39"/><path d="m10 8.5 6 3.5-6 3.5z" fill="#fff"/></svg></a><a class="tr-social tr-social-facebook" href="https://www.facebook.com/Hurghada.Marsa.Alam.Touren" target="_blank" rel="noopener me" aria-label="Facebook"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.42c0-3.03 1.79-4.7 4.53-4.7 1.31 0 2.69.24 2.69.24v2.97h-1.52c-1.49 0-1.95.93-1.95 1.88v2.26h3.32l-.53 3.49h-2.79V24C19.61 23.1 24 18.1 24 12.07Z"/></svg></a><a class="tr-social tr-social-tripadvisor" href="https://www.tripadvisor.com/Attraction_Review-g297549-d33406990-Reviews-Tunnes_Reisen_Pyramiden_Reisen_EU_Ausflugsanbieter-Hurghada_Red_Sea_and_Sinai.html" target="_blank" rel="noopener me" aria-label="TripAdvisor"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" style="width:22px;height:22px"><path d="M12.006 4.295c-2.67 0-5.338.784-7.645 2.353H0l1.963 2.135a5.997 5.997 0 0 0 4.04 10.43 5.976 5.976 0 0 0 4.075-1.6L12 19.705l1.922-2.09a5.972 5.972 0 0 0 4.072 1.598 6 6 0 0 0 6-5.998 5.982 5.982 0 0 0-1.957-4.432L24 6.648h-4.35a13.573 13.573 0 0 0-7.644-2.353zM12 6.255c1.531 0 3.063.303 4.504.903C13.943 8.138 12 10.43 12 13.1c0-2.671-1.942-4.962-4.504-5.942A11.72 11.72 0 0 1 12 6.256zM6.002 9.157a4.059 4.059 0 1 1 0 8.118 4.059 4.059 0 0 1 0-8.118zm11.992.002a4.057 4.057 0 1 1 .003 8.115 4.057 4.057 0 0 1-.003-8.115zm-11.992 1.93a2.128 2.128 0 0 0 0 4.256 2.128 2.128 0 0 0 0-4.256zm11.992 0a2.128 2.128 0 0 0 0 4.256 2.128 2.128 0 0 0 0-4.256z"/></svg></a><a class="tr-social tr-social-instagram" href="https://www.instagram.com/visit___egypt" target="_blank" rel="noopener me" aria-label="Instagram"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".9" fill="currentColor" stroke="none"/></svg></a></span> <a href="https://www.auswaertiges-amt.de" target="_blank" rel="noopener noreferrer">Foreign Office travel advice</a> <a href="https://visa2egypt.gov.eg/eVisa/Home" target="_blank" rel="noopener noreferrer">Visa</a></p>
 </footer>
 <script src="/buchung.js?v=20261231b" defer></script>
-<script src="/js/abholrechner.js?v=20261230a" defer></script>
+<script src="/js/abholrechner.js?v=20261230a" defer>
+<script src="/assets/trip-map.js?v=20270102a" defer></script>
 
 <style>
 /* Mobil: WhatsApp-Knopf in der Leiste, kein Ueberdecken von Text */
