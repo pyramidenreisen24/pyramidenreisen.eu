@@ -131,6 +131,92 @@ blockquote cite{display:block;margin-top:4px;font-style:normal;font-size:.88rem;
 <h1>Tre öar från Marsa Alam: en dag, tre rev</h1>
 <p>Den här båtdagen går längs tre öar utanför Marsa Alam. Du snorklar vid varje ö och äter lunch ombord mellan två stopp.</p>
 <div class="mafacts"><div class="mafact"><b>Pris</b>60 € per person</div><div class="mafact"><b>Längd</b>en hel dag</div><div class="mafact"><b>Hämtning</b>vid hotellet i Marsa Alam, El Quseir och Port Ghalib</div><div class="mafact"><b>Betalning</b>vid hämtningen, ingen förskottsbetalning</div></div>
+<div class="card booking-request" id="buchungsanfrage">
+<h2>Bokningsförfrågan</h2>
+<p class="br-preis"><span class="br-ab">från</span> <strong>60 €</strong> <span class="br-einheit">per person</span></p>
+<ul class="br-vertrauen">
+<li>Betalning på plats, ingen förskottsbetalning</li>
+<li>Gratis avbokning upp till 48 timmar innan</li>
+<li>Språk bekräftas vid bokning</li>
+</ul>
+<p class="br-kontakt" style="margin:14px 0 16px;font-size:.92rem;line-height:1.5;color:#33566f">Föredrar du direkt? <a href="https://wa.me/201281758065" target="_blank" rel="noopener noreferrer">WhatsApp</a> &middot; <a href="tel:+201281758065">Telefon</a> &middot; <a href="mailto:info@pyramidenreisen.eu">E-post</a></p>
+<form class="tr-form" id="buchung" style="scroll-margin-top:96px" data-preis="60" data-einheit="person" data-kind="" data-tour="Drei Inseln ab Marsa Alam">
+<label>Datum<input type="date" name="datum"><span class="datum-hinweis">Datum inte klart? Lämna fältet tomt, vi kommer överens om datumet i bekräftelsen.</span></label>
+<div class="br-zwei">
+<label>Vuxna<input type="number" name="erwachsene" min="1" max="20" value="2"></label>
+<label>Barn<input type="number" name="kinder" min="0" max="10" value="0"></label>
+</div>
+<label class="kinderalter-feld" hidden>Barnens ålder<input type="text" name="kinderalter" placeholder="t.ex. 4 och 7" inputmode="numeric"></label>
+<label>Upphämtning<select name="abholort"><option value="">Välj</option>
+<option value="Hurghada">Hurghada</option>
+<option value="El Gouna">El Gouna</option>
+<option value="Makadi Bay">Makadi Bay</option>
+<option value="Sahl Hasheesh">Sahl Hasheesh</option>
+<option value="Soma Bay">Soma Bay</option>
+<option value="Safaga">Safaga</option>
+<option value="El Quseir">El Quseir</option>
+<option value="Marsa Alam">Marsa Alam</option>
+<option value="Port Ghalib">Port Ghalib</option>
+<option value="Luxor">Luxor</option>
+<option value="Kairo">Kairo</option>
+<option value="Anderer Ort">Anderer Ort</option>
+</select></label>
+<label>Hotell<input type="text" name="hotel" placeholder="Hotellets namn"></label>
+<div class="br-zwei">
+<label>Namn<input type="text" name="name" autocomplete="name"></label>
+<label>Telefon<input pattern="[+0-9() ./-]{7,}" inputmode="tel" type="tel" name="telefon" autocomplete="tel" required placeholder="Ditt nummer med landskod"></label>
+</div>
+<label>E-post<input type="email" name="email" autocomplete="email"></label>
+<label>Meddelande (valfritt)<textarea name="nachricht" rows="2"></textarea></label>
+<p class="preis-live" aria-live="polite"></p>
+<button type="submit">Skicka förfrågan</button>
+<p class="br-datenschutz">Vi använder era uppgifter endast för denna förfrågan. <a href="/sv/dataskydd.html">Dataskydd</a></p>
+<noscript><p class="form-fallback" style="margin:10px 0 0;font-size:.9rem;line-height:1.5;color:#a8324a">Utan JavaScript skickas förfrågan inte. Skriv till oss på WhatsApp eller ring <a href="tel:+201281758065">+20 128 175 8065</a>. Ange datum, antal personer och hotell, så svarar vi med priset.</p></noscript>
+</form>
+</div>
+<style>
+.booking-request{padding:18px 20px}
+.booking-request h2{font-size:1.12rem;margin:0 0 4px}
+.br-preis{margin:0;display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+.br-preis strong{font-size:1.85rem;line-height:1.05;color:#0b3a5a;font-weight:700}
+.br-ab{font-size:.85rem;color:#33566f}
+.br-einheit{font-size:.95rem;color:#33566f}
+.br-kind{margin:2px 0 0;font-size:.9rem;color:#33566f}
+.br-vertrauen{list-style:none;margin:10px 0 12px;padding:0;display:grid;gap:4px;font-size:.86rem;line-height:1.35;color:#33566f}
+.br-vertrauen li{padding-left:19px;position:relative}
+.br-vertrauen li::before{content:"\2713";position:absolute;left:0;top:0;color:#1a7f4b;font-weight:700}
+.booking-request form.tr-form{display:grid;grid-template-columns:1fr;gap:9px;margin-top:4px}
+.booking-request .br-zwei{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.booking-request label{display:flex;flex-direction:column;font-size:13px;color:#33566f;gap:3px}
+.booking-request input,.booking-request select,.booking-request textarea{padding:9px 10px;border:1px solid #cddced;border-radius:8px;font:inherit;font-size:15px;background:#fff;color:#12324f;width:100%;box-sizing:border-box}
+.booking-request textarea{resize:vertical;min-height:56px}
+.booking-request label[hidden]{display:none}
+.booking-request .preis-live{margin:2px 0 0;font-weight:600;font-size:14px;color:#0b3a5a}
+.booking-request button{margin-top:2px;padding:13px 18px;border:0;border-radius:10px;background:#0f7a3d;color:#fff;font-weight:bold;font-size:16px;cursor:pointer}
+.booking-request button:hover{background:#1ebe5a}
+.booking-request .br-datenschutz{margin:0;font-size:12px;line-height:1.4;color:#5a7288}
+@media(min-width:1001px){
+  main.tour{max-width:1180px;display:grid;grid-template-columns:minmax(0,1fr) 366px;column-gap:34px;align-items:start}
+  main.tour::before{content:"";grid-column:1/-1;grid-row:1;height:0}
+  main.tour>nav{grid-column:1/-1;grid-row:1}
+  main.tour>h1{grid-column:1/-1;grid-row:2}
+  main.tour>.card.hero{grid-column:1;grid-row:3}
+  main.tour>*{grid-column:1;min-width:0}
+  main.tour>.booking-request{grid-column:2;grid-row:3/span 200;position:static;align-self:start;box-sizing:border-box}
+}
+@media(max-width:1000px){
+  main.tour{display:flex;flex-direction:column}
+  main.tour>*{order:5}
+  main.tour>nav{order:1}
+  main.tour>h1{order:2}
+  main.tour>.card.hero{order:3}
+  main.tour>.booking-request{order:4;position:static;max-height:none}
+}
+
+/* Mobil: Buchung erreichbar und bedienbar */
+
+</style>
+
 <div class="card"><h2>Vad utflykten är</h2>
 <p>Rutten beror på vind och ström: kaptenen väljer ordningen så att du kan gå i vattnet på varje plats.</p>
 <p>Vid varje ö är revet grunt, så du snorklar utan tuber. Mellan stoppen finns tid att äta och torka.</p>
