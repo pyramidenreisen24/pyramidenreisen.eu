@@ -36,6 +36,7 @@ stufe: 'Kinder: 0–5 Jahre frei, 6–11 Jahre halber Preis, ab 12 Jahren voller
       chat: 'Preis und eventuelle Rabatte für Ihr Datum bestätigen wir im Chat – je nach Tag und Verfügbarkeit.',
       okTitleSent: 'Ihre Anfrage ist eingegangen', okSent: 'Ihre Anfrage ist bei uns eingegangen. Wir antworten per E-Mail oder WhatsApp.', zusage: 'Wir bestätigen per WhatsApp innerhalb von {h} Stunden, täglich von {v} bis {b} Uhr.', zusageNacht: 'Wir bestätigen per WhatsApp bis {n} Uhr morgens.', okNotSent: 'Die Anfrage wurde nicht automatisch gesendet. Bitte senden Sie sie mit einem der beiden Wege ab.',
       okTitle: 'Ihre Anfrage ist vorbereitet', ref: 'Ihre Anfragenummer',
+      quelle: 'Quelle',
       okNote: 'Das ist eine Anfrage, keine Buchung. Wir bestätigen Ihnen Abholzeit und Preis.',
       okHelp: 'Bitte senden Sie die Anfrage mit einem der beiden Wege ab. Unsere Antwort kommt per E-Mail oder WhatsApp.',
       sendMail: 'Per E-Mail senden', sendWa: 'Per WhatsApp senden',
@@ -61,6 +62,7 @@ kid: function (p) { return ', children ' + p + ' each'; }, kidAsk: ', children o
       chat: 'We confirm the price and any discount for your date in the chat – it depends on the day and on availability.',
       okTitleSent: 'Your request has arrived', okSent: 'Your request has reached us. We reply by email or WhatsApp.', zusage: 'We confirm by WhatsApp within {h} hours, daily from {v} am to {b} pm.', zusageNacht: 'We confirm by WhatsApp by {n} am.', okNotSent: 'The request was not sent automatically. Please send it one of these two ways.',
       okTitle: 'Your request is ready', ref: 'Your request number',
+      quelle: 'Source',
       okNote: 'This is a request, not a booking. We confirm the pickup time and the price.',
       okHelp: 'Please send the request one of these two ways. We reply by email or WhatsApp.',
       sendMail: 'Send by email', sendWa: 'Send by WhatsApp',
@@ -86,6 +88,7 @@ kid: function (p) { return ', copii ' + p + ' de copil'; }, kidAsk: ', copii la 
       chat: 'Prețul și eventualele reduceri pentru data dumneavoastră le confirmăm în chat – în funcție de zi și de disponibilitate.',
       okTitleSent: 'Cererea dumneavoastră a ajuns', okSent: 'Cererea dumneavoastră a ajuns la noi. Vă răspundem prin e-mail sau WhatsApp.', zusage: 'Confirmăm pe WhatsApp în termen de {h} ore, zilnic între {v} și {b}.', zusageNacht: 'Confirmăm pe WhatsApp până la ora {n} dimineața.', okNotSent: 'Cererea nu a fost trimisă automat. Vă rugăm să o trimiteți pe una dintre cele două căi.',
       okTitle: 'Cererea dumneavoastră este pregătită', ref: 'Numărul cererii',
+      quelle: 'Sursă',
       okNote: 'Este o cerere, nu o rezervare. Vă confirmăm ora de preluare și prețul.',
       okHelp: 'Vă rugăm să trimiteți cererea pe una dintre cele două căi. Răspunsul nostru vine prin e-mail sau WhatsApp.',
       sendMail: 'Trimiteți prin e-mail', sendWa: 'Trimiteți prin WhatsApp',
@@ -111,6 +114,7 @@ kid: function (p) { return ', enfants ' + p + ' par enfant'; }, kidAsk: ', enfan
       chat: 'Nous confirmons le prix et les réductions éventuelles pour votre date dans la conversation – selon le jour et les disponibilités.',
       okTitleSent: 'Votre demande est arrivée', okSent: 'Votre demande nous est parvenue. Nous répondons par e-mail ou WhatsApp.', zusage: 'Nous confirmons par WhatsApp dans les {h} heures, tous les jours de {v} h à {b} h.', zusageNacht: 'Nous confirmons par WhatsApp avant {n} h du matin.', okNotSent: 'La demande n\u2019a pas été envoyée automatiquement. Merci de l\u2019envoyer par l\u2019un de ces deux moyens.',
       okTitle: 'Votre demande est prête', ref: 'Votre numéro de demande',
+      quelle: 'Source',
       okNote: 'Il s\u2019agit d\u2019une demande, pas d\u2019une réservation. Nous vous confirmons l\u2019heure de prise en charge et le prix.',
       okHelp: 'Merci d\u2019envoyer la demande par l\u2019un de ces deux moyens. Notre réponse arrive par e-mail ou WhatsApp.',
       sendMail: 'Envoyer par e-mail', sendWa: 'Envoyer par WhatsApp',
@@ -136,6 +140,7 @@ kid: function (p) { return ', gyerek ' + p + ' gyerekenként'; }, kidAsk: ', gye
       chat: 'Az árat és az esetleges kedvezményt a dátumára a chatben erősítjük meg – a nap és a szabad helyek függvényében.',
       okTitleSent: 'Kérése megérkezett', okSent: 'Kérése megérkezett hozzánk. E-mailben vagy WhatsAppon válaszolunk.', zusage: 'WhatsAppon {h} órán belül visszaigazoljuk, naponta {v} és {b} óra között.', zusageNacht: 'WhatsAppon reggel {n} óráig visszaigazoljuk.', okNotSent: 'A kérés nem ment el automatikusan. Kérjük, küldje el a két mód valamelyikén.',
       okTitle: 'A kérése elkészült', ref: 'Kérésazonosítója',
+      quelle: 'Forrás',
       okNote: 'Ez egy kérés, nem foglalás. A felvétel idejét és az árat visszaigazoljuk.',
       okHelp: 'Kérjük, küldje el a kérést a két mód valamelyikén. Válaszunk e-mailben vagy WhatsAppon érkezik.',
       sendMail: 'Küldés e-mailben', sendWa: 'Küldés WhatsAppon',
@@ -161,6 +166,7 @@ kid: function (p) { return ', barn ' + p + ' per barn'; }, kidAsk: ', barn på f
       chat: 'Priset och eventuell rabatt för ert datum bekräftar vi i chatten – beroende på dag och tillgänglighet.',
       okTitleSent: 'Er förfrågan har kommit in', okSent: 'Er förfrågan har kommit in till oss. Vi svarar via e-post eller WhatsApp.', zusage: 'Vi bekräftar via WhatsApp inom {h} timmar, dagligen {v}–{b}.', zusageNacht: 'Vi bekräftar via WhatsApp före klockan {n} på morgonen.', okNotSent: 'Förfrågan skickades inte automatiskt. Skicka den på något av de två sätten.',
       okTitle: 'Er förfrågan är klar', ref: 'Ert förfråganummer',
+      quelle: 'Källa',
       okNote: 'Det är en förfrågan, inte en bokning. Vi bekräftar upphämtningstid och pris.',
       okHelp: 'Skicka förfrågan på något av de två sätten. Vårt svar kommer via e-post eller WhatsApp.',
       sendMail: 'Skicka via e-post', sendWa: 'Skicka via WhatsApp',
@@ -186,6 +192,7 @@ kid: function (p) { return ', kinderen ' + p + ' per kind'; }, kidAsk: ', kinder
       chat: 'De prijs en eventuele korting voor uw datum bevestigen we in de chat – afhankelijk van de dag en de beschikbaarheid.',
       okTitleSent: 'Uw aanvraag is ontvangen', okSent: 'Uw aanvraag is bij ons ontvangen. We antwoorden per e-mail of WhatsApp.', zusage: 'Wij bevestigen via WhatsApp binnen {h} uur, dagelijks van {v} tot {b} uur.', zusageNacht: 'Wij bevestigen via WhatsApp voor {n} uur ’s ochtends.', okNotSent: 'De aanvraag is niet automatisch verstuurd. Verstuur hem via een van deze twee wegen.',
       okTitle: 'Uw aanvraag is klaar', ref: 'Uw aanvraagnummer',
+      quelle: 'Bron',
       okNote: 'Dit is een aanvraag, geen boeking. We bevestigen de ophaaltijd en de prijs.',
       okHelp: 'Verstuur de aanvraag via een van deze twee wegen. Ons antwoord komt per e-mail of WhatsApp.',
       sendMail: 'Per e-mail versturen', sendWa: 'Per WhatsApp versturen',
@@ -211,6 +218,7 @@ kid: function (p) { return ', dzieci ' + p + ' za dziecko'; }, kidAsk: ', dzieci
       chat: 'Cenę i ewentualne rabaty dla Państwa daty potwierdzamy na czacie – w zależności od dnia i dostępności.',
       okTitleSent: 'Państwa zapytanie dotarło', okSent: 'Państwa zapytanie dotarło do nas. Odpowiadamy e-mailem lub przez WhatsApp.', zusage: 'Potwierdzamy na WhatsAppie w ciągu {h} godzin, codziennie od {v} do {b}.', zusageNacht: 'Potwierdzamy na WhatsAppie do godziny {n} rano.', okNotSent: 'Zapytanie nie zostało wysłane automatycznie. Prosimy wysłać je jedną z tych dwóch dróg.',
       okTitle: 'Państwa zapytanie jest gotowe', ref: 'Numer zapytania',
+      quelle: 'Źródło',
       okNote: 'To zapytanie, nie rezerwacja. Potwierdzamy godzinę odbioru i cenę.',
       okHelp: 'Prosimy wysłać zapytanie jedną z tych dwóch dróg. Odpowiedź przychodzi e-mailem lub przez WhatsApp.',
       sendMail: 'Wyślij e-mailem', sendWa: 'Wyślij przez WhatsApp',
@@ -793,6 +801,9 @@ kid: function (p) { return ', dzieci ' + p + ' za dziecko'; }, kidAsk: ', dzieci
       if (d.boot) m += '\n' + 'Boot: ' + d.boot;
       if (parseInt(d.erwachsene, 10) + parseInt(d.kinder, 10) >= 6) m += '\n' + L.groupYes;
       if (d.preis) m += '\n' + d.preis;
+      var qm = /[?&]utm_source=([^&]*)/.exec(location.search);
+      if (qm) { var qv = qm[1]; try { qv = decodeURIComponent(qv); } catch (e) {}
+        m += '\n' + (L.quelle || 'Quelle') + ': ' + qv; }
       m += '\n' + L.ref + ': ' + d.ref + '\n' + L.confirm;
       return m;
     }
