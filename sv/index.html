@@ -135,6 +135,84 @@ footer.links{
 <style>.tour-card{display:flex;flex-direction:column;border:1px solid #e3ecf5;border-radius:14px;overflow:hidden;text-decoration:none;background:#fff}.tour-card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}.tour-card-b{padding:14px 16px 16px}.tour-card-b h2{margin:0 0 6px;font-size:1.02rem;color:#023e8a}.tour-card-b span{font-size:.9rem;color:#3c5b70}.tour-card-b b{display:block;margin-top:8px;color:#0b3a5a}</style><style>@media(max-width:640px){}</style>
 <style>.skip-link{position:absolute;left:-9999px;top:0;z-index:1000;background:#0b3c5d;color:#fff;padding:10px 16px;border-radius:0 0 8px 0;font-weight:600}.skip-link:focus{left:0;outline:3px solid #ffd166}</style><script type="application/ld+json">{"@type": "Organization", "@id": "https://pyramidenreisen.eu/#organization", "name": "Tünnes Reisen by Pyramiden Reisen EU", "alternateName": "Pyramiden Reisen EU", "legalName": "Pyramiden Reisen EU", "url": "https://pyramidenreisen.eu/", "logo": {"@type": "ImageObject", "url": "https://pyramidenreisen.eu/images/brand/og-card.png"}, "telephone": "+201281758065", "address": {"@type": "PostalAddress", "streetAddress": "Redcon building, Sheraton Street", "addressLocality": "Hurghada", "addressRegion": "Red Sea Governorate", "postalCode": "84511", "addressCountry": "EG"}, "identifier": {"@type": "PropertyValue", "propertyID": "Tourism licence no.", "value": "2466"}, "sameAs": ["https://www.youtube.com/@Hurghada.Marsa.Alam.Touren", "https://www.facebook.com/Hurghada.Marsa.Alam.Touren", "https://www.instagram.com/visit___egypt"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Vad ingår i priset?", "acceptedAnswer": {"@type": "Answer", "text": "Upphämtning på hotellet, guide eller kapten, inträden där de gäller och utrustningen som turen behöver. Varje sida om utflykten visar exakt vad som ingår och vad som inte ingår."}}, {"@type": "Question", "name": "Hur betalar vi?", "acceptedAnswer": {"@type": "Answer", "text": "Kontant i euro på plats vid upphämtningen. Ingen förskottsbetalning och inga kortuppgifter."}}, {"@type": "Question", "name": "Kan vi avboka?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, kostnadsfritt upp till 48 timmar före upphämtning. Om vädret inte tillåter turen bokar vi om utan kostnad eller betalar tillbaka."}}, {"@type": "Question", "name": "Vad kostar barnen?", "acceptedAnswer": {"@type": "Answer", "text": "0-5 år gratis, 6-11 år halva priset, från 12 år fullt pris. Ange åldern i förfrågan, så står priset klart innan ni bokar."}}, {"@type": "Question", "name": "Hämtar ni på vårt hotell?", "acceptedAnswer": {"@type": "Answer", "text": "Vi hämtar i Hurghada, El Gouna, Makadi Bay, Sahl Hasheesh, Soma Bay och Safaga. Ange hotellet i förfrågan, så bekräftar vi tiden dagen innan."}}, {"@type": "Question", "name": "Vilket språk talas på turen?", "acceptedAnswer": {"@type": "Answer", "text": "Supporten är på svenska. Språket på själva turen bekräftas vid bokningen."}}]}</script>
+<style>
+
+/* ---- Mockup 31.12.2026: neue Bausteine, Farben und Schriften aus brand.css ---- */
+.hs-strip{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:900px;margin:0 auto;padding:14px 20px 0}
+.hs-strip span{background:#e9f0f6;border:1px solid #dbe8f3;border-radius:999px;padding:6px 12px;font-size:13px;line-height:1.3;color:#0b3a5a;white-space:nowrap}
+.card{border-radius:12px}
+.tour-head{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;flex-wrap:wrap}
+.tour-head h2{margin:0 0 4px}
+.tour-head .sub{margin:0;color:#4d6875;font-size:.95rem}
+.tour-head .all{font-weight:700;white-space:nowrap}
+.noshop{display:flex;gap:10px;align-items:flex-start;background:#f2f7fb;border-left:4px solid #0b3a5a;border-radius:6px;padding:10px 14px;margin:14px 0 6px;font-size:.95rem;line-height:1.45;color:#0b3a5a}
+.noshop svg{flex:0 0 18px;width:18px;height:18px;margin-top:3px;fill:none;stroke:#0E7A3F;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.rowlab{margin:18px 0 10px;font-size:1.05rem;color:#0b3a5a}
+ul.cards{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+ul.cards.f3{grid-template-columns:repeat(3,1fr)}
+ul.cards.f6{grid-template-columns:repeat(3,1fr)}
+ul.cards li{margin:0}
+.tcard{display:flex;flex-direction:column;height:100%;background:#fff;border:1px solid #e3ecf5;border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;transition:box-shadow .15s}
+.tcard:hover{box-shadow:0 8px 22px rgba(2,62,138,.10);text-decoration:none}
+.tcard-media{background:#e9f0f6}
+.tcard-media img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+ul.cards.f6 .tcard-media img{aspect-ratio:16/10}
+.tcard-body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:5px;flex:1}
+.tcard-name{margin:0;font-size:1.02rem;line-height:1.25;color:#0b3a5a}
+.tcard-meta{margin:0;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:.86rem;color:#4d6875}
+.chip{background:#e9f0f6;border:1px solid #dbe8f3;border-radius:999px;padding:1px 9px;font-size:.78rem;color:#0b3a5a;white-space:nowrap}
+.tcard-price{margin:2px 0 0;font-size:1.05rem;font-weight:700;color:#0b3a5a}
+.tcard-price small{font-weight:400;font-size:.86rem;color:#4d6875}
+.tcard-incl{margin:0;font-size:.84rem;line-height:1.35;color:#4d6875}
+.tcard-foot{margin-top:auto;border-top:1px solid #eef4f9;padding-top:9px;display:flex;flex-direction:column;gap:6px}
+.tcard-review{display:flex;flex-direction:column;gap:3px;font-size:.84rem;line-height:1.35}
+.tcard-review .q{color:#0b3a5a;font-style:italic;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tcard-review .who{color:#4d6875}
+.tcard-act{font-size:.88rem;font-weight:700;color:#0077b6}
+.card.band{display:grid;grid-template-columns:1.5fr 1fr;gap:20px;align-items:start}
+.card.band h2{margin:0 0 6px}
+.card.band p{margin:0}
+ul.links{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px}
+ul.links a{font-weight:600;font-size:.95rem}
+.trustband{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between;align-items:center}
+.trustband ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 22px}
+.trustband li{display:flex;gap:8px;align-items:center;font-size:.93rem;font-weight:600;color:#0b3a5a;margin:0}
+.trustband svg{width:16px;height:16px;fill:none;stroke:#0E7A3F;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.review-grid.rg3{grid-template-columns:repeat(3,1fr)}
+.card.reviews .more{margin:14px 0 0;font-size:.95rem}
+.card.reviews .review-trip{font-size:.85rem}
+.card.book p.acts{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin:14px 0 0}
+.card.book .wh{margin:18px 0 8px;font-size:1rem;color:#0b3a5a}
+.card.book p.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.card.book p.chips a{background:#e9f0f6;border:1px solid #dbe8f3;border-radius:999px;padding:5px 12px;font-size:.9rem;font-weight:600;text-decoration:none;color:#0b3a5a}
+.card.band.video{grid-template-columns:1fr 260px;align-items:center}
+.card.band.video .yt-facade{max-width:260px}
+.card.band.video p.note{margin:8px 0 0;color:#4d6875;font-size:.95rem}
+@media(max-width:760px){
+  ul.cards.f3,ul.cards.f6{grid-template-columns:repeat(2,1fr)}
+  .card.band,.card.band.video{grid-template-columns:1fr}
+  .card.band.video .yt-facade{max-width:240px;margin:0 auto}
+  .review-grid.rg3{grid-template-columns:1fr}
+
+}
+@media(max-width:560px){
+  ul.cards.f3,ul.cards.f6{grid-template-columns:1fr}
+  ul.cards.f6 .tcard{flex-direction:row;align-items:stretch}
+  ul.cards.f6 .tcard-media{flex:0 0 108px}
+  ul.cards.f6 .tcard-media img{height:100%;aspect-ratio:auto}
+  ul.cards.f6 .tcard-body{padding:10px 12px}
+  ul.cards.f6 .tcard-incl{display:none}
+  ul.cards.f6 .tcard-foot{margin-top:6px;padding-top:6px}
+  ul.cards.f6 .tcard-act{display:none}
+  .review-grid.rg3 .review-card:nth-child(n+3){display:none}
+  .card.band.video .yt-facade{max-width:170px}
+  .hs-strip{padding:12px 15px 0}
+  .hs-strip span{font-size:12px;padding:5px 10px}
+  .tour-head .all{font-size:.95rem}
+}
+
+.tcard-sub{margin:0;font-size:.86rem;line-height:1.35;color:#3c5b70}
+</style>
 </head>
 <body><a class="skip-link" href="#main">Gå till innehållet</a>
 <div class="tr-brandbar"><a class="tr-brandbar-in" href="/sv/"><img class="tr-brandbar-logo" src="/images/brand/tuennes-reisen-lockup-1332.webp" alt="Tünnes Reisen by Pyramiden Reisen EU" width="414" height="120" loading="eager"></a></div>
@@ -156,13 +234,52 @@ footer.links{
 <div class="card" style="margin-top:0"><h2>I korthet</h2>
 <p>Utflykter i Hurghada och kring Marsa Alam: båtturer till öarna, snorkling, quad och öken, dessutom dagsresor till Luxor och Kairo. Priset gäller per person, upphämtning på hotellet ingår och ni betalar på plats.</p>
 <ul class="clean"><li>Upphämtning på hotellet ingår</li><li>Betala på plats, ingen förskottsbetalning</li><li>Gratis avbokning upp till 48 timmar innan</li><li>Barn: 0-5 år gratis, 6-11 år halva priset, från 12 år fullt pris</li><li>Svensk support</li></ul></div>
-<div class="tour-grid">
-<a class="tour-card" href="/sv/mahmya-on-hurghada.html"><picture><source srcset="/images/mahmya-insel-hurghada/mahmya-strand-hurghada-480.webp 480w, /images/mahmya-insel-hurghada/mahmya-strand-hurghada.webp 690w" type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img srcset="/images/mahmya-insel-hurghada/mahmya-strand-hurghada-480.webp 480w, /images/mahmya-insel-hurghada/mahmya-strand-hurghada.webp 690w" sizes="(max-width: 700px) 340px, 480px" src="/images/mahmya-insel-hurghada/mahmya-strand-hurghada.webp" width="690" height="460" loading="eager" decoding="async" alt="Stranden på Mahmya-ön"></picture><div class="tour-card-b"><h2>Mahmya-ön</h2><span>Gruppbåt eller privat båt, strand och snorkling</span><b>från 80 € per person</b></div></a>
-<a class="tour-card" href="/sv/luxor-utflykt-hurghada.html"><picture><source srcset="/images/luxor-zwei-tage/karnak-tempel-480.webp 480w, /images/luxor-zwei-tage/karnak-tempel-720.webp 720w, /images/luxor-zwei-tage/karnak-tempel-960.webp 960w, /images/luxor-zwei-tage/karnak-tempel.webp 1200w" type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img srcset="/images/luxor-zwei-tage/karnak-tempel-480.webp 480w, /images/luxor-zwei-tage/karnak-tempel-720.webp 720w, /images/luxor-zwei-tage/karnak-tempel-960.webp 960w, /images/luxor-zwei-tage/karnak-tempel.webp 1200w" sizes="(max-width: 700px) 340px, 480px" src="/images/luxor-zwei-tage/karnak-tempel.webp" width="760" height="507" loading="lazy" decoding="async" alt="Karnaktemplet i Luxor"></picture><div class="tour-card-b"><h2>Luxor-utflykt</h2><span>Kungarnas dal och Karnaktemplet på en dag</span><b>från 80 € per person</b></div></a>
-<a class="tour-card" href="/sv/orange-bay-hurghada.html"><picture><source srcset="/images/orange-bay-hurghada/orange-bay-lagune-hurghada-480.webp 480w, /images/orange-bay-hurghada/orange-bay-lagune-hurghada-720.webp 720w, /images/orange-bay-hurghada/orange-bay-lagune-hurghada-960.webp 960w, /images/orange-bay-hurghada/orange-bay-lagune-hurghada.webp 1497w" type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img srcset="/images/orange-bay-hurghada/orange-bay-lagune-hurghada-480.webp 480w, /images/orange-bay-hurghada/orange-bay-lagune-hurghada-720.webp 720w, /images/orange-bay-hurghada/orange-bay-lagune-hurghada-960.webp 960w, /images/orange-bay-hurghada/orange-bay-lagune-hurghada.webp 1497w" sizes="(max-width: 700px) 340px, 480px" src="/images/orange-bay-hurghada/orange-bay-lagune-hurghada.webp" width="1497" height="700" loading="lazy" decoding="async" alt="Lagunen Orange Bay nära Hurghada"></picture><div class="tour-card-b"><h2>Orange Bay</h2><span>Den turkosa lagunen med båt och snorkling</span><b>25 € per person</b></div></a>
-<a class="tour-card" href="/sv/quad-safari-hurghada.html"><picture><source srcset="/images/quad-safari-hurghada/quad-strand-hurghada-ausflug-480.webp 480w, /images/quad-safari-hurghada/quad-strand-hurghada-ausflug-720.webp 720w, /images/quad-safari-hurghada/quad-strand-hurghada-ausflug.webp 900w" type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img srcset="/images/quad-safari-hurghada/quad-strand-hurghada-ausflug-480.webp 480w, /images/quad-safari-hurghada/quad-strand-hurghada-ausflug-720.webp 720w, /images/quad-safari-hurghada/quad-strand-hurghada-ausflug.webp 900w" sizes="(max-width: 700px) 340px, 480px" src="/images/quad-safari-hurghada/quad-strand-hurghada-ausflug.webp" width="900" height="600" loading="lazy" decoding="async" alt="Fyrhjulingar i öknen nära Hurghada"></picture><div class="tour-card-b"><h2>Quad-safari</h2><span>Turen ut i öknen, med genomgång och provtur</span><b>från 30 € per person</b></div></a>
-<a class="tour-card" href="/sv/white-island-hurghada.html"><picture><source srcset="/images/white-island-hurghada/white-island-sandbank-vom-wasser-480.webp 480w, /images/white-island-hurghada/white-island-sandbank-vom-wasser.webp 675w" type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img srcset="/images/white-island-hurghada/white-island-sandbank-vom-wasser-480.webp 480w, /images/white-island-hurghada/white-island-sandbank-vom-wasser.webp 675w" sizes="(max-width: 700px) 340px, 480px" src="/images/white-island-hurghada/white-island-sandbank-vom-wasser.webp" width="675" height="900" loading="lazy" decoding="async" alt="Den vita sandbanken på White Island sedd från vattnet"></picture><div class="tour-card-b"><h2>White Island</h2><span>Den vita sandbanken mitt i Röda havet</span><b>från 25 € per person</b></div></a>
-</div>
+<ul class="cards f3"><li><a class="tcard" href="/sv/white-island-hurghada.html">
+<div class="tcard-media"><img src="/images/white-island-hurghada/white-island-sandbank-vom-wasser.webp" alt="White Island" loading="lazy" decoding="async" width="1200" height="800"></div>
+<div class="tcard-body">
+<h3 class="tcard-name">White Island</h3>
+<p class="tcard-sub">Den vita sandbanken mitt i Röda havet</p>
+<p class="tcard-meta"><span>enligt överenskommelse</span></p>
+<p class="tcard-price">från 25 € <small>per person</small></p>
+<p class="tcard-incl">Ingår: hotellhämtning.</p>
+<div class="tcard-foot"><span class="tcard-act">Detaljer och förfrågan &rarr;</span></div>
+</div></a></li><li><a class="tcard" href="/sv/quad-safari-hurghada.html">
+<div class="tcard-media"><img src="/images/quad-safari-hurghada/quad-strand-hurghada-ausflug.webp" alt="Quad-safari" loading="lazy" decoding="async" width="1200" height="800"></div>
+<div class="tcard-body">
+<h3 class="tcard-name">Quad-safari</h3>
+<p class="tcard-sub">Turen ut i öknen, med genomgång och provtur</p>
+<p class="tcard-meta"><span>ca 5 tim</span></p>
+<p class="tcard-price">från 30 € <small>per person</small></p>
+<p class="tcard-incl">Ingår: hotellhämtning.</p>
+<div class="tcard-foot"><span class="tcard-act">Detaljer och förfrågan &rarr;</span></div>
+</div></a></li><li><a class="tcard" href="/sv/orange-bay-hurghada.html">
+<div class="tcard-media"><img src="/images/orange-bay-hurghada/orange-bay-lagune-hurghada.webp" alt="Orange Bay" loading="lazy" decoding="async" width="1200" height="800"></div>
+<div class="tcard-body">
+<h3 class="tcard-name">Orange Bay</h3>
+<p class="tcard-sub">Den turkosa lagunen med båt och snorkling</p>
+
+<p class="tcard-price">25 € <small>per person</small></p>
+<p class="tcard-incl">Ingår: hotellhämtning.</p>
+<div class="tcard-foot"><span class="tcard-act">Detaljer och förfrågan &rarr;</span></div>
+</div></a></li><li><a class="tcard" href="/sv/mahmya-on-hurghada.html">
+<div class="tcard-media"><img src="/images/mahmya-insel-hurghada/mahmya-strand-hurghada.webp" alt="Mahmya-ön" loading="lazy" decoding="async" width="1200" height="800"></div>
+<div class="tcard-body">
+<h3 class="tcard-name">Mahmya-ön</h3>
+<p class="tcard-sub">Gruppbåt eller privat båt, strand och snorkling</p>
+<p class="tcard-meta"><span>8 tim</span></p>
+<p class="tcard-price">från 80 € <small>per person</small></p>
+
+<div class="tcard-foot"><span class="tcard-act">Detaljer och förfrågan &rarr;</span></div>
+</div></a></li><li><a class="tcard" href="/sv/luxor-utflykt-hurghada.html">
+<div class="tcard-media"><img src="/images/luxor-zwei-tage/karnak-tempel.webp" alt="Luxor-utflykt" loading="lazy" decoding="async" width="1200" height="800"></div>
+<div class="tcard-body">
+<h3 class="tcard-name">Luxor-utflykt</h3>
+<p class="tcard-sub">Kungarnas dal och Karnaktemplet på en dag</p>
+<p class="tcard-meta"><span>Heldag</span></p>
+<p class="tcard-price">från 80 € <small>per person</small></p>
+<p class="tcard-incl">Ingår: guide och transfer.</p>
+<div class="tcard-foot"><span class="tcard-act">Detaljer och förfrågan &rarr;</span></div>
+</div></a></li></ul>
 <p><a href="/sv/alla-utflykter.html">Alla utflykter på svenska</a></p>
 <p style="margin-top:14px"><a href="/sv/guider/">Alla guider</a></p>
 <p>Vi svarar dygnet runt på WhatsApp, även på helgen; kontoret är bemannat dagligen 6–22 (egyptisk tid).</p>
