@@ -222,6 +222,90 @@ footer.links{
 </div>
 
 <div class="card">
+<!-- buchung:v3 -->
+<div class="card booking-request" id="buchungsanfrage">
+<h2>Demande de réservation</h2>
+<p class="br-preis"><span class="br-ab">à partir de</span> <strong>25 €</strong> <span class="br-einheit">par personne</span></p>
+<ul class="br-vertrauen">
+<li>Paiement sur place, aucun acompte</li>
+<li>Annulation gratuite jusqu'à 48 heures avant</li>
+<li>Accompagnement en français</li>
+</ul>
+<p class="br-kontakt" style="margin:14px 0 16px;font-size:.92rem;line-height:1.5;color:#33566f">Plutôt en direct ? <a href="https://wa.me/201281758065" target="_blank" rel="noopener noreferrer">WhatsApp</a> &middot; <a href="tel:+201281758065">Téléphone</a> &middot; <a href="mailto:info@pyramidenreisen.eu">E-mail</a></p>
+<form class="tr-form" id="buchung" style="scroll-margin-top:96px" data-preis="25" data-einheit="person" data-kind="" data-tour="Wüstensafaris Hurghada 2027: Jeep, Quad, Kamele">
+<label>Date<input type="date" name="datum"><span class="datum-hinweis">Date encore ouverte ? Laissez le champ vide, nous fixons la date avec la confirmation.</span></label>
+<div class="br-zwei">
+<label>Adultes<input type="number" name="erwachsene" min="1" max="20" value="2"></label>
+<label>Enfants<input type="number" name="kinder" min="0" max="10" value="0"></label>
+</div>
+<label class="kinderalter-feld" hidden>Âge des enfants<input type="text" name="kinderalter" placeholder="p. ex. 4 et 7" inputmode="numeric"></label>
+<label>Lieu de prise en charge<select name="abholort"><option value="">Veuillez choisir</option>
+<option value="Hurghada">Hurghada</option>
+<option value="El Gouna">El Gouna</option>
+<option value="Makadi Bay">Makadi Bay</option>
+<option value="Sahl Hasheesh">Sahl Hasheesh</option>
+<option value="Soma Bay">Soma Bay</option>
+<option value="Safaga">Safaga</option>
+<option value="El Quseir">El Quseir</option>
+<option value="Marsa Alam">Marsa Alam</option>
+<option value="Port Ghalib">Port Ghalib</option>
+<option value="Luxor">Louxor</option>
+<option value="Kairo">Le Caire</option>
+<option value="Anderer Ort">Autre lieu</option>
+</select></label>
+<label>Hôtel<input type="text" name="hotel" placeholder="Nom de l'hôtel"></label>
+<div class="br-zwei">
+<label>Nom<input type="text" name="name" autocomplete="name"></label>
+<label>Téléphone<input pattern="[+0-9() ./-]{7,}" inputmode="tel" type="tel" name="telefon" autocomplete="tel" required placeholder="Votre numéro avec indicatif"></label>
+</div>
+<label>E-mail<input type="email" name="email" autocomplete="email"></label>
+<label>Message (facultatif)<textarea name="nachricht" rows="2"></textarea></label>
+<p class="preis-live" aria-live="polite"></p>
+<button type="submit">Envoyer la demande</button>
+<p class="br-datenschutz">Vos données servent uniquement à cette demande. Confidentialité</p>
+<noscript><p class="form-fallback" style="margin:10px 0 0;font-size:.9rem;line-height:1.5;color:#a8324a">Sans JavaScript, la demande ne part pas. Écrivez-nous sur WhatsApp ou appelez le <a href="tel:+201281758065">+20 128 175 8065</a>. Indiquez la date, le nombre de personnes et l&#8217;hôtel, nous répondons avec le prix.</p></noscript>
+</form>
+</div>
+<style>
+.booking-request{padding:18px 20px}
+.booking-request h2{font-size:1.12rem;margin:0 0 4px}
+.br-preis{margin:0;display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+.br-preis strong{font-size:1.85rem;line-height:1.05;color:#0b3a5a;font-weight:700}
+.br-ab{font-size:.85rem;color:#33566f}
+.br-einheit{font-size:.95rem;color:#33566f}
+.br-kind{margin:2px 0 0;font-size:.9rem;color:#33566f}
+.br-vertrauen{list-style:none;margin:10px 0 12px;padding:0;display:grid;gap:4px;font-size:.86rem;line-height:1.35;color:#33566f}
+.br-vertrauen li{padding-left:19px;position:relative}
+.br-vertrauen li::before{content:"\2713";position:absolute;left:0;top:0;color:#1a7f4b;font-weight:700}
+.booking-request form.tr-form{display:grid;grid-template-columns:1fr;gap:9px;margin-top:4px}
+.booking-request .br-zwei{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.booking-request label{display:flex;flex-direction:column;font-size:13px;color:#33566f;gap:3px}
+.booking-request input,.booking-request select,.booking-request textarea{padding:9px 10px;border:1px solid #cddced;border-radius:8px;font:inherit;font-size:15px;background:#fff;color:#12324f;width:100%;box-sizing:border-box}
+.booking-request textarea{resize:vertical;min-height:56px}
+.booking-request label[hidden]{display:none}
+.booking-request .preis-live{margin:2px 0 0;font-weight:600;font-size:14px;color:#0b3a5a}
+.booking-request button{margin-top:2px;padding:13px 18px;border:0;border-radius:10px;background:#0f7a3d;color:#fff;font-weight:bold;font-size:16px;cursor:pointer}
+.booking-request button:hover{background:#1ebe5a}
+.booking-request .br-datenschutz{margin:0;font-size:12px;line-height:1.4;color:#5a7288}
+@media(min-width:1001px){
+  main.tour{max-width:1180px;display:grid;grid-template-columns:minmax(0,1fr) 366px;column-gap:34px;align-items:start}
+  main.tour::before{content:"";grid-column:1/-1;grid-row:1;height:0}
+  main.tour>nav{grid-column:1/-1;grid-row:1}
+  main.tour>h1{grid-column:1/-1;grid-row:2}
+  main.tour>.card.hero{grid-column:1;grid-row:3}
+  main.tour>*{grid-column:1;min-width:0}
+  main.tour>.booking-request{grid-column:2;grid-row:3/span 200;position:static;align-self:start;box-sizing:border-box}
+}
+@media(max-width:1000px){
+  main.tour{display:flex;flex-direction:column}
+  main.tour>*{order:5}
+  main.tour>nav{order:1}
+  main.tour>h1{order:2}
+  main.tour>.card.hero{order:3}
+  main.tour>.booking-request{order:4;position:static;max-height:none}
+}
+</style>
+
 <h2>Les sorties dans le désert</h2>
 <div class="tour-grid">
 <a class="tour-card" href="/fr/quad-safari-hurghada.html"><picture><source srcset="/images/quad-makadi-bay/quad-makadi-bay-gruppe-wueste-hero-480.webp 480w, /images/quad-makadi-bay/quad-makadi-bay-gruppe-wueste-hero-720.webp 720w, /images/quad-makadi-bay/quad-makadi-bay-gruppe-wueste-hero-960.webp 960w, /images/quad-makadi-bay/quad-makadi-bay-gruppe-wueste-hero.webp 1200w" type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img fetchpriority="high" srcset="/images/quad-makadi-bay/quad-makadi-bay-gruppe-wueste-hero-480.webp 480w, /images/quad-makadi-bay/quad-makadi-bay-gruppe-wueste-hero-720.webp 720w, /images/quad-makadi-bay/quad-makadi-bay-gruppe-wueste-hero-960.webp 960w, /images/quad-makadi-bay/quad-makadi-bay-gruppe-wueste-hero.webp 1200w" sizes="(max-width: 700px) 340px, 480px" src="/images/quad-makadi-bay/quad-makadi-bay-gruppe-wueste-hero.webp" width="1080" height="496" decoding="async" alt="Groupe de quads dans le désert près de Makadi Bay"></picture><div class="tour-card-b"><h3>Quad safari, cinq heures</h3><span>Départ Hurghada · env. 5 h</span><b>dès 30 € par personne</b></div></a>
@@ -283,5 +367,6 @@ footer.links{
 
 </style>
 <script src="/assets/nav-menu.js?v=20261229" defer></script>
+<script src="/buchung.js?v=20261231b" defer></script>
 </body>
 </html>
