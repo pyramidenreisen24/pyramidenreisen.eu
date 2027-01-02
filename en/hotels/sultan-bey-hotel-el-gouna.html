@@ -337,7 +337,7 @@ table.compare td.name{font-weight:bold;color:#023e8a;}
 <div class="card hotel-buchung" id="buchung">
 <h2>Tours from Sultan Bey: price, duration and enquiry</h2>
 <p>These tours pick up at Sultan Bey. Price and duration are the figures on each tour page and are the same for every hotel. The transfer from the hotel gate is included, you pay on site after the trip.</p>
-<table class="hb-tabelle">
+<div class="tbl-scroll"><table class="hb-tabelle">
 <thead><tr><th>Tour</th><th>Price</th><th>Duration</th><th></th></tr></thead>
 <tbody>
 <tr><td><a href="/en/el-gouna-stadtfuehrung.html">El Gouna city tour</a></td><td class="hb-preis"><span class="br-ab">from</span> <strong>18 €</strong> <span class="br-einheit">per person</span></td><td>approx. 4 hrs</td><td><a class="hb-anfrage" href="#buchung" data-tour="El Gouna city tour">Enquire</a></td></tr>
@@ -346,7 +346,7 @@ table.compare td.name{font-weight:bold;color:#023e8a;}
 <tr><td><a href="/en/orange-bay-hurghada.html">Orange Bay Hurghada</a></td><td class="hb-preis"><span class="br-ab">from</span> <strong>25 €</strong> <span class="br-einheit">per person</span></td><td>on request</td><td><a class="hb-anfrage" href="#buchung" data-tour="Orange Bay Hurghada">Enquire</a></td></tr>
 <tr><td><a href="/en/mahmya-island-hurghada.html">Mahmya Island Hurghada</a></td><td class="hb-preis"><span class="br-ab">from</span> <strong>80 €</strong> <span class="br-einheit">per person</span></td><td>8 hours</td><td><a class="hb-anfrage" href="#buchung" data-tour="Mahmya Island Hurghada">Enquire</a></td></tr>
 <tr><td><a href="/en/dolphin-speedboat-hurghada.html">Dolphin speedboat Hurghada</a></td><td class="hb-preis"><span class="br-ab">from</span> <strong>25 €</strong> <span class="br-einheit">per person</span></td><td>by arrangement</td><td><a class="hb-anfrage" href="#buchung" data-tour="Dolphin speedboat Hurghada">Enquire</a></td></tr>
-</tbody></table>
+</tbody></table></div>
 <p class="small">Prices and durations are the figures from the tour page, as of 29 December 2026. Drive time and route from New Marina Hurghada are at the top of this page; we confirm the pickup time at the hotel gate the day before on WhatsApp.</p>
 <p><a class="button" href="/en/el-gouna-trips.html">All tours in El Gouna</a></p>
 <div class="booking-request">
@@ -434,6 +434,8 @@ table.compare td.name{font-weight:bold;color:#023e8a;}
 }
 .hotel-buchung .booking-request{padding:0}
 .hotel-buchung .hb-tabelle{width:100%;border-collapse:collapse;margin:14px 0 8px;font-size:.95rem}
+.tbl-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+.tbl-scroll .hb-tabelle{display:table;width:max-content;min-width:100%}
 .hotel-buchung .hb-tabelle th{text-align:left;font-weight:600;color:#023e8a;padding:8px 6px;border-bottom:2px solid #e3ecf5}
 .hotel-buchung .hb-tabelle td{padding:8px 6px;border-bottom:1px solid #eef3f8;vertical-align:top}
 .hotel-buchung .hb-preis{white-space:nowrap}

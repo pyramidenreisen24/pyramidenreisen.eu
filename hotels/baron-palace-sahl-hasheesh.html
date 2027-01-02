@@ -338,7 +338,7 @@ table.compare td.name{font-weight:bold;color:#023e8a;}
 <div class="card hotel-buchung" id="buchung">
 <h2>Touren ab Baron Palace: Preis, Dauer und Anfrage</h2>
 <p>Diese Touren holen am Baron Palace ab. Preis und Dauer stehen so auf der jeweiligen Tourseite und gelten für alle Hotels gleich. Der Transfer vom Hoteltor ist im Preis enthalten, bezahlt wird vor Ort nach dem Ausflug.</p>
-<table class="hb-tabelle">
+<div class="tbl-scroll"><table class="hb-tabelle">
 <thead><tr><th>Tour</th><th>Preis</th><th>Dauer</th><th></th></tr></thead>
 <tbody>
 <tr><td><a href="/white-island-hurghada.html">White Island Hurghada</a></td><td class="hb-preis"><span class="br-ab">ab</span> <strong>25 €</strong> <span class="br-einheit">pro Person</span></td><td>nach Absprache</td><td><a class="hb-anfrage" href="#buchung" data-tour="White Island Hurghada">Anfragen</a></td></tr>
@@ -347,7 +347,7 @@ table.compare td.name{font-weight:bold;color:#023e8a;}
 <tr><td><a href="/delfin-speedboot-hurghada.html">Delfin Speedboot – Naturerlebnis 2027</a></td><td class="hb-preis"><span class="br-ab">ab</span> <strong>25 €</strong> <span class="br-einheit">pro Person</span></td><td>nach Absprache</td><td><a class="hb-anfrage" href="#buchung" data-tour="Delfin Speedboot – Naturerlebnis 2027">Anfragen</a></td></tr>
 <tr><td><a href="/delfin-tour.html">Delfin Tour 2027</a></td><td class="hb-preis"><span class="br-ab">ab</span> <strong>30 €</strong> <span class="br-einheit">pro Person</span></td><td>5–7 Std.</td><td><a class="hb-anfrage" href="#buchung" data-tour="Delfin Tour 2027">Anfragen</a></td></tr>
 <tr><td><a href="/private-speedboot-inselhopping-hurghada.html">Privates Speedboot – Inselhopping mit dem eigenen Boot</a></td><td class="hb-preis"><span class="br-ab">ab</span> <strong>340 €</strong> <span class="br-einheit">pro Boot</span></td><td>nach Absprache</td><td><a class="hb-anfrage" href="#buchung" data-tour="Privates Speedboot – Inselhopping mit dem eigenen Boot">Anfragen</a></td></tr>
-</tbody></table>
+</tbody></table></div>
 <p class="small">Preise und Dauer sind die Angaben der Tourseite, Stand 29. Dezember 2026. Fahrzeit und Strecke von der New Marina Hurghada stehen oben auf dieser Seite; die Abholzeit am Hoteltor bestätigen wir am Vortag per WhatsApp.</p>
 <p><a class="button" href="/sahl-hasheesh-ausfluege.html">Alle Touren in Sahl Hasheesh</a></p>
 <div class="booking-request">
@@ -435,6 +435,8 @@ table.compare td.name{font-weight:bold;color:#023e8a;}
 }
 .hotel-buchung .booking-request{padding:0}
 .hotel-buchung .hb-tabelle{width:100%;border-collapse:collapse;margin:14px 0 8px;font-size:.95rem}
+.tbl-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+.tbl-scroll .hb-tabelle{display:table;width:max-content;min-width:100%}
 .hotel-buchung .hb-tabelle th{text-align:left;font-weight:600;color:#023e8a;padding:8px 6px;border-bottom:2px solid #e3ecf5}
 .hotel-buchung .hb-tabelle td{padding:8px 6px;border-bottom:1px solid #eef3f8;vertical-align:top}
 .hotel-buchung .hb-preis{white-space:nowrap}
