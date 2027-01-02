@@ -655,6 +655,47 @@ kid: function (p) { return ', dzieci ' + p + ' za dziecko'; }, kidAsk: ', dzieci
     if (form.kinder) { form.kinder.addEventListener('input', zeigeAlter); form.kinder.addEventListener('change', zeigeAlter); }
     zeigeAlter();
 
+
+  /* Altersangaben der Kinder: nimmt Trennzeichen (Komma, "und", Leerzeichen, /, +)
+     und auch verkettete Ziffern ("810" -> [8, 10]) und gibt eine Liste zurueck.
+     Ist die Eingabe mehrdeutig oder unplausibel, kommt null zurueck: dann wird
+     kein Preis gerechnet, statt einen falschen zu nennen. */
+  function altersListe(raw, k) {
+    var s = String(raw == null ? '' : raw).trim();
+    k = parseInt(k, 10) || 0;
+    if (!s || k <= 0) { return null; }
+    var teile = s.split(/[^0-9]+/).filter(function (x) { return x !== ''; });
+    var zahlen = [], i, j;
+    if (teile.length > 1) {
+      if (teile.length !== k) { return null; }
+      for (i = 0; i < teile.length; i++) {
+        if (teile[i].length > 2) { return null; }
+        zahlen.push(parseInt(teile[i], 10));
+      }
+    } else {
+      var digits = teile[0] || '';
+      if (!digits || digits.length > 2 * k) { return null; }
+      var treffer = [];
+      (function zerlege(pos, rest, acc) {
+        if (rest === 0) { if (pos === digits.length) { treffer.push(acc.slice()); } return; }
+        for (var len = 1; len <= 2; len++) {
+          if (pos + len > digits.length) { break; }
+          var stueck = digits.substr(pos, len);
+          if (stueck.length > 1 && stueck.charAt(0) === '0') { continue; }
+          var v = parseInt(stueck, 10);
+          if (v > 17) { continue; }
+          acc.push(v); zerlege(pos + len, rest - 1, acc); acc.pop();
+        }
+      })(0, k, []);
+      if (treffer.length !== 1) { return null; }
+      zahlen = treffer[0];
+    }
+    for (j = 0; j < zahlen.length; j++) {
+      if (!(zahlen[j] >= 0 && zahlen[j] <= 17)) { return null; }
+    }
+    return zahlen;
+  }
+
     function bootWahl() {
       if (!bootSel) return null;
       var o = bootSel.options[bootSel.selectedIndex];
@@ -700,11 +741,11 @@ kid: function (p) { return ', dzieci ' + p + ' za dziecko'; }, kidAsk: ', dzieci
         var summe = e * preis, kinderText = '', kOhneAlter = false;
         if (k > 0) {
           var halb = isFinite(kindPreis) ? kindPreis : preis / 2;
-          var alter = ((form.kinderalter && form.kinderalter.value) || '').match(/\d{1,2}/g) || [];
-          if (L.kidAlter && alter.length === k) {
+          var alter = altersListe((form.kinderalter && form.kinderalter.value) || '', k);
+          if (L.kidAlter && alter) {
             var frei = 0, halbZ = 0, voll = 0, ai, aj;
             for (ai = 0; ai < alter.length; ai++) {
-              aj = parseInt(alter[ai], 10);
+              aj = alter[ai];
               if (aj <= 5) { frei++; } else if (aj <= 11) { halbZ++; } else { voll++; }
             }
             summe += halbZ * halb + voll * preis;
@@ -736,7 +777,14 @@ kid: function (p) { return ', dzieci ' + p + ' za dziecko'; }, kidAsk: ', dzieci
     if (tourSel) { tourSel.addEventListener('change', syncTour); syncTour(); }
     ['erwachsene', 'kinder', 'fahrzeuge'].forEach(function (n) { if (form[n]) form[n].addEventListener('input', kalk); });
     ['datum', 'abholort', 'hotel', 'kinderalter'].forEach(function (n) { if (form[n]) { form[n].addEventListener('input', details); form[n].addEventListener('change', details); } });
-    if (form.kinderalter) form.kinderalter.addEventListener('input', kalk);
+    if (form.kinderalter) { form.kinderalter.addEventListener('input', kalk); }
+    if (form.kinderalter) {
+      form.kinderalter.addEventListener('blur', function () {
+        var kk = parseInt(form.kinder && form.kinder.value || '0', 10) || 0;
+        var liste = altersListe(form.kinderalter.value, kk);
+        if (liste) { form.kinderalter.value = liste.join(', '); kalk(); }
+      });
+    }
     if (gruppe) gruppe.addEventListener('change', kalk);
     if (bootSel) bootSel.addEventListener('change', kalk);
     kalk();
@@ -771,7 +819,13 @@ kid: function (p) { return ', dzieci ' + p + ' za dziecko'; }, kidAsk: ', dzieci
         erwachsene: form.erwachsene ? form.erwachsene.value : '',
         kinder: hatKinder && form.kinder ? form.kinder.value : '0',
         fahrzeuge: form.fahrzeuge ? form.fahrzeuge.value : '',
-        kinderalter: form.kinderalter ? form.kinderalter.value.trim() : '',
+        kinderalter: (function () {
+          if (!form.kinderalter) { return ''; }
+          var kk = parseInt(form.kinder && form.kinder.value || '0', 10) || 0;
+          var liste = altersListe(form.kinderalter.value, kk);
+          if (liste) { form.kinderalter.value = liste.join(', '); return liste.join(', '); }
+          return form.kinderalter.value.trim();
+        })(),
         abholort: form.abholort ? form.abholort.value : '',
         nachricht: form.nachricht ? form.nachricht.value.trim() : '',
         hotel: form.hotel ? form.hotel.value : '',
