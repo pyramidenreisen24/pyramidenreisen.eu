@@ -136,9 +136,9 @@ def karte(titel, blocks):
     return '<div class="card">\n<h2>%s</h2>\n%s\n</div>\n' % (titel, blocks_html(blocks))
 
 
-def faq_karte(faq):
+def faq_karte(faq, titel='Häufige Fragen'):
     inner = '\n'.join('<details><summary>%s</summary><p>%s</p></details>' % (q, a) for q, a in faq)
-    return '<div class="card faq">\n<h2>Häufige Fragen</h2>\n%s\n</div>\n' % inner
+    return '<div class="card faq">\n<h2>%s</h2>\n%s\n</div>\n' % (titel, inner)
 
 
 def hero():
@@ -278,7 +278,7 @@ def vertiefung_html(cfg, hat_weiterlesen):
     ta += cfg.get('tagesablauf_extra', [])
     teile.append(karte(cfg.get('tagesablauf_titel', 'Tagesablauf und Abholung'), ta))
     if cfg.get('weiter_extra'):
-        titel = 'Mehr zu Österreich' if not hat_weiterlesen else 'Mehr zu Österreich'
+        titel = cfg.get('weiter_titel', 'Mehr zu Österreich')
         teile.append('<div class="card">\n<h2>%s</h2>\n%s\n</div>\n'
                      % (titel, readnext_html(cfg['weiter_extra'])))
     teile.append('<!-- at-vertiefung:ende -->\n')
@@ -336,12 +336,12 @@ def vertiefen(slug, cfg, probe):
     faq_pos = h.find('<div class="card faq">')
     if faq_pos >= 0:
         ende = karten_ende(h, faq_pos)
-        h = h[:faq_pos] + neu + faq_karte(cfg['faq']) + h[ende:]
+        h = h[:faq_pos] + neu + faq_karte(cfg['faq'], cfg.get('faq_titel', 'Häufige Fragen')) + h[ende:]
     else:
         # Seite ohne FAQ: vor der letzten Karte einsetzen
         ende_main = h.rindex('</main>')
         letzte = h.rindex('<div class="card">', 0, ende_main)
-        h = h[:letzte] + neu + faq_karte(cfg['faq']) + h[letzte:]
+        h = h[:letzte] + neu + faq_karte(cfg['faq'], cfg.get('faq_titel', 'Häufige Fragen')) + h[letzte:]
     h = jsonld_aktualisieren(h, cfg['faq'], url)
     if h == vorher:
         print('  unverändert:', f)
