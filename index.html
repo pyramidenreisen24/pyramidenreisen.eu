@@ -217,6 +217,85 @@ input[type=date],input[type=text],input[type=email],input[type=tel],select,texta
   .home-hero .home-hero-slide:nth-child(5) img{object-position:15% center}
 }
 </style>
+<style>
+
+/* ---- Mockup 31.12.2026: neue Bausteine, Farben und Schriften aus brand.css ---- */
+.hs-strip{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:900px;margin:0 auto;padding:14px 20px 0}
+.hs-strip span{background:#e9f0f6;border:1px solid #dbe8f3;border-radius:999px;padding:6px 12px;font-size:13px;line-height:1.3;color:#0b3a5a;white-space:nowrap}
+.card{border-radius:12px}
+.tour-head{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;flex-wrap:wrap}
+.tour-head h2{margin:0 0 4px}
+.tour-head .sub{margin:0;color:#4d6875;font-size:.95rem}
+.tour-head .all{font-weight:700;white-space:nowrap}
+.noshop{display:flex;gap:10px;align-items:flex-start;background:#f2f7fb;border-left:4px solid #0b3a5a;border-radius:6px;padding:10px 14px;margin:14px 0 6px;font-size:.95rem;line-height:1.45;color:#0b3a5a}
+.noshop svg{flex:0 0 18px;width:18px;height:18px;margin-top:3px;fill:none;stroke:#0E7A3F;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.rowlab{margin:18px 0 10px;font-size:1.05rem;color:#0b3a5a}
+ul.cards{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+ul.cards.f3{grid-template-columns:repeat(3,1fr)}
+ul.cards.f6{grid-template-columns:repeat(3,1fr)}
+ul.cards li{margin:0}
+.tcard{display:flex;flex-direction:column;height:100%;background:#fff;border:1px solid #e3ecf5;border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;transition:box-shadow .15s}
+.tcard:hover{box-shadow:0 8px 22px rgba(2,62,138,.10);text-decoration:none}
+.tcard-media{background:#e9f0f6}
+.tcard-media img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+ul.cards.f6 .tcard-media img{aspect-ratio:16/10}
+.tcard-body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:5px;flex:1}
+.tcard-name{margin:0;font-size:1.02rem;line-height:1.25;color:#0b3a5a}
+.tcard-meta{margin:0;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:.86rem;color:#4d6875}
+.chip{background:#e9f0f6;border:1px solid #dbe8f3;border-radius:999px;padding:1px 9px;font-size:.78rem;color:#0b3a5a;white-space:nowrap}
+.tcard-price{margin:2px 0 0;font-size:1.05rem;font-weight:700;color:#0b3a5a}
+.tcard-price small{font-weight:400;font-size:.86rem;color:#4d6875}
+.tcard-incl{margin:0;font-size:.84rem;line-height:1.35;color:#4d6875}
+.tcard-foot{margin-top:auto;border-top:1px solid #eef4f9;padding-top:9px;display:flex;flex-direction:column;gap:6px}
+.tcard-review{display:flex;flex-direction:column;gap:3px;font-size:.84rem;line-height:1.35}
+.tcard-review .q{color:#0b3a5a;font-style:italic;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tcard-review .who{color:#4d6875}
+.tcard-act{font-size:.88rem;font-weight:700;color:#0077b6}
+.card.band{display:grid;grid-template-columns:1.5fr 1fr;gap:20px;align-items:start}
+.card.band h2{margin:0 0 6px}
+.card.band p{margin:0}
+ul.links{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px}
+ul.links a{font-weight:600;font-size:.95rem}
+.trustband{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between;align-items:center}
+.trustband ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 22px}
+.trustband li{display:flex;gap:8px;align-items:center;font-size:.93rem;font-weight:600;color:#0b3a5a;margin:0}
+.trustband svg{width:16px;height:16px;fill:none;stroke:#0E7A3F;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.review-grid.rg3{grid-template-columns:repeat(3,1fr)}
+.card.reviews .more{margin:14px 0 0;font-size:.95rem}
+.card.reviews .review-trip{font-size:.85rem}
+.card.book p.acts{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin:14px 0 0}
+.card.book .wh{margin:18px 0 8px;font-size:1rem;color:#0b3a5a}
+.card.book p.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.card.book p.chips a{background:#e9f0f6;border:1px solid #dbe8f3;border-radius:999px;padding:5px 12px;font-size:.9rem;font-weight:600;text-decoration:none;color:#0b3a5a}
+.card.band.video{grid-template-columns:1fr 260px;align-items:center}
+.card.band.video .yt-facade{max-width:260px}
+.card.band.video p.note{margin:8px 0 0;color:#4d6875;font-size:.95rem}
+@media(max-width:760px){
+  ul.cards.f3,ul.cards.f6{grid-template-columns:repeat(2,1fr)}
+  .card.band,.card.band.video{grid-template-columns:1fr}
+  .card.band.video .yt-facade{max-width:240px;margin:0 auto}
+  .review-grid.rg3{grid-template-columns:1fr}
+
+}
+@media(max-width:560px){
+  ul.cards.f3,ul.cards.f6{grid-template-columns:1fr}
+  ul.cards.f6 .tcard{flex-direction:row;align-items:stretch}
+  ul.cards.f6 .tcard-media{flex:0 0 108px}
+  ul.cards.f6 .tcard-media img{height:100%;aspect-ratio:auto}
+  ul.cards.f6 .tcard-body{padding:10px 12px}
+  ul.cards.f6 .tcard-incl{display:none}
+  ul.cards.f6 .tcard-foot{margin-top:6px;padding-top:6px}
+  ul.cards.f6 .tcard-act{display:none}
+  .review-grid.rg3 .review-card:nth-child(n+3){display:none}
+  .card.band.video .yt-facade{max-width:170px}
+  .hs-strip{padding:12px 15px 0}
+  .hs-strip span{font-size:12px;padding:5px 10px}
+  .tour-head .all{font-size:.95rem}
+}
+
+/* Patch: Leiste sitzt innerhalb von main */
+.hs-strip{padding:14px 0 0;max-width:none}
+</style>
 </head>
 <body><a class="skip-link" href="#main">Zum Inhalt springen</a>
 
@@ -256,109 +335,114 @@ input[type=date],input[type=text],input[type=email],input[type=tel],select,texta
 </div>
 </div>
 
-<main id="main" class="container"><div class="card" style="margin-top:0;text-align:left"><h2>Auf einen Blick</h2>
-<p style="text-align:left">Ausflüge ab Hurghada und Makadi Bay: Inseln und Schnorcheln, Speedboot, Wüste mit Quad und Jeep, Reiten, Spa, dazu Tagesfahrten nach Luxor und Kairo. Preis pro Person, Abholung am Hotel inklusive, Zahlung vor Ort.</p>
-<ul class="tr-trust" style="display:flex;flex-wrap:wrap;justify-content:flex-start;gap:8px 10px"><li>Tourismuslizenz Nr. 2466</li><li>8 Sprachen</li><li>Zahlung vor Ort</li><li>Abholung vom Hotel inklusive</li></ul>
-<p><a href="/hurghada-ausfluege.html">Alle Ausflüge ab Hurghada mit Abholgebieten und Planungshilfe</a></p>
+<main id="main" class="container"><div class="hs-strip" aria-label="Was bei uns gilt">
+<span>Tourismuslizenz Nr. 2466</span><span>8 Sprachen</span><span>Zahlung vor Ort</span>
+<span>Abholung vom Hotel inklusive</span><span>Keine Einkaufsstopps</span></div><div class="card tours">
+<div class="tour-head">
+  <div><h2>Unsere Touren</h2>
+  <p class="sub">Preis pro Person, Abholung am Hotel inklusive. Dauer und Art stehen bei jeder Tour.</p></div>
+  <a class="all" href="/preise.html">Alle Touren mit Preis &rarr;</a>
 </div>
-<div class="card" style="margin-top:0"><h2>Unsere Touren</h2>
-<p>Preis pro Person, Abholung am Hotel inklusive.</p>
-<div class="tour-grid top3">
-<a class="tour-card" href="/white-island-hurghada.html">
-<picture><source srcset="/images/white-island-hurghada/white-island-sandbank-flachwasser-boot-480.webp 480w, /images/white-island-hurghada/white-island-sandbank-flachwasser-boot-720.webp 720w" type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img srcset="/images/white-island-hurghada/white-island-sandbank-flachwasser-boot-480.webp 480w, /images/white-island-hurghada/white-island-sandbank-flachwasser-boot-720.webp 720w" sizes="(max-width: 700px) 340px, 480px" src="/images/white-island-hurghada/white-island-sandbank-flachwasser-boot-720.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Weiße Sandbank bei Hurghada mit flachem türkisfarbenem Wasser und Boot"></picture>
-<div class="tour-card-b"><h3>White Island Hurghada</h3><span>Weiße Sandbank im offenen Meer · Dauer nach Wunsch</span><b>ab 25 € pro Person</b><small class="included">Darin enthalten: Hoteltransfer, Schnorchelausrüstung, deutschsprachige Betreuung.</small></div>
-</a>
-<a class="tour-card" href="/quad-ausflug-makadi-bay-vormittag-wueste.html">
-<picture><source srcset="/images/quad-makadi-bay/quad-makadi-bay-gruppe-1200-480.webp 480w, /images/quad-makadi-bay/quad-makadi-bay-gruppe-1200-720.webp 720w, /images/quad-makadi-bay/quad-makadi-bay-gruppe-1200-960.webp 960w" type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img srcset="/images/quad-makadi-bay/quad-makadi-bay-gruppe-1200-480.webp 480w, /images/quad-makadi-bay/quad-makadi-bay-gruppe-1200-720.webp 720w, /images/quad-makadi-bay/quad-makadi-bay-gruppe-1200-960.webp 960w" sizes="(max-width: 700px) 340px, 480px" src="/images/quad-makadi-bay/quad-makadi-bay-gruppe-1200-720.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Gruppe auf Quads in der Wüste bei Makadi Bay"></picture>
-<div class="tour-card-b"><h3>Quad Makadi Bay am Vormittag</h3><span>Quad-Safari in der Wüste · 2 Stunden</span><b>ab 25 € pro Person</b><small class="included">Darin enthalten: Hoteltransfer, Sicherheitseinweisung, Probefahrt, Helm und Sicherheitsausrüstung, Versicherung, Guide.</small></div>
-</a>
-<a class="tour-card" href="/pferde-reiten-hurghada.html">
-<picture><source srcset="/images/pferde-reiten-hurghada/pferde-karte-480.webp 480w, /images/pferde-reiten-hurghada/pferde-karte-720.webp 720w, /images/pferde-reiten-hurghada/pferde-karte-960.webp 960w, /images/pferde-reiten-hurghada/pferde-karte.webp 1080w" type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img srcset="/images/pferde-reiten-hurghada/pferde-karte-480.webp 480w, /images/pferde-reiten-hurghada/pferde-karte-720.webp 720w, /images/pferde-reiten-hurghada/pferde-karte-960.webp 960w, /images/pferde-reiten-hurghada/pferde-karte.webp 1080w" sizes="(max-width: 700px) 340px, 480px" src="/images/pferde-reiten-hurghada/pferde-karte.webp" width="1080" height="810" loading="lazy" decoding="async" alt="Gast mit ihrem schwarzen Pferd in der Wüste bei Sonnenaufgang"></picture>
-<div class="tour-card-b"><h3>Pferde reiten Hurghada</h3><span>Strand oder Wüste · 2 Stunden</span><b>ab 25 € pro Person</b><small class="included">Darin enthalten: Hoteltransfer hin und zurück, zwei Stunden Reiten mit Reitlehrer, Pferd und Ausrüstung.</small></div>
-</a>
-<a class="tour-card" href="/hammam-massage-und-spa/">
-<picture><source srcset="/images/hammam-massage-und-spa/massageraum-orchideen-480.webp 480w, /images/hammam-massage-und-spa/massageraum-orchideen-720.webp 720w" type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img srcset="/images/hammam-massage-und-spa/massageraum-orchideen-480.webp 480w, /images/hammam-massage-und-spa/massageraum-orchideen-720.webp 720w" sizes="(max-width: 700px) 340px, 480px" src="/images/hammam-massage-und-spa/massageraum-orchideen-720.webp" width="800" height="600" loading="lazy" decoding="async" alt="Massageraum mit zwei Liegen, rosa Handtüchern und einem Wandbild mit Orchideen"></picture>
-<div class="tour-card-b"><h3>Spa</h3><span>Hammam, Massage und Wellness</span><b>ab 25 € pro Person</b></div>
-</a>
-</div>
-<a class="mobil-cta" href="/touren-hurghada.html">Alle Touren ab Hurghada ansehen</a>
-</div><div class="card"><h2>Mit Kindern unterwegs</h2>
-<p>Kinder von 0 bis 5 Jahren fahren frei, von 6 bis 11 Jahren zum halben Preis, ab 12 Jahren zum vollen Preis. Sagen Sie uns bei der Anfrage das Alter der Kinder, dann steht der Preis vorher fest.</p>
-<p>Für Familien am angenehmsten sind die kurzen Bootstage: flaches Wasser, kurze Fahrt, Strandzeit.</p>
-<ul class="clean">
+<div class="noshop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5 11-11"/></svg><div><b>Keine erzwungenen Einkaufsstopps.</b> Sie fahren zu den Sehenswürdigkeiten und zurück, ohne Zwischenhalt in einem Basar oder Geschäft. Wenn Sie etwas kaufen möchten, sagen Sie es uns vorher.</div></div>
+<h3 class="rowlab">Die drei wichtigsten Touren</h3>
+<ul class="cards f3"><li><a class="tcard feat" href="/white-island-hurghada.html">
+<div class="tcard-media"><img src="/images/white-island-hurghada/white-island-sandbank-flachwasser-boot-720.webp" alt="White Island Hurghada" loading="lazy" decoding="async" width="1200" height="800"></div>
+<div class="tcard-body">
+<h3 class="tcard-name">White Island Hurghada</h3>
+<p class="tcard-meta"><span>Dauer nach Wunsch</span><span class="chip">Gruppe, auf Wunsch privat</span></p>
+<p class="tcard-price">ab 25 € <small>pro Person</small></p>
+<p class="tcard-incl">Darin: Hoteltransfer, Schnorchelausrüstung, deutschsprachige Betreuung.</p>
+<div class="tcard-foot"><span class="tcard-act">Details und anfragen &rarr;</span></div>
+</div></a></li><li><a class="tcard feat" href="/quad-ausflug-makadi-bay-vormittag-wueste.html">
+<div class="tcard-media"><img src="/images/quad-makadi-bay/quad-makadi-bay-gruppe-1200-720.webp" alt="Quad Makadi Bay am Vormittag" loading="lazy" decoding="async" width="1200" height="800"></div>
+<div class="tcard-body">
+<h3 class="tcard-name">Quad Makadi Bay am Vormittag</h3>
+<p class="tcard-meta"><span>2 Std</span><span class="chip">Gruppe</span></p>
+<p class="tcard-price">ab 25 € <small>pro Person</small></p>
+<p class="tcard-incl">Darin: Hoteltransfer, Einweisung, Helm und Sicherheitsausrüstung, Versicherung, Guide.</p>
+<div class="tcard-foot"><span class="tcard-act">Details und anfragen &rarr;</span></div>
+</div></a></li><li><a class="tcard feat" href="/pferde-reiten-hurghada.html">
+<div class="tcard-media"><img src="/images/pferde-reiten-hurghada/pferde-wueste.webp" alt="Pferde reiten Hurghada" loading="lazy" decoding="async" width="1200" height="800"></div>
+<div class="tcard-body">
+<h3 class="tcard-name">Pferde reiten Hurghada</h3>
+<p class="tcard-meta"><span>ca. 2 Std</span><span class="chip">Gruppe</span></p>
+<p class="tcard-price">ab 25 € <small>pro Person</small></p>
+<p class="tcard-incl">Darin: Transfer, zwei Stunden Reiten mit Reitlehrer, Pferd und Ausrüstung.</p>
+<div class="tcard-foot"><span class="tcard-act">Details und anfragen &rarr;</span></div>
+</div></a></li></ul>
+<h3 class="rowlab">Mehr Touren</h3>
+<ul class="cards f6"><li><a class="tcard" href="/orange-bay-hurghada.html">
+<div class="tcard-media"><img src="/images/orange-bay-hurghada/orange-bay-bucht-luftbild-720.webp" alt="Orange Bay" loading="lazy" decoding="async" width="1200" height="800"></div>
+<div class="tcard-body">
+<h3 class="tcard-name">Orange Bay</h3>
+<p class="tcard-meta"><span>ca. 8 Std</span><span class="chip">Gruppe, auch privat</span></p>
+<p class="tcard-price">ab 25 € <small>pro Person</small></p>
+<p class="tcard-incl">Darin: Bootsfahrt, Schnorcheln am Riff, Eintritt, Mittagessen an Bord, Transfer.</p>
+<div class="tcard-foot"><div class="tcard-review"><span class="q">&bdquo;Wir haben den Orange-Bay-Ausflug mit privatem Transfer gebucht. Es war super, alles hat reibungslos geklappt. Egal was man für Fragen oder Wünsche hat, es wurde sich sofort darum gekümmert! Wer hier nicht bucht, ist selbst schuld!&ldquo;</span><span class="who">Daniel S., Gästestimme</span></div><span class="tcard-act">Details und anfragen &rarr;</span></div>
+</div></a></li><li><a class="tcard" href="/mahmya-insel-hurghada.html">
+<div class="tcard-media"><img src="/images/mahmya-eigene-fotos/mahmya-hurghada-sandbank-meerblick.webp" alt="Mahmya Insel" loading="lazy" decoding="async" width="1200" height="800"></div>
+<div class="tcard-body">
+<h3 class="tcard-name">Mahmya Insel</h3>
+<p class="tcard-meta"><span>ca. 8 Std</span><span class="chip">Gruppe</span></p>
+<p class="tcard-price">ab 80 € <small>pro Person</small></p>
+<p class="tcard-incl">Darin: Abholung am Hotel und Rücktransfer. Insel-Eintritt und Essen vor Ort extra.</p>
+<div class="tcard-foot"><span class="tcard-act">Details und anfragen &rarr;</span></div>
+</div></a></li><li><a class="tcard" href="/luxor-ausflug-tal-der-koenige-karnak.html">
+<div class="tcard-media"><img src="/images/luxor-ausflug-tal-der-koenige-karnak/luxor-ausflug-karnak-tempelsaeulen.webp" alt="Luxor Tagesausflug" loading="lazy" decoding="async" width="1200" height="800"></div>
+<div class="tcard-body">
+<h3 class="tcard-name">Luxor Tagesausflug</h3>
+<p class="tcard-meta"><span>ca. 15 Std</span><span class="chip">Guide, privat auf Wunsch</span></p>
+<p class="tcard-price">ab 80 € <small>pro Person</small></p>
+<p class="tcard-incl">Darin: Fahrt im klimatisierten Fahrzeug, deutschsprachiger Reiseleiter, Abholung und Rücktransfer.</p>
+<div class="tcard-foot"><div class="tcard-review"><span class="q">&bdquo;Organisieren und alles möglich machen zu günstigen Preisen, das ist hier Programm. Wir waren als privat geführte Tour in Luxor. Der Fahrer des modernen Autos sprach Englisch, der studierte Ägyptologe als Stadtführer Deutsch. Schnelle Anreise, keine Wartezeiten.&ldquo;</span><span class="who">MM C., Gästestimme</span></div><span class="tcard-act">Details und anfragen &rarr;</span></div>
+</div></a></li><li><a class="tcard" href="/hammam-massage-und-spa/">
+<div class="tcard-media"><img src="/images/hammam-massage-und-spa/massageraum-zwei-liegen-720.webp" alt="Hammam, Massage und Spa" loading="lazy" decoding="async" width="1200" height="800"></div>
+<div class="tcard-body">
+<h3 class="tcard-name">Hammam, Massage und Spa</h3>
+<p class="tcard-meta"><span>ca. 2 Std</span><span class="chip">4 Programme</span></p>
+<p class="tcard-price">ab 25 € <small>pro Person</small></p>
+<p class="tcard-incl">Darin: Hotelabholung und Rücktransfer, Handtücher vor Ort. Zahlung nach der Anwendung.</p>
+<div class="tcard-foot"><span class="tcard-act">Details und anfragen &rarr;</span></div>
+</div></a></li></ul>
+</div><div class="card band">
+<div><h2>Mit Kindern</h2>
+<p>Kinder von 0 bis 5 Jahren fahren frei, von 6 bis 11 Jahren zum halben Preis, ab 12 Jahren zum vollen Preis. Sagen Sie uns bei der Anfrage das Alter der Kinder, dann steht der Preis vorher fest.</p></div>
+<ul class="links">
 <li><a href="/ratgeber/inseltour-mit-kindern-hurghada-2027.html">Inseltour mit Kindern: was zu beachten ist</a></li>
 <li><a href="/paket-familie.html">Familienpaket</a></li>
 <li><a href="/luxor-ausfluege-hurghada.html">Alle Luxor-Touren</a></li>
 <li><a href="/kairo-ausfluege-hurghada.html">Alle Kairo-Touren</a></li>
-<li><a href="/aegypten-ausfluege.html">Alle Regionen in Ägypten</a></li>
+</ul></div><div class="card band">
+<div><h2>Privat statt Gruppe</h2>
+<p>Bei uns heißt privat: das Fahrzeug oder das Boot gehört nur Ihrer Gruppe, der Fahrer wartet, und die Route richtet sich nach Ihnen. Wo es geht, steht beides zur Wahl, geteilte Tour oder privat.</p></div>
+<ul class="links">
+<li><a href="/private-ausfluege-aegypten.html">Alle Privattouren im Überblick</a></li>
+<li><a href="/private-speedboot-4-stunden-hurghada.html">Privates Speedboot</a></li>
+<li><a href="/luxor-mal-anders-privat.html">Luxor privat</a></li>
+<li><a href="/quad-makadi-privat.html">Quad Makadi privat</a></li>
+</ul></div><div class="card trustband">
+<ul>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5 11-11"/></svg>Keine Anzahlung</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5 11-11"/></svg>Zahlung vor Ort</li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5 11-11"/></svg>Kostenlose Stornierung bis 48 Std vorher</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5 11-11"/></svg>Keine Einkaufsstopps</li>
 </ul>
-</div><div class="card"><h2>Privat statt Gruppe</h2>
-<p>Bei uns heißt privat: das Fahrzeug oder das Boot gehört nur Ihrer Gruppe, der Fahrer wartet, und die Route richtet sich nach Ihnen. Wo es geht, steht beides zur Wahl, geteilte Tour oder privat.</p>
-<p><a href="/private-ausfluege-aegypten.html">Alle Privattouren im Überblick</a> · <a href="/private-speedboot-4-stunden-hurghada.html">Privates Speedboot</a> · <a href="/luxor-mal-anders-privat.html">Luxor privat</a> · <a href="/quad-makadi-privat.html">Quad Makadi privat</a></p>
-</div><div class="policy-strip"><b>Keine erzwungenen Einkaufsstopps.</b> Sie fahren zu den Sehenswürdigkeiten und zurück, ohne Zwischenhalt in einem Basar oder Geschäft. Wenn Sie etwas kaufen möchten, sagen Sie es uns vorher.</div><div class="card"><h2>Warum mit uns buchen?</h2>
-<ul class="clean">
-<li><b>Keine Anzahlung.</b> <a href="/ausfluege-ohne-anzahlung.html">Ausflüge ohne Anzahlung</a></li>
-<li><b>Endpreis klar vor der Bestätigung.</b> Sie sehen den Preis, bevor Sie absenden. <a href="/preise.html">Preisliste</a></li>
-<li><b>Zahlung erst vor Ort.</b> <a href="/agb.html">Preise und Zahlung in den AGB</a></li>
-<li><b>Keine versteckten Kosten.</b></li>
-<li><b>Deutschsprachige Organisation.</b></li>
-<li><b>Hoteltransfer inklusive.</b></li>
-<li><b>Kostenlose Stornierung mehr als 48 Stunden vor dem Ausflug.</b></li>
-<li><b>Tourismuslizenz Nr. 2466 des ägyptischen Tourismusministeriums.</b></li>
-<li><b>Direkter Kontakt zum Veranstalter.</b> <a href="/kontakt.html">Kontakt</a> · <a href="/impressum.html">Impressum</a></li>
-</ul>
-<p><a href="/warum-pyramiden-reisen-eu.html">Warum Pyramiden Reisen EU? Alle Punkte mit Quelle</a></p>
-</div><div class="card reviews" id="kundenstimmen">
-<h2>Was Gäste sagen</h2>
-<p class="reviews-intro">Echte Rückmeldungen von Gästen, die mit uns in Hurghada unterwegs waren.</p>
-<div class="review-grid review-grid-2">
-<figure class="review-card">
-
-<blockquote><p>&bdquo;Private Tagestouren nach Kairo und Luxor sowie eine Bootstour mit Schnorcheln zum Orange Bay. Unsere Fahrer waren pünktlich, sehr nett und haben uns die Fahrzeit mit interessanten Gesprächen angenehm gestaltet. Die Ägyptologen haben uns mit viel Wissen versorgt. Auch die Organisation und Betreuung durch den Ausflugsanbieter waren sehr professionell, hilfsbereit und preislich völlig okay. Wir können es empfehlen!&ldquo;</p></blockquote>
-<figcaption class="review-name">Miriam A.</figcaption>
-</figure>
-<figure class="review-card">
-
-<blockquote><p>&bdquo;Der Reiseführer ist der liebste Mensch auf Erden und erfüllt dir jeden Wunsch! Die Preise sind nirgendwo günstiger, und ich war schon oft in Ägypten. Trotzdem ist der Service top! Man merkt, er möchte seine Gäste nicht abziehen wie viele andere Agenturen. Er macht das ganze aus Herz und behandelt jeden wie Familie. Unbedingt empfehlenswert!&ldquo;</p></blockquote>
-<figcaption class="review-name">Katharina P.</figcaption>
-</figure>
-<figure class="review-card">
-
-<blockquote><p>&bdquo;Der Reiseführer ist der Beste. Wir sind immer mehr als zufrieden. Sehr zuverlässig. Erfüllt uns jeden Wunsch.&ldquo;</p></blockquote>
-<figcaption class="review-name">Susanne N.</figcaption>
-</figure>
-<figure class="review-card">
-
-<blockquote><p>&bdquo;Sehr freundliche Behandlung, und auch mit Kindern wurde sehr gut umgegangen. Es wurden private Touren gemacht, die auch sehr gut begleitet wurden. Die ägyptische Geschichte wurde super erzählt und gut rübergebracht. Man hatte nicht so die extremen Touristen-Sachen, sondern hat auch etwas vom Land und der Kultur gesehen.&ldquo;</p></blockquote>
-<figcaption class="review-name">Jessica H.</figcaption>
-</figure>
-<figure class="review-card">
-<blockquote><p>&bdquo;Wir hatten für zwei Personen einen privaten Ausflug von Hurghada nach Kairo gebucht, mit Limousine, Fahrer und Reiseführer. Leider mussten wir mitten in der Nacht wegen Krankheit absagen, nur ein paar Stunden vor der Abfahrt. Was dann kam, war für uns ägyptische Gastfreundschaft pur. Kein Gejammer, kein Wort über Geld, sondern echte Sorge um unsere Gesundheit. Und man hat ohne Zögern versucht, die Tour auf einen anderen Tag zu legen, und das hat auch geklappt.<br><br>Ein sehr guter Fahrer mit einem schönen, gepflegten Auto und ein sehr informativer Reiseführer waren den ganzen Tag dabei. Beide wirklich nette Leute.<br><br>Altstadt mit allem drum und dran, Neustadt mit privater Nilfahrt, Pyramiden mit Sphinx, Mittagessen, Museen und so weiter, alles möglich und alles genau so, wie wir es wollten.&ldquo;</p></blockquote>
-<figcaption class="review-name">Name nicht angegeben</figcaption>
-</figure>
-<figure class="review-card">
-<blockquote><p>&bdquo;Schon Wochen vor der Reise habe ich Pyramiden Reisen EU kontaktiert, und ich muss sagen, die Kommunikation über WhatsApp war die ganze Zeit absolut top.<br><br>Wir haben einen privaten Kairo-Ausflug ab Hurghada gemacht, ein Wahnsinnstag (und ein sehr langer), aber ich muss sagen, ich habe mich die ganze Zeit gut aufgehoben und sicher gefühlt. Der Fahrer war super und hat uns immer auf dem Laufenden gehalten, der Reiseführer sehr kompetent und fließend in mehreren Sprachen. Wir waren an den Pyramiden, bei der Sphinx, im GEM … Erinnerungen fürs Leben!&ldquo;</p></blockquote>
-<figcaption class="review-name">Name nicht angegeben</figcaption>
-</figure>
-
-<a class="mobil-cta" href="/gaestestimmen.html">Alle Gästestimmen lesen</a></div>
-</div><div class="card"><h2>Buchen</h2>
-<p>Schreiben Sie uns Datum, Personenzahl und Hotel, per WhatsApp oder über das Anfrageformular auf der Tourseite. Sie bekommen die Abholzeit und den bestätigten Preis zurück, ohne Konto und ohne Vorauszahlung. Eine Anfrage über das Formular trägt eine Referenznummer. Bezahlt wird erst vor Ort bei der Abholung.</p>
-<p><a class="cta-wa" href="https://wa.me/201026134719?text=Hallo%2C%20ich%20habe%20eine%20Frage%20zu%20einer%20Tour%20in%20Hurghada." target="_blank" rel="noopener noreferrer"><img decoding="async" loading="lazy" class="btn-wa-ico" src="/icons/whatsapp-btn.svg" alt="" width="18" height="18">Unverbindlich anfragen</a></p>
-<nav class="card" aria-label="Ausflüge nach Aufenthaltsort">
-<h3 style="margin-top:18px">Wo wohnen Sie?</h3>
-<p>Wählen Sie Ihren Ort, dann sehen Sie die Touren mit Abholung von dort.</p>
-<ul class="clean">
-<li><a href="/touren-hurghada.html">Hurghada</a></li>
-<li><a href="/makadi-bay-ausfluege.html">Makadi Bay</a></li>
-<li><a href="/sahl-hasheesh-ausfluege.html">Sahl Hasheesh</a></li>
-<li><a href="/soma-bay-ausfluege.html">Soma Bay</a></li>
-<li><a href="/el-gouna-ausfluege.html">El Gouna</a></li>
-<li><a href="/safaga-ausfluege.html">Safaga</a></li>
-<li><a href="/marsa-alam-ausfluege.html">Marsa Alam</a></li>
-</ul>
-</nav>
-<p style="margin-top:12px">Die Touren der Saison 2027, nach Art sortiert, mit Dauer und dem Preis ihrer eigenen Seite: <a href="/saison-2027-hurghada.html">Saison 2027 ansehen</a></p>
+<a href="/preise.html">Preisliste ansehen &rarr;</a></div><div class="card reviews" id="kundenstimmen"><h2>Was Gäste sagen</h2><p class="reviews-intro">Echte Rückmeldungen von Gästen, die mit uns unterwegs waren. Jede Stimme steht bei der Tour, zu der sie geschrieben wurde.</p><div class="review-grid rg3"><figure class="review-card"><blockquote><p>&bdquo;Wir hatten eine wirklich schöne Delphin- und Schnorcheltour! Es wurde auf unsere Wünsche eingegangen, alle waren sehr nett und auch das Essen war sehr umfangreich und lecker. Wir würden auf jeden Fall wieder buchen!&ldquo;</p></blockquote><figcaption class="review-name">Tini</figcaption><p class="review-trip">Tour: Delfin- und Schnorcheltour ab Hurghada</p></figure><figure class="review-card"><blockquote><p>&bdquo;Wir haben den Orange-Bay-Ausflug mit privatem Transfer gebucht. Es war super, alles hat reibungslos geklappt. Egal was man für Fragen oder Wünsche hat, es wurde sich sofort darum gekümmert! Wer hier nicht bucht, ist selbst schuld!&ldquo;</p></blockquote><figcaption class="review-name">Daniel S.</figcaption><p class="review-trip">Tour: Orange Bay ab Hurghada</p></figure><figure class="review-card"><blockquote><p>&bdquo;Superschöner Ausflug nach ElGouna. Der Reiseführer war stets freundlich, zuvorkommend und hilfsbereit. Deutschsprachig. Wir haben uns sehr gut unterhalten gefühlt. Wenn ihr einen tollen Ausflug buchen wollt, dann entscheidet euch für unseren Reiseführer. Wir sehen uns ganz bestimmt wieder.&ldquo;</p></blockquote><figcaption class="review-name">Marion S.</figcaption><p class="review-trip">Tour: El Gouna Stadtführung</p></figure></div><p class="more"><a href="/gaestestimmen.html">Alle Gästestimmen &rarr;</a></p></div><div class="card book">
+<h2>Buchen</h2>
+<p>Schreiben Sie uns Datum, Personenzahl und Hotel, per WhatsApp oder über das Anfrageformular auf der Tourseite. Sie bekommen die Abholzeit und den bestätigten Preis zurück, ohne Konto und ohne Vorauszahlung. Bezahlt wird erst vor Ort bei der Abholung.</p>
+<p class="acts"><a class="cta-wa" href="https://wa.me/201026134719?text=Hallo%2C%20ich%20habe%20eine%20Frage%20zu%20einer%20Tour%20in%20Hurghada." target="_blank" rel="noopener noreferrer"><img decoding="async" loading="lazy" class="btn-wa-ico" src="/icons/whatsapp-btn.svg" alt="" width="18" height="18">Unverbindlich anfragen</a><a class="plain" href="/saison-2027-hurghada.html">Saison 2027 ansehen</a></p>
+<h3 class="wh">Wo wohnen Sie?</h3>
+<p class="chips"><a href="/touren-hurghada.html">Hurghada</a><a href="/makadi-bay-ausfluege.html">Makadi Bay</a><a href="/sahl-hasheesh-ausfluege.html">Sahl Hasheesh</a><a href="/soma-bay-ausfluege.html">Soma Bay</a><a href="/el-gouna-ausfluege.html">El Gouna</a><a href="/safaga-ausfluege.html">Safaga</a><a href="/marsa-alam-ausfluege.html">Marsa Alam</a></p>
+</div><div class="card"><h2>Mehrtagestouren ab Hurghada und Marsa Alam</h2><p>Für Gäste, die mehr als einen Tag Zeit haben: Nilkreuzfahrt, Assuan und die Kombinationen mit Kairo und Luxor.</p><ul class="clean"><li><a href="/nilkreuzfahrten-hurghada.html">Nilkreuzfahrten ab Hurghada</a></li><li><a href="/assuan-tagesausflug-marsa-alam.html">Assuan ab Marsa Alam</a> · <a href="/assuan-abu-simbel-zwei-tage-privat-marsa-alam.html">Assuan und Abu Simbel, zwei Tage</a></li><li><a href="/luxor-kairo-zwei-tage-marsa-alam.html">Kairo und Luxor in zwei Tagen ab Marsa Alam</a></li><li><a href="/paket-luxor-kairo.html">Pakete: Luxor und Kairo</a> · <a href="/pakete.html">Alle Pakete</a></li></ul></div><div class="card faq" id="faq"><h2>Häufige Fragen</h2><details><summary>Wie kann ich buchen?</summary><p>Per WhatsApp oder über das Anfrageformular auf der Tourseite. Termin, Personenzahl und Hotel genügen, wir antworten rund um die Uhr; das Büro ist täglich von 6 bis 22 Uhr besetzt. Über das Formular bekommen Sie eine Referenznummer.</p></details><details><summary>Wann bezahle ich?</summary><p>Zahlung vor Ort in bar, Euro oder Ägyptische Pfund. Keine Vorauszahlung.</p></details><details><summary>Wie lange dauern die Ausflüge?</summary><p>Von zwei Stunden (Glasbodenboot, Parasailing) bis zum ganztägigen Tagesausflug nach Luxor oder Kairo. Die Dauer steht auf jeder Tour-Seite.</p></details><details><summary>Werde ich vom Hotel abgeholt?</summary><p>Ja, bei den meisten Touren ist die Abholung vom Hotel und der Rücktransfer inklusive. Sagen Sie uns bei der Anfrage Hotel und Zimmernummer.</p></details><details><summary>Gibt es die Touren auch privat?</summary><p>Ja, viele Touren sind privat buchbar – dann gehört das Boot oder der Jeep nur Ihnen und Ihrer Gruppe.</p></details><details><summary>Wie erreiche ich Sie?</summary><p>Per WhatsApp rund um die Uhr; das Büro ist täglich von 6 bis 22 Uhr besetzt.</p></details><p style="padding:18px 0 4px"><a href="/haeufige-fragen.html"><b>Alle häufigen Fragen auf einer Seite</b></a> &ndash; Buchen, Bezahlen, Stornieren, Abholung, Preise.</p><details><summary>Geht heute eine Bootstour?</summary><p>Wind, Wellen und Wassertemperatur für Hurghada, live beim Aufruf der Seite, mit einer Einschätzung, welche Tour heute geht: <a href="/bootswetter-heute.html">Bootswetter heute ansehen</a></p></details><details><summary>Sie kommen aus Deutschland, Österreich oder der Schweiz?</summary><p>Was Flug, Visum und Anreise für Sie bedeuten, steht auf Ihrer Länderseite: <a href="/hurghada-aus-deutschland.html">Deutschland</a> · <a href="/hurghada-aus-oesterreich.html">Österreich</a> · <a href="/hurghada-aus-der-schweiz.html">Schweiz</a></p></details></div><div class="card"><h2>Ratgeber: was vor der Buchung hilft</h2>
+<p>Die längeren Antworten auf die Fragen, die vor jeder Buchung bleiben: welche Insel, wie der Tag abläuft und was im Preis steckt.</p>
+<div class="rat-grid">
+<a class="rat-item" href="/ratgeber/hurghada-inseln-vergleich-2027.html"><b>Hurghada Inseln im Vergleich</b><span>Zwölf Inseln und Sandbänke, ihre Preise und wer zu welcher passt.</span></a>
+<a class="rat-item" href="/ratgeber/was-kostet-inseltour-hurghada-2027.html"><b>Was kostet eine Inseltour?</b><span>20 bis 85 Euro, was drin ist und was extra kommt.</span></a>
+<a class="rat-item" href="/ratgeber/inseltour-mit-kindern-hurghada-2027.html"><b>Inseltour mit Kindern</b><span>Kurze Fahrt, flaches Wasser und die Kinderpreise.</span></a>
+</div>
+<p style="margin-top:14px"><a href="/ratgeber/">Alle Ratgeber im Überblick</a></p>
+</div><div class="card band video">
+<div><h2>Das Video: Ausflüge ab Hurghada und Marsa Alam</h2>
+<p class="note">90 Sekunden: Preise pro Person, Abholung am Hotel inklusive, und was Sie in Hurghada und ab Marsa Alam buchen können.</p></div>
+<a class="yt-facade yt-facade-vert" data-id="_fM_zsztroY" data-title="Ausflüge ab Hurghada und Marsa Alam: Preise, Abholung inklusive" href="https://www.youtube.com/watch?v=_fM_zsztroY" target="_blank" rel="noopener"><img src="/images/video/hurghada-marsa-alam-video2.webp" srcset="/images/video/hurghada-marsa-alam-video2-320.webp 320w, /images/video/hurghada-marsa-alam-video2.webp 405w" sizes="(max-width:700px) 260px, 260px" width="405" height="720" loading="lazy" decoding="async" alt="Vorschaubild des Videos: eine Reiterin mit ihrem schwarzen Pferd in der Wüste bei Hurghada"><span class="yt-play"><i></i></span></a>
 </div><div class="card">
 
 <h2>Weitere Touren mit Preis</h2>
@@ -382,17 +466,6 @@ input[type=date],input[type=text],input[type=email],input[type=tel],select,texta
 <li><a href="/quad-ausflug-hurghada24.html">Quad-Touren Hurghada, alle Varianten</a><span>ab 40 € pro Gruppe</span></li>
 </ul>
 
-</div><div class="card"><h2>Mehrtagestouren ab Hurghada und Marsa Alam</h2><p>Für Gäste, die mehr als einen Tag Zeit haben: Nilkreuzfahrt, Assuan und die Kombinationen mit Kairo und Luxor.</p><ul class="clean"><li><a href="/nilkreuzfahrten-hurghada.html">Nilkreuzfahrten ab Hurghada</a></li><li><a href="/assuan-tagesausflug-marsa-alam.html">Assuan ab Marsa Alam</a> · <a href="/assuan-abu-simbel-zwei-tage-privat-marsa-alam.html">Assuan und Abu Simbel, zwei Tage</a></li><li><a href="/luxor-kairo-zwei-tage-marsa-alam.html">Kairo und Luxor in zwei Tagen ab Marsa Alam</a></li><li><a href="/paket-luxor-kairo.html">Pakete: Luxor und Kairo</a> · <a href="/pakete.html">Alle Pakete</a></li></ul></div><div class="card"><h2>Das Video: Ausflüge ab Hurghada und Marsa Alam</h2>
-<a class="yt-facade yt-facade-vert" data-id="_fM_zsztroY" data-title="Ausflüge ab Hurghada und Marsa Alam: Preise, Abholung inklusive" href="https://www.youtube.com/watch?v=_fM_zsztroY" target="_blank" rel="noopener"><img src="/images/video/hurghada-marsa-alam-video2.webp" srcset="/images/video/hurghada-marsa-alam-video2-320.webp 320w, /images/video/hurghada-marsa-alam-video2.webp 405w" sizes="(max-width:700px) 290px, 320px" width="405" height="720" loading="lazy" decoding="async" alt="Vorschaubild des Videos: eine Reiterin mit ihrem schwarzen Pferd in der Wüste bei Hurghada"><span class="yt-play"><i></i></span></a>
-<p class="note">90 Sekunden: Preise pro Person, Abholung am Hotel inklusive, und was Sie in Hurghada und ab Marsa Alam buchen können.</p></div>
-<div class="card faq" id="faq"><h2>Häufige Fragen</h2><details><summary>Wie kann ich buchen?</summary><p>Per WhatsApp oder über das Anfrageformular auf der Tourseite. Termin, Personenzahl und Hotel genügen, wir antworten rund um die Uhr; das Büro ist täglich von 6 bis 22 Uhr besetzt. Über das Formular bekommen Sie eine Referenznummer.</p></details><details><summary>Wann bezahle ich?</summary><p>Zahlung vor Ort in bar, Euro oder Ägyptische Pfund. Keine Vorauszahlung.</p></details><details><summary>Wie lange dauern die Ausflüge?</summary><p>Von zwei Stunden (Glasbodenboot, Parasailing) bis zum ganztägigen Tagesausflug nach Luxor oder Kairo. Die Dauer steht auf jeder Tour-Seite.</p></details><details><summary>Werde ich vom Hotel abgeholt?</summary><p>Ja, bei den meisten Touren ist die Abholung vom Hotel und der Rücktransfer inklusive. Sagen Sie uns bei der Anfrage Hotel und Zimmernummer.</p></details><details><summary>Gibt es die Touren auch privat?</summary><p>Ja, viele Touren sind privat buchbar – dann gehört das Boot oder der Jeep nur Ihnen und Ihrer Gruppe.</p></details><details><summary>Wie erreiche ich Sie?</summary><p>Per WhatsApp rund um die Uhr; das Büro ist täglich von 6 bis 22 Uhr besetzt.</p></details><p style="padding:18px 0 4px"><a href="/haeufige-fragen.html"><b>Alle häufigen Fragen auf einer Seite</b></a> &ndash; Buchen, Bezahlen, Stornieren, Abholung, Preise.</p><details><summary>Geht heute eine Bootstour?</summary><p>Wind, Wellen und Wassertemperatur für Hurghada, live beim Aufruf der Seite, mit einer Einschätzung, welche Tour heute geht: <a href="/bootswetter-heute.html">Bootswetter heute ansehen</a></p></details><details><summary>Sie kommen aus Deutschland, Österreich oder der Schweiz?</summary><p>Was Flug, Visum und Anreise für Sie bedeuten, steht auf Ihrer Länderseite: <a href="/hurghada-aus-deutschland.html">Deutschland</a> · <a href="/hurghada-aus-oesterreich.html">Österreich</a> · <a href="/hurghada-aus-der-schweiz.html">Schweiz</a></p></details></div><div class="card"><h2>Ratgeber: was vor der Buchung hilft</h2>
-<p>Die längeren Antworten auf die Fragen, die vor jeder Buchung bleiben: welche Insel, wie der Tag abläuft und was im Preis steckt.</p>
-<div class="rat-grid">
-<a class="rat-item" href="/ratgeber/hurghada-inseln-vergleich-2027.html"><b>Hurghada Inseln im Vergleich</b><span>Zwölf Inseln und Sandbänke, ihre Preise und wer zu welcher passt.</span></a>
-<a class="rat-item" href="/ratgeber/was-kostet-inseltour-hurghada-2027.html"><b>Was kostet eine Inseltour?</b><span>20 bis 85 Euro, was drin ist und was extra kommt.</span></a>
-<a class="rat-item" href="/ratgeber/inseltour-mit-kindern-hurghada-2027.html"><b>Inseltour mit Kindern</b><span>Kurze Fahrt, flaches Wasser und die Kinderpreise.</span></a>
-</div>
-<p style="margin-top:14px"><a href="/ratgeber/">Alle Ratgeber im Überblick</a></p>
 </div><div class="card"><p class="more-tours" style="margin:0"><b>Preise:</b> <a href="/preise.html">Alle Touren mit Preisen</a></p></div>
 </main>
 
