@@ -53,7 +53,7 @@
     box.appendChild(canvas);
 
     var map = window.L.map(canvas, { scrollWheelZoom: false, zoomControl: true });
-    window.L.tileLayer(TILES, { maxZoom: 18, attribution: ATTR }).addTo(map);
+    window.L.tileLayer(TILES, { maxZoom: 18, attribution: box.getAttribute('data-attr') || ATTR }).addTo(map);
 
     var src = (data.line && data.line.length ? data.line : data.stops);
     var line = [];
