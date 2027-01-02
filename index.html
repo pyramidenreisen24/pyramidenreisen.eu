@@ -520,5 +520,6 @@ document.addEventListener('click',function(e){
 <script>/* whatsapp-nicht-ueber-text:v1 */
 (function(){var b=document.querySelector(".whatsapp-button"),h=document.querySelector(".home-hero");if(!b||!h||!("IntersectionObserver" in window))return;var mq=matchMedia("(max-width:640px)"),sicht=true;function set(){var v=sicht&&mq.matches;b.style.visibility=v?"hidden":"";b.setAttribute("aria-hidden",v?"true":"false");}new IntersectionObserver(function(e){sicht=e[0].isIntersecting;set();},{threshold:.3}).observe(h);if(mq.addEventListener){mq.addEventListener("change",set);}function vor(){var i=document.querySelectorAll(".home-hero-slide img[loading=lazy]");for(var k=0;k<i.length;k++){i[k].loading="eager";}}if(document.readyState==="complete"){vor();}else{addEventListener("load",vor);}})();
 </script>
+<script src="/buchung.js?v=20270102a" defer></script>
 </body>
 </html>
