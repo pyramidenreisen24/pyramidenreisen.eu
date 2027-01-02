@@ -110,6 +110,7 @@ footer.links{
 <link rel="alternate" hreflang="sv" href="https://pyramidenreisen.eu/sv/nilkryssning-tre-natter.html">
 <link rel="alternate" hreflang="x-default" href="https://pyramidenreisen.eu/nilkreuzfahrt-3-naechte.html">
 <style>/* Helios: Datum optional, Storno in der Leiste */.datum-hinweis{display:block;font-size:12px;line-height:1.45;color:#33566f;margin-top:2px;font-weight:400}.tr-bar-info{display:flex;flex-direction:column;gap:1px;min-width:0;flex:1 1 auto}.tr-bar-s{font-size:11px;line-height:1.25;font-weight:600;color:#0b7a3b}</style><style>.skip-link{position:absolute;left:-9999px;top:0;z-index:1000;background:#0b3c5d;color:#fff;padding:10px 16px;border-radius:0 0 8px 0;font-weight:600}.skip-link:focus{left:0;outline:3px solid #ffd166}</style><script type="application/ld+json">{"@type": "Organization", "@id": "https://pyramidenreisen.eu/#organization", "name": "Tünnes Reisen by Pyramiden Reisen EU", "alternateName": "Pyramiden Reisen EU", "legalName": "Pyramiden Reisen EU", "url": "https://pyramidenreisen.eu/", "logo": {"@type": "ImageObject", "url": "https://pyramidenreisen.eu/images/brand/og-card.png"}, "telephone": "+201281758065", "address": {"@type": "PostalAddress", "streetAddress": "Redcon building, Sheraton Street", "addressLocality": "Hurghada", "addressRegion": "Red Sea Governorate", "postalCode": "84511", "addressCountry": "EG"}, "identifier": {"@type": "PropertyValue", "propertyID": "Tourism licence no.", "value": "2466"}, "sameAs": ["https://www.youtube.com/@Hurghada.Marsa.Alam.Touren", "https://www.facebook.com/Hurghada.Marsa.Alam.Touren", "https://www.instagram.com/visit___egypt"]}</script>
+<link rel="stylesheet" href="/assets/trip-map.css?v=20270102a">
 </head>
 <body class="tr-hat-leiste"><a class="skip-link" href="#main">Gå till innehållet</a>
 <div class="tr-brandbar"><a class="tr-brandbar-in" href="/sv/"><img class="tr-brandbar-logo" src="/images/brand/tuennes-reisen-lockup-1332.webp" alt="Tünnes Reisen by Pyramiden Reisen EU" width="414" height="120" loading="eager"></a></div>
@@ -171,49 +172,156 @@ footer.links{
 <noscript><p class="form-fallback" style="margin:10px 0 0;font-size:.9rem;line-height:1.5;color:#a8324a">Utan JavaScript skickas förfrågan inte. Skriv till oss på WhatsApp eller ring <a href="tel:+201281758065">+20 128 175 8065</a>. Ange datum, antal personer och hotell, så svarar vi med priset.</p></noscript>
 </form>
 </div>
-<style>
-.booking-request{padding:18px 20px}
-.booking-request h2{font-size:1.12rem;margin:0 0 4px}
-.br-preis{margin:0;display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
-.br-preis strong{font-size:1.85rem;line-height:1.05;color:#0b3a5a;font-weight:700}
-.br-ab{font-size:.85rem;color:#33566f}
-.br-einheit{font-size:.95rem;color:#33566f}
-.br-kind{margin:2px 0 0;font-size:.9rem;color:#33566f}
-.br-vertrauen{list-style:none;margin:10px 0 12px;padding:0;display:grid;gap:4px;font-size:.86rem;line-height:1.35;color:#33566f}
-.br-vertrauen li{padding-left:19px;position:relative}
-.br-vertrauen li::before{content:"\2713";position:absolute;left:0;top:0;color:#1a7f4b;font-weight:700}
-.booking-request form.tr-form{display:grid;grid-template-columns:1fr;gap:9px;margin-top:4px}
-.booking-request .br-zwei{display:grid;grid-template-columns:1fr 1fr;gap:9px}
-.booking-request label{display:flex;flex-direction:column;font-size:13px;color:#33566f;gap:3px}
-.booking-request input,.booking-request select,.booking-request textarea{padding:9px 10px;border:1px solid #cddced;border-radius:8px;font:inherit;font-size:15px;background:#fff;color:#12324f;width:100%;box-sizing:border-box}
-.booking-request textarea{resize:vertical;min-height:56px}
-.booking-request label[hidden]{display:none}
-.booking-request .preis-live{margin:2px 0 0;font-weight:600;font-size:14px;color:#0b3a5a}
-.booking-request button{margin-top:2px;padding:13px 18px;border:0;border-radius:10px;background:#0f7a3d;color:#fff;font-weight:bold;font-size:16px;cursor:pointer}
-.booking-request button:hover{background:#1ebe5a}
-.booking-request .br-datenschutz{margin:0;font-size:12px;line-height:1.4;color:#5a7288}
-@media(min-width:1001px){
-  main.tour{max-width:1180px;display:grid;grid-template-columns:minmax(0,1fr) 366px;column-gap:34px;align-items:start}
-  main.tour::before{content:"";grid-column:1/-1;grid-row:1;height:0}
-  main.tour>nav{grid-column:1/-1;grid-row:1}
-  main.tour>h1{grid-column:1/-1;grid-row:2}
-  main.tour>.card.hero{grid-column:1;grid-row:3}
-  main.tour>*{grid-column:1;min-width:0}
-  main.tour>.booking-request{grid-column:2;grid-row:3/span 200;position:static;align-self:start;box-sizing:border-box}
-}
-@media(max-width:1000px){
-  main.tour{display:flex;flex-direction:column}
-  main.tour>*{order:5}
-  main.tour>nav{order:1}
-  main.tour>h1{order:2}
-  main.tour>.card.hero{order:3}
-  main.tour>.booking-request{order:4;position:static;max-height:none}
-}
+<div class="card">
+<h2>Grupper och familjer</h2>
+<p>För större grupper och familjer räknar vi ut ett grupppris. Ange i förfrågan hur många som följer med, så får du priset för din grupp.</p>
+</div>
 
-/* Mobil: Buchung erreichbar und bedienbar */
+<div class="card">
+<h2>Vad är en nilkryssning?</h2>
+<p>Nilkryssningen är det bekvämaste sättet att se Övre Egypten. Du bor på en båt som går mellan Assuan och Luxor, och templen ligger direkt vid stranden. Frukost på däck, lunchstopp i Edfu eller Kom Ombo, på kvällen går båten vidare.</p>
+<p>Den här varianten börjar i Assuan och slutar efter tre nätter i Luxor. Under vägen besöker du Philae-templet, Kom Ombo, Edfu, Konungarnas dal och Karnak-templet. En egyptolog leder genom alla stationer.</p>
+<p>Ombord serveras helpension, det finns soldäck med pool och på kvällarna oftast musik. Den som inte vill följa med på varje utflykt stannar helt enkelt på båten och tittar på vattnet.</p>
+</div>
 
-</style>
+<div class="card">
+<h2>Resan dag för dag</h2>
+<p>Fyra dagar, tre nätter, från Assuan till Luxor, med helpension ombord.</p>
+<ul class="clean">
+<li><b>Dag 1: Assuan</b> &ndash; ankomst, Philae-templet, ombordstigning.</li>
+<li><b>Dag 2: Kom Ombo och Edfu</b> &ndash; tempel vid stranden, vidare norrut.</li>
+<li><b>Dag 3: Edfu till Luxor</b> &ndash; färd till Luxor, Karnak på eftermiddagen.</li>
+<li><b>Dag 4: Luxor</b> &ndash; Konungarnas dal på morgonen, därefter resans slut.</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Ingår inte</h2>
+<ul>
+<li>Visum och dricks</li>
+<li>Inträde till Tutankhamuns grav (valfritt)</li>
+<li>Valfria utflykter som Abu Simbel</li>
+<li>Drycker ombord</li>
+<li>Internationella flyg</li>
+</ul>
+<h3>Bra att veta</h3>
+<ul>
+<li>Färdriktningen är Assuan till Luxor. Motsatt riktning finns som femdagarsvariant.</li>
+<li>Drycker ombord ingår inte, priserna på båten är höga.</li>
+<li>För templen behöver du bekväma skor och solskydd.</li>
+<li>Abu Simbel är en valfri extrautflykt med tidig avgång.</li>
+<li>Betalning sker på plats, ingen förskottsbetalning.</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Pris</h2>
+<p>I dubbelhytt, inklusive helpension, egyptolog, utflykter och transfer. Betalning sker på plats.</p>
+<p>Priset beror på hyttkategori och säsong. Ange resedatum och antal personer, så får du ett konkret erbjudande.</p>
+<p>Enkelhytt och familjehytt är möjliga men kostar mer. Fråga oss om det.</p>
+</div>
+
+<div class="card">
+<h2>Bilder: Nilen, Luxor och Assuan</h2>
+<div class="gallery">
+<figure>
+<picture><source srcset="/images/nilkreuzfahrt-3-naechte/karnak-tempel-480.webp 480w, /images/nilkreuzfahrt-3-naechte/karnak-tempel-720.webp 720w, /images/nilkreuzfahrt-3-naechte/karnak-tempel.webp 760w" type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img srcset="/images/nilkreuzfahrt-3-naechte/karnak-tempel-480.webp 480w, /images/nilkreuzfahrt-3-naechte/karnak-tempel-720.webp 720w, /images/nilkreuzfahrt-3-naechte/karnak-tempel.webp 760w" sizes="(max-width: 700px) 340px, 480px" src="/images/nilkreuzfahrt-3-naechte/karnak-tempel.webp" width="760" height="507" loading="lazy" decoding="async" alt="Pelare i Karnak-templet i Luxor"></picture>
+<figcaption>Karnak-templet i Luxor.</figcaption>
+</figure>
+<figure>
+<picture><source srcset="/images/nilkreuzfahrt-3-naechte/philae-tempel-480.webp 480w, /images/nilkreuzfahrt-3-naechte/philae-tempel-720.webp 720w, /images/nilkreuzfahrt-3-naechte/philae-tempel.webp 760w" type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img srcset="/images/nilkreuzfahrt-3-naechte/philae-tempel-480.webp 480w, /images/nilkreuzfahrt-3-naechte/philae-tempel-720.webp 720w, /images/nilkreuzfahrt-3-naechte/philae-tempel.webp 760w" sizes="(max-width: 700px) 340px, 480px" src="/images/nilkreuzfahrt-3-naechte/philae-tempel.webp" width="760" height="552" loading="lazy" decoding="async" alt="Philae-templet vid Assuan"></picture>
+<figcaption>Philae-templet vid Assuan.</figcaption>
+</figure>
+<figure>
+<picture><source srcset="/images/nilkreuzfahrt-3-naechte/tal-der-koenige-480.webp 480w, /images/nilkreuzfahrt-3-naechte/tal-der-koenige-720.webp 720w, /images/nilkreuzfahrt-3-naechte/tal-der-koenige.webp 760w" type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img srcset="/images/nilkreuzfahrt-3-naechte/tal-der-koenige-480.webp 480w, /images/nilkreuzfahrt-3-naechte/tal-der-koenige-720.webp 720w, /images/nilkreuzfahrt-3-naechte/tal-der-koenige.webp 760w" sizes="(max-width: 700px) 340px, 480px" src="/images/nilkreuzfahrt-3-naechte/tal-der-koenige.webp" width="760" height="507" loading="lazy" decoding="async" alt="Konungarnas dal i Luxor"></picture>
+<figcaption>Konungarnas dal.</figcaption>
+</figure>
+<figure>
+<picture><source srcset="/images/nilkreuzfahrt-3-naechte/nilkreuzfahrt-schiff-480.webp 480w, /images/nilkreuzfahrt-3-naechte/nilkreuzfahrt-schiff-720.webp 720w, /images/nilkreuzfahrt-3-naechte/nilkreuzfahrt-schiff.webp 760w" type="image/webp" sizes="(max-width: 700px) 340px, 480px"><img srcset="/images/nilkreuzfahrt-3-naechte/nilkreuzfahrt-schiff-480.webp 480w, /images/nilkreuzfahrt-3-naechte/nilkreuzfahrt-schiff-720.webp 720w, /images/nilkreuzfahrt-3-naechte/nilkreuzfahrt-schiff.webp 760w" sizes="(max-width: 700px) 340px, 480px" src="/images/nilkreuzfahrt-3-naechte/nilkreuzfahrt-schiff.webp" width="760" height="570" loading="lazy" decoding="async" alt="Ett kryssningsfartyg på Nilen"></picture>
+<figcaption>Ett kryssningsfartyg på Nilen.</figcaption>
+</figure>
+</div>
+</div>
+
+<div class="card">
+<h2>Att ta med</h2>
+<ul class="clean"><li>Solkräm och solhatt</li><li>Kontanter för extrautgifter på plats</li><li>Kamera eller telefon för foton</li></ul>
+</div>
+
+<div class="card">
+<h2>Vad som gäller hos oss</h2>
+<p class="value-line" style="margin:10px 0 12px;font-weight:600;color:#0b3a5a">Det du bokar här är det du får: upphämtning ingår, språket bekräftas vid bokning och betalningen sker på plats vid upphämtningen. Det som kostar extra står på den här sidan under «Ingår inte».</p>
+<ul><li>Officiellt licensierad: turistlicens nr 2466 från egyptiska turistministeriet. Bevis finns i <a href="/impressum.html">Impressum</a>.</li><li>Inga dolda kostnader: det som kostar extra står på den här sidan under «Ingår inte».</li><li>Avbokning: gratis mer än 48 timmar före upphämtningen, därefter 50 % mellan 48 och 24 timmar, 100 % av priset under 24 timmar. Trappan står under Avbokning och ångerrätt.</li></ul>
+</div>
+
+<div class="card tripmap" id="route">
+<h2>Rutt: på Nilen från Assuan till Luxor</h2>
+<p>Kryssningen går norrut från Assuan till Luxor, med stopp i Kom Ombo och Edfu. Kartan visar stationerna.</p>
+<div class="tr-map" role="region" aria-label="Karta över rutten" data-attr="&amp;copy; &lt;a href=&quot;https://www.openstreetmap.org/copyright&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;OpenStreetMap-bidragsgivare&lt;/a&gt;" data-map="{&quot;stops&quot;: [{&quot;name&quot;: &quot;Assuan&quot;, &quot;lat&quot;: 24.09107, &quot;lon&quot;: 32.89731, &quot;note&quot;: &quot;Kryssningens start&quot;}, {&quot;name&quot;: &quot;Kom Ombo&quot;, &quot;lat&quot;: 24.45207, &quot;lon&quot;: 32.92841, &quot;note&quot;: &quot;Dubbeltempel vid Nilen&quot;}, {&quot;name&quot;: &quot;Edfu&quot;, &quot;lat&quot;: 24.97837, &quot;lon&quot;: 32.8735, &quot;note&quot;: &quot;Horus-templet&quot;}, {&quot;name&quot;: &quot;Esna&quot;, &quot;lat&quot;: 25.29367, &quot;lon&quot;: 32.5532, &quot;note&quot;: &quot;Sluss och tempel&quot;}, {&quot;name&quot;: &quot;Luxor&quot;, &quot;lat&quot;: 25.69953, &quot;lon&quot;: 32.63907, &quot;note&quot;: &quot;Kryssningens slut&quot;}], &quot;line&quot;: [[24.09107, 32.89731], [24.45207, 32.92841], [24.97837, 32.8735], [25.29367, 32.5532], [25.69953, 32.63907]]}">
+<div class="tr-map-fallback">
+<p>Kartan laddas först vid klick, eftersom den hämtar kartrutor från OpenStreetMap. Fram till dess, och utan JavaScript, står alla stationer som lista under kartan.</p>
+<button type="button" class="tr-map-load">Visa kartan</button>
+</div>
+</div>
+<ol class="tr-map-stops">
+<li><b>Assuan</b> <span>Kryssningens start</span></li>
+<li><b>Kom Ombo</b> <span>Dubbeltempel vid Nilen</span></li>
+<li><b>Edfu</b> <span>Horus-templet</span></li>
+<li><b>Esna</b> <span>Sluss och tempel</span></li>
+<li><b>Luxor</b> <span>Kryssningens slut</span></li>
+</ol>
+<p class="tr-map-note">Schematisk rutt, inte exakt båt- eller vägsträcka. Kartdata: &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap-bidragsgivare</a>.</p>
+</div>
+
+<div class="card">
+<h2>Betalning</h2>
+<p>Betalning sker på plats, ingen förskottsbetalning.</p>
+</div>
+
+<div class="card"><h2>Välj din upplevelse</h2><p class="xsell-sub">Andra turer till samma mål eller för samma dag. Varje pris är priset för respektive tur.</p><div class="xsell-grid"><a class="xsell-card" href="/sv/nilkryssning-fyra-natter.html"><div class="xsell-b"><h3>Nilkryssning från Luxor till Assuan – fyra nätter</h3><p class="xsell-price">från 635 € per person</p></div></a><a class="xsell-card" href="/sv/luxor-utflykt-hurghada.html"><div class="xsell-b"><h3>Luxor: Konungarnas dal och Karnak</h3><p class="xsell-price">från 140 € per person</p></div></a><a class="xsell-card" href="/sv/dendera-tempel-hurghada.html"><div class="xsell-b"><h3>Dendera-templet</h3><p class="xsell-price">från 75 € per person</p></div></a><a class="xsell-card" href="/sv/kairo-tva-dagar.html"><div class="xsell-b"><h3>Kairo i två dagar</h3><p class="xsell-price">från 300 € per person</p></div></a></div></div>
+
 <div class="card"><h2>Vanliga frågor</h2><details><summary>Ingår måltiderna?</summary><p>Beroende på båtens paket, oftast helpension. Detaljerna bekräftas med bokningen.</p></details><details><summary>Hur många dagar totalt?</summary><p>Fyra dagar, inklusive resan från Hurghada.</p></details><details><summary>Måste man boka tidigt?</summary><p>Ja, särskilt november till mars: hytterna säljs slut veckor före avgång.</p></details></div>
+
+<div class="card">
+<h2>Boka nilkryssning nu</h2>
+<p>Skriv datum, antal personer och hotell &ndash; du får pris och upphämtningstid via WhatsApp. Ingen förskottsbetalning, betalning sker på plats.</p>
+<div class="cta-box"><a class="cta-wa" href="https://wa.me/201281758065?text=Hej%2C%20jag%20%C3%A4r%20intresserad%20av%20nilkryssningen%20tre%20n%C3%A4tter." target="_blank" rel="noopener noreferrer">Boka nilkryssning</a></div>
+</div>
+
+<div class="card">
+<h2>Fler turer i Hurghada</h2>
+<ul class="clean">
+<li><a href="/sv/nilkryssning-fyra-natter.html">Nilkryssning fem dagar från Luxor till Assuan</a></li>
+<li><a href="/sv/luxor-utflykt-hurghada.html">Luxor: Konungarnas dal och Karnak</a></li>
+<li><a href="/sv/dendera-tempel-hurghada.html">Dendera-templet</a></li>
+<li><a href="/sv/kairo-tva-dagar.html">Kairo i två dagar</a></li>
+</ul>
+</div>
+
+<div class="card"><h2>Kategori</h2><p>Den här turen hör till <a href="/sv/nilkryssning-tre-natter.html">Nilkryssningar</a>. Där står alla turer av det slaget med pris och längd.</p></div>
+
+<div class="card">
+<h2>Vad du ser under resan</h2>
+<p>Karnak-templet &middot; Konungarnas dal &middot; Templet i Edfu &middot; Esna-templet</p>
+<p><a href="/sv/luxor.html">Alla sevärdheter i Luxor</a></p>
+</div>
+
+<div class="card">
+<h2>Upphämtning per område</h2>
+<p>Vi hämtar dig vid hotellet, och upphämtningen ingår i priset, utan transfertillägg:</p>
+<ul class="clean">
+<li><b>Hurghada</b> &ndash; upphämtning vid hotellet, ingår i priset</li>
+<li><b>El Gouna</b> &ndash; cirka 25 km norr om Hurghada, upphämtning ingår</li>
+<li><b>Makadi Bay</b> &ndash; cirka 30 km söder om Hurghada, upphämtning ingår</li>
+<li><b>Sahl Hasheesh</b> &ndash; cirka 20 km söder om Hurghada, upphämtning ingår</li>
+<li><b>Soma Bay</b> &ndash; cirka 45 km söder om Hurghada, upphämtning ingår</li>
+<li><b>Safaga</b> &ndash; drygt en timme från Hurghada, upphämtning ingår</li>
+</ul>
+</div>
+
+
+
+
 <div class="card"><h2>Frågor?</h2><p>Skriv till oss på WhatsApp. Vi svarar på svenska.</p><p>WhatsApp: +20 128 175 8065<br>Dygnet runt (egyptisk tid).</p></div>
 <div class="card"><h2>Passar också</h2><ul class="clean"><li><a href="/sv/nilkryssning-fyra-natter.html">Fyra nätter, Luxor – Assuan</a></li><li><a href="/sv/nilcruise-hurghada.html">Nilkryssningar från Hurghada</a></li><li><a href="/sv/kultur-historia-hurghada.html">Kultur och historia: Luxor, Kairo, Dendera</a></li></ul></div>
 
@@ -225,30 +333,5 @@ footer.links{
 <li><a href="/sv/mahmya-on-hurghada.html">Utflykt till Mahmya-ön från Hurghada</a></li>
 </ul>
 </div>
-</main>
 
-<footer class="tr-footer">
-<p>Redcon building, Sheraton Street, 84511 Hurghada&nbsp;· Turistlicens nr 2466</p>
-<p class="tr-flinks"><span class="legal-note">De juridiska texterna finns på tyska, engelska, rumänska, polska, ungerska, svenska, nederländska och franska.</span><br><a href="/sv/guider/">Magasin</a> <a href="/warum-pyramiden-reisen-eu.html">Varför vi</a> <a href="/suche.html?lang=sv">Sök</a> <a href="/impressum.html">Juridisk information </a> <a href="/sv/villkor.html">Villkor</a> <a href="/sv/avbokning.html">Avbokning</a> <a href="/sv/dataskydd.html">Dataskydd</a>  <span class="tr-footer-social"><a class="tr-social tr-social-youtube" href="https://www.youtube.com/@Hurghada.Marsa.Alam.Touren" target="_blank" rel="noopener me" aria-label="YouTube"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="5" width="20" height="14" rx="4" fill="#f22d39"/><path d="m10 8.5 6 3.5-6 3.5z" fill="#fff"/></svg></a><a class="tr-social tr-social-facebook" href="https://www.facebook.com/Hurghada.Marsa.Alam.Touren" target="_blank" rel="noopener me" aria-label="Facebook"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.42c0-3.03 1.79-4.7 4.53-4.7 1.31 0 2.69.24 2.69.24v2.97h-1.52c-1.49 0-1.95.93-1.95 1.88v2.26h3.32l-.53 3.49h-2.79V24C19.61 23.1 24 18.1 24 12.07Z"/></svg></a><a class="tr-social tr-social-tripadvisor" href="https://www.tripadvisor.com/Attraction_Review-g297549-d33406990-Reviews-Tunnes_Reisen_Pyramiden_Reisen_EU_Ausflugsanbieter-Hurghada_Red_Sea_and_Sinai.html" target="_blank" rel="noopener me" aria-label="TripAdvisor"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" style="width:22px;height:22px"><path d="M12.006 4.295c-2.67 0-5.338.784-7.645 2.353H0l1.963 2.135a5.997 5.997 0 0 0 4.04 10.43 5.976 5.976 0 0 0 4.075-1.6L12 19.705l1.922-2.09a5.972 5.972 0 0 0 4.072 1.598 6 6 0 0 0 6-5.998 5.982 5.982 0 0 0-1.957-4.432L24 6.648h-4.35a13.573 13.573 0 0 0-7.644-2.353zM12 6.255c1.531 0 3.063.303 4.504.903C13.943 8.138 12 10.43 12 13.1c0-2.671-1.942-4.962-4.504-5.942A11.72 11.72 0 0 1 12 6.256zM6.002 9.157a4.059 4.059 0 1 1 0 8.118 4.059 4.059 0 0 1 0-8.118zm11.992.002a4.057 4.057 0 1 1 .003 8.115 4.057 4.057 0 0 1-.003-8.115zm-11.992 1.93a2.128 2.128 0 0 0 0 4.256 2.128 2.128 0 0 0 0-4.256zm11.992 0a2.128 2.128 0 0 0 0 4.256 2.128 2.128 0 0 0 0-4.256z"/></svg></a><a class="tr-social tr-social-instagram" href="https://www.instagram.com/visit___egypt" target="_blank" rel="noopener me" aria-label="Instagram"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".9" fill="currentColor" stroke="none"/></svg></a></span> <a href="https://www.auswaertiges-amt.de" target="_blank" rel="noopener noreferrer">Reseinformation</a> <a href="https://visa2egypt.gov.eg/eVisa/Home" target="_blank" rel="noopener noreferrer">Visum</a></p>
-</footer>
-
-<script src="/buchung.js?v=20261231b" defer></script>
-<script src="/js/abholrechner.js?v=20261230a" defer></script>
-
-<style>
-/* Mobil: WhatsApp-Knopf in der Leiste, kein Ueberdecken von Text */
-@media(max-width:640px){
-
-
-
-
-</style>
-<!-- tr-mobibar:v1 -->
-<nav class="tr-bar" data-tr-base-bottom="0" aria-label="Snabbkontakt">
-<a class="tr-bar-b tr-bar-call" href="tel:+201281758065"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.2 1.1l-2.3 2.2z"/></svg>Ring</a>
-<a class="tr-bar-b tr-bar-wa" href="https://wa.me/201281758065?text=Hej%2C%20jag%20%C3%A4r%20intresserad%20av%20en%20utflykt." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M19.11 17.37c-.27-.14-1.6-.79-1.85-.88-.25-.09-.43-.14-.61.14-.18.27-.7.88-.86 1.06-.16.18-.32.2-.59.07-.27-.14-1.13-.42-2.15-1.33-.8-.71-1.34-1.58-1.5-1.85-.16-.27-.02-.42.12-.56.12-.12.27-.32.41-.48.14-.16.18-.27.27-.45.09-.18.05-.34-.02-.48-.07-.14-.61-1.47-.84-2.01-.22-.53-.45-.46-.61-.47-.16-.01-.34-.01-.52-.01-.18 0-.48.07-.73.34-.25.27-.95.93-.95 2.27s.98 2.63 1.11 2.81c.14.18 1.92 2.93 4.65 4.11.65.28 1.16.45 1.56.57.65.21 1.24.18 1.71.11.52-.08 1.6-.65 1.83-1.28.23-.63.23-1.17.16-1.28-.07-.11-.25-.18-.52-.32z"/><path d="M16.02 3C8.84 3 3 8.84 3 16.02c0 2.29.6 4.52 1.74 6.49L3 29l6.66-1.7a12.97 12.97 0 0 0 6.36 1.67h.01C23.2 28.97 29 23.13 29 16.02 29 8.84 23.2 3 16.02 3zm0 23.77h-.01c-2.02 0-4-.54-5.73-1.56l-.41-.24-3.95 1.01 1.05-3.85-.27-.4a10.74 10.74 0 0 1-1.65-5.71c0-5.94 4.84-10.78 10.8-10.78 2.88 0 5.59 1.12 7.63 3.16a10.72 10.72 0 0 1 3.15 7.64c0 5.96-4.84 10.73-10.61 10.73z"/></svg>WhatsApp</a>
-<a class="tr-bar-b tr-bar-ask" href="#buchung"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 3h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm3 6h10v1.8H7V9zm0-3.2h10v1.8H7V5.8z"/></svg>Fråga</a>
-</nav>
-<!-- /tr-mobibar -->
-</body>
-</html>
+<script src="/assets/trip-map.js?v=20270102a" defer></script>
