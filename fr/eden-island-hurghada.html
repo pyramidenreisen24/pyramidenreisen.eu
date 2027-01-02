@@ -135,6 +135,7 @@ footer.links{
 }</script>
 <style>@media(max-width:640px){}</style>
 <style>/* Helios: Datum optional, Storno in der Leiste */.datum-hinweis{display:block;font-size:12px;line-height:1.45;color:#33566f;margin-top:2px;font-weight:400}.tr-bar-info{display:flex;flex-direction:column;gap:1px;min-width:0;flex:1 1 auto}.tr-bar-s{font-size:11px;line-height:1.25;font-weight:600;color:#0b7a3b}</style><style>.skip-link{position:absolute;left:-9999px;top:0;z-index:1000;background:#0b3c5d;color:#fff;padding:10px 16px;border-radius:0 0 8px 0;font-weight:600}.skip-link:focus{left:0;outline:3px solid #ffd166}</style><script type="application/ld+json">{"@type": "Organization", "@id": "https://pyramidenreisen.eu/#organization", "name": "Tünnes Reisen by Pyramiden Reisen EU", "alternateName": "Pyramiden Reisen EU", "legalName": "Pyramiden Reisen EU", "url": "https://pyramidenreisen.eu/", "logo": {"@type": "ImageObject", "url": "https://pyramidenreisen.eu/images/brand/og-card.png"}, "telephone": "+201281758065", "address": {"@type": "PostalAddress", "streetAddress": "Redcon building, Sheraton Street", "addressLocality": "Hurghada", "addressRegion": "Red Sea Governorate", "postalCode": "84511", "addressCountry": "EG"}, "identifier": {"@type": "PropertyValue", "propertyID": "Tourism licence no.", "value": "2466"}, "sameAs": ["https://www.youtube.com/@Hurghada.Marsa.Alam.Touren", "https://www.facebook.com/Hurghada.Marsa.Alam.Touren", "https://www.instagram.com/visit___egypt"]}</script>
+<link rel="stylesheet" href="/assets/trip-map.css?v=20270102a">
 </head>
 <body class="tr-hat-leiste"><a class="skip-link" href="#main">Aller au contenu</a>
 <div class="tr-brandbar"><a class="tr-brandbar-in" href="/fr/"><img class="tr-brandbar-logo" src="/images/brand/tuennes-reisen-lockup-1332.webp" alt="Tünnes Reisen by Pyramiden Reisen EU" width="414" height="120" loading="eager"></a></div>
@@ -263,6 +264,26 @@ function trAnfrage(f){
 <p>Prise en charge et transfert retour compris ; l'heure de prise en charge dépend de votre hôtel et vous parvient la veille par WhatsApp.</p>
 <ul><li>Prise en charge à l'hôtel à Hurghada – nous venons vous chercher et roulons vers l'embarcadère.</li><li>Traversée vers l'île de Giftun – navigation vers le parc national, boissons à bord.</li><li>Arrêt snorkeling sur le récif – snorkeling avec le guide, masque, palmes et gilet de sauvetage sont fournis.</li><li>Temps sur Eden Island – plage, transats, parasols et la balançoire dans l'eau peu profonde. La taxe du parc national se paie au port.</li><li>Déjeuner buffet sur l'île – buffet ouvert, eau et boissons sans alcool comprises pendant le repas.</li><li>Retour et transfert vers l'hôtel – vers l'embarcadère puis à l'hôtel.</li></ul>
 </div>
+
+<div class="card tripmap" id="route">
+<h2>Itinéraire : parc national de Giftun et Eden Island</h2>
+<p>La sortie traverse le parc national en passant autour de Giftun jusqu'à Eden Island. La carte montre les étapes de la sortie. La ligne revient à la fin au point de départ.</p>
+<div class="tr-map" role="region" aria-label="Carte de l'itinéraire" data-attr="&amp;copy; &lt;a href=&quot;https://www.openstreetmap.org/copyright&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;contributeurs d'OpenStreetMap&lt;/a&gt;" data-map="{&quot;stops&quot;:[{&quot;name&quot;:&quot;Prise en charge à l'hôtel à Hurghada&quot;,&quot;lat&quot;:27.22256,&quot;lon&quot;:33.83071},{&quot;name&quot;:&quot;Marina Hurghada&quot;,&quot;lat&quot;:27.22552,&quot;lon&quot;:33.84205,&quot;note&quot;:&quot;Départ du bateau&quot;},{&quot;name&quot;:&quot;Parc national de Giftun&quot;,&quot;lat&quot;:27.22383,&quot;lon&quot;:33.92694,&quot;note&quot;:&quot;Zone de récif et de snorkeling&quot;},{&quot;name&quot;:&quot;Eden Island&quot;,&quot;lat&quot;:27.18112,&quot;lon&quot;:33.95702,&quot;note&quot;:&quot;Plage avec transats et buffet&quot;}],&quot;line&quot;:[[27.22256,33.83071],[27.22552,33.84205],[27.22383,33.92694],[27.18112,33.95702],[27.22256,33.83071]]}">
+<div class="tr-map-fallback">
+<p>La carte ne se charge qu'au clic, parce qu'elle appelle des tuiles cartographiques d'OpenStreetMap. D'ici là, et sans JavaScript, toutes les étapes figurent dans la liste sous la carte.</p>
+<button type="button" class="tr-map-load">Afficher la carte</button>
+</div>
+</div>
+<ol class="tr-map-stops">
+<li><b>Prise en charge à l'hôtel à Hurghada</b></li>
+<li><b>Marina Hurghada</b> <span>Départ du bateau</span></li>
+<li><b>Parc national de Giftun</b> <span>Zone de récif et de snorkeling</span></li>
+<li><b>Eden Island</b> <span>Plage avec transats et buffet</span></li>
+</ol>
+<p class="tr-map-note">Itinéraire schématique, pas la route exacte du bateau. Données cartographiques : &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">contributeurs d'OpenStreetMap</a>.</p>
+</div>
+<!-- tr-map:end -->
+
 <style>
 .familie .fam-ladder{list-style:none;padding:0;margin:14px 0 10px;display:grid;gap:0;max-width:460px}
 .familie .fam-ladder li{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid #e3ecf5;padding:8px 0;font-size:.98rem;color:#12324f}
@@ -318,6 +339,7 @@ function trAnfrage(f){
 </footer>
 <script src="/buchung.js?v=20261231b" defer></script>
 <script src="/js/abholrechner.js?v=20261230a" defer></script>
+<script src="/assets/trip-map.js?v=20270102a" defer></script>
 
 <style>
 /* Mobil: WhatsApp-Knopf in der Leiste, kein Ueberdecken von Text */
